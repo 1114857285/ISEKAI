@@ -1,0 +1,99 @@
+{
+  "basis": "1 metre per world unit; authored sketch local +X east, native +Z south; no rotation or scale in the world handoff",
+  "buildings": {
+    "apothecary": {
+      "dir":"ApothecaryInterior", "sketch":"apothecary-street-pad.room-sketch.json", "geometry":"street-pad-native-b/cooked/realized/native.geometry.json", "meshDir":"street-pad-native-b/cooked/runtime-assets", "apron":"r-apron", "doorLintel":"vertical-part-16", "door":[479,0.65,-53], "outward":[1,0,0],
+      "palette":["linen","herb","agedWood"], "roof":[[-11,-3,0,8,3.65,5.65]],
+      "retirePrefixes":["Isekai.Greenfall.Asset.Industry.MoonleafApothecary."], "retireStaticVisualIds":["Isekai.Greenfall.Path.EastLaneToMoonleaf"],
+      "foundation":"TownGround/ApothecaryFoundationR1/foundation-authoring.json",
+      "nativeFurniture":["counter","waiting"],
+      "fixtures":[
+        {"id":"mortar", "type":"mortar", "xz":[-10.05,2.555], "size":[1.10,2.35]},
+        {"id":"cauldron", "type":"cauldron", "xz":[-10.0575,0.39], "size":[1.085,1.86]},
+        {"id":"clarifier", "type":"clarifier", "xz":[-6.675,-1.425], "size":[1.10,2.35]},
+        {"id":"drying-cabinet", "type":"pantry", "xz":[-10.175,-1.6], "size":[0.85,2.0]},
+        {"id":"botanical-sort", "type":"herbbench", "xz":[-10.1599,4.7475], "size":[0.88,1.915]}
+      ],
+      "services":[
+        {"id":"Isekai.Greenfall.Industry.MoonleafApothecary.Interact.Workbench","kind":"staticProp","xz":[-2.85,0.45],"yaw":0,"purpose":"formulae, ingredient and lore counter"},
+        {"id":"Isekai.Greenfall.Industry.MoonleafApothecary.Interact.ManualMortar","kind":"staticProp","xz":[-8.65,2.555],"yaw":1.5707963268,"purpose":"grind raw ingredients"},
+        {"id":"Isekai.Greenfall.Industry.MoonleafApothecary.Interact.ManualCauldron","kind":"staticProp","xz":[-8.65,0.39],"yaw":1.5707963268,"purpose":"control brew heat"},
+        {"id":"Isekai.Greenfall.Industry.MoonleafApothecary.Interact.ManualClarification","kind":"staticProp","xz":[-6.33,0.45],"yaw":0,"purpose":"clarify and complete the batch"}
+      ]
+    },
+    "inn": {
+      "dir":"InnInterior", "sketch":"inn.room-sketch.json", "geometry":"offline-273-b/cooked/realized/native.geometry.json", "meshDir":"offline-273-b/cooked/runtime-assets", "apron":"r-inn-apron", "door":[518,1.10,-1], "outward":[-1,0,0],
+      "palette":["ochre","redTile","agedWood"], "roof":[[0,-7,22,0,3.75,6.15],[0,0,27,13,3.75,6.35]],
+      "retirePrefixes":["Isekai.Greenfall.Lakeside.tavern.","Isekai.Greenfall.Asset.Tavern.WarmRumorRoom."], "retireStaticVisualIds":[], "nativeFurniture":["waiting"],
+      "fixtures":[
+        {"id":"serving-bar", "type":"bar", "xz":[12.65,-5.25], "size":[5.3,1.0]},
+        {"id":"bar-stores", "type":"pantry", "xz":[20.7,-5.1], "size":[1.25,2.45]},
+        {"id":"common-refectory", "type":"refectory", "xz":[8.9,5.2], "size":[3.4,2.8]},
+        {"id":"common-refectory-two", "type":"refectory", "xz":[11.6,10.55], "size":[3.5,2.9]},
+        {"id":"quiet-refectory", "type":"refectory", "xz":[23.65,7.9], "size":[2.7,3.0]},
+        {"id":"quiet-fireplace", "type":"hearth", "xz":[24.15,11.75], "size":[2.1,1.25]}
+      ],
+      "services":[
+        {"id":"Isekai.Greenfall.Tavern.Interact.Counter","kind":"staticProp","xz":[12.6,-3.48],"yaw":0,"purpose":"ask for road rumours"},
+        {"id":"Isekai.Greenfall.Tavern.Interact.Sign","kind":"staticProp","xz":[1.10,-2.10],"yaw":0,"purpose":"identify the public house"},
+        {"id":"Isekai.Greenfall.Tavern.Npc.TavernKeeper","kind":"voxelActor","xz":[12.95,-6.47],"yaw":0,"purpose":"existing innkeeper"},
+        {"id":"Isekai.Greenfall.Tavern.Npc.Traveler","kind":"voxelActor","xz":[7.0,6.7],"yaw":1.2,"purpose":"existing road-news traveller"},
+        {"id":"Isekai.Greenfall.Tavern.Npc.Merchant","kind":"voxelActor","xz":[17.4,8.2],"yaw":-1.65,"purpose":"existing tavern merchant"},
+        {"id":"Isekai.Greenfall.Tavern.Npc.Adventurer","kind":"voxelActor","xz":[21.0,7.8],"yaw":-1.15,"purpose":"existing tavern adventurer"}
+      ]
+    },
+    "warehouse": {
+      "dir":"WarehouseInterior", "sketch":"warehouse.room-sketch.json", "geometry":"offline-273-b/compiled/native.geometry.json", "apron":"r-warehouse-apron", "door":[472,0.43,-32], "outward":[0,0,1],
+      "palette":["barn","darkSlate","agedWood"], "roof":[[-7,-11,4,0,3.65,5.80]],
+      "retirePrefixes":["Isekai.Greenfall.Lakeside.granary.","Isekai.Greenfall.Asset.Granary.WestField."], "retireStaticVisualIds":[],
+      "fixtures":[
+        {"id":"dry-grain-pallet", "type":"grain", "xz":[-5.75,-8.2], "size":[1.62,3.65]},
+        {"id":"sorting-table", "type":"sort", "xz":[-3.5,-9.3], "size":[2.2,1.0]},
+        {"id":"relief-crate-desk", "type":"sort", "xz":[1.70,-8.5], "size":[2.35,1.10]},
+        {"id":"completed-issue-pallet", "type":"crates", "xz":[3.15,-6.42], "size":[1.20,1.50]}
+      ],
+      "services":[{"id":"Isekai.Greenfall.Relief.Interact.Granary","kind":"staticProp","xz":[1.78,-7.12],"yaw":0,"purpose":"verify and deliver the existing relief crate"}]
+    },
+    "merchant": {
+      "dir":"MerchantInterior", "sketch":"merchant.room-sketch.json", "geometry":"offline-273-b/compiled/native.geometry.json", "apron":"r-merchant-apron", "door":[520,1.08,-22], "outward":[-1,0,0],
+      "palette":["linen","redTile","agedWood"], "roof":[[0,-7,13,5,4.8,7.1]], "retainOriginalMarket":true,
+      "retirePrefixes":[], "retireStaticVisualIds":[],
+      "fixtures":[
+        {"id":"south-display", "type":"retail", "xz":[3.12,4.1], "size":[4.2,1.05]},
+        {"id":"north-cash-desk", "type":"sort", "xz":[5.5,-2.6], "size":[2.65,0.98]},
+        {"id":"wrapping-bench", "type":"sort", "xz":[9.55,3.65], "size":[1.0,1.65]}
+      ],
+      "services":[{"id":"Isekai.Greenfall.Shop.Interact.MerchantCounter","kind":"newStaticProp","label":"Greenfall Merchant - Bridge shop counter","businessId":"greenfall","xz":[5.58,-1.20],"yaw":0,"purpose":"same greenfall market stock and economy; original market merchant remains at the outdoor kiosk"}],
+      "unresolved":["Do not mount the old tall slab or expose staff loft until sloped-roof upper walking and full stair swept clearance are paired with the declared façade."]
+    },
+    "smith": {
+      "dir":"SmithInterior", "sketch":"smith.room-sketch.json", "geometry":"first-native/compiled/native.geometry.json", "apron":"r-apron", "door":[505,1.012,8], "outward":[1,0,0],
+      "palette":["smithStone","darkSlate","agedWood"], "roof":[[-11,-4,0,4,3.5,5.7],[-15,-2,-11,4,3.5,4.7]],
+      "retirePrefixes":[], "retireStaticVisualIds":[],
+      "fixtures":[
+        {"id":"cold-exchange-ledge", "type":"bench", "xz":[-1.95,2.85], "size":[2.20,0.62]},
+        {"id":"cold-vise-workbench", "type":"vise", "xz":[-7.7,3.26], "size":[2.45,0.72]},
+        {"id":"anvil-and-block", "type":"anvil", "xz":[-7.3,-3.05], "size":[0.82,0.75]},
+        {"id":"masonry-hearth-and-bellows", "type":"forge", "xz":[-13.2,-2.94], "size":[2,1.6]},
+        {"id":"quench-and-tongs", "type":"quench", "xz":[-13.8,0.85], "size":[1.4,0.68]}
+      ],
+      "services":[{"id":"Isekai.Greenfall.Smith.Interact.ColdBench","kind":"unboundNewStaticProp","xz":[-1.85,1.72],"yaw":0,"purpose":"repair or make a field kit with a real material cost, never use Ironford progression as a placeholder"}],
+      "unresolved":["No existing Greenfall smith service or repair transaction was found. Leave new station unbound until the engine owns and verifies a genuine inventory/settlement transaction."]
+    },
+    "repair-home": {
+      "dir":"RepairHomeInterior", "sketch":"half-house.repaired.room-sketch.json", "geometry":"offline-273-b/compiled/native.geometry.json", "apron":"r-half-house-apron", "door":[538,0.52,37], "outward":[-1,0,0],
+      "palette":["ochre","oldRoof","agedWood"], "roof":[[0,-4,10,7,3.60,5.1]],
+      "retirePrefixes":["Isekai.Greenfall.Asset.HalfHouse.","Isekai.Greenfall.Lakeside.half-house."], "retireStaticVisualIds":[],
+      "fixtures":[
+        {"id":"repair-materialtable", "type":"bench", "xz":[5.15,4.80], "size":[2.25,0.86]},
+        {"id":"repair-hearth", "type":"hearth", "xz":[5.2,-3.15], "size":[2.1,1.15]},
+        {"id":"repair-travel-chest", "type":"crates", "xz":[8.1,4.5], "size":[1.40,1.05]}
+      ],
+      "services":[
+        {"id":"Isekai.Greenfall.HalfHouse.Interact.Roof","kind":"staticProp","xz":[-0.90,2.10],"yaw":1.5707963268,"purpose":"inspect and brace visibly broken roof"},
+        {"id":"Isekai.Greenfall.HalfHouse.Interact.Hearth","kind":"staticProp","xz":[5.20,-1.70],"yaw":0,"purpose":"restore the cold hearth"},
+        {"id":"Isekai.Greenfall.HalfHouse.Interact.Lock","kind":"staticProp","xz":[-0.80,-0.50],"yaw":1.5707963268,"purpose":"repair the jamb latch without blocking the door"}
+      ]
+    }
+  }
+}

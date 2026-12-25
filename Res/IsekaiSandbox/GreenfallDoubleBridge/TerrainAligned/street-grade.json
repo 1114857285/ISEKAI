@@ -1,0 +1,187 @@
+{
+  "schema": "isekai.double_bridge_street_grade.v1",
+  "stage": "authored_source_not_runtime",
+  "designSha256": "d97f07bd7aa6710efb9ca0a07e4f74d3cfd0654ff3dac6b835c81b45946a9268",
+  "legacySha256": "57fd1285bae305f0d2f6817dbfd12bf761760f5274aa243791e2cec6916c65a7",
+  "terrainSha256": "a5c10173771df3bfcdb669ca97cacc064002dd8693225224948290b8d6692fa5",
+  "resolution": 129,
+  "spacing": 1.125,
+  "worldOriginXZ": [
+    415.875,
+    -64.5
+  ],
+  "worldCenterXZ": [
+    487.875,
+    7.5
+  ],
+  "townOffsetXZ": [
+    394,
+    -113
+  ],
+  "switchWorldX": 465,
+  "matchingOverlapAbsoluteHeightDelta": {
+    "count": 7134,
+    "max": 6.106226635438361e-15
+  },
+  "holdServices": [
+    "legacy terrain stays as-is when X is west of the switching band",
+    "actual cross-tile locomotion, switching frames and far edge require Runtime"
+  ],
+  "guildFinishedFloor": 1.48,
+  "guildThresholdDelta": 0.02031604503266138,
+  "routeSampleHeights": [
+    {
+      "station": 0,
+      "townXZ": [
+        123,
+        150
+      ],
+      "worldXZ": [
+        517,
+        37
+      ],
+      "top": 0.6412962962962964
+    },
+    {
+      "station": 1,
+      "townXZ": [
+        123,
+        132
+      ],
+      "worldXZ": [
+        517,
+        19
+      ],
+      "top": 0.7621362762448896
+    },
+    {
+      "station": 2,
+      "townXZ": [
+        119,
+        119
+      ],
+      "worldXZ": [
+        513,
+        6
+      ],
+      "top": 0.9995543283499635
+    },
+    {
+      "station": 3,
+      "townXZ": [
+        115,
+        108
+      ],
+      "worldXZ": [
+        509,
+        -5
+      ],
+      "top": 1.184523997047179
+    },
+    {
+      "station": 4,
+      "townXZ": [
+        109,
+        98
+      ],
+      "worldXZ": [
+        503,
+        -15
+      ],
+      "top": 1.3355672216792622
+    },
+    {
+      "station": 5,
+      "townXZ": [
+        107,
+        87
+      ],
+      "worldXZ": [
+        501,
+        -26
+      ],
+      "top": 1.404546573532656
+    },
+    {
+      "station": 6,
+      "townXZ": [
+        107,
+        73
+      ],
+      "worldXZ": [
+        501,
+        -40
+      ],
+      "top": 1.4596839549673386
+    }
+  ],
+  "routeSourceGrades": [
+    {
+      "from": [
+        123,
+        150
+      ],
+      "to": [
+        123,
+        132
+      ],
+      "maxSlope": 0.579657532863099
+    },
+    {
+      "from": [
+        123,
+        132
+      ],
+      "to": [
+        119,
+        119
+      ],
+      "maxSlope": 1.0135888123454884
+    },
+    {
+      "from": [
+        119,
+        119
+      ],
+      "to": [
+        115,
+        108
+      ],
+      "maxSlope": 0.9198622987562564
+    },
+    {
+      "from": [
+        115,
+        108
+      ],
+      "to": [
+        109,
+        98
+      ],
+      "maxSlope": 0.781257661608707
+    },
+    {
+      "from": [
+        109,
+        98
+      ],
+      "to": [
+        107,
+        87
+      ],
+      "maxSlope": 0.424646182239959
+    },
+    {
+      "from": [
+        107,
+        87
+      ],
+      "to": [
+        107,
+        73
+      ],
+      "maxSlope": 0.23997231011989187
+    }
+  ],
+  "runtimeVerified": false
+}

@@ -1,0 +1,14 @@
+DX12_PREFAB 1
+prefabId gameplay.moving_platform
+actorType 6
+kind 0
+scale 2.4 0.25 1.2
+color 0.25 0.82 0.58 1
+collider 1
+role 4
+material 3
+trigger 0
+dynamic 0
+pingPongAxis 1 0 0
+pingPong 2 0.75
+end

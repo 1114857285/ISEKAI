@@ -1,0 +1,273 @@
+{
+  "schema": "isekai.local-art-catalog.v1",
+  "state": "asset_candidate_not_in_game",
+  "units": "m",
+  "source": "Tools/SettlementDesign/Build-SiegeStructureKit.py",
+  "material_source": "Res/IsekaiSandbox/AssetCandidates/CultureKit20261124/Textures",
+  "assets": [
+    {
+      "id": "gate_leaf_left",
+      "asset": "gate_leaf_left.glb",
+      "sha256": "1b30c644478d07c4cd47f33534c0bc228809a27efde63b8fb42d25ab9833eeb0",
+      "triangles": 672,
+      "purpose": "显示门的闭合与转轴；可分别绑定两扇门。",
+      "sockets": {
+        "hinge": {
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "门扇转轴"
+        },
+        "closed_meeting_edge": {
+          "position_m": [
+            1.8,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "中缝；闭合时与另一叶相接"
+        }
+      },
+      "parts": {
+        "planked_leaf": "长向木纹、竖板分缝和闭合弧顶；主体体量。",
+        "iron_fittings": "两道铰链带扣与低位防护，侧面读出开门方向。"
+      }
+    },
+    {
+      "id": "gate_leaf_right",
+      "asset": "gate_leaf_right.glb",
+      "sha256": "4f342acf1cfadb9f46c46f551a4a277ad2a135c00ad493750001cfd6b2c72bf6",
+      "triangles": 672,
+      "purpose": "显示门的闭合与转轴；可分别绑定两扇门。",
+      "sockets": {
+        "hinge": {
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "门扇转轴"
+        },
+        "closed_meeting_edge": {
+          "position_m": [
+            -1.8,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "中缝；闭合时与另一叶相接"
+        }
+      },
+      "parts": {
+        "planked_leaf": "长向木纹、竖板分缝和闭合弧顶；主体体量。",
+        "iron_fittings": "两道铰链带扣与低位防护，侧面读出开门方向。"
+      }
+    },
+    {
+      "id": "curtain_wall_intact",
+      "asset": "curtain_wall_intact.glb",
+      "sha256": "c175596ba25eff2de2503bd637aa1684b852c965fb0568321ba3a2e8c0c197d0",
+      "triangles": 1960,
+      "purpose": "同锚点的破墙替换；实际支撑独立制作。",
+      "sockets": {
+        "wall_end_west": {
+          "position_m": [
+            -3.2,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "同一墙线的西接面"
+        },
+        "wall_end_east": {
+          "position_m": [
+            3.2,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "同一墙线的东接面"
+        }
+      },
+      "parts": {
+        "masonry": "同尺度错缝主体；破损版保留两端连接。",
+        "crown": "墙顶盖石与城垛是远处轮廓；缺口版不保留悬空垛。"
+      }
+    },
+    {
+      "id": "curtain_wall_breached",
+      "asset": "curtain_wall_breached.glb",
+      "sha256": "ca3706a6470d098699d26b14aa5ca3b1320231d09ec5e6f19523e5bce34921ef",
+      "triangles": 1076,
+      "purpose": "同锚点的破墙替换；实际支撑独立制作。",
+      "sockets": {
+        "wall_end_west": {
+          "position_m": [
+            -3.2,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "同一墙线的西接面"
+        },
+        "wall_end_east": {
+          "position_m": [
+            3.2,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "同一墙线的东接面"
+        },
+        "breach_axis": {
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "路线中心参考；不是碰撞或准入证明"
+        }
+      },
+      "parts": {
+        "masonry": "同尺度错缝主体；破损版保留两端连接。",
+        "crown": "墙顶盖石与城垛是远处轮廓；缺口版不保留悬空垛。",
+        "shoulder_spill": "两边落石压住碎边；不在主要通行带摆石。"
+      }
+    },
+    {
+      "id": "ward_lantern",
+      "asset": "ward_lantern.glb",
+      "sha256": "2df3c332f1777beb746d4facad99e8a06dfec4f3418e07fe231815bff0461bda",
+      "triangles": 492,
+      "purpose": "守军有限充能的状态锚点。",
+      "sockets": {
+        "charge_focus": {
+          "position_m": [
+            0,
+            1.14,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "魔光/耗尽反馈中心"
+        },
+        "interaction_face": {
+          "position_m": [
+            0,
+            0.8,
+            0.36
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "站位法线参考"
+        }
+      },
+      "parts": {
+        "grounded_plinth": "将交互物接地，与路边一般灯具区别。",
+        "shutter_cage": "实体护笼和上盖；熄灭状态仍可识别。",
+        "charge_crystal": "通电发光网格，可由原生表现单独关闭；不提交实际灯光。"
+      }
+    },
+    {
+      "id": "gate_ram",
+      "asset": "gate_ram.glb",
+      "sha256": "aa7f156ed5896ada6e46cfef0d7dfd6b5f73f572595dcfc61f5963a4e0c0a17f",
+      "triangles": 980,
+      "purpose": "攻门专用器械外观",
+      "sockets": {
+        "presentation_contact": {
+          "position_m": [
+            0,
+            1.05,
+            1.48
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "动画与碎屑观测点，不是伤害命中体"
+        }
+      },
+      "parts": {
+        "carriage": "低重心底座、车轮与接地轮廓；不定义移动或碰撞。",
+        "oak_canopy": "斜护棚、深色横梁与铁包角构成攻门车的剪影。",
+        "ram_head": "单独动画件；金属撞头便于读出起手与碰撞帧。"
+      }
+    },
+    {
+      "id": "resonance_engine",
+      "asset": "resonance_engine.glb",
+      "sha256": "eeecdf93870b16c94467885bc3d059b6a7259fbd1d706c66d2e553552e6f2928",
+      "triangles": 900,
+      "purpose": "攻墙专用魔法器械外观",
+      "sockets": {
+        "effect_origin": {
+          "position_m": [
+            0,
+            1.68,
+            0.39
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "仅 VFX 发射位置，不能代替真实命中"
+        }
+      },
+      "parts": {
+        "carriage": "低重心底座、车轮与接地轮廓；不定义移动或碰撞。",
+        "jade_cage": "指向墙面的扇形轮廓，正面显露共鸣晶体。",
+        "resonant_core": "发光晶体组表明这不是普通投射器；充能表现由宿主控制。"
+      }
+    }
+  ]
+}

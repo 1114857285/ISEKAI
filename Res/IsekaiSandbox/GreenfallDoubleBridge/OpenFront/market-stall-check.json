@@ -1,0 +1,43 @@
+{
+  "sha256": "ddc313430be87d150c7c7d055d52eaa4405b0071f1abac0af571398067171599",
+  "triangles": 2712,
+  "materialSegments": 2,
+  "bytes": 198696,
+  "gltfAabb": {
+    "min": [
+      -1.6399999856948853,
+      0.0,
+      -0.8579999804496765
+    ],
+    "max": [
+      1.6399999856948853,
+      2.623269557952881,
+      0.5364999771118164
+    ]
+  },
+  "gltfFacing": "front +Z",
+  "counterWorkHeight": 0.939,
+  "customerStandingGuideXYZ": [
+    -0.52,
+    0,
+    1.22
+  ],
+  "frontSetback": {
+    "minGltfZ": 0.9,
+    "maxGltfZ": 2.3,
+    "candidateClearDepthM": 1.4
+  },
+  "checks": [
+    "indices and bufferViews",
+    "UV range/area",
+    "unit normals and winding agreement",
+    "nondegenerate triangles"
+  ],
+  "outsideBoundClearance": "not a terrain or actor claim; verify after placement",
+  "runtimeVerified": false,
+  "profile": "double_bridge_open_weigh_face",
+  "frontUprights": 0,
+  "rearUprights": 2,
+  "awningEdgeIntakeSetbackM": 0.5289999999999999,
+  "minimumIntakeClothClearance": 2.2300000000000155
+}

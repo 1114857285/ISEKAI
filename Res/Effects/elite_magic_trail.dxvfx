@@ -1,0 +1,120 @@
+system battlefield_elite_magic_trail
+duration 0.30
+
+emitter readable_base_elite_magic_mystic_wake
+renderer Smoke
+blend Alpha
+texture Res/Effects/slash/texture/T_Galaxy_00.PNG
+noiseTexture Res/Effects/slash/texture/T_microNoiseTiled_06.PNG
+atlas 1 1 0
+burst 2
+duration 0.05
+lifetime 0.18 0.40
+velocity 0.06 0.42
+velocityCone 88
+gravity 0.02
+drag 1.75
+size 0.018 0.006
+aspect 1.10
+angularVelocity -0.24
+emissive 5.8
+bloom 1.56
+curlNoise 1.42 3.0
+vortex 2.8 0.62
+jitter 0.10 0.09 0.10
+colorOverLife 0.0 1.0 0.78 1.0 0.84 0.28 0.58 0.16 1.0 0.68 1.0 0.08 0.14 0.50 0.0
+sizeOverLife 0.0 0.012 0.24 0.034 0.62 0.022 1.0 0.004
+end
+
+emitter elite_magic_needle
+renderer Ribbon
+blend Additive
+burst 2
+duration 0.04
+lifetime 0.08 0.16
+velocity 0.03 0.12
+velocityCone 10
+gravity 0.0
+drag 7.2
+size 0.008 0.0
+emissive 7.2
+bloom 1.78
+ribbonSegments 12
+ribbonLength 1.12
+ribbonTaper 0.99
+ribbonArc 0.04
+ribbonNoise 0.08
+ribbonUvScale 2.6
+colorOverLife 0.0 1.0 1.0 1.0 1.0 0.22 0.92 0.54 1.0 0.76 1.0 0.12 0.54 0.20 0.0
+sizeOverLife 0.0 0.006 0.30 0.010 1.0 0.0
+emissiveOverLife 0.0 8.4 0.22 6.4 1.0 0.0
+end
+
+emitter elite_magic_spiral_sparks
+renderer Spark
+blend Additive
+burst 14
+duration 0.045
+lifetime 0.12 0.32
+velocity 0.26 1.8
+velocityCone 72
+gravity -0.24
+drag 2.6
+size 0.011 0.0
+aspect 8.2
+emissive 5.8
+bloom 1.55
+curlNoise 0.96 5.2
+vortex 3.6 0.62
+orbit 2.8
+jitter 0.13 0.13 0.13
+colorOverLife 0.0 1.0 1.0 1.0 1.0 0.22 0.88 0.44 1.0 0.72 1.0 0.12 0.46 0.14 0.0
+sizeOverLife 0.0 0.010 0.28 0.015 1.0 0.0
+end
+
+emitter elite_magic_microstars
+renderer Spark
+blend Additive
+burst 7
+duration 0.05
+lifetime 0.22 0.52
+velocity 0.12 0.82
+velocityCone 88
+gravity -0.38
+drag 1.8
+size 0.010 0.0
+aspect 3.0
+emissive 4.4
+bloom 1.26
+curlNoise 1.28 3.2
+vortex -2.4 0.54
+orbit -1.8
+jitter 0.17 0.15 0.17
+colorOverLife 0.0 0.78 0.48 1.0 1.0 0.42 0.52 0.18 1.0 0.62 1.0 0.08 0.28 0.08 0.0
+sizeOverLife 0.0 0.010 0.38 0.007 1.0 0.0
+end
+
+emitter elite_magic_star_shards
+renderer TextureAtlas
+blend Additive
+texture Res/Effects/vfx_atlas_kenney_4x4.png
+atlas 4 4 11
+burst 5
+duration 0.05
+lifetime 0.16 0.40
+velocity 0.12 0.78
+velocityCone 88
+gravity -0.20
+drag 1.6
+size 0.010 0.0
+aspect 0.82
+angularVelocity -0.38
+emissive 5.2
+bloom 1.44
+curlNoise 1.42 3.2
+vortex 3.2 0.52
+orbit 2.6
+jitter 0.14 0.13 0.14
+colorOverLife 0.0 0.96 0.70 1.0 0.96 0.32 0.58 0.18 1.0 0.72 1.0 0.08 0.26 0.08 0.0
+sizeOverLife 0.0 0.004 0.22 0.013 0.62 0.007 1.0 0.0
+end

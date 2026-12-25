@@ -1,0 +1,171 @@
+DX12_LEVEL 12
+version 12
+name Level_stage
+terrainPath Res/Terrain/Default.dxterrain
+object_count 5
+object
+stableId 1
+parentStableId 0
+name Editor.PlayerStart
+prefabId gameplay.player_start
+actorType 1
+kind 2
+position -8.95077 0.05 -31.6192
+rotation 0 0 0
+scale 0.45 1 0.45
+localPosition -8.95077 0.05 -31.6192
+localRotation 0 0 0
+localScale 0.45 1 0.45
+color 0.18 0.65 1 1
+roughness 0.75
+metallic 0
+textureTiling 1
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 0
+colliderShape 0
+role 1
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 2
+parentStableId 0
+name Editor.Player
+prefabId display.mordred
+modelPath Res/Model/Gltf/characters/SK_XiaoJue_01.glb
+actorType 9
+kind 2
+position -1.60001 -0.0287446 -6.85978
+rotation 0 0 0
+scale 1 1 1
+localPosition -1.60001 -0.0287446 -6.85978
+localRotation 0 0 0
+localScale 1 1 1
+color 0.72 0.78 0.82 1
+roughness 0.75
+metallic 0
+textureTiling 1
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 0
+collider 0
+colliderShape 0
+role 1
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 3
+parentStableId 0
+name Editor.Checkpoint
+prefabId gameplay.checkpoint
+actorType 11
+kind 2
+position -1.70753 0.5 -16.3059
+rotation 0 0 0
+scale 0.55 1.1 0.55
+localPosition -1.70753 0.5 -16.3059
+localRotation 0 0 0
+localScale 0.55 1.1 0.55
+color 0.15 0.95 0.55 1
+roughness 0.75
+metallic 0
+textureTiling 1
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 0
+colliderShape 0
+role 1
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 4
+parentStableId 0
+name Editor.ModelProp
+prefabId model.ancient_obj
+actorType 10
+kind 0
+position 0 0.5 3
+rotation 0 0 0
+scale 1 1 1
+localPosition 0 0.5 3
+localRotation 0 0 0
+localScale 1 1 1
+color 0.72 0.78 0.82 1
+roughness 0.75
+metallic 0
+textureTiling 1
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 0
+colliderShape 0
+role 1
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 5
+parentStableId 0
+name Editor.ModelProp
+prefabId model.ancient_obj
+actorType 10
+kind 0
+position 0 0.5 3
+rotation 0 0 0
+scale 1 1 1
+localPosition 0 0.5 3
+localRotation 0 0 0
+localScale 1 1 1
+color 0.72 0.78 0.82 1
+roughness 0.75
+metallic 0
+textureTiling 1
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 0
+colliderShape 0
+role 1
+material 2
+trigger 0
+dynamic 0
+locked 0
+end

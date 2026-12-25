@@ -1,0 +1,12 @@
+DX12_PREFAB 1
+prefabId primitive.sphere
+actorType 0
+kind 1
+scale 1 1 1
+color 0.25 0.85 0.42 1
+collider 1
+role 1
+material 2
+trigger 0
+dynamic 0
+end

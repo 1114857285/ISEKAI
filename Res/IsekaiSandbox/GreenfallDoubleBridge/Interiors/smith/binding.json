@@ -1,0 +1,512 @@
+{
+  "schema": "isekai.greenfall.service_interior.binding.v1",
+  "status": "offline_candidate_not_runtime_verified",
+  "buildingId": "smith",
+  "authoredVisuals": {
+    "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/service-authoring.v1.json",
+    "sha256": "59afcb137120ff801393d11155b1856e24267a7eeaad04bfe713076cab6be1df"
+  },
+  "town": {
+    "path": "Docs/MapBriefs20261122/GreenfallMarketTown/town-design.v1.json",
+    "sha256": "d97f07bd7aa6710efb9ca0a07e4f74d3cfd0654ff3dac6b835c81b45946a9268"
+  },
+  "source": {
+    "path": "Docs/MapBriefs20261122/GreenfallMarketTown/SmithInterior/smith.room-sketch.json",
+    "sha256": "c58acc12c30704d05bfab41e676f03913c35fdf7dd7b6c7fb0bc5d6c4dddd27e"
+  },
+  "geometry": {
+    "path": "Docs/MapBriefs20261122/GreenfallMarketTown/SmithInterior/first-native/compiled/native.geometry.json",
+    "sha256": "2cffc54225331b678603fe8d8362b96b3cc9f883b8a7c5af6ec6788ecf6f36ba"
+  },
+  "serviceAuthoring": {
+    "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/smith-salvage.authoring.v1.json",
+    "sha256": "571dfb65910cbc77208757eb6ad970a3af5841dc957470dabc99114c0536dbc9"
+  },
+  "runtimeVerified": false,
+  "actorPlaytestAuthorized": false,
+  "door": {
+    "at": [
+      505,
+      1.012,
+      8
+    ],
+    "outward": [
+      1,
+      0,
+      0
+    ],
+    "width": 2,
+    "height": 2.020000095
+  },
+  "floorFoundation": null,
+  "assets": [
+    {
+      "id": "smith-shell",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/smith/shell.glb",
+      "sha256": "b9762222588239ca821dbc5c03053a9f6e0237f24dad96e4dd9bce825cce0257",
+      "localBounds": {
+        "min": [
+          -15.199999809265137,
+          -0.4000000059604645,
+          -4.190000057220459
+        ],
+        "max": [
+          0.20000000298023224,
+          5.699999809265137,
+          4.190000057220459
+        ]
+      },
+      "worldPosition": [
+        505,
+        1.012,
+        8
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "smith-equipment",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/smith/equipment.glb",
+      "sha256": "ea9fa07d7647670a635eb36ec08cebddec38a1790e94bc66623f880059072501",
+      "localBounds": {
+        "min": [
+          -14.428319931030273,
+          0,
+          -3.7636799812316895
+        ],
+        "max": [
+          -0.9819999933242798,
+          2.6600000858306885,
+          3.5768001079559326
+        ]
+      },
+      "worldPosition": [
+        505,
+        1.012,
+        8
+      ],
+      "yawRadians": 0
+    }
+  ],
+  "colliders": [
+    {
+      "id": "smith-vertical-part-1",
+      "role": "Ground",
+      "worldCenter": [
+        503,
+        0.811999997,
+        8
+      ],
+      "sizeMeters": [
+        4,
+        0.400000006,
+        8
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "smith-vertical-part-2",
+      "role": "Wall",
+      "worldCenter": [
+        503,
+        4.4120001,
+        8
+      ],
+      "sizeMeters": [
+        4,
+        0.400000095,
+        8
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "smith-vertical-part-3",
+      "role": "Ground",
+      "worldCenter": [
+        497.5,
+        0.811999997,
+        11
+      ],
+      "sizeMeters": [
+        7,
+        0.400000006,
+        2
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "smith-vertical-part-4",
+      "role": "Ground",
+      "worldCenter": [
+        495.5,
+        0.811999997,
+        7
+      ],
+      "sizeMeters": [
+        11,
+        0.400000006,
+        6
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "smith-vertical-part-5",
+      "role": "Wall",
+      "worldCenter": [
+        497.5,
+        4.4120001,
+        11
+      ],
+      "sizeMeters": [
+        7,
+        0.400000095,
+        2
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "smith-vertical-part-6",
+      "role": "Wall",
+      "worldCenter": [
+        495.5,
+        4.4120001,
+        7
+      ],
+      "sizeMeters": [
+        11,
+        0.400000095,
+        6
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "smith-vertical-part-7",
+      "role": "Wall",
+      "worldCenter": [
+        503,
+        2.61200002,
+        12
+      ],
+      "sizeMeters": [
+        4,
+        3.20000005,
+        0.199999809
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "smith-vertical-part-8",
+      "role": "Wall",
+      "worldCenter": [
+        497.5,
+        2.61200002,
+        12
+      ],
+      "sizeMeters": [
+        7,
+        3.20000005,
+        0.199999809
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "smith-vertical-part-9",
+      "role": "Wall",
+      "worldCenter": [
+        492,
+        2.61200002,
+        10
+      ],
+      "sizeMeters": [
+        4,
+        3.20000005,
+        0.199999928
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "smith-vertical-part-12",
+      "role": "Wall",
+      "worldCenter": [
+        503,
+        2.61200002,
+        4
+      ],
+      "sizeMeters": [
+        4,
+        3.20000005,
+        0.199999809
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "smith-vertical-part-13",
+      "role": "Wall",
+      "worldCenter": [
+        495.5,
+        2.61200002,
+        4
+      ],
+      "sizeMeters": [
+        11,
+        3.20000005,
+        0.199999809
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "smith-vertical-part-14",
+      "role": "Wall",
+      "worldCenter": [
+        490,
+        2.61200002,
+        7
+      ],
+      "sizeMeters": [
+        0.200000763,
+        3.20000005,
+        6
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "smith-vertical-part-15",
+      "role": "Wall",
+      "worldCenter": [
+        494,
+        2.61200002,
+        11
+      ],
+      "sizeMeters": [
+        0.200000763,
+        3.20000005,
+        2
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "smith-vertical-part-16",
+      "role": "Wall",
+      "worldCenter": [
+        501,
+        2.61200002,
+        9.25
+      ],
+      "sizeMeters": [
+        0.199999809,
+        3.20000005,
+        5.5
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "smith-vertical-part-17",
+      "role": "Wall",
+      "worldCenter": [
+        501,
+        3.62200013,
+        5.5999999
+      ],
+      "sizeMeters": [
+        0.199999809,
+        1.18000007,
+        1.80000007
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "smith-vertical-part-18",
+      "role": "Wall",
+      "worldCenter": [
+        501,
+        2.61200002,
+        4.3499999
+      ],
+      "sizeMeters": [
+        0.199999809,
+        3.20000005,
+        0.699999809
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "smith-vertical-part-19",
+      "role": "Wall",
+      "worldCenter": [
+        505,
+        2.61200002,
+        9.14999998
+      ],
+      "sizeMeters": [
+        0.200000003,
+        3.20000005,
+        0.299999952
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "smith-vertical-part-20",
+      "role": "Wall",
+      "worldCenter": [
+        505,
+        3.62200013,
+        8
+      ],
+      "sizeMeters": [
+        0.200000003,
+        1.18000007,
+        2
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "smith-vertical-part-21",
+      "role": "Wall",
+      "worldCenter": [
+        505,
+        2.61200002,
+        6.8500000199999995
+      ],
+      "sizeMeters": [
+        0.200000003,
+        3.20000005,
+        0.299999952
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "smith-vertical-part-22",
+      "role": "Wall",
+      "worldCenter": [
+        505,
+        2.61200002,
+        10.6500001
+      ],
+      "sizeMeters": [
+        0.200000003,
+        3.20000005,
+        2.70000005
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "smith-vertical-part-23",
+      "role": "Wall",
+      "worldCenter": [
+        505,
+        2.61200002,
+        5.3499999
+      ],
+      "sizeMeters": [
+        0.200000003,
+        3.20000005,
+        2.70000005
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "smith-work-cold-exchange-ledge",
+      "role": "Wall",
+      "worldCenter": [
+        503.05000001192093,
+        1.4095000083446503,
+        10.850000023841858
+      ],
+      "sizeMeters": [
+        1.9359999895095825,
+        0.7950000166893005,
+        0.545600175857544
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "smith-work-cold-vise-workbench",
+      "role": "Wall",
+      "worldCenter": [
+        497.2999999523163,
+        1.5445000286102295,
+        11.260000109672546
+      ],
+      "sizeMeters": [
+        2.1559996604919434,
+        1.065000057220459,
+        0.6335999965667725
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "smith-work-anvil-and-block",
+      "role": "Wall",
+      "worldCenter": [
+        497.7000000476837,
+        1.524499988079071,
+        4.950000047683716
+      ],
+      "sizeMeters": [
+        0.7216000556945801,
+        1.024999976158142,
+        0.5896549224853516
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "smith-work-masonry-hearth-and-bellows",
+      "role": "Wall",
+      "worldCenter": [
+        491.7999997138977,
+        2.3420000429153442,
+        5.102239966392517
+      ],
+      "sizeMeters": [
+        1.935999870300293,
+        2.6600000858306885,
+        1.731839895248413
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "smith-work-quench-and-tongs",
+      "role": "Wall",
+      "worldCenter": [
+        491.19999980926514,
+        1.4345000143051148,
+        8.849999994039536
+      ],
+      "sizeMeters": [
+        1.2566394805908203,
+        0.8450000286102295,
+        0.5983999371528625
+      ],
+      "yawRadians": 0
+    }
+  ],
+  "services": [
+    {
+      "id": "Isekai.Greenfall.Smith.Interact.ColdBench",
+      "kind": "newStaticProp",
+      "label": "Greenfall Merchant - smithy salvage counter",
+      "businessId": "greenfall",
+      "allowedOfferId": "sell_monster_material",
+      "purpose": "Buy scavenged Monster Materials using the existing Greenfall market transaction. No equipment repair or condition changes.",
+      "at": [
+        503.15,
+        1.012,
+        9.72
+      ],
+      "yaw": 0
+    }
+  ],
+  "variantAssets": [],
+  "retirePrefixes": [],
+  "retireStaticVisualIds": [],
+  "staticAuthorSanity": {
+    "anchorChecks": [
+      {
+        "id": "Isekai.Greenfall.Smith.Interact.ColdBench",
+        "minimumObstacleClearanceMeters": 0.8571999359130853,
+        "closest": "smith-work-cold-exchange-ledge",
+        "aboveStandingRadius": true
+      }
+    ]
+  },
+  "unresolved": []
+}

@@ -1,0 +1,149 @@
+system battlefield_elite_saint_revive
+duration 1.28
+
+# The revival begins at the feet as separated emerald life-flame fragments.
+# Small fragments preserve volume; no single texture spans the body or the AOE.
+emitter readable_base_revive_green_life_flame_clusters
+renderer TextureAtlas
+blend Alpha
+texture Res/Effects/slash/texture/T_Fire_M_BW.PNG
+noiseTexture Res/Effects/slash/texture/T_microNoiseTiled_06.PNG
+atlas 1 1 0
+burst 6
+duration 0.22
+lifetime 0.52 1.02
+velocity 0.72 2.72
+velocityCone 20
+gravity -0.18
+drag 1.12
+size 0.034 0.006
+aspect 0.60
+angularVelocity 1.18
+emissive 8.8
+bloom 2.18
+curlNoise 1.24 3.6
+vortex 3.8 0.82
+offset 0.0 0.04 0.0
+jitter 0.34 0.08 0.34
+colorOverLife 0.0 0.92 1.0 0.92 0.98 0.16 0.34 1.0 0.52 0.96 0.62 0.06 0.72 0.24 0.70 1.0 0.025 0.18 0.055 0.0
+sizeOverLife 0.0 0.010 0.18 0.043 0.64 0.030 1.0 0.004
+emissiveOverLife 0.0 12.6 0.18 9.2 0.70 4.2 1.0 0.0
+end
+
+# A tall upward-only particle stream describes the body recovering from the
+# ground into a standing silhouette.
+emitter revive_returning_soul_column
+renderer Spark
+blend Additive
+burst 34
+duration 0.30
+lifetime 0.54 1.18
+velocity 1.8 7.2
+velocityCone 17
+gravity -0.46
+drag 0.96
+size 0.008 0.0
+aspect 12.8
+emissive 8.8
+bloom 2.14
+curlNoise 0.86 4.0
+vortex 4.8 1.18
+orbit 3.4
+offset 0.0 0.03 0.0
+jitter 0.42 0.12 0.42
+colorOverLife 0.0 0.94 1.0 0.96 1.0 0.18 0.38 1.0 0.60 0.98 0.66 0.08 0.72 0.28 0.74 1.0 0.025 0.16 0.04 0.0
+sizeOverLife 0.0 0.006 0.18 0.014 0.72 0.008 1.0 0.0
+emissiveOverLife 0.0 12.0 0.18 8.8 0.72 3.8 1.0 0.0
+end
+
+emitter revive_emerald_texture_shards
+renderer TextureAtlas
+blend Additive
+texture Res/Effects/vfx_atlas_kenney_4x4.png
+atlas 4 4 11
+burst 18
+duration 0.30
+lifetime 0.48 1.10
+velocity 1.0 5.0
+velocityCone 28
+gravity -0.34
+drag 1.08
+size 0.008 0.0
+aspect 0.86
+angularVelocity 1.52
+emissive 8.2
+bloom 2.0
+curlNoise 1.16 3.8
+vortex -4.8 1.16
+orbit 3.8
+offset 0.0 0.05 0.0
+jitter 0.46 0.14 0.46
+colorOverLife 0.0 0.86 1.0 0.88 1.0 0.22 0.20 1.0 0.48 0.96 0.66 0.04 0.62 0.18 0.70 1.0 0.02 0.14 0.035 0.0
+sizeOverLife 0.0 0.004 0.20 0.014 0.68 0.008 1.0 0.0
+emissiveOverLife 0.0 11.0 0.20 8.0 1.0 0.0
+end
+
+# High-aspect GPU sparks replace the old CPU-expanded ribbon threads.
+emitter revive_upward_life_weave_sparks
+renderer Spark
+blend Additive
+burst 18
+duration 0.26
+lifetime 0.42 0.92
+velocity 1.2 5.8
+velocityCone 13
+gravity -0.28
+drag 1.24
+size 0.0048 0.0
+aspect 16.0
+emissive 7.6
+bloom 1.92
+curlNoise 0.58 4.8
+vortex 3.0 0.72
+offset 0.0 0.04 0.0
+jitter 0.34 0.08 0.34
+colorOverLife 0.0 0.88 1.0 0.94 0.94 0.20 0.26 1.0 0.54 0.90 0.70 0.04 0.64 0.14 0.66 1.0 0.02 0.12 0.03 0.0
+sizeOverLife 0.0 0.0035 0.22 0.0064 0.72 0.0038 1.0 0.0
+end
+
+emitter revive_voxel_soul_fragments
+renderer MeshProxy
+blend Additive
+mesh CubeDebris
+burst 10
+duration 0.28
+lifetime 0.58 1.12
+velocity 1.0 4.2
+velocityCone 24
+gravity -0.30
+drag 0.98
+size 0.011 0.002
+meshScale 0.68
+meshSpin 5.4
+meshRandomYaw true
+offset 0.0 0.04 0.0
+jitter 0.44 0.12 0.44
+colorOverLife 0.0 0.72 1.0 0.70 1.0 0.34 0.18 1.0 0.42 0.94 0.72 0.035 0.58 0.16 0.66 1.0 0.02 0.10 0.025 0.0
+sizeOverLife 0.0 0.011 0.58 0.008 1.0 0.002
+end
+
+emitter revive_upper_body_awakening_sparks
+renderer Spark
+blend Additive
+burst 18
+duration 0.14
+lifetime 0.14 0.38
+velocity 3.2 10.4
+velocityCone 68
+gravity -1.2
+drag 2.5
+size 0.007 0.0
+aspect 9.2
+emissive 10.4
+bloom 2.38
+offset 0.0 0.74 0.0
+jitter 0.20 0.14 0.20
+colorOverLife 0.0 1.0 1.0 1.0 1.0 0.18 0.36 1.0 0.58 0.96 0.64 0.04 0.66 0.20 0.70 1.0 0.02 0.12 0.03 0.0
+sizeOverLife 0.0 0.006 0.18 0.014 1.0 0.0
+emissiveOverLife 0.0 14.0 0.16 9.2 1.0 0.0
+end

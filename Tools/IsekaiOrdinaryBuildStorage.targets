@@ -1,0 +1,46 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemDefinitionGroup Condition="'$(IsekaiNoIsolatedLinkSymbols)' == 'true' And '$(Configuration)|$(Platform)' == 'Release|x64' And '$(MSBuildProjectName)' == 'Codes'">
+    <Link>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(IsekaiNoIsolatedLinkSymbols)' == 'true' And '$(IsekaiNoIsolatedLinkCache)' == 'true' And '$(Configuration)|$(Platform)' == 'Release|x64' And '$(MSBuildProjectName)' == 'Codes'">
+    <Link>
+      <LinkTimeCodeGeneration>UseLinkTimeCodeGeneration</LinkTimeCodeGeneration>
+      <LinkTimeCodeGenerationObjectFile></LinkTimeCodeGenerationObjectFile>
+    </Link>
+  </ItemDefinitionGroup>
+  <!-- The SDK build guard, shader targets and executable path stay in place. -->
+  <ItemDefinitionGroup Condition="'$(IsekaiOrdinarySymbolsDir)' != '' And '$(Configuration)|$(Platform)' == 'Release|x64' And '$(MSBuildProjectName)' == 'Codes'">
+    <Link>
+      <ProgramDatabaseFile>$(IsekaiOrdinarySymbolsDir)$(TargetName).pdb</ProgramDatabaseFile>
+    </Link>
+  </ItemDefinitionGroup>
+  <Target Name="IsekaiReadOrdinaryLinkObjects">
+    <ItemGroup>
+      <_IsekaiOrdinaryLinkObjects Include="@(Link)" Condition="'%(Link.Extension)' == '.obj' And Exists('%(Link.FullPath)')" />
+    </ItemGroup>
+  </Target>
+  <Target Name="IsekaiRelinkStagedRelease" BeforeTargets="Link"
+          Condition="'$(IsekaiAlwaysRelinkStaged)' == 'true' And '$(MSBuildProjectName)' == 'Codes'">
+    <!-- Never reuse an EXE that a previous failed link may have left behind. -->
+    <CreateProperty Value="false">
+      <Output TaskParameter="ValueSetByTask" PropertyName="Link_MinimalRebuildFromTracking" />
+    </CreateProperty>
+  </Target>
+  <Target Name="IsekaiRelinkNewerExternalObjects" BeforeTargets="Link" DependsOnTargets="IsekaiReadOrdinaryLinkObjects"
+          Condition="'$(IsekaiOrdinarySymbolsDir)' != '' And '$(Configuration)|$(Platform)' == 'Release|x64' And '$(MSBuildProjectName)' == 'Codes'"
+          Inputs="@(_IsekaiOrdinaryLinkObjects)" Outputs="$(TargetPath)">
+    <!-- Use MSBuild's timestamp dependency check before applying the native
+         link tracker's override. ValueSetByTask is not inferred on a skip. -->
+    <CreateProperty Value="false">
+      <Output TaskParameter="ValueSetByTask" PropertyName="Link_MinimalRebuildFromTracking" />
+    </CreateProperty>
+    <Message Importance="high" Text="Isekai Release link required: executable missing or older than a linked object." />
+  </Target>
+  <Target Name="IsekaiCheckRelinkedExternalObjects" AfterTargets="Link"
+          Condition="'@(_IsekaiOrdinaryLinkObjects)' != ''"
+          Inputs="@(_IsekaiOrdinaryLinkObjects)" Outputs="$(TargetPath)">
+    <Error Text="Ordinary Release executable is still older than a linked object. Refusing to report a current game build." />
+  </Target>
+</Project>

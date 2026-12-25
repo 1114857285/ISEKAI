@@ -1,0 +1,28 @@
+{
+  "schema": "isekai.greenfall.inn_south_elevation.authoring.v1",
+  "baseline": {
+    "architectureSha256": "287b0009505a27d8e9fdab993eb677e70887345c43669a536e827fc70a9983af",
+    "bindingSha256": "413e5031184ab549d07f11d378325492acc4b5e70f68160de161b53ce8e954a6",
+    "architectureId": "inn-batch-architecture",
+    "playerFrame": "Docs/IsekaiSandbox/Evidence/GreenfallWholeTown20261123/NorthValleyLive08/manual-044909708.png",
+    "worldOrigin": [518, 1.1, -1],
+    "localOutward": "+Z"
+  },
+  "groundFloor": {
+    "bayEdges": [0, 3.38, 6.95, 10.55, 13.86, 17.24, 20.45, 23.87, 27],
+    "lowerProjectionLimit": 13.15,
+    "plinthCourseHeights": [0.235, 0.238, 0.202],
+    "cornerBraceBays": [0, 2, 4, 7]
+  },
+  "upperGable": {
+    "roofOutline": [[-0.2, 3.75], [27.2, 3.75], [13.5, 6.35]],
+    "backingLocalZ": 13.19,
+    "plasterLocalZ": 13.312,
+    "shutterFrontLocalZ": 13.216,
+    "windows": [
+      {"id":"common-room-west","x":7.0,"width":1.17,"bottom":3.95,"top":4.75,"slatted":true},
+      {"id":"common-room-center","x":13.5,"width":1.46,"bottom":4.13,"top":5.24,"slatted":false},
+      {"id":"quiet-end","x":19.38,"width":1.10,"bottom":3.96,"top":4.75,"slatted":true}
+    ]
+  }
+}

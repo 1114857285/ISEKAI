@@ -1,0 +1,679 @@
+{
+  "schema": "isekai.greenfall.double_bridge_mill.v1",
+  "source": {
+    "townPath": "Docs/MapBriefs20261122/GreenfallMarketTown/town-design.v1.json",
+    "townSha256": "d97f07bd7aa6710efb9ca0a07e4f74d3cfd0654ff3dac6b835c81b45946a9268",
+    "acceptedWheelGlb": "Docs/MapBriefs20261122/GreenfallCanalGate/Mill/greenfall-canal-mill-near.glb",
+    "acceptedWheelSha256": "c645771075729409518b1745d7925e3068b12d4ed50b867b7d7f52ddf305ca1a",
+    "terrainSource": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownGround/greenfall-double-bridge-town.dxterrain",
+    "terrainSha256": "55b8e1ba2cb94aefed5c992fb3de8b91bf4bc37ef3cc973e6bbb0f0379b50655"
+  },
+  "dimensions": {
+    "footprintMeters": [
+      15,
+      15
+    ],
+    "ridgeY": 7.92,
+    "worldMillDoorXZ": [
+      433,
+      -21
+    ],
+    "shaftAxisUnit": [
+      1,
+      0,
+      0
+    ],
+    "wheelCenterWorld": [
+      443.1,
+      1.26,
+      -26
+    ],
+    "wheelDiameterMeters": 3.1,
+    "wetRimDepthMeters": 0.18999995231628417,
+    "axleToReusedHubOverlapMeters": 0.12231790542602994,
+    "closedDoorStatus": "project_host_sliding_leaf_pending_runtime"
+  },
+  "sourceBindings": {
+    "nativeRoomStructure": "Docs/MapBriefs20261122/GreenfallMarketTown/MillInterior/offline-273-a/compiled/native.geometry.json",
+    "nativeRoomStructureSha256": "47ed92807c98b1df6708f1f1c34bda5c0400a00d946945cb6e9f7a842b60f650",
+    "foundationDelta": "Docs/MapBriefs20261122/GreenfallMarketTown/MillInterior/mill.foundation-r1.json",
+    "foundationDeltaSha256": "a5a64b9f3522e02e2ea1cd3d1375dcd9c1abfe68b548a5e5f47fd4e3433ed94c"
+  },
+  "assets": [
+    {
+      "id": "shell",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Mill/PlayableR1/mill-shell.glb",
+      "sha256": "3281aeae13c0cbd196ecb27fde3d4405d92ff9b154dd5822ddbe7feb92af4342",
+      "bytes": 903180,
+      "worldPosition": [
+        433.5,
+        0.52,
+        -28.5
+      ],
+      "yawRadians": 0,
+      "localBounds": {
+        "min": [
+          -7.940000057220459,
+          -1.0149999856948853,
+          -8.024999618530273
+        ],
+        "max": [
+          10.954999923706055,
+          7.517000198364258,
+          8.095000267028809
+        ]
+      },
+      "primitives": 7,
+      "vertexCount": 4846,
+      "triangles": 2724,
+      "maxRelativeUvScaleError": 2.365103282542247e-05,
+      "embeddedPngs": 14
+    },
+    {
+      "id": "fitted-interior",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Mill/PlayableR1/mill-fitted-interior.glb",
+      "sha256": "1207c0315658b1f2ba4886185f541b40937b956a76adb1cb0d60d7182a3c5438",
+      "bytes": 870972,
+      "worldPosition": [
+        433,
+        0.52,
+        -21
+      ],
+      "yawRadians": 0,
+      "localBounds": {
+        "min": [
+          -7.0,
+          -0.10999999940395355,
+          -15.0
+        ],
+        "max": [
+          8.0,
+          3.569999933242798,
+          0.0
+        ]
+      },
+      "primitives": 7,
+      "vertexCount": 4460,
+      "triangles": 2580,
+      "maxRelativeUvScaleError": 6.193736032256147e-05,
+      "embeddedPngs": 14
+    },
+    {
+      "id": "door-leaf",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Mill/PlayableR1/mill-door-leaf.glb",
+      "sha256": "f5974a56ceaa7e2e03280bbd6ee573bbe6cefd105187d0b432f3a242fe6742a4",
+      "bytes": 420124,
+      "worldPosition": [
+        433,
+        0.52,
+        -21.68
+      ],
+      "yawRadians": 0,
+      "localBounds": {
+        "min": [
+          -1.1480000019073486,
+          0.012000000104308128,
+          -0.13500000536441803
+        ],
+        "max": [
+          1.1480000019073486,
+          2.359999895095825,
+          0.13500000536441803
+        ]
+      },
+      "primitives": 4,
+      "vertexCount": 1092,
+      "triangles": 636,
+      "maxRelativeUvScaleError": 5.6738836096359435e-05,
+      "embeddedPngs": 8
+    },
+    {
+      "id": "drive-axle",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Mill/PlayableR1/mill-drive-axle.glb",
+      "sha256": "2227f354cb896d997bc579bf33da0c890a5704104ba2b794778db5baf2a4f6ea",
+      "bytes": 218628,
+      "worldPosition": [
+        443.1,
+        1.26,
+        -26
+      ],
+      "yawRadians": 0,
+      "localBounds": {
+        "min": [
+          -4.380000114440918,
+          -0.30250000953674316,
+          -0.30250000953674316
+        ],
+        "max": [
+          -1.1100000143051147,
+          0.30250000953674316,
+          0.30250000953674316
+        ]
+      },
+      "primitives": 2,
+      "vertexCount": 816,
+      "triangles": 484,
+      "maxRelativeUvScaleError": 2.132543384369967e-05,
+      "embeddedPngs": 4
+    },
+    {
+      "id": "runner-stone",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Mill/PlayableR1/mill-runner-stone.glb",
+      "sha256": "fad67ec6b1f8503db5b643ba9e98c7e3fcee6adae05c4c2e3a13df8071848507",
+      "bytes": 235116,
+      "worldPosition": [
+        439.37,
+        1.67,
+        -26
+      ],
+      "yawRadians": 0,
+      "localBounds": {
+        "min": [
+          -0.5540000200271606,
+          -0.4300000071525574,
+          -0.5540000200271606
+        ],
+        "max": [
+          0.5540000200271606,
+          0.16300000250339508,
+          0.5540000200271606
+        ]
+      },
+      "primitives": 2,
+      "vertexCount": 324,
+      "triangles": 200,
+      "maxRelativeUvScaleError": 1.2028262414975899e-06,
+      "embeddedPngs": 4
+    },
+    {
+      "id": "finished-sack",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Mill/PlayableR1/mill-finished-sack.glb",
+      "sha256": "bc4552c41277d83a787b21b5ced102c0647037b350631f5474af3e8f1c62f46b",
+      "bytes": 296828,
+      "worldPosition": [
+        437.82,
+        0.8300000000000001,
+        -27.1
+      ],
+      "yawRadians": 0,
+      "localBounds": {
+        "min": [
+          -0.22817133367061615,
+          -0.017999999225139618,
+          -0.23328658938407898
+        ],
+        "max": [
+          0.23499999940395355,
+          0.4880000054836273,
+          0.23328658938407898
+        ]
+      },
+      "primitives": 3,
+      "vertexCount": 312,
+      "triangles": 192,
+      "maxRelativeUvScaleError": 1.5686644027068652e-06,
+      "embeddedPngs": 6
+    },
+    {
+      "id": "water-wheel",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Mill/mill-wheel.glb",
+      "sha256": "1c173fe3ad16cdffcb37fdbcc665f6f0371ece1734fb57fc4d6b030d2827af5a",
+      "bytes": 203112,
+      "worldPosition": [
+        443.1,
+        1.26,
+        -26
+      ],
+      "yawRadians": 0,
+      "localBounds": {
+        "min": [
+          -1.2523179054260254,
+          -1.5499999523162842,
+          -1.5499999523162842
+        ],
+        "max": [
+          0.8211920261383057,
+          1.5499999523162842,
+          1.5499999523162842
+        ]
+      },
+      "triangles": 2572,
+      "primitives": 1,
+      "vertexCount": 4512,
+      "embeddedPngs": 2
+    }
+  ],
+  "colliders": [
+    {
+      "id": "Greenfall.Mill.vertical-part-1",
+      "worldCenter": [
+        431.25,
+        0.31999999700000004,
+        -28.5
+      ],
+      "sizeMeters": [
+        10.5,
+        0.400000006,
+        15
+      ],
+      "yawRadians": 0,
+      "role": "Ground"
+    },
+    {
+      "id": "Greenfall.Mill.vertical-part-3",
+      "worldCenter": [
+        438.75,
+        0.31999999700000004,
+        -28.5
+      ],
+      "sizeMeters": [
+        4.5,
+        0.400000006,
+        15
+      ],
+      "yawRadians": 0,
+      "role": "Ground"
+    },
+    {
+      "id": "Greenfall.Mill.vertical-part-17",
+      "worldCenter": [
+        436.5,
+        2.12000002,
+        -22.82500005
+      ],
+      "sizeMeters": [
+        0.199999809,
+        3.20000005,
+        3.6500001
+      ],
+      "yawRadians": 0,
+      "role": "Wall"
+    },
+    {
+      "id": "Greenfall.Mill.vertical-part-18",
+      "worldCenter": [
+        436.5,
+        3.13000013,
+        -26
+      ],
+      "sizeMeters": [
+        0.199999809,
+        1.18000007,
+        2.69999981
+      ],
+      "yawRadians": 0,
+      "role": "Wall"
+    },
+    {
+      "id": "Greenfall.Mill.vertical-part-19",
+      "worldCenter": [
+        436.5,
+        2.12000002,
+        -31.6750002
+      ],
+      "sizeMeters": [
+        0.199999809,
+        3.20000005,
+        8.64999962
+      ],
+      "yawRadians": 0,
+      "role": "Wall"
+    },
+    {
+      "id": "Greenfall.Mill.dry-grain-bin",
+      "worldCenter": [
+        431.33,
+        0.9,
+        -24.19
+      ],
+      "sizeMeters": [
+        1.02,
+        0.76,
+        0.82
+      ],
+      "yawRadians": 0,
+      "role": "Wall"
+    },
+    {
+      "id": "Greenfall.Mill.workcell-body",
+      "worldCenter": [
+        439.37,
+        1.04,
+        -26
+      ],
+      "sizeMeters": [
+        1.26,
+        1.04,
+        1.14
+      ],
+      "yawRadians": 0,
+      "role": "Wall"
+    },
+    {
+      "id": "Greenfall.Mill.sack-landing",
+      "worldCenter": [
+        437.79,
+        0.67,
+        -27.1
+      ],
+      "sizeMeters": [
+        0.6,
+        0.3,
+        0.79
+      ],
+      "yawRadians": 0,
+      "role": "Wall"
+    },
+    {
+      "id": "Greenfall.Mill.west-drive-guard",
+      "worldCenter": [
+        438.01,
+        1.69,
+        -26.39
+      ],
+      "sizeMeters": [
+        0.127,
+        2.34,
+        4.2
+      ],
+      "yawRadians": 0,
+      "role": "Wall"
+    },
+    {
+      "id": "Greenfall.Mill.drive-guard-end--7.45",
+      "worldCenter": [
+        439.48,
+        1.69,
+        -28.45
+      ],
+      "sizeMeters": [
+        2.94,
+        2.34,
+        0.16
+      ],
+      "yawRadians": 0,
+      "role": "Wall"
+    },
+    {
+      "id": "Greenfall.Mill.drive-guard-end--3.32",
+      "worldCenter": [
+        439.48,
+        1.69,
+        -24.32
+      ],
+      "sizeMeters": [
+        2.94,
+        2.34,
+        0.16
+      ],
+      "yawRadians": 0,
+      "role": "Wall"
+    },
+    {
+      "id": "Greenfall.Mill.threshold",
+      "worldCenter": [
+        433.0,
+        0.42500000000000004,
+        -20.965
+      ],
+      "sizeMeters": [
+        2.76,
+        0.19,
+        0.94
+      ],
+      "yawRadians": 0,
+      "role": "Ground"
+    },
+    {
+      "id": "Greenfall.Mill.axle-bearing-0",
+      "worldCenter": [
+        444.21000000000004,
+        0.7,
+        -26.68
+      ],
+      "sizeMeters": [
+        0.212,
+        1.21,
+        0.2
+      ],
+      "yawRadians": 0,
+      "role": "Wall"
+    },
+    {
+      "id": "Greenfall.Mill.axle-bearing-1",
+      "worldCenter": [
+        444.21000000000004,
+        0.7,
+        -25.32
+      ],
+      "sizeMeters": [
+        0.212,
+        1.21,
+        0.2
+      ],
+      "yawRadians": 0,
+      "role": "Wall"
+    },
+    {
+      "id": "Greenfall.Mill.west-wall",
+      "worldCenter": [
+        426.225,
+        2.25,
+        -28.5
+      ],
+      "sizeMeters": [
+        0.45,
+        3.46,
+        15
+      ],
+      "yawRadians": 0,
+      "role": "Wall"
+    },
+    {
+      "id": "Greenfall.Mill.back-wall",
+      "worldCenter": [
+        433.5,
+        2.25,
+        -35.75
+      ],
+      "sizeMeters": [
+        15,
+        3.46,
+        0.5
+      ],
+      "yawRadians": 0,
+      "role": "Wall"
+    },
+    {
+      "id": "Greenfall.Mill.front-west",
+      "worldCenter": [
+        428.925,
+        2.25,
+        -21.23
+      ],
+      "sizeMeters": [
+        5.85,
+        3.46,
+        0.46
+      ],
+      "yawRadians": 0,
+      "role": "Wall"
+    },
+    {
+      "id": "Greenfall.Mill.front-east",
+      "worldCenter": [
+        437.575,
+        2.25,
+        -21.23
+      ],
+      "sizeMeters": [
+        6.85,
+        3.46,
+        0.46
+      ],
+      "yawRadians": 0,
+      "role": "Wall"
+    },
+    {
+      "id": "Greenfall.Mill.front-door-lintel",
+      "worldCenter": [
+        433,
+        3.13,
+        -21.235
+      ],
+      "sizeMeters": [
+        2.3,
+        1.18,
+        0.47
+      ],
+      "yawRadians": 0,
+      "role": "Wall"
+    },
+    {
+      "id": "Greenfall.Mill.shaft-north-wall",
+      "worldCenter": [
+        440.775,
+        2.25,
+        -31.125
+      ],
+      "sizeMeters": [
+        0.45,
+        3.46,
+        9.75
+      ],
+      "yawRadians": 0,
+      "role": "Wall"
+    },
+    {
+      "id": "Greenfall.Mill.shaft-south-wall",
+      "worldCenter": [
+        440.775,
+        2.25,
+        -23.375
+      ],
+      "sizeMeters": [
+        0.45,
+        3.46,
+        4.75
+      ],
+      "yawRadians": 0,
+      "role": "Wall"
+    },
+    {
+      "id": "Greenfall.Mill.shaft-lower-border",
+      "worldCenter": [
+        440.775,
+        0.6425,
+        -26
+      ],
+      "sizeMeters": [
+        0.45,
+        0.735,
+        0.5
+      ],
+      "yawRadians": 0,
+      "role": "Wall"
+    },
+    {
+      "id": "Greenfall.Mill.shaft-upper-border",
+      "worldCenter": [
+        440.775,
+        2.735,
+        -26
+      ],
+      "sizeMeters": [
+        0.45,
+        2.45,
+        0.5
+      ],
+      "yawRadians": 0,
+      "role": "Wall"
+    }
+  ],
+  "dynamicVisuals": [
+    "door-leaf",
+    "drive-axle",
+    "runner-stone",
+    "finished-sack",
+    "water-wheel"
+  ],
+  "interact": {
+    "grainBin": [
+      431.33,
+      0.52,
+      -24.19
+    ],
+    "waterLever": [
+      437.0,
+      0.52,
+      -25.55
+    ],
+    "deliveryCounter": [
+      437.0,
+      0.52,
+      -26.95
+    ],
+    "fixedDoorLatch": [
+      433,
+      0.52,
+      -20.57
+    ],
+    "closedDoor": [
+      433,
+      0.52,
+      -21.68
+    ],
+    "doorSlide": [
+      2.54,
+      0,
+      0
+    ],
+    "doorCollider": {
+      "halfExtents": [
+        1.148,
+        1.167,
+        0.084
+      ],
+      "center": [
+        0,
+        1.179,
+        0
+      ]
+    },
+    "visitorApproach": [
+      [
+        433.0,
+        0.52,
+        -19.75
+      ],
+      [
+        433.0,
+        0.52,
+        -21.0
+      ],
+      [
+        433.0,
+        0.52,
+        -25.85
+      ],
+      [
+        436.92,
+        0.52,
+        -25.85
+      ]
+    ],
+    "shaftClearSectionMeters": [
+      0.5,
+      0.5
+    ]
+  },
+  "authoringFit": {
+    "stage": "planar_source_measurement_not_capsule_qualification",
+    "minimumVisitorCentrelineClearance": 1.0264999999999986
+  },
+  "runtimeVerification": {
+    "executed": false,
+    "actorPlaytestAuthorized": false,
+    "interiorAccepted": false
+  }
+}

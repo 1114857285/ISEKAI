@@ -1,0 +1,2313 @@
+{
+  "schema": "isekai.culture_asset_catalog.v1",
+  "status": "asset_candidate_offline",
+  "coordinate_frame": {
+    "unit": "metre",
+    "up": "+Y",
+    "character_front": "+Z",
+    "human_reference_m": 1.8
+  },
+  "scope": "standalone_assets_no_faction_or_map_binding",
+  "counts": {
+    "town_module": 10,
+    "prop": 8,
+    "assembly": 4
+  },
+  "triangle_budget": {
+    "equipment": 2100,
+    "prop": 2300,
+    "town_module": 5700,
+    "character": 3700,
+    "garment": 2000,
+    "assembly": 9000
+  },
+  "assets": [
+    {
+      "id": "workshop-open-hearth-smithy",
+      "label": "双跨石炉铁匠铺",
+      "kind": "town_module",
+      "style_line": "灰炉",
+      "purpose": "带厚墙、宽前门和斜侧备料棚；室内点由房间设计接入",
+      "file": "workshop-open-hearth-smithy.glb",
+      "sha256": "c3fc0eeb8e175f8915b3620d3f9c4a1b44462fa49e135d27b701cc78a3bb7228",
+      "triangle_count": 996,
+      "primitive_count": 15,
+      "bounds_m": [
+        [
+          -3.419,
+          0,
+          -2.9535
+        ],
+        [
+          4.46,
+          5.145,
+          3.08
+        ]
+      ],
+      "author_scale": {
+        "door": {
+          "axis": "z",
+          "center_xz": [
+            -1.085,
+            2.56
+          ],
+          "floor_y_m": 0.16,
+          "width_m": 1.79,
+          "height_m": 2.49,
+          "depth_probe_m": 0.42
+        }
+      },
+      "sockets": {
+        "entry": {
+          "position_m": [
+            -1.085,
+            0.16,
+            2.56
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "正向门槛，本地几何参考"
+        },
+        "room_center": {
+          "position_m": [
+            0,
+            0.16,
+            -0.44
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "未来室内设计锚点；未编入正式世界"
+        }
+      },
+      "parts": [
+        {
+          "id": "footing",
+          "purpose": "主体确定地坪；前门带低踏步，右侧棚的柱单独落地",
+          "joint": null,
+          "materials": [
+            "riverstone"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "enclosure",
+          "purpose": "左侧大门是开放通路，右侧深窗可辨；左右墙真实厚度",
+          "joint": null,
+          "materials": [
+            "riverstone",
+            "smoked_pine",
+            "jade_glaze",
+            "black_iron",
+            "hearth_brick",
+            "oak"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "chimney_and_roof",
+          "purpose": "主屋瓦顶，烟道进入墙与瓦面，不浮空",
+          "joint": null,
+          "materials": [
+            "blue_slate",
+            "smoked_pine",
+            "hearth_brick",
+            "riverstone"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "open_material_wing",
+          "purpose": "短侧翼有与大屋不同的斜顶，便于在作业边摆工具",
+          "joint": null,
+          "materials": [
+            "riverstone",
+            "smoked_pine",
+            "oak",
+            "clay_tile"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "workshop-commons-bakehouse",
+      "label": "双烟瓦脊烘焙屋",
+      "kind": "town_module",
+      "style_line": "河谷",
+      "purpose": "横向公共烘焙屋，入口与出炉侧台形成两个功能立面",
+      "file": "workshop-commons-bakehouse.glb",
+      "sha256": "421e9b061643d8a026946521b062a9f99dc8c8e285ab832296935b9d37d458f2",
+      "triangle_count": 1672,
+      "primitive_count": 15,
+      "bounds_m": [
+        [
+          -4.434931,
+          0,
+          -2.661836
+        ],
+        [
+          3.891051,
+          5.058,
+          2.99
+        ]
+      ],
+      "author_scale": {
+        "door": {
+          "axis": "z",
+          "center_xz": [
+            0.37,
+            2.31
+          ],
+          "floor_y_m": 0.19,
+          "width_m": 1.88,
+          "height_m": 2.44,
+          "depth_probe_m": 0.42
+        }
+      },
+      "sockets": {
+        "entry": {
+          "position_m": [
+            0.37,
+            0.19,
+            2.31
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "正向门槛，本地几何参考"
+        },
+        "room_center": {
+          "position_m": [
+            0,
+            0.19,
+            -0.44
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "未来室内设计锚点；未编入正式世界"
+        }
+      },
+      "parts": [
+        {
+          "id": "terrace",
+          "purpose": "整室地坪，进门打断低台阶；左外沿留烤炉体量",
+          "joint": null,
+          "materials": [
+            "riverstone"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "enclosure",
+          "purpose": "长立面留入口与两个短横窗，侧壁独立有通风口",
+          "joint": null,
+          "materials": [
+            "lime_plaster",
+            "oak",
+            "riverstone",
+            "jade_glaze",
+            "black_iron",
+            "hearth_brick"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "hip_roof_and_oven_backs",
+          "purpose": "横脊四坡与屋外烤炉腹、烟囱层层错落",
+          "joint": null,
+          "materials": [
+            "clay_tile",
+            "hearth_brick",
+            "riverstone"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "covered_outfeed",
+          "purpose": "出炉侧有可更换台面与立柱，中心进门仍无遮挡",
+          "joint": null,
+          "materials": [
+            "riverstone",
+            "smoked_pine",
+            "ash_wood",
+            "blue_slate",
+            "oak"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "workshop-covered-dock",
+      "label": "斜顶卸货栈",
+      "kind": "town_module",
+      "style_line": "河谷",
+      "purpose": "六码头式开敞棚，标注甲板和两端交接；不是撞面或浮力模型",
+      "file": "workshop-covered-dock.glb",
+      "sha256": "3a5fdbb28a29575bce0c53ec56f9b43fb21610a633f31ef14ea48108edde1940",
+      "triangle_count": 780,
+      "primitive_count": 5,
+      "bounds_m": [
+        [
+          -2.02,
+          0,
+          -2.34
+        ],
+        [
+          2.06,
+          3.595,
+          2.335
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "deck": {
+          "position_m": [
+            0,
+            0.556,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "甲板参考"
+        },
+        "land_end": {
+          "position_m": [
+            0,
+            0.556,
+            2.337
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "陆侧入口"
+        },
+        "water_end": {
+          "position_m": [
+            0,
+            0.556,
+            -2.337
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "水侧装卸"
+        }
+      },
+      "parts": [
+        {
+          "id": "piles_and_deck",
+          "purpose": "柱脚穿过栈板并落到放置基准口，不把支架画在贴图上",
+          "joint": null,
+          "materials": [
+            "dock_tarwood",
+            "oak"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "one_side_roof",
+          "purpose": "双层支架分服务侧与开放卸货侧；棚下保留中心净空",
+          "joint": null,
+          "materials": [
+            "dock_tarwood",
+            "oak",
+            "blue_slate"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "workshop-twin-pier-gateway",
+      "label": "双墩横梁镇门",
+      "kind": "town_module",
+      "style_line": "灰炉",
+      "purpose": "市镇通路构件；门扇和交互另做，不假设城墙既有",
+      "file": "workshop-twin-pier-gateway.glb",
+      "sha256": "f1d972696d0bb9c7073b05b0fe69e40fe68cb2a9de3107772c6db3cf8fa583fc",
+      "triangle_count": 576,
+      "primitive_count": 6,
+      "bounds_m": [
+        [
+          -2.264,
+          0,
+          -0.8235
+        ],
+        [
+          2.264,
+          3.368,
+          0.968703
+        ]
+      ],
+      "author_scale": {
+        "door": {
+          "axis": "z",
+          "center_xz": [
+            0,
+            0
+          ],
+          "floor_y_m": 0,
+          "width_m": 2.29,
+          "height_m": 2.55,
+          "depth_probe_m": 0.42
+        }
+      },
+      "sockets": {
+        "entry": {
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "正向门槛，本地几何参考"
+        },
+        "room_center": {
+          "position_m": [
+            0,
+            0,
+            -0.44
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "未来室内设计锚点；未编入正式世界"
+        },
+        "hang_left": {
+          "position_m": [
+            -1.74,
+            2.5,
+            0.78
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "灯具或旗帜使用位置"
+        }
+      },
+      "parts": [
+        {
+          "id": "wide_piersons",
+          "purpose": "两垛宽立脚支撑，上段分层，门内无门扇",
+          "joint": null,
+          "materials": [
+            "riverstone",
+            "hearth_brick",
+            "ash_wood"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "lantern_wings",
+          "purpose": "双斜撑插在门墩外侧，不占中间净空",
+          "joint": null,
+          "materials": [
+            "smoked_pine",
+            "clay_tile",
+            "oak"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "workshop-riverside-hoist",
+      "label": "岸边吊货架",
+      "kind": "town_module",
+      "style_line": "河谷",
+      "purpose": "直立柱、斜撑和装货横臂是独立视觉件；不含吊装交互",
+      "file": "workshop-riverside-hoist.glb",
+      "sha256": "0bb5edd6441d670a397e2009aefd680cc94066971baea38a4a83a24a707a130a",
+      "triangle_count": 312,
+      "primitive_count": 8,
+      "bounds_m": [
+        [
+          -0.57,
+          0,
+          -0.64
+        ],
+        [
+          0.58,
+          3.04,
+          1.72
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "hook": {
+          "position_m": [
+            0.058,
+            1.17,
+            1.57
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "视觉吊钩点"
+        }
+      },
+      "parts": [
+        {
+          "id": "timber_hoist",
+          "purpose": "足座、加固立柱和转轴位置；吊臂用途在轮廓可读",
+          "joint": null,
+          "materials": [
+            "riverstone",
+            "dock_tarwood",
+            "oak",
+            "ash_wood",
+            "black_iron"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "pulley_and_hook",
+          "purpose": "吊轮搁在横臂下、绳端和钩相接",
+          "joint": null,
+          "materials": [
+            "smoked_pine",
+            "wicker",
+            "tempered_iron"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "workshop-stone-terrace-steps",
+      "label": "六级宽石阶",
+      "kind": "town_module",
+      "style_line": "河谷",
+      "purpose": "上下 0.84 m，可作为临水或广场模块；最终支撑由宿主验证",
+      "file": "workshop-stone-terrace-steps.glb",
+      "sha256": "339d9ff879bf6523916cc20c2928e0f2bbab2188bb61868c551b4a2c611741df",
+      "triangle_count": 360,
+      "primitive_count": 1,
+      "bounds_m": [
+        [
+          -0.985,
+          0,
+          -0.937
+        ],
+        [
+          0.985,
+          0.895,
+          0.959
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "low": {
+          "position_m": [
+            0,
+            0,
+            1.002
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "低侧地面"
+        },
+        "high": {
+          "position_m": [
+            0,
+            0.84,
+            -0.933
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "高侧平台"
+        }
+      },
+      "parts": [
+        {
+          "id": "walking_treads",
+          "purpose": "各阶水平且有独立石口；石阶不是用贴图涂在斜坡上",
+          "joint": null,
+          "materials": [
+            "riverstone"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "workshop-lime-brick-arcade",
+      "label": "通行砖券廊一跨",
+      "kind": "town_module",
+      "style_line": "灰炉",
+      "purpose": "连拱可重复，真正的弧形开放通路，承托线留出拼接",
+      "file": "workshop-lime-brick-arcade.glb",
+      "sha256": "01da5ef2520a67cb2f6d80a654bfc065ead74b232da9510f48e8ac581a5dd246",
+      "triangle_count": 440,
+      "primitive_count": 4,
+      "bounds_m": [
+        [
+          -1.63,
+          0,
+          -0.355
+        ],
+        [
+          1.63,
+          3.173,
+          0.355
+        ]
+      ],
+      "author_scale": {
+        "door": {
+          "axis": "z",
+          "center_xz": [
+            0,
+            0
+          ],
+          "floor_y_m": 0,
+          "width_m": 1.7,
+          "height_m": 2.22,
+          "depth_probe_m": 0.42
+        }
+      },
+      "sockets": {
+        "entry": {
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "正向门槛，本地几何参考"
+        },
+        "room_center": {
+          "position_m": [
+            0,
+            0,
+            -0.44
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "未来室内设计锚点；未编入正式世界"
+        }
+      },
+      "parts": [
+        {
+          "id": "brick_piers",
+          "purpose": "分体石脚和券柱，天生看得出正面空间厚度",
+          "joint": null,
+          "materials": [
+            "riverstone",
+            "hearth_brick"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "arched_opening",
+          "purpose": "分块券石和较平顶梁围出净孔，不用黑色贴图代替洞口",
+          "joint": null,
+          "materials": [
+            "hearth_brick",
+            "riverstone"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "workshop-woven-divider",
+      "label": "竹柳挡风廊屏",
+      "kind": "town_module",
+      "style_line": "林地",
+      "purpose": "后台和前台之间的透风屏，可按插槽拼接，不宣称碰撞",
+      "file": "workshop-woven-divider.glb",
+      "sha256": "5207fcc3258e7a5fffa598cea910f8ac6c121c2310e6ec01ecd4adb59f0c1716",
+      "triangle_count": 320,
+      "primitive_count": 4,
+      "bounds_m": [
+        [
+          -1.195,
+          0,
+          -0.068
+        ],
+        [
+          1.195,
+          1.85,
+          0.069
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "join_l": {
+          "position_m": [
+            -1.124,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "左柱"
+        },
+        "join_r": {
+          "position_m": [
+            1.124,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "右柱"
+        }
+      },
+      "parts": [
+        {
+          "id": "rail_frame",
+          "purpose": "深色边框与两根柱，底部让出通风缝",
+          "joint": null,
+          "materials": [
+            "smoked_pine",
+            "oak"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "woven_slat_panel",
+          "purpose": "细条真实交叠，下半挡风而上缘透光",
+          "joint": null,
+          "materials": [
+            "ash_wood",
+            "wicker"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "workshop-perch-stall",
+      "label": "短檐交换摊",
+      "kind": "town_module",
+      "style_line": "林地",
+      "purpose": "短开面、弯木柱和斜斑布顶；与第一批直柱三跨不同",
+      "file": "workshop-perch-stall.glb",
+      "sha256": "961fa3da2b20da53b46241e62579f4edc88a9eff244f4c28f3421fee0304df02",
+      "triangle_count": 384,
+      "primitive_count": 5,
+      "bounds_m": [
+        [
+          -1.14,
+          0,
+          -0.926
+        ],
+        [
+          1.12,
+          2.493,
+          0.872
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "counter_center": {
+          "position_m": [
+            0,
+            0,
+            0.111
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "独立柜台位置"
+        }
+      },
+      "parts": [
+        {
+          "id": "side_braces",
+          "purpose": "阔口前台、背侧挂杆，两侧腿有实际撑木",
+          "joint": null,
+          "materials": [
+            "riverstone",
+            "oak",
+            "ash_wood"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "reed_canvas",
+          "purpose": "压条锁住一层帆布；布面高低差不同，檐口有向下折边",
+          "joint": null,
+          "materials": [
+            "road_canvas",
+            "sage_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "workshop-shingle-message-board",
+      "label": "共用檐下告示架",
+      "kind": "town_module",
+      "style_line": "河谷",
+      "purpose": "玩家视距轮廓用实木背板与雨檐，纸页仅视觉占位，不关联任务",
+      "file": "workshop-shingle-message-board.glb",
+      "sha256": "0034f6802ee042a940cada0f819f8369f06ce900130fc312946c40bd5abd9fac",
+      "triangle_count": 424,
+      "primitive_count": 6,
+      "bounds_m": [
+        [
+          -0.929,
+          0,
+          -0.59
+        ],
+        [
+          0.93,
+          2.153,
+          0.277
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {},
+      "parts": [
+        {
+          "id": "board_and_legs",
+          "purpose": "架双足接地，背后留斜撑使板不会看起来浮动",
+          "joint": null,
+          "materials": [
+            "riverstone",
+            "oak",
+            "smoked_pine",
+            "vellum",
+            "black_iron"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "single_shingle_hood",
+          "purpose": "小檐与牌匾分体，给风雨方向",
+          "joint": null,
+          "materials": [
+            "blue_slate"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "workshop-horn-anvil",
+      "label": "角砧与木桩座",
+      "kind": "prop",
+      "style_line": "灰炉",
+      "purpose": "获得独立底座和能侧视识别的砧角，供工坊布置",
+      "file": "workshop-horn-anvil.glb",
+      "sha256": "301934cb8b0aaf1bb803ee5e1c45f0763824196a51369e6f44207130696987f3",
+      "triangle_count": 216,
+      "primitive_count": 5,
+      "bounds_m": [
+        [
+          -0.30701,
+          0.0,
+          -0.264664
+        ],
+        [
+          0.553905,
+          0.929784,
+          0.264664
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "work_face": {
+          "position_m": [
+            0,
+            0.879,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "砧面参考"
+        }
+      },
+      "parts": [
+        {
+          "id": "stump_stand",
+          "purpose": "砧座压在木桩上而非悬空",
+          "joint": null,
+          "materials": [
+            "smoked_pine",
+            "black_iron"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "waisted_mass",
+          "purpose": "从重足收腰、接宽砧面，砧角真实收尖",
+          "joint": null,
+          "materials": [
+            "black_iron",
+            "tempered_iron",
+            "forged_steel"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "workshop-quench-trough",
+      "label": "板箍淬火槽",
+      "kind": "prop",
+      "style_line": "灰炉",
+      "purpose": "真实深槽，底板内侧可见；未放入液体几何",
+      "file": "workshop-quench-trough.glb",
+      "sha256": "dd420b89307bf17e8a96a651731f851409f3546d4a0b14453993100da591e566",
+      "triangle_count": 244,
+      "primitive_count": 3,
+      "bounds_m": [
+        [
+          -0.548,
+          0,
+          -0.26
+        ],
+        [
+          0.548,
+          0.488,
+          0.26
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "fill_line": {
+          "position_m": [
+            0,
+            0.355,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "水面参考，不含液体"
+        }
+      },
+      "parts": [
+        {
+          "id": "hollow_body",
+          "purpose": "木槽有厚度，加箍在首尾凹槽外侧",
+          "joint": null,
+          "materials": [
+            "dock_tarwood",
+            "ash_wood",
+            "black_iron"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "workshop-masonry-hearth",
+      "label": "带烟罩的作坊炉",
+      "kind": "prop",
+      "style_line": "灰炉",
+      "purpose": "室内独立炉件，真实炉口，未包含火光、烟和烘焙功能",
+      "file": "workshop-masonry-hearth.glb",
+      "sha256": "ffb53ebe79f496aba663b104ba4062e25ed08f28fb0362b866b6acc7dc382c34",
+      "triangle_count": 382,
+      "primitive_count": 5,
+      "bounds_m": [
+        [
+          -0.81,
+          0,
+          -0.514
+        ],
+        [
+          0.806,
+          2.381,
+          0.514
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "ember_center": {
+          "position_m": [
+            0,
+            0.802,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "后续照明／特效参考"
+        }
+      },
+      "parts": [
+        {
+          "id": "foot_and_firebox",
+          "purpose": "炉面三壁成槽，煤不贴在墙上",
+          "joint": null,
+          "materials": [
+            "riverstone",
+            "hearth_brick",
+            "black_iron"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "canopy_and_flue",
+          "purpose": "灰炉特征是外置锥烟罩，落在后砖墙上",
+          "joint": null,
+          "materials": [
+            "tempered_iron",
+            "black_iron"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "workshop-forward-bakers-oven",
+      "label": "带券口面包炉",
+      "kind": "prop",
+      "style_line": "河谷",
+      "purpose": "布置用烤炉，有凹入炉膛和砖拱；不是简单贴黑洞",
+      "file": "workshop-forward-bakers-oven.glb",
+      "sha256": "9694522b8526edf29e781eeac8d6cde4a4d26cd6a488281943d02d9de7e7759a",
+      "triangle_count": 508,
+      "primitive_count": 4,
+      "bounds_m": [
+        [
+          -0.983,
+          0,
+          -0.829
+        ],
+        [
+          0.983,
+          2.517,
+          0.648
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "oven_mouth": {
+          "position_m": [
+            0,
+            0.968,
+            0.656
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "烘焙工位朝向"
+        }
+      },
+      "parts": [
+        {
+          "id": "masonry_bread_oven",
+          "purpose": "左右厚壁围出炉腔；下方实座承重",
+          "joint": null,
+          "materials": [
+            "riverstone",
+            "hearth_brick"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "dome_back",
+          "purpose": "厚圆炉腹体量与短烟口独立",
+          "joint": null,
+          "materials": [
+            "hearth_brick",
+            "riverstone"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "workshop-wall-spice-shelf",
+      "label": "四格小陶料架",
+      "kind": "prop",
+      "style_line": "河谷",
+      "purpose": "桌后置物架，顶板前缘开敞，各罐可见且能分离",
+      "file": "workshop-wall-spice-shelf.glb",
+      "sha256": "20b8377aba796c8c194d661ee7217efe0293d70ae2ad93ed281a31facd37d1e9",
+      "triangle_count": 1560,
+      "primitive_count": 11,
+      "bounds_m": [
+        [
+          -0.678,
+          -0.000718,
+          -0.183495
+        ],
+        [
+          0.68,
+          1.490718,
+          0.173
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {},
+      "parts": [
+        {
+          "id": "open_shelves",
+          "purpose": "壁架细柱和分层横板，木纹沿横板",
+          "joint": null,
+          "materials": [
+            "oak",
+            "ash_wood"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "pots_row_0",
+          "purpose": "尺寸不同的小陶罐留出抓握，不贴到架子背面",
+          "joint": null,
+          "materials": [
+            "terracotta",
+            "smoked_pine",
+            "celedon"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "pots_row_1",
+          "purpose": "尺寸不同的小陶罐留出抓握，不贴到架子背面",
+          "joint": null,
+          "materials": [
+            "celedon",
+            "smoked_pine",
+            "terracotta"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "pots_row_2",
+          "purpose": "尺寸不同的小陶罐留出抓握，不贴到架子背面",
+          "joint": null,
+          "materials": [
+            "terracotta",
+            "smoked_pine",
+            "celedon"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "workshop-nested-cargo-crib",
+      "label": "通风周转筐",
+      "kind": "prop",
+      "style_line": "河谷",
+      "purpose": "可堆叠、敞顶可装，另留专用叠放点",
+      "file": "workshop-nested-cargo-crib.glb",
+      "sha256": "d14b11141562f38b62933a0797c832afe57a9697d78855b7594be2591dc07b36",
+      "triangle_count": 532,
+      "primitive_count": 4,
+      "bounds_m": [
+        [
+          -0.505,
+          0,
+          -0.335
+        ],
+        [
+          0.504,
+          0.504,
+          0.335
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "stack": {
+          "position_m": [
+            0,
+            0.504,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "下一层筐基准"
+        }
+      },
+      "parts": [
+        {
+          "id": "stackable_bottom",
+          "purpose": "密底托盘与四角脚",
+          "joint": null,
+          "materials": [
+            "dock_tarwood",
+            "ash_wood"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "vented_slats",
+          "purpose": "真实间距的薄木条和钢角，板与木纹沿长轴",
+          "joint": null,
+          "materials": [
+            "oak",
+            "ash_wood"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "workshop-spinning-treadle",
+      "label": "纺线踏轮",
+      "kind": "prop",
+      "style_line": "林地",
+      "purpose": "轮、辐条、纺锭和踏板可单独编辑，未接动画",
+      "file": "workshop-spinning-treadle.glb",
+      "sha256": "e1b8ca4cf761641b399a79d5cc7f3c73d16b09822d0692ae5d0c99a14ae6fc96",
+      "triangle_count": 600,
+      "primitive_count": 6,
+      "bounds_m": [
+        [
+          -0.752705,
+          0.010362,
+          -0.209
+        ],
+        [
+          0.65,
+          1.322684,
+          0.254529
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "wheel_axis": {
+          "position_m": [
+            -0.3,
+            0.874,
+            0.011
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "轮子轴心"
+        }
+      },
+      "parts": [
+        {
+          "id": "wood_stand",
+          "purpose": "支架低而敞亮，主轴夹在两座之间",
+          "joint": null,
+          "materials": [
+            "oak",
+            "smoked_pine",
+            "ash_wood"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "spoked_wheel",
+          "purpose": "轮圈开孔，辐条有朝向，杆与轴交接",
+          "joint": null,
+          "materials": [
+            "ash_wood",
+            "oak",
+            "black_iron"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "workshop-tin-pan-scale",
+      "label": "梁式柜台秤",
+      "kind": "prop",
+      "style_line": "河谷",
+      "purpose": "两只真实浅盘和中间平衡梁，未含计量或交易玩法",
+      "file": "workshop-tin-pan-scale.glb",
+      "sha256": "8dc44cf132c80873e3147482eb23299126ecc5373f1ac306233c3db73a53329f",
+      "triangle_count": 704,
+      "primitive_count": 4,
+      "bounds_m": [
+        [
+          -0.495118,
+          0,
+          -0.147118
+        ],
+        [
+          0.495118,
+          0.675,
+          0.151
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {},
+      "parts": [
+        {
+          "id": "beam_stand",
+          "purpose": "木底座与铜梁，轮廓易于在门口辨认",
+          "joint": null,
+          "materials": [
+            "smoked_pine",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "two_pans",
+          "purpose": "盘壁有内外层，不是会浮空的平面",
+          "joint": null,
+          "materials": [
+            "tempered_iron",
+            "black_iron"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "workshop-smith-corner",
+      "label": "铁匠铺开门作业角",
+      "kind": "assembly",
+      "style_line": "灰炉",
+      "purpose": "炉、砧和淬火槽放右墙，左门进屋保持畅通",
+      "file": "workshop-smith-corner.glb",
+      "sha256": "e9fa5f0e51d5f897b1985f55328b28fc7b012fc12f2a578c59e2a720f2f15d9f",
+      "triangle_count": 2370,
+      "bounds_m": [
+        [
+          -3.419,
+          0,
+          -2.9535
+        ],
+        [
+          4.46,
+          5.145,
+          3.08
+        ]
+      ],
+      "instances": [
+        {
+          "asset": "workshop-open-hearth-smithy",
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "workshop-masonry-hearth",
+          "position_m": [
+            1.4,
+            0.16,
+            -1.66
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "workshop-horn-anvil",
+          "position_m": [
+            0.7,
+            0.16,
+            -0.02
+          ],
+          "yaw_deg": 25
+        },
+        {
+          "asset": "workshop-quench-trough",
+          "position_m": [
+            1.72,
+            0.16,
+            0.384
+          ],
+          "yaw_deg": 90
+        },
+        {
+          "asset": "workshop-nested-cargo-crib",
+          "position_m": [
+            3.24,
+            0,
+            -0.86
+          ],
+          "yaw_deg": 4
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified",
+      "author_scale": {
+        "door": {
+          "axis": "z",
+          "center_xz": [
+            -1.085,
+            2.56
+          ],
+          "floor_y_m": 0.16,
+          "width_m": 1.79,
+          "height_m": 2.49,
+          "depth_probe_m": 0.42
+        }
+      }
+    },
+    {
+      "id": "workshop-baker-corner",
+      "label": "公共烘焙屋内外装配",
+      "kind": "assembly",
+      "style_line": "河谷",
+      "purpose": "炉在后方，称量架贴侧墙，门与烤炉之间留通道",
+      "file": "workshop-baker-corner.glb",
+      "sha256": "4b4b50571104e8f54d7c5da91c19124736a399ef72df38f2ab25961df98dc666",
+      "triangle_count": 4976,
+      "bounds_m": [
+        [
+          -4.434931,
+          0,
+          -2.661836
+        ],
+        [
+          3.891051,
+          5.058,
+          2.99
+        ]
+      ],
+      "instances": [
+        {
+          "asset": "workshop-commons-bakehouse",
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "workshop-forward-bakers-oven",
+          "position_m": [
+            -2.12,
+            0.19,
+            -1.12
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "workshop-wall-spice-shelf",
+          "position_m": [
+            0.82,
+            0.19,
+            -1.69
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "workshop-tin-pan-scale",
+          "position_m": [
+            -2.32,
+            0.957,
+            2.53
+          ],
+          "yaw_deg": 18
+        },
+        {
+          "asset": "workshop-nested-cargo-crib",
+          "position_m": [
+            2.62,
+            0.19,
+            -1.42
+          ],
+          "yaw_deg": -7
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified",
+      "author_scale": {
+        "door": {
+          "axis": "z",
+          "center_xz": [
+            0.37,
+            2.31
+          ],
+          "floor_y_m": 0.19,
+          "width_m": 1.88,
+          "height_m": 2.44,
+          "depth_probe_m": 0.42
+        }
+      }
+    },
+    {
+      "id": "workshop-dock-loadout",
+      "label": "岸边货栈装配",
+      "kind": "assembly",
+      "style_line": "河谷",
+      "purpose": "吊架在棚外甲板侧，卸货中心不堆筐",
+      "file": "workshop-dock-loadout.glb",
+      "sha256": "4b95e77d401defc8789df54943796afd34da944c4e878d70e5619497022fb607",
+      "triangle_count": 2688,
+      "bounds_m": [
+        [
+          -2.02,
+          0,
+          -2.34
+        ],
+        [
+          3.277243,
+          3.595,
+          2.335
+        ]
+      ],
+      "instances": [
+        {
+          "asset": "workshop-covered-dock",
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "workshop-riverside-hoist",
+          "position_m": [
+            2.59,
+            0,
+            -0.64
+          ],
+          "yaw_deg": -95
+        },
+        {
+          "asset": "workshop-nested-cargo-crib",
+          "position_m": [
+            -1.1,
+            0.556,
+            -0.975
+          ],
+          "yaw_deg": 12
+        },
+        {
+          "asset": "workshop-nested-cargo-crib",
+          "position_m": [
+            -1.1,
+            1.06,
+            -0.975
+          ],
+          "yaw_deg": 12
+        },
+        {
+          "asset": "workshop-nested-cargo-crib",
+          "position_m": [
+            1.07,
+            0.556,
+            1.13
+          ],
+          "yaw_deg": -8
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "workshop-fiber-stall",
+      "label": "林地纺线摊装配",
+      "kind": "assembly",
+      "style_line": "林地",
+      "purpose": "踏轮靠一边、筐作低陈列，中心能看见纺线动作",
+      "file": "workshop-fiber-stall.glb",
+      "sha256": "55e1206ceb95f114ad6706e4a5082caef776021fda4b4b269f16f5f86cb0d2a7",
+      "triangle_count": 2260,
+      "bounds_m": [
+        [
+          -1.618,
+          0,
+          -1.775
+        ],
+        [
+          2.577768,
+          2.493,
+          0.94129
+        ]
+      ],
+      "instances": [
+        {
+          "asset": "workshop-perch-stall",
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "workshop-spinning-treadle",
+          "position_m": [
+            -0.27,
+            0,
+            -0.172
+          ],
+          "yaw_deg": 14
+        },
+        {
+          "asset": "workshop-nested-cargo-crib",
+          "position_m": [
+            0.691,
+            0,
+            0.544
+          ],
+          "yaw_deg": -8
+        },
+        {
+          "asset": "workshop-woven-divider",
+          "position_m": [
+            -1.55,
+            0,
+            -0.58
+          ],
+          "yaw_deg": 90
+        },
+        {
+          "asset": "workshop-shingle-message-board",
+          "position_m": [
+            1.6,
+            0,
+            -0.75
+          ],
+          "yaw_deg": -15
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    }
+  ],
+  "pbr_sets": [
+    {
+      "material": "ash_wood",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/ash_wood/basecolor.png",
+          "sha256": "d54ace84a8c9b91d715d43b50451f47b5e34dfd5f3cc3eeb1970b1bf2a05cc8f"
+        },
+        "normal": {
+          "file": "Textures/ash_wood/normal.png",
+          "sha256": "480a8d3d364131c2f8f9db60a7abe909c4ca49eca2f08250ba37868e0484bf7a"
+        },
+        "orm": {
+          "file": "Textures/ash_wood/orm.png",
+          "sha256": "04764e1c08b3561a06fa3b3a28883ac9e29decbff283fc0025b3c5bb6e321681"
+        },
+        "height-source": {
+          "file": "Textures/ash_wood/height-source.png",
+          "sha256": "ffc48ed67f8609e9773ebb0cd438defa77677f77658b7a171ddd545f0e62d15e"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "black_iron",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/black_iron/basecolor.png",
+          "sha256": "52700a2104123e616853b0c37a781982adfd99ab6ac1e691e0790dd98516718a"
+        },
+        "normal": {
+          "file": "Textures/black_iron/normal.png",
+          "sha256": "0acd3cf7c13e36499b0c4188e1370d6bec565d6f8035090b3ba957f293f9f932"
+        },
+        "orm": {
+          "file": "Textures/black_iron/orm.png",
+          "sha256": "dd371963262b460bd2dbe4244dad1ac07d6425c8297026e16f35601e1cb9b0dd"
+        },
+        "height-source": {
+          "file": "Textures/black_iron/height-source.png",
+          "sha256": "29336e29a7c8e0afc8db533d0dffc014c71f081b0b4bede4939e327a92c05478"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "blue_slate",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/blue_slate/basecolor.png",
+          "sha256": "b156dda29c279ef19783fca874731ce68aeef6e43145e9f942dcef2d6e7894f1"
+        },
+        "normal": {
+          "file": "Textures/blue_slate/normal.png",
+          "sha256": "df7c515d971f8a70d257b6ce0416306ab3e27bf2e0d088238da5f45ad265320b"
+        },
+        "orm": {
+          "file": "Textures/blue_slate/orm.png",
+          "sha256": "d3f4063be32d245bdd5caf53ec6b37136cae2be5b1b05df27ea5f11c052fc7db"
+        },
+        "height-source": {
+          "file": "Textures/blue_slate/height-source.png",
+          "sha256": "deaca15f9b963a6c78aa88e87f4c3dd8152e20b6024a351a82a993e923569f7e"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "bronze",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/bronze/basecolor.png",
+          "sha256": "25a35204ffcb2d7bf8ad2c3374aa9d484808dfe3e783f6aee6ce20528c191ffe"
+        },
+        "normal": {
+          "file": "Textures/bronze/normal.png",
+          "sha256": "0acd3cf7c13e36499b0c4188e1370d6bec565d6f8035090b3ba957f293f9f932"
+        },
+        "orm": {
+          "file": "Textures/bronze/orm.png",
+          "sha256": "2e4fb4c68986a71bc4cde10ca7b5bb7c4ddd244b234b9dd93728c0b7193fdd46"
+        },
+        "height-source": {
+          "file": "Textures/bronze/height-source.png",
+          "sha256": "29336e29a7c8e0afc8db533d0dffc014c71f081b0b4bede4939e327a92c05478"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "celedon",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/celedon/basecolor.png",
+          "sha256": "3333480c37a08227787d1730b3f36449d3e8e3dd49b1974d75ab3f9486828845"
+        },
+        "normal": {
+          "file": "Textures/celedon/normal.png",
+          "sha256": "6b825f961a51cd1d99f681a7333f9b998ed8b0889dbb8d2d7c58c4fe1bf1cb35"
+        },
+        "orm": {
+          "file": "Textures/celedon/orm.png",
+          "sha256": "905e61558571f1ae942dfbf0c41d405cbe7b8879e9c9430ba78996fede1b2f28"
+        },
+        "height-source": {
+          "file": "Textures/celedon/height-source.png",
+          "sha256": "27035d99f786b619f17eeff3310f9a5b7ad9e32fa64c86dd26cb6175b5368dbe"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "clay_tile",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/clay_tile/basecolor.png",
+          "sha256": "8282fa38967b2780fe42388f6fc4fa0b02f0a616f6ec22a8013c94f1e6ce55d1"
+        },
+        "normal": {
+          "file": "Textures/clay_tile/normal.png",
+          "sha256": "df7c515d971f8a70d257b6ce0416306ab3e27bf2e0d088238da5f45ad265320b"
+        },
+        "orm": {
+          "file": "Textures/clay_tile/orm.png",
+          "sha256": "b6e1b87382e49f9445005d1683881ab2b55a1fef12df76225da371fc6d606ad1"
+        },
+        "height-source": {
+          "file": "Textures/clay_tile/height-source.png",
+          "sha256": "deaca15f9b963a6c78aa88e87f4c3dd8152e20b6024a351a82a993e923569f7e"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "dock_tarwood",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/dock_tarwood/basecolor.png",
+          "sha256": "0d8ff89c42f6e5fa3a960ef18fe85993b16785f412d04c6a5a3f5d3493b4d759"
+        },
+        "normal": {
+          "file": "Textures/dock_tarwood/normal.png",
+          "sha256": "480a8d3d364131c2f8f9db60a7abe909c4ca49eca2f08250ba37868e0484bf7a"
+        },
+        "orm": {
+          "file": "Textures/dock_tarwood/orm.png",
+          "sha256": "02c808ffc57184e8b345aa68d266e9f28eb48d6e3d3076b266a244e9b9b6de17"
+        },
+        "height-source": {
+          "file": "Textures/dock_tarwood/height-source.png",
+          "sha256": "ffc48ed67f8609e9773ebb0cd438defa77677f77658b7a171ddd545f0e62d15e"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "forged_steel",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/forged_steel/basecolor.png",
+          "sha256": "45fe100acf49d47994d6ad3b421f5be398a10a46462d91927e118fed3919a976"
+        },
+        "normal": {
+          "file": "Textures/forged_steel/normal.png",
+          "sha256": "0acd3cf7c13e36499b0c4188e1370d6bec565d6f8035090b3ba957f293f9f932"
+        },
+        "orm": {
+          "file": "Textures/forged_steel/orm.png",
+          "sha256": "4e3dbffd54155a580c608be27927808bb190a8048ee91429d0ee928b56b2798c"
+        },
+        "height-source": {
+          "file": "Textures/forged_steel/height-source.png",
+          "sha256": "29336e29a7c8e0afc8db533d0dffc014c71f081b0b4bede4939e327a92c05478"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "hearth_brick",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/hearth_brick/basecolor.png",
+          "sha256": "34c4ff5470d25c4911277249c7870a59385b4a11480f5ff352e2cd8d352d1b31"
+        },
+        "normal": {
+          "file": "Textures/hearth_brick/normal.png",
+          "sha256": "a2fc9f95d11de8204126dd8ac4a0fc7aa396aa5c2541e0eb701142494e64ae15"
+        },
+        "orm": {
+          "file": "Textures/hearth_brick/orm.png",
+          "sha256": "1ea68f2af1b617524a6cd275b4398f1c2f42c7f7c16adf24c388c08d4f091df8"
+        },
+        "height-source": {
+          "file": "Textures/hearth_brick/height-source.png",
+          "sha256": "0514be4d05a1c8e9ce759f37dbf2e4ba7cd2fa4a65e0c991f11d7f91050431dd"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "lime_plaster",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/lime_plaster/basecolor.png",
+          "sha256": "514070692d3faa4374f70aa6a43e740aa942d690aeb493662519159d4edf2487"
+        },
+        "normal": {
+          "file": "Textures/lime_plaster/normal.png",
+          "sha256": "8d932c1c74e80f3c9d54c69ef93804366c6c0d053a349ebbc05ff0e43fadacd0"
+        },
+        "orm": {
+          "file": "Textures/lime_plaster/orm.png",
+          "sha256": "1c4520c114b98ac9f629122632fab4cc1ec1dd1e71bf21e8ea76d5e387fa8ced"
+        },
+        "height-source": {
+          "file": "Textures/lime_plaster/height-source.png",
+          "sha256": "d9e0cb1d2bb40ff1d7214cfdd8c0b47b6118471396546794cb1f19c927899fd0"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "oak",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/oak/basecolor.png",
+          "sha256": "7f95bba6049c05523b2f86adac6e59162c6019a684905a550d95d116011a688c"
+        },
+        "normal": {
+          "file": "Textures/oak/normal.png",
+          "sha256": "480a8d3d364131c2f8f9db60a7abe909c4ca49eca2f08250ba37868e0484bf7a"
+        },
+        "orm": {
+          "file": "Textures/oak/orm.png",
+          "sha256": "3ea0ad76f508521140cc352bb8cbe142300c423241709deeb358f6822abc9e15"
+        },
+        "height-source": {
+          "file": "Textures/oak/height-source.png",
+          "sha256": "ffc48ed67f8609e9773ebb0cd438defa77677f77658b7a171ddd545f0e62d15e"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "riverstone",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/riverstone/basecolor.png",
+          "sha256": "e633781a4016d871ec8d7fe3490c46dbbe01d6266ba4391f390d7b0ba5061e11"
+        },
+        "normal": {
+          "file": "Textures/riverstone/normal.png",
+          "sha256": "64085e839c366c4a8dfb68aa5076719b9083aa248e0c76079aabf456351f4e11"
+        },
+        "orm": {
+          "file": "Textures/riverstone/orm.png",
+          "sha256": "9e0ad2d0cf53136844184f95ef1a790c01fee24620fe84a42a607fed8e07ef44"
+        },
+        "height-source": {
+          "file": "Textures/riverstone/height-source.png",
+          "sha256": "5f34b5578ddac3e645174212a3870de9e05689ad6dfd95bca75c7059c4764037"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "road_canvas",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/road_canvas/basecolor.png",
+          "sha256": "d24d49d9d93870df1a51b1f938b3fa2e023446c41e7621ec096ada25f38d840a"
+        },
+        "normal": {
+          "file": "Textures/road_canvas/normal.png",
+          "sha256": "092106267b10f624961b5cece5180d1e4052d62537a19685beb6ef987c8c0796"
+        },
+        "orm": {
+          "file": "Textures/road_canvas/orm.png",
+          "sha256": "08a7583cca8a1e6e587f3686a48a53fcb8e4aa5d24d90a0f5ce46f2e22e79c52"
+        },
+        "height-source": {
+          "file": "Textures/road_canvas/height-source.png",
+          "sha256": "21f0c47c605d223ffcc50e013e8559474a4207783dae0a8f58640cd4d551cbe1"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "sage_cloth",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/sage_cloth/basecolor.png",
+          "sha256": "40ba229cc485ead2e75a473284d1b8f829869c985e47308fdc39d70366131685"
+        },
+        "normal": {
+          "file": "Textures/sage_cloth/normal.png",
+          "sha256": "52969b3839abac31193884cd0ed7ab6a670ef46f1880c193767f19680ed2b406"
+        },
+        "orm": {
+          "file": "Textures/sage_cloth/orm.png",
+          "sha256": "fc16c329b6c3a44031f42f07d66dd828100472fd64f1c79a381ed4dacc7a7464"
+        },
+        "height-source": {
+          "file": "Textures/sage_cloth/height-source.png",
+          "sha256": "f1b1eb8b82a0fd5feb5a42f74506ab6f3f8f4fe86df21dc8a53ccd7fc016e9fc"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "smoked_pine",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/smoked_pine/basecolor.png",
+          "sha256": "9fc55d5cd3a21a372552622c0d99cdce97bd1bec4bb3e792e81f23cf08ac7375"
+        },
+        "normal": {
+          "file": "Textures/smoked_pine/normal.png",
+          "sha256": "480a8d3d364131c2f8f9db60a7abe909c4ca49eca2f08250ba37868e0484bf7a"
+        },
+        "orm": {
+          "file": "Textures/smoked_pine/orm.png",
+          "sha256": "02c808ffc57184e8b345aa68d266e9f28eb48d6e3d3076b266a244e9b9b6de17"
+        },
+        "height-source": {
+          "file": "Textures/smoked_pine/height-source.png",
+          "sha256": "ffc48ed67f8609e9773ebb0cd438defa77677f77658b7a171ddd545f0e62d15e"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "tempered_iron",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/tempered_iron/basecolor.png",
+          "sha256": "eaa046d978a4f9d61a48107c6162dfa90f9580683cadec05c638f27c6c8dca99"
+        },
+        "normal": {
+          "file": "Textures/tempered_iron/normal.png",
+          "sha256": "0acd3cf7c13e36499b0c4188e1370d6bec565d6f8035090b3ba957f293f9f932"
+        },
+        "orm": {
+          "file": "Textures/tempered_iron/orm.png",
+          "sha256": "8d9ee995d7a0095b1bb764a5f77c83ecb18176c6b99f4f2882d07385d9f647d7"
+        },
+        "height-source": {
+          "file": "Textures/tempered_iron/height-source.png",
+          "sha256": "29336e29a7c8e0afc8db533d0dffc014c71f081b0b4bede4939e327a92c05478"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "terracotta",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/terracotta/basecolor.png",
+          "sha256": "3a9b59566deaa0e2c3e27d71a704d1660a244bc4756b42984b76fb56d8b40204"
+        },
+        "normal": {
+          "file": "Textures/terracotta/normal.png",
+          "sha256": "6b825f961a51cd1d99f681a7333f9b998ed8b0889dbb8d2d7c58c4fe1bf1cb35"
+        },
+        "orm": {
+          "file": "Textures/terracotta/orm.png",
+          "sha256": "f86756b8b5424302db1d3e63b3c999c53a7cbe2119e84afab82c63be734b1980"
+        },
+        "height-source": {
+          "file": "Textures/terracotta/height-source.png",
+          "sha256": "27035d99f786b619f17eeff3310f9a5b7ad9e32fa64c86dd26cb6175b5368dbe"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "vellum",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/vellum/basecolor.png",
+          "sha256": "acd8fb1768fd87fa6fe979ddaf95ad837b702fe9abf1c1e45cc04a6c78b949e0"
+        },
+        "normal": {
+          "file": "Textures/vellum/normal.png",
+          "sha256": "8d932c1c74e80f3c9d54c69ef93804366c6c0d053a349ebbc05ff0e43fadacd0"
+        },
+        "orm": {
+          "file": "Textures/vellum/orm.png",
+          "sha256": "5312856dc0ff2723f9a8a7ae1b05b4aafe67f162c772dd29f9f55e787aed6ac0"
+        },
+        "height-source": {
+          "file": "Textures/vellum/height-source.png",
+          "sha256": "d9e0cb1d2bb40ff1d7214cfdd8c0b47b6118471396546794cb1f19c927899fd0"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "wicker",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/wicker/basecolor.png",
+          "sha256": "5d891e09922434ce9e55412ae85ca8453b9dee752692963a98b01f0c4777f824"
+        },
+        "normal": {
+          "file": "Textures/wicker/normal.png",
+          "sha256": "5e63d6b07a57fcccbd39b30d35fbc7ea00e5b947e30e8dfe5d18928ae0b625dd"
+        },
+        "orm": {
+          "file": "Textures/wicker/orm.png",
+          "sha256": "45170a3b229440beb9763f43009d4cc442d06956998a13dc64f618cbdb68db4b"
+        },
+        "height-source": {
+          "file": "Textures/wicker/height-source.png",
+          "sha256": "0bee76fc879104c2cc093469776a61cb14494c2c459cdb7ed3709eb08cd7e840"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    }
+  ]
+}

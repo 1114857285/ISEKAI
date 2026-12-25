@@ -1,0 +1,37 @@
+system isekai_nia_pair_convergence
+duration 0.29
+
+emitter convergence_core
+renderer SoftDisc
+blend Additive
+burst 1
+duration 0.035
+lifetime 0.18 0.18
+velocity 0.0 0.0
+size 0.096 0.0
+emissive 3.0
+bloom 1.12
+softness 0.72
+colorOverLife 0.0 1.0 0.91 0.72 0.72 0.20 0.63 0.99 0.94 0.50 1.0 0.21 0.48 0.49 0.0
+sizeOverLife 0.0 0.026 0.20 0.096 1.0 0.15
+end
+
+emitter split_contact_needles
+renderer Spark
+blend Additive
+texture Res/Effects/slash/texture/T_Spark_M.PNG
+atlas 1 1 0
+burst 8
+duration 0.035
+lifetime 0.11 0.26
+velocity 2.2 4.1
+velocityCone 54
+gravity -2.4
+drag 5.0
+size 0.014 0.0
+aspect 9.0
+emissive 3.5
+bloom 1.25
+colorOverLife 0.0 1.0 0.86 0.62 0.88 0.28 0.52 0.99 0.90 0.66 1.0 0.16 0.43 0.42 0.0
+sizeOverLife 0.0 0.010 0.20 0.014 1.0 0.0
+end

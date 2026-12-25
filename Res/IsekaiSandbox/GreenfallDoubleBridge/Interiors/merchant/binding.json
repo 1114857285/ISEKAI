@@ -1,0 +1,464 @@
+{
+  "schema": "isekai.greenfall.service_interior.binding.v1",
+  "status": "offline_candidate_not_runtime_verified",
+  "buildingId": "merchant",
+  "authoredVisuals": {
+    "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/service-authoring.v1.json",
+    "sha256": "59afcb137120ff801393d11155b1856e24267a7eeaad04bfe713076cab6be1df"
+  },
+  "town": {
+    "path": "Docs/MapBriefs20261122/GreenfallMarketTown/town-design.v1.json",
+    "sha256": "d97f07bd7aa6710efb9ca0a07e4f74d3cfd0654ff3dac6b835c81b45946a9268"
+  },
+  "source": {
+    "path": "Docs/MapBriefs20261122/GreenfallMarketTown/MerchantInterior/merchant.room-sketch.json",
+    "sha256": "013cd5b5263a5bdc23ed83af69f35db2fda06628fa15ba3f045ccb529979b0e9"
+  },
+  "geometry": {
+    "path": "Docs/MapBriefs20261122/GreenfallMarketTown/MerchantInterior/offline-273-b/compiled/native.geometry.json",
+    "sha256": "388d6a2eae8f0fde9d1f10ac8c5db349ba86684304ded1f5d5b2ad27029249c2"
+  },
+  "runtimeVerified": false,
+  "actorPlaytestAuthorized": false,
+  "door": {
+    "at": [
+      520,
+      1.08,
+      -22
+    ],
+    "outward": [
+      -1,
+      0,
+      0
+    ],
+    "width": 2.4000001,
+    "height": 2.019999978
+  },
+  "floorFoundation": null,
+  "assets": [
+    {
+      "id": "merchant-shell",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/merchant/shell.glb",
+      "sha256": "be60fc9f5547a1ad1cc29ee8cc5515fd6a5a95c17ae79a5f2d84cd7483cb1d48",
+      "localBounds": {
+        "min": [
+          -0.20000000298023224,
+          -0.4000000059604645,
+          -7.190000057220459
+        ],
+        "max": [
+          13.199999809265137,
+          7.099999904632568,
+          5.190000057220459
+        ]
+      },
+      "worldPosition": [
+        520,
+        1.08,
+        -22
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "merchant-equipment",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/merchant/equipment.glb",
+      "sha256": "aef066d77024d620fd9f9ed652aea3067644749a36436021d0a66f8b07c906c5",
+      "localBounds": {
+        "min": [
+          1.2719999551773071,
+          0,
+          -3.0311999320983887
+        ],
+        "max": [
+          9.989999771118164,
+          2.0999999046325684,
+          4.561999797821045
+        ]
+      },
+      "worldPosition": [
+        520,
+        1.08,
+        -22
+      ],
+      "yawRadians": 0
+    }
+  ],
+  "colliders": [
+    {
+      "id": "merchant-vertical-part-1",
+      "role": "Ground",
+      "worldCenter": [
+        524.5,
+        0.8799999970000001,
+        -23
+      ],
+      "sizeMeters": [
+        9,
+        0.400000006,
+        12
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "merchant-vertical-part-2",
+      "role": "Wall",
+      "worldCenter": [
+        524.5,
+        3.62999995,
+        -17.125
+      ],
+      "sizeMeters": [
+        9,
+        0.400000095,
+        0.25
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "merchant-vertical-part-3",
+      "role": "Wall",
+      "worldCenter": [
+        523.5,
+        3.62999995,
+        -23
+      ],
+      "sizeMeters": [
+        7,
+        0.400000095,
+        11.5
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "merchant-vertical-part-4",
+      "role": "Wall",
+      "worldCenter": [
+        524.5,
+        3.62999995,
+        -28.875
+      ],
+      "sizeMeters": [
+        9,
+        0.400000095,
+        0.25
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "merchant-vertical-part-5",
+      "role": "Ground",
+      "worldCenter": [
+        531,
+        0.8799999970000001,
+        -23
+      ],
+      "sizeMeters": [
+        4,
+        0.400000006,
+        12
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "merchant-vertical-part-6",
+      "role": "Wall",
+      "worldCenter": [
+        531,
+        3.62999995,
+        -17.125
+      ],
+      "sizeMeters": [
+        4,
+        0.400000095,
+        0.25
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "merchant-vertical-part-7",
+      "role": "Wall",
+      "worldCenter": [
+        531,
+        3.62999995,
+        -28.875
+      ],
+      "sizeMeters": [
+        4,
+        0.400000095,
+        0.25
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "merchant-vertical-part-8",
+      "role": "Wall",
+      "worldCenter": [
+        524.5,
+        2.25499995,
+        -17
+      ],
+      "sizeMeters": [
+        9,
+        2.3499999,
+        0.199999809
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "merchant-vertical-part-9",
+      "role": "Wall",
+      "worldCenter": [
+        531,
+        2.25499995,
+        -17
+      ],
+      "sizeMeters": [
+        4,
+        2.3499999,
+        0.199999809
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "merchant-vertical-part-12",
+      "role": "Wall",
+      "worldCenter": [
+        524.5,
+        2.25499995,
+        -29
+      ],
+      "sizeMeters": [
+        9,
+        2.3499999,
+        0.199999809
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "merchant-vertical-part-13",
+      "role": "Wall",
+      "worldCenter": [
+        531,
+        2.25499995,
+        -29
+      ],
+      "sizeMeters": [
+        4,
+        2.3499999,
+        0.199999809
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "merchant-vertical-part-15",
+      "role": "Wall",
+      "worldCenter": [
+        520,
+        2.25499995,
+        -20
+      ],
+      "sizeMeters": [
+        0.200000003,
+        2.3499999,
+        1.5999999
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "merchant-vertical-part-16",
+      "role": "Wall",
+      "worldCenter": [
+        520,
+        3.26499994,
+        -22
+      ],
+      "sizeMeters": [
+        0.200000003,
+        0.329999924,
+        2.4000001
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "merchant-vertical-part-17",
+      "role": "Wall",
+      "worldCenter": [
+        520,
+        2.25499995,
+        -24
+      ],
+      "sizeMeters": [
+        0.200000003,
+        2.3499999,
+        1.5999999
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "merchant-vertical-part-18",
+      "role": "Wall",
+      "worldCenter": [
+        520,
+        2.25499995,
+        -18.0999999
+      ],
+      "sizeMeters": [
+        0.200000003,
+        2.3499999,
+        2.20000005
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "merchant-vertical-part-19",
+      "role": "Wall",
+      "worldCenter": [
+        520,
+        2.25499995,
+        -26.9000001
+      ],
+      "sizeMeters": [
+        0.200000003,
+        2.3499999,
+        4.19999981
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "merchant-vertical-part-20",
+      "role": "Wall",
+      "worldCenter": [
+        529,
+        2.25499995,
+        -20.3499999
+      ],
+      "sizeMeters": [
+        0.200000763,
+        2.3499999,
+        6.69999981
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "merchant-vertical-part-21",
+      "role": "Wall",
+      "worldCenter": [
+        529,
+        3.26499994,
+        -24.79999971
+      ],
+      "sizeMeters": [
+        0.200000763,
+        0.329999924,
+        2.19999981
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "merchant-vertical-part-22",
+      "role": "Wall",
+      "worldCenter": [
+        529,
+        2.25499995,
+        -27.44999981
+      ],
+      "sizeMeters": [
+        0.200000763,
+        2.3499999,
+        3.10000038
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "merchant-vertical-part-23",
+      "role": "Wall",
+      "worldCenter": [
+        533,
+        2.25499995,
+        -23
+      ],
+      "sizeMeters": [
+        0.200000763,
+        2.3499999,
+        12
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "merchant-work-south-display",
+      "role": "Wall",
+      "worldCenter": [
+        523.1199999451637,
+        2.1299999523162843,
+        -17.90000009536743
+      ],
+      "sizeMeters": [
+        3.6959999799728394,
+        2.0999999046325684,
+        0.9239997863769531
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "merchant-work-north-cash-desk",
+      "role": "Wall",
+      "worldCenter": [
+        525.5,
+        1.6200000214576722,
+        -24.600000023841858
+      ],
+      "sizeMeters": [
+        2.3319997787475586,
+        1.0800000429153442,
+        0.8623998165130615
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "merchant-work-wrapping-bench",
+      "role": "Wall",
+      "worldCenter": [
+        529.5499997138977,
+        1.6200000214576722,
+        -18.350000023841858
+      ],
+      "sizeMeters": [
+        0.880000114440918,
+        1.0800000429153442,
+        1.4519999027252197
+      ],
+      "yawRadians": 0
+    }
+  ],
+  "services": [
+    {
+      "id": "Isekai.Greenfall.Shop.Interact.MerchantCounter",
+      "kind": "newStaticProp",
+      "label": "Greenfall Merchant - Bridge shop counter",
+      "businessId": "greenfall",
+      "purpose": "same greenfall market stock and economy; original market merchant remains at the outdoor kiosk",
+      "at": [
+        525.58,
+        1.08,
+        -23.2
+      ],
+      "yaw": 0
+    }
+  ],
+  "variantAssets": [],
+  "retirePrefixes": [],
+  "retireStaticVisualIds": [],
+  "staticAuthorSanity": {
+    "anchorChecks": [
+      {
+        "id": "Isekai.Greenfall.Shop.Interact.MerchantCounter",
+        "minimumObstacleClearanceMeters": 0.9688001155853279,
+        "closest": "merchant-work-north-cash-desk",
+        "aboveStandingRadius": true
+      }
+    ]
+  },
+  "unresolved": [
+    "Do not mount the old tall slab or expose staff loft until sloped-roof upper walking and full stair swept clearance are paired with the declared façade."
+  ]
+}

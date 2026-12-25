@@ -1,0 +1,43 @@
+{
+    "schema":  "ai.native.consumer_automation.v1",
+    "projectId":  "isekai",
+    "releaseValidation":  {
+                              "scriptPath":  "Tools/BuildShort.ps1",
+                              "arguments":  [
+                                                "-Configuration",
+                                                "Release",
+                                                "-Platform",
+                                                "x64"
+                                            ]
+                          },
+    "runtimeCanary":  {
+                          "scriptPath":  "Tools/AiNativeSdk/Test-IsekaiAiNativeRuntimeAdapter.ps1",
+                          "arguments":  [
+                                            "-GameplayOnly",
+                                            "-ConstructionHostReportPath",
+                                            "Docs/IsekaiSandbox/Evidence/AiNativeSdk/ConstructionHostV1/ci-construction-host-canary.json"
+                                        ]
+                      },
+    "constructionHost":  {
+                             "scriptPath":  "Tools/AiNativeSdk/Test-IsekaiAiNativeConstructionHost.ps1",
+                             "arguments":  [
+                                               "-PlanPath",
+                                               "Tools/AiNativeSdk/Samples/fortified_waystation_medium.v1.json",
+                                               "-ReportPath",
+                                               "Docs/IsekaiSandbox/Evidence/AiNativeSdk/ConstructionHostV1/ci-construction-host-canary.json"
+                                           ],
+                             "reportPath":  "Docs/IsekaiSandbox/Evidence/AiNativeSdk/ConstructionHostV1/ci-construction-host-canary.json",
+                             "runtimeRole":  "independent_construction_host",
+                             "handshakeSchema":  "ai.native.construction_host_handshake.v1"
+                         },
+    "evidence":  {
+                     "runtimeDescriptorPath":  "Docs/IsekaiSandbox/Evidence/AiNativeSdk/isekai_map_design_react.runtime_descriptor.json",
+                     "runtimeAttestationPath":  "Docs/IsekaiSandbox/Evidence/AiNativeSdk/isekai_map_design_react_stable_profile.attestation.json"
+                 },
+    "reports":  {
+                    "governancePath":  "Docs/IsekaiSandbox/Evidence/AiNativeSdk/isekai_sdk_governance.report.json",
+                    "staticInstallationPath":  "Docs/IsekaiSandbox/Evidence/AiNativeSdk/isekai_sdk_installation_static.report.json",
+                    "productActivationPath":  "Docs/IsekaiSandbox/Evidence/AiNativeSdk/isekai_sdk_product_activation.report.json",
+                    "ciPath":  "Docs/IsekaiSandbox/Evidence/AiNativeSdk/isekai_sdk_ci.report.json"
+                }
+}

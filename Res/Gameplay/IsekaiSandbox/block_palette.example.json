@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "paletteName": "isekai_sandbox_mvp_blocks",
+  "style": "pixel_voxel",
+  "blocks": [
+    {
+      "id": "grass_plain",
+      "displayName": "Grass Plain",
+      "color": "#4FA35C",
+      "roughness": 0.8,
+      "notes": "Default overworld ground."
+    },
+    {
+      "id": "town_stone",
+      "displayName": "Town Stone",
+      "color": "#8C8C86",
+      "roughness": 0.7,
+      "notes": "Town road and plaza block."
+    },
+    {
+      "id": "greenfall_tavern_walk",
+      "displayName": "Greenfall Warm Sandstone",
+      "color": "#AB8764",
+      "roughness": 0.8,
+      "notes": "West street to the rumor tavern."
+    },
+    {
+      "id": "greenfall_guild_walk",
+      "displayName": "Greenfall Dressed Slate",
+      "color": "#8A999E",
+      "roughness": 0.8,
+      "notes": "East street to the guild court."
+    },
+    {
+      "id": "greenfall_farm_walk",
+      "displayName": "Greenfall Trodden Earth",
+      "color": "#A88A59",
+      "roughness": 0.9,
+      "notes": "Field edge to public fishing tackle on the southwest bank."
+    },
+    {
+      "id": "dungeon_dark",
+      "displayName": "Dungeon Dark",
+      "color": "#33343A",
+      "roughness": 0.9,
+      "notes": "Dungeon wall and floor block."
+    }
+  ]
+}

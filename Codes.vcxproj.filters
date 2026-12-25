@@ -1,0 +1,1048 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <FxCompile Include="Res\debug_draw_vs.hlsl">
+      <Filter>Shader Files\Debug and Diagnostics</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\debug_draw_ps.hlsl">
+      <Filter>Shader Files\Debug and Diagnostics</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\effects_sprite_vs.hlsl">
+      <Filter>Shader Files\Effects and VFX</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\effects_sprite_ps.hlsl">
+      <Filter>Shader Files\Effects and VFX</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\surface_mark_vs.hlsl">
+      <Filter>Shader Files\Effects and VFX</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\surface_mark_ps.hlsl">
+      <Filter>Shader Files\Effects and VFX</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\primitive_vs.hlsl">
+      <Filter>Shader Files\Geometry and Primitive</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\primitive_instanced_vs.hlsl">
+      <Filter>Shader Files\Geometry and Primitive</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\shadow_depth_instanced_vs.hlsl">
+      <Filter>Shader Files\Lighting and Shadow</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\primitive_ps.hlsl">
+      <Filter>Shader Files\Geometry and Primitive</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\primitive_fur_gs.hlsl">
+      <Filter>Shader Files\Geometry and Primitive</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\primitive_fur_ps.hlsl">
+      <Filter>Shader Files\Geometry and Primitive</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\terrain_vs.hlsl">
+      <Filter>Shader Files\Terrain and Foliage</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\snow_tessellation_vs.hlsl">
+      <Filter>Shader Files\Terrain and Foliage</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\snow_tessellation_hs.hlsl">
+      <Filter>Shader Files\Terrain and Foliage</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\snow_tessellation_ds.hlsl">
+      <Filter>Shader Files\Terrain and Foliage</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\snow_tessellation_ps.hlsl">
+      <Filter>Shader Files\Terrain and Foliage</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\terrain_ps.hlsl">
+      <Filter>Shader Files\Terrain and Foliage</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\generate_mips_cs.hlsl">
+      <Filter>Shader Files\Compute Utilities</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\gltf_morph_cs.hlsl">
+      <Filter>Shader Files\Compute Utilities</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\box_capture_ps.hlsl">
+      <Filter>Shader Files\Capture and IBL</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\CapturePrefilteredColor_ps.hlsl">
+      <Filter>Shader Files\Capture and IBL</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\fsq_ps.hlsl">
+      <Filter>Shader Files\Post Process and Screen</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\bloom_prefilter_ps.hlsl">
+      <Filter>Shader Files\Post Process and Screen</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\bloom_downsample_ps.hlsl">
+      <Filter>Shader Files\Post Process and Screen</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\fsq_vs.hlsl">
+      <Filter>Shader Files\Post Process and Screen</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\GenerateBRDF_ps.hlsl">
+      <Filter>Shader Files\Capture and IBL</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\GenerateDiffuseIrradiance_ps.hlsl">
+      <Filter>Shader Files\Capture and IBL</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\gltf_pbr_ps.hlsl">
+      <Filter>Shader Files\PBR and Materials</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\pbr_1_ps.hlsl">
+      <Filter>Shader Files\PBR and Materials</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\pbr_1_vs.hlsl">
+      <Filter>Shader Files\PBR and Materials</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\pbr_ps.hlsl">
+      <Filter>Shader Files\PBR and Materials</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\pbr_vs.hlsl">
+      <Filter>Shader Files\PBR and Materials</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\standard_mesh_blinn_phong_ps.hlsl">
+      <Filter>Shader Files\PBR and Materials</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\standard_mesh_pbr_ibl_ps.hlsl">
+      <Filter>Shader Files\PBR and Materials</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\standard_mesh_unlit_ps.hlsl">
+      <Filter>Shader Files\PBR and Materials</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\standard_skinned_vs.hlsl">
+      <Filter>Shader Files\PBR and Materials</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\skinned_pbr_instanced_vs.hlsl">
+      <Filter>Shader Files\PBR and Materials</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\skinned_pbr_palette_indexed_vs.hlsl">
+      <Filter>Shader Files\PBR and Materials</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\standard_static_vs.hlsl">
+      <Filter>Shader Files\PBR and Materials</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\standard_static_pnt_vs.hlsl">
+      <Filter>Shader Files\PBR and Materials</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\standard_ui_unlit_ps.hlsl">
+      <Filter>Shader Files\UI</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\standard_ui_vs.hlsl">
+      <Filter>Shader Files\UI</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\game_ui_ps.hlsl">
+      <Filter>Shader Files\UI</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\game_ui_vs.hlsl">
+      <Filter>Shader Files\UI</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\skybox_ps.hlsl">
+      <Filter>Shader Files\Lighting and Shadow</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\skybox_vs.hlsl">
+      <Filter>Shader Files\Lighting and Shadow</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\foliage_vs.hlsl">
+      <Filter>Shader Files\Terrain and Foliage</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\foliage_ps.hlsl">
+      <Filter>Shader Files\Terrain and Foliage</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\foliage_shadow_ps.hlsl">
+      <Filter>Shader Files\Terrain and Foliage</Filter>
+    </FxCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="AiBridgeSystem.cpp">
+      <Filter>Source Files\AI Native Runtime\Bridge and Host</Filter>
+    </ClCompile>
+    <ClCompile Include="IsekaiAiNativeProjectAdapter.cpp">
+      <Filter>Source Files\AI Native Runtime\Bridge and Host</Filter>
+    </ClCompile>
+    <ClCompile Include="AiDomainMaturityRegistry.cpp">
+      <Filter>Source Files\AI Native Runtime\Bridge and Host</Filter>
+    </ClCompile>
+    <ClCompile Include="AiRequestEvidenceRefs.cpp">
+      <Filter>Source Files\AI Native Runtime\Bridge and Host</Filter>
+    </ClCompile>
+    <ClCompile Include="AiRequestLifecycleController.cpp">
+      <Filter>Source Files\AI Native Runtime\Bridge and Host</Filter>
+    </ClCompile>
+    <ClCompile Include="AiRequestLifecycleRegistry.cpp">
+      <Filter>Source Files\AI Native Runtime\Bridge and Host</Filter>
+    </ClCompile>
+    <ClCompile Include="AiRuntimeHost.cpp">
+      <Filter>Source Files\AI Native Runtime\Bridge and Host</Filter>
+    </ClCompile>
+    <ClCompile Include="AiVfxContextBuilder.cpp">
+      <Filter>Source Files\AI Native Runtime\Evidence and Capture</Filter>
+    </ClCompile>
+    <ClCompile Include="AiVfxImageWriter.cpp">
+      <Filter>Source Files\AI Native Runtime\Evidence and Capture</Filter>
+    </ClCompile>
+    <ClCompile Include="AiVfxPixelCaptureExecution.cpp">
+      <Filter>Source Files\AI Native Runtime\Evidence and Capture</Filter>
+    </ClCompile>
+    <ClCompile Include="AiVfxPixelCapture.cpp">
+      <Filter>Source Files\AI Native Runtime\Evidence and Capture</Filter>
+    </ClCompile>
+    <ClCompile Include="AiFullFrameCaptureRenderer.cpp">
+      <Filter>Source Files\AI Native Runtime\Evidence and Capture</Filter>
+    </ClCompile>
+    <ClCompile Include="AiVfxReadbackQueue.cpp">
+      <Filter>Source Files\AI Native Runtime\Evidence and Capture</Filter>
+    </ClCompile>
+    <ClCompile Include="BattlefieldComputeRuntime.cpp">
+      <Filter>Source Files\Engine\Gameplay and ECS</Filter>
+    </ClCompile>
+    <ClCompile Include="GpuProjectileHurtboxBatch.cpp">
+      <Filter>Source Files\Engine\Gameplay and ECS</Filter>
+    </ClCompile>
+    <ClCompile Include="BattlefieldTargetCandidateCache.cpp">
+      <Filter>Source Files\Engine\Gameplay and ECS</Filter>
+    </ClCompile>
+    <ClCompile Include="CharacterBase.cpp">
+      <Filter>Source Files\Engine\Gameplay and ECS</Filter>
+    </ClCompile>
+    <ClCompile Include="BloomRenderer.cpp">
+      <Filter>Source Files\Engine\Rendering\Lighting and Post</Filter>
+    </ClCompile>
+    <ClCompile Include="DebugDrawRenderer.cpp">
+      <Filter>Source Files\Engine\Debug and Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="DebugDrawSystem.cpp">
+      <Filter>Source Files\Engine\Debug and Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="DebugRuntimeSettings.cpp">
+      <Filter>Source Files\Engine\Debug and Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="DebugUiSystem.cpp">
+      <Filter>Source Files\Engine\Debug and Editor</Filter>
+    </ClCompile>
+    <ClCompile Include="Direct3D12.cpp">
+      <Filter>Source Files\Engine\Rendering\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="DlssRuntime.cpp">
+      <Filter>Source Files\Engine\Rendering\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="EffectsRenderer.cpp">
+      <Filter>Source Files\Engine\Effects and VFX</Filter>
+    </ClCompile>
+    <ClCompile Include="EffectsSystem.cpp">
+      <Filter>Source Files\Engine\Effects and VFX</Filter>
+    </ClCompile>
+    <ClCompile Include="SurfaceMarkRenderer.cpp">
+      <Filter>Source Files\Engine\Effects and VFX</Filter>
+    </ClCompile>
+    <ClCompile Include="SurfaceMarkSystem.cpp">
+      <Filter>Source Files\Engine\Effects and VFX</Filter>
+    </ClCompile>
+    <ClCompile Include="FoliageRenderer.cpp">
+      <Filter>Source Files\Engine\Terrain and Foliage</Filter>
+    </ClCompile>
+    <ClCompile Include="BoxCapture.cpp">
+      <Filter>Source Files\Engine\Rendering\Capture and IBL</Filter>
+    </ClCompile>
+    <ClCompile Include="Camera.cpp">
+      <Filter>Source Files\Engine\Core Scene and App</Filter>
+    </ClCompile>
+    <ClCompile Include="Captures.cpp">
+      <Filter>Source Files\Engine\Rendering\Capture and IBL</Filter>
+    </ClCompile>
+    <ClCompile Include="D3D12ComputeBufferUtils.cpp">
+      <Filter>Source Files\Engine\Rendering\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="DescriptorAllocator.cpp">
+      <Filter>Source Files\Engine\Rendering\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="EcsSystems.cpp">
+      <Filter>Source Files\Engine\Gameplay and ECS</Filter>
+    </ClCompile>
+    <ClCompile Include="EcsWorld.cpp">
+      <Filter>Source Files\Engine\Gameplay and ECS</Filter>
+    </ClCompile>
+    <ClCompile Include="FrameBuffer.cpp">
+      <Filter>Source Files\Engine\Rendering\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="FrameResources.cpp">
+      <Filter>Source Files\Engine\Rendering\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="GBufferRenderer.cpp">
+      <Filter>Source Files\Engine\Rendering\Lighting and Post</Filter>
+    </ClCompile>
+	<ClCompile Include="GameUiLocalization.cpp">
+	  <Filter>Source Files\Engine\Gameplay and ECS</Filter>
+	</ClCompile>
+    <ClCompile Include="GameUiSystem.cpp">
+      <Filter>Source Files\Engine\Gameplay and ECS</Filter>
+    </ClCompile>
+    <ClCompile Include="SSAORenderer.cpp">
+      <Filter>Source Files\Engine\Rendering\Lighting and Post</Filter>
+    </ClCompile>
+    <ClCompile Include="GameplayTestLevel.cpp">
+      <Filter>Source Files\Engine\Gameplay and ECS</Filter>
+    </ClCompile>
+    <ClCompile Include="GameplaySceneProfileConfig.cpp">
+      <Filter>Source Files\Engine\Gameplay and ECS</Filter>
+    </ClCompile>
+    <ClCompile Include="StaticWorldLayer.cpp">
+      <Filter>Source Files\Engine\Gameplay and ECS</Filter>
+    </ClCompile>
+    <ClCompile Include="StaticWorldGpuBatch.cpp">
+      <Filter>Source Files\Engine\Rendering\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="GltfPreviewMaterialFactory.cpp">
+      <Filter>Source Files\Engine\Assets and Import</Filter>
+    </ClCompile>
+    <ClCompile Include="GltfPreviewRenderer.cpp">
+      <Filter>Source Files\Engine\Assets and Import</Filter>
+    </ClCompile>
+    <ClCompile Include="GpuResourceManager.cpp">
+      <Filter>Source Files\Engine\Rendering\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="GpuResourceWrappers.cpp">
+      <Filter>Source Files\Engine\Rendering\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="IsekaiVirtualGeometryGpuPool.cpp">
+      <Filter>Source Files\Engine\Rendering\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="IsekaiVirtualGeometryGpuVisibility.cpp">
+      <Filter>Source Files\Engine\Rendering\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="IsekaiVirtualGeometryGpuDraw.cpp">
+      <Filter>Source Files\Engine\Rendering\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="IsekaiVirtualGeometryRaster.cpp">
+      <Filter>Source Files\Engine\Rendering\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="IsekaiVirtualGeometryStream.cpp">
+      <Filter>Source Files\Engine\Rendering\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="InputActionLayer.cpp">
+      <Filter>Source Files\Engine\Gameplay and ECS</Filter>
+    </ClCompile>
+    <ClCompile Include="LivingWorldRuntime.cpp">
+      <Filter>Source Files\Engine\Gameplay and ECS</Filter>
+    </ClCompile>
+    <ClCompile Include="IsekaiSandboxRuntime.cpp">
+      <Filter>Source Files\Engine\Gameplay and ECS</Filter>
+    </ClCompile>
+    <ClCompile Include="JoltPhysicsBackend.cpp">
+      <Filter>Source Files\Engine\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="KinematicFallbackPhysicsBackend.cpp">
+      <Filter>Source Files\Engine\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files\Engine\Core Scene and App</Filter>
+    </ClCompile>
+    <ClCompile Include="Material.cpp">
+      <Filter>Source Files\Engine\Core Scene and App</Filter>
+    </ClCompile>
+    <ClCompile Include="Mesh.cpp">
+      <Filter>Source Files\Engine\Core Scene and App</Filter>
+    </ClCompile>
+    <ClCompile Include="Node.cpp">
+      <Filter>Source Files\Engine\Core Scene and App</Filter>
+    </ClCompile>
+    <ClCompile Include="ObjMeshLoader.cpp">
+      <Filter>Source Files\Engine\Assets and Import</Filter>
+    </ClCompile>
+    <ClCompile Include="PhysicsWorld.cpp">
+      <Filter>Source Files\Engine\Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="PostProcessRenderer.cpp">
+      <Filter>Source Files\Engine\Rendering\Lighting and Post</Filter>
+    </ClCompile>
+    <ClCompile Include="PrimitiveMeshFactory.cpp">
+      <Filter>Source Files\Engine\Rendering\Primitive and Preview</Filter>
+    </ClCompile>
+    <ClCompile Include="SnowTessellationRenderer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PrimitiveRenderer.cpp">
+      <Filter>Source Files\Engine\Rendering\Primitive and Preview</Filter>
+    </ClCompile>
+    <ClCompile Include="RendererCleanup.cpp">
+      <Filter>Source Files\Engine\Rendering\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="RenderGraph.cpp">
+      <Filter>Source Files\Engine\Rendering\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="RenderScene.cpp">
+      <Filter>Source Files\Engine\Core Scene and App</Filter>
+    </ClCompile>
+    <ClCompile Include="RuntimeEnvironment.cpp">
+      <Filter>Source Files\Engine\Core Scene and App</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene.cpp">
+      <Filter>Source Files\Engine\Core Scene and App</Filter>
+    </ClCompile>
+    <ClCompile Include="ShadowDebugRenderer.cpp">
+      <Filter>Source Files\Engine\Rendering\Lighting and Post</Filter>
+    </ClCompile>
+    <ClCompile Include="ShadowRenderer.cpp">
+      <Filter>Source Files\Engine\Rendering\Lighting and Post</Filter>
+    </ClCompile>
+    <ClCompile Include="SkyboxRenderer.cpp">
+      <Filter>Source Files\Engine\Rendering\Lighting and Post</Filter>
+    </ClCompile>
+    <ClCompile Include="stbi\stb_image.cpp">
+      <Filter>Source Files\Third Party\Image IO</Filter>
+    </ClCompile>
+    <ClCompile Include="StaticPbrRenderer.cpp">
+      <Filter>Source Files\Engine\Rendering\Lighting and Post</Filter>
+    </ClCompile>
+    <ClCompile Include="TerrainAsset.cpp">
+      <Filter>Source Files\Engine\Terrain and Foliage</Filter>
+    </ClCompile>
+    <ClCompile Include="TerrainRenderer.cpp">
+      <Filter>Source Files\Engine\Terrain and Foliage</Filter>
+    </ClCompile>
+    <ClCompile Include="UploadManager.cpp">
+      <Filter>Source Files\Engine\Rendering\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils.cpp">
+      <Filter>Source Files\Engine\Core Scene and App</Filter>
+    </ClCompile>
+    <ClCompile Include="VfxGraphAsset.cpp">
+      <Filter>Source Files\Engine\Effects and VFX</Filter>
+    </ClCompile>
+    <ClCompile Include="CgltfLoader.cpp">
+      <Filter>Source Files\Engine\Assets and Import</Filter>
+    </ClCompile>
+    <ClCompile Include="TextureUpload.cpp">
+      <Filter>Source Files\Engine\Rendering\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\imgui\imgui.cpp">
+      <Filter>Source Files\Third Party\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\imgui\imgui_draw.cpp">
+      <Filter>Source Files\Third Party\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\imgui\imgui_impl_dx12.cpp">
+      <Filter>Source Files\Third Party\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\imgui\imgui_impl_win32.cpp">
+      <Filter>Source Files\Third Party\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\imgui\imgui_tables.cpp">
+      <Filter>Source Files\Third Party\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="ThirdParty\imgui\imgui_widgets.cpp">
+      <Filter>Source Files\Third Party\ImGui</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="AiBridgeSystem.h">
+      <Filter>Header Files\AI Native Runtime\Bridge and Host</Filter>
+    </ClInclude>
+    <ClInclude Include="IsekaiAiNativeProjectAdapter.h">
+      <Filter>Header Files\AI Native Runtime\Bridge and Host</Filter>
+    </ClInclude>
+    <ClInclude Include="AiDomainMaturityRegistry.h">
+      <Filter>Header Files\AI Native Runtime\Bridge and Host</Filter>
+    </ClInclude>
+    <ClInclude Include="AiRequestEvidenceRefs.h">
+      <Filter>Header Files\AI Native Runtime\Bridge and Host</Filter>
+    </ClInclude>
+    <ClInclude Include="AiRequestLifecycleController.h">
+      <Filter>Header Files\AI Native Runtime\Bridge and Host</Filter>
+    </ClInclude>
+    <ClInclude Include="AiRequestLifecycleRegistry.h">
+      <Filter>Header Files\AI Native Runtime\Bridge and Host</Filter>
+    </ClInclude>
+    <ClInclude Include="AiRuntimeHost.h">
+      <Filter>Header Files\AI Native Runtime\Bridge and Host</Filter>
+    </ClInclude>
+    <ClInclude Include="AiVfxContextBuilder.h">
+      <Filter>Header Files\AI Native Runtime\Evidence and Capture</Filter>
+    </ClInclude>
+    <ClInclude Include="AiVfxImageWriter.h">
+      <Filter>Header Files\AI Native Runtime\Evidence and Capture</Filter>
+    </ClInclude>
+    <ClInclude Include="AiVfxPixelCaptureExecution.h">
+      <Filter>Header Files\AI Native Runtime\Evidence and Capture</Filter>
+    </ClInclude>
+    <ClInclude Include="AiVfxPixelCapture.h">
+      <Filter>Header Files\AI Native Runtime\Evidence and Capture</Filter>
+    </ClInclude>
+    <ClInclude Include="AiFullFrameCaptureRenderer.h">
+      <Filter>Header Files\AI Native Runtime\Evidence and Capture</Filter>
+    </ClInclude>
+    <ClInclude Include="AiVfxReadbackQueue.h">
+      <Filter>Header Files\AI Native Runtime\Evidence and Capture</Filter>
+    </ClInclude>
+    <ClInclude Include="BattlefieldComputeRuntime.h">
+      <Filter>Header Files\Engine\Gameplay and ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="GpuProjectileHurtboxBatch.h">
+      <Filter>Header Files\Engine\Gameplay and ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="ProjectileHurtboxCellOrder.h">
+      <Filter>Header Files\Engine\Gameplay and ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="BattlefieldTargetCandidateCache.h">
+      <Filter>Header Files\Engine\Gameplay and ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="CharacterActionModule.h">
+      <Filter>Header Files\Engine\Gameplay and ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="CharacterBase.h">
+      <Filter>Header Files\Engine\Gameplay and ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="CharacterContactExecution.h">
+      <Filter>Header Files\Engine\Gameplay and ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="CharacterDefinition.h">
+      <Filter>Header Files\Engine\Gameplay and ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="BattlefieldComputeTypes.h">
+      <Filter>Header Files\Engine\Gameplay and ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="D3D12ComputeBufferUtils.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="DebugDrawRenderer.h">
+      <Filter>Header Files\Engine\Debug and Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="DebugDrawSystem.h">
+      <Filter>Header Files\Engine\Debug and Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="DebugRuntimeSettings.h">
+      <Filter>Header Files\Engine\Debug and Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="DebugUiSystem.h">
+      <Filter>Header Files\Engine\Debug and Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="DebugUiTypes.h">
+      <Filter>Header Files\Engine\Debug and Editor</Filter>
+    </ClInclude>
+    <ClInclude Include="Direct3D12.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="DlssRuntime.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="EffectsRenderer.h">
+      <Filter>Header Files\Engine\Effects and VFX</Filter>
+    </ClInclude>
+    <ClInclude Include="EffectsSystem.h">
+      <Filter>Header Files\Engine\Effects and VFX</Filter>
+    </ClInclude>
+    <ClInclude Include="SurfaceMarkRenderer.h">
+      <Filter>Header Files\Engine\Effects and VFX</Filter>
+    </ClInclude>
+    <ClInclude Include="SurfaceMarkSystem.h">
+      <Filter>Header Files\Engine\Effects and VFX</Filter>
+    </ClInclude>
+    <ClInclude Include="FoliageRenderer.h">
+      <Filter>Header Files\Engine\Terrain and Foliage</Filter>
+    </ClInclude>
+    <ClInclude Include="BoxCapture.h">
+      <Filter>Header Files\Engine\Rendering\Capture and IBL</Filter>
+    </ClInclude>
+    <ClInclude Include="Camera.h">
+      <Filter>Header Files\Engine\Core Scene and App</Filter>
+    </ClInclude>
+    <ClInclude Include="BloomRenderer.h">
+      <Filter>Header Files\Engine\Rendering\Lighting and Post</Filter>
+    </ClInclude>
+    <ClInclude Include="Captures.h">
+      <Filter>Header Files\Engine\Rendering\Capture and IBL</Filter>
+    </ClInclude>
+    <ClInclude Include="DescriptorAllocator.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="EcsSystems.h">
+      <Filter>Header Files\Engine\Gameplay and ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="EcsWorld.h">
+      <Filter>Header Files\Engine\Gameplay and ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameBuffer.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="FrameResources.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="GBufferRenderer.h">
+      <Filter>Header Files\Engine\Rendering\Lighting and Post</Filter>
+    </ClInclude>
+	<ClInclude Include="GameUiLocalization.h">
+	  <Filter>Header Files\Engine\Gameplay and ECS</Filter>
+	</ClInclude>
+    <ClInclude Include="GameUiSystem.h">
+      <Filter>Header Files\Engine\Gameplay and ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="GameplayTestLevel.h">
+      <Filter>Header Files\Engine\Gameplay and ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="GameplaySceneProfileConfig.h">
+      <Filter>Header Files\Engine\Gameplay and ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="GltfPreviewMaterialFactory.h">
+      <Filter>Header Files\Engine\Assets and Import</Filter>
+    </ClInclude>
+    <ClInclude Include="GltfPreviewRenderer.h">
+      <Filter>Header Files\Engine\Assets and Import</Filter>
+    </ClInclude>
+    <ClInclude Include="GpuResourceManager.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="GpuResourceWrappers.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="IsekaiVirtualGeometryGpuPool.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="IsekaiVirtualGeometryGpuVisibility.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="IsekaiVirtualGeometryGpuDraw.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="StaticWorldGpuBatchLayout.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="StaticWorldGpuBatch.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="IsekaiVirtualGeometryIndirectLayout.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="IsekaiVirtualGeometryRaster.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="IsekaiVirtualGeometryStream.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="IsekaiVirtualGeometryVisibility.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="IsekaiVirtualGeometryVisibilityTypes.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="IsekaiVirtualGeometryResidency.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="IsekaiVirtualGeometryResidentCut.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="IsekaiVirtualGeometryPages.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="IsekaiVirtualGeometryFile.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="IsekaiVirtualGeometryCook.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="IsekaiVirtualGeometryClusterBuilder.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="IsekaiVirtualGeometryHierarchy.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="InputActionLayer.h">
+      <Filter>Header Files\Engine\Gameplay and ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="LivingWorldRuntime.h">
+      <Filter>Header Files\Engine\Gameplay and ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="LivingWorldTypes.h">
+      <Filter>Header Files\Engine\Gameplay and ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="IsekaiSandboxRuntime.h">
+      <Filter>Header Files\Engine\Gameplay and ECS</Filter>
+    </ClInclude>
+    <ClInclude Include="JoltPhysicsBackend.h">
+      <Filter>Header Files\Engine\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="KinematicFallbackPhysicsBackend.h">
+      <Filter>Header Files\Engine\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="Material.h">
+      <Filter>Header Files\Engine\Core Scene and App</Filter>
+    </ClInclude>
+    <ClInclude Include="Mesh.h">
+      <Filter>Header Files\Engine\Core Scene and App</Filter>
+    </ClInclude>
+    <ClInclude Include="Node.h">
+      <Filter>Header Files\Engine\Core Scene and App</Filter>
+    </ClInclude>
+    <ClInclude Include="ObjMeshLoader.h">
+      <Filter>Header Files\Engine\Assets and Import</Filter>
+    </ClInclude>
+    <ClInclude Include="PhysicsWorld.h">
+      <Filter>Header Files\Engine\Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="PostProcessRenderer.h">
+      <Filter>Header Files\Engine\Rendering\Lighting and Post</Filter>
+    </ClInclude>
+    <ClInclude Include="PrimitiveMeshFactory.h">
+      <Filter>Header Files\Engine\Rendering\Primitive and Preview</Filter>
+    </ClInclude>
+    <ClInclude Include="SnowTessellationRenderer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="PrimitiveRenderer.h">
+      <Filter>Header Files\Engine\Rendering\Primitive and Preview</Filter>
+    </ClInclude>
+    <ClInclude Include="RenderFrameContext.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="RendererCleanup.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="RenderGraph.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="RenderScene.h">
+      <Filter>Header Files\Engine\Core Scene and App</Filter>
+    </ClInclude>
+    <ClInclude Include="RuntimeEnvironment.h">
+      <Filter>Header Files\Engine\Core Scene and App</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene.h">
+      <Filter>Header Files\Engine\Core Scene and App</Filter>
+    </ClInclude>
+    <ClInclude Include="ShadowDebugRenderer.h">
+      <Filter>Header Files\Engine\Rendering\Lighting and Post</Filter>
+    </ClInclude>
+    <ClInclude Include="ShadowRenderer.h">
+      <Filter>Header Files\Engine\Rendering\Lighting and Post</Filter>
+    </ClInclude>
+    <ClInclude Include="SkyboxRenderer.h">
+      <Filter>Header Files\Engine\Rendering\Lighting and Post</Filter>
+    </ClInclude>
+    <ClInclude Include="stbi\stb_image.h">
+      <Filter>Header Files\Third Party\Image IO</Filter>
+    </ClInclude>
+    <ClInclude Include="StaticPbrRenderer.h">
+      <Filter>Header Files\Engine\Rendering\Lighting and Post</Filter>
+    </ClInclude>
+    <ClInclude Include="TerrainAsset.h">
+      <Filter>Header Files\Engine\Terrain and Foliage</Filter>
+    </ClInclude>
+    <ClInclude Include="TerrainRenderer.h">
+      <Filter>Header Files\Engine\Terrain and Foliage</Filter>
+    </ClInclude>
+    <ClInclude Include="UploadManager.h">
+      <Filter>Header Files\Engine\Rendering\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils.h">
+      <Filter>Header Files\Engine\Core Scene and App</Filter>
+    </ClInclude>
+    <ClInclude Include="VfxGraphAsset.h">
+      <Filter>Header Files\Engine\Effects and VFX</Filter>
+    </ClInclude>
+    <ClInclude Include="CgltfLoader.h">
+      <Filter>Header Files\Engine\Assets and Import</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\imgui\imconfig.h">
+      <Filter>Header Files\Third Party\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\imgui\imgui.h">
+      <Filter>Header Files\Third Party\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\imgui\imgui_impl_dx12.h">
+      <Filter>Header Files\Third Party\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\imgui\imgui_impl_win32.h">
+      <Filter>Header Files\Third Party\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\imgui\imgui_internal.h">
+      <Filter>Header Files\Third Party\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\imgui\imstb_rectpack.h">
+      <Filter>Header Files\Third Party\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\imgui\imstb_textedit.h">
+      <Filter>Header Files\Third Party\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="ThirdParty\imgui\imstb_truetype.h">
+      <Filter>Header Files\Third Party\ImGui</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Res\pbr_1_instanced_vs.hlsl">
+      <Filter>Shader Files\PBR and Materials</Filter>
+    </None>
+    <None Include="Res\shadow_depth_ps.hlsl">
+      <Filter>Shader Files\Lighting and Shadow</Filter>
+    </None>
+    <None Include="Res\shadow_depth_static_vs.hlsl">
+      <Filter>Shader Files\Lighting and Shadow</Filter>
+    </None>
+    <None Include="Res\shadow_depth_vs.hlsl">
+      <Filter>Shader Files\Lighting and Shadow</Filter>
+    </None>
+    <None Include="Res\shadow_viewer_ps.hlsl">
+      <Filter>Shader Files\Debug and Diagnostics</Filter>
+    </None>
+    <None Include="Res\shadow_viewer_vs.hlsl">
+      <Filter>Shader Files\Debug and Diagnostics</Filter>
+    </None>
+    <None Include="Res\skinned_shadow_depth_vs.hlsl">
+      <Filter>Shader Files\PBR and Materials</Filter>
+    </None>
+    <FxCompile Include="Res\skinned_pbr_vs.hlsl">
+      <Filter>Shader Files\PBR and Materials</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\isekai_virtual_geometry_visibility_cs.hlsl">
+      <Filter>Shader Files\PBR and Materials</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\isekai_virtual_geometry_commands_cs.hlsl">
+      <Filter>Shader Files\PBR and Materials</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\isekai_virtual_geometry_pbr_vs.hlsl">
+      <Filter>Shader Files\PBR and Materials</Filter>
+    </FxCompile>
+    <FxCompile Include="Res\isekai_virtual_geometry_shadow_vs.hlsl">
+      <Filter>Shader Files\PBR and Materials</Filter>
+    </FxCompile>
+    <None Include="Res\isekai_virtual_geometry_page.hlsli">
+      <Filter>Shader Files\PBR and Materials</Filter>
+    </None>
+    <None Include="Res\gltf_surface_vertex.hlsli">
+      <Filter>Shader Files\PBR and Materials</Filter>
+    </None>
+    <None Include="Res\skinned_ps.hlsl">
+      <Filter>Shader Files\PBR and Materials</Filter>
+    </None>
+    <None Include="Res\gbuffer_debug_ps.hlsl">
+      <Filter>Shader Files\Debug and Diagnostics</Filter>
+    </None>
+    <None Include="Res\gbuffer_from_forward_ps.hlsl">
+      <Filter>Shader Files\Post Process and Screen</Filter>
+    </None>
+    <None Include="Res\battle_test_cs.hlsl">
+      <Filter>Shader Files\Post Process and Screen</Filter>
+    </None>
+    <None Include="Res\ssao_prepare_cs.hlsl">
+      <Filter>Shader Files\Post Process and Screen</Filter>
+    </None>
+    <None Include="Res\ssao_gtao_cs.hlsl">
+      <Filter>Shader Files\Post Process and Screen</Filter>
+    </None>
+    <None Include="Res\ssao_blur_cs.hlsl">
+      <Filter>Shader Files\Post Process and Screen</Filter>
+    </None>
+    <None Include="Res\gbuffer_fullscreen_vs.hlsl">
+      <Filter>Shader Files\Post Process and Screen</Filter>
+    </None>
+    <None Include="AiNative\Docs\10_specs\rendering\COMPUTE_SHADER_OPTIMIZATION_ROADMAP_CN.md">
+      <Filter>Project Docs\AI Native\Specs\Rendering</Filter>
+    </None>
+    <None Include="AiNative\Docs\00_governance\DEPENDENCY_HYGIENE_CN.md">
+      <Filter>Project Docs\AI Native\Governance</Filter>
+    </None>
+    <None Include="AiNative\Docs\30_memory\PROJECT_LATEST_MEMORY_CN.md">
+      <Filter>Project Docs\AI Native\Memory</Filter>
+    </None>
+    <None Include="AiNative\Docs\10_specs\vfx\ACTION_VFX_PACK_V2_CN.md">
+      <Filter>Project Docs\AI Native\Specs\VFX</Filter>
+    </None>
+    <None Include="AiNative\Docs\10_specs\vfx\VFX_THIRD_PARTY_ASSETS_CN.md">
+      <Filter>Project Docs\AI Native\Specs\VFX</Filter>
+    </None>
+    <None Include="AiNative\Docs\10_specs\rendering\STATIC_LIGHTING_BAKE_PLAN_CN.md">
+      <Filter>Project Docs\AI Native\Specs\Rendering</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{0aad6d4c-c55a-41a7-8c16-db386bcffb87}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\AI Native Runtime">
+      <UniqueIdentifier>{a26af71a-dda5-48df-8980-a5de68f6d467}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\AI Native Runtime\Bridge and Host">
+      <UniqueIdentifier>{a7c35a15-c14c-44c9-889c-b0c64463662a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\AI Native Runtime\Evidence and Capture">
+      <UniqueIdentifier>{3d417fe7-f66b-4f5e-8b8f-4517d3d8ddf3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{8be50e26-fe8c-400b-b25c-c215998785e4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\AI Native Runtime">
+      <UniqueIdentifier>{d2666fe8-9ee3-4d1c-acb8-c2fb8711cdec}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\AI Native Runtime\Bridge and Host">
+      <UniqueIdentifier>{8cb4454a-8988-4225-a70a-dfcdfbdb80d1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\AI Native Runtime\Evidence and Capture">
+      <UniqueIdentifier>{cb26f827-eb10-49f6-ae44-283c342cc536}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader Files">
+      <UniqueIdentifier>{2f6800b8-e7e9-4e2f-8eb7-31dbec7e2aae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader Files\Debug and Diagnostics">
+      <UniqueIdentifier>{9496961c-0642-4744-bcc9-334fb9a9455c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader Files\Effects and VFX">
+      <UniqueIdentifier>{ac44b64c-1e44-4dcf-bee1-e7da4c16d362}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader Files\Geometry and Primitive">
+      <UniqueIdentifier>{f8436404-8d21-436c-841a-3800c972734f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader Files\Lighting and Shadow">
+      <UniqueIdentifier>{d89b67aa-ad40-4812-84e2-3008e260b6f0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader Files\Terrain and Foliage">
+      <UniqueIdentifier>{9afb3c6d-030d-4eb0-85be-1b9956051491}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader Files\Compute Utilities">
+      <UniqueIdentifier>{00e22c4e-4b0a-4fd2-bb5f-f0c7b7973d3e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader Files\Capture and IBL">
+      <UniqueIdentifier>{be8fdca4-4d37-4de8-a334-6f381011ab60}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader Files\Post Process and Screen">
+      <UniqueIdentifier>{d7f6c24a-0cb0-451e-9b88-504f450c8174}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader Files\PBR and Materials">
+      <UniqueIdentifier>{2d986cb1-a71b-4acf-802e-234d0971d5ce}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shader Files\UI">
+      <UniqueIdentifier>{68642a34-f600-4aa0-9564-f93551ec2561}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Engine">
+      <UniqueIdentifier>{096f745a-3305-4821-8c66-3b9c2fda5deb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Engine\Rendering">
+      <UniqueIdentifier>{06079106-8dbd-441e-8405-a9524f260139}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Engine\Rendering\Lighting and Post">
+      <UniqueIdentifier>{e29afa20-ba91-42d0-a0cd-3ae4f87f3065}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Engine\Debug and Editor">
+      <UniqueIdentifier>{27f5076f-51c0-4108-8bb8-a495163ed772}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Engine\Rendering\Core">
+      <UniqueIdentifier>{d6952f9a-7cbe-40b9-9805-b4c3993a3cdc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Engine\Effects and VFX">
+      <UniqueIdentifier>{9751d396-cd82-4a74-ad11-be8d6911a129}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Engine\Terrain and Foliage">
+      <UniqueIdentifier>{4c361eb3-3f26-41f8-9527-4ef26cd72859}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Engine\Rendering\Capture and IBL">
+      <UniqueIdentifier>{b122195a-2cf6-4f89-bbf6-ff9dca85dc40}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Engine\Core Scene and App">
+      <UniqueIdentifier>{4744adb6-9234-475e-9e66-e291bb9e6133}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Engine\Gameplay and ECS">
+      <UniqueIdentifier>{ac6af492-ecb5-449b-877a-004d53ff9a6d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Engine\Assets and Import">
+      <UniqueIdentifier>{fc48a1ca-f193-4e51-b563-c0ac14168c20}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Engine\Physics">
+      <UniqueIdentifier>{41f520a4-cdb3-42bf-bcb7-b26e78dc0ac0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Engine\Rendering\Primitive and Preview">
+      <UniqueIdentifier>{59e2d995-9c73-4ca3-8598-4a94ff2f5514}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Third Party">
+      <UniqueIdentifier>{c1b21c57-6b1f-4672-85da-2e264b338d92}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Third Party\Image IO">
+      <UniqueIdentifier>{55d72e18-3786-473c-9989-a41a1bdd54f3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Third Party\ImGui">
+      <UniqueIdentifier>{8b25457c-0e1a-40e4-809f-cf32080b8f8f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Engine">
+      <UniqueIdentifier>{d4468818-dafa-4eee-8257-5076bcb9f739}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Engine\Debug and Editor">
+      <UniqueIdentifier>{063c5d37-d5fa-4fba-9324-72305ff090a2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Engine\Rendering">
+      <UniqueIdentifier>{bccc176d-261f-4166-8954-4835df827544}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Engine\Rendering\Core">
+      <UniqueIdentifier>{a641b398-e9b4-41e8-9ab7-6166792e4556}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Engine\Effects and VFX">
+      <UniqueIdentifier>{ac4183be-b5dc-4b54-8228-6a2067b600bd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Engine\Terrain and Foliage">
+      <UniqueIdentifier>{26f4127b-f809-4ac5-8f44-62ed01adf09b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Engine\Rendering\Capture and IBL">
+      <UniqueIdentifier>{b43367f8-dd6a-4582-b17b-4ff7d110ce8f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Engine\Core Scene and App">
+      <UniqueIdentifier>{4100b644-7c05-4cf2-a99a-a71de5ca6c29}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Engine\Rendering\Lighting and Post">
+      <UniqueIdentifier>{50af9b88-c543-4e09-a6e5-a1aea145f23f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Engine\Gameplay and ECS">
+      <UniqueIdentifier>{523b8f4e-c853-4727-883b-32ce6738a5f4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Engine\Assets and Import">
+      <UniqueIdentifier>{b15ca024-50d6-46b9-8140-d54942554f15}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Engine\Physics">
+      <UniqueIdentifier>{b1631f2e-580f-4a27-953f-7f8ce5d6909f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Engine\Rendering\Primitive and Preview">
+      <UniqueIdentifier>{b7c3d810-68be-4df4-8951-ac5c12ee1c00}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Third Party">
+      <UniqueIdentifier>{a3c91596-cf55-48a0-a1a9-e1e07d6bae08}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Third Party\Image IO">
+      <UniqueIdentifier>{a9fa84f9-9767-4360-b074-1452deed896c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Third Party\ImGui">
+      <UniqueIdentifier>{730f30c9-968c-41b2-afcf-e44da83a0951}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Project Docs">
+      <UniqueIdentifier>{0d0b908a-4d38-46f7-aebc-f38e296cb8e1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Project Docs\AI Native">
+      <UniqueIdentifier>{6b69e889-0c8d-4225-82e0-370879acd639}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Project Docs\AI Native\Specs">
+      <UniqueIdentifier>{7550bc5e-76f7-4ac7-8c92-2c4c266601cd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Project Docs\AI Native\Specs\Rendering">
+      <UniqueIdentifier>{4bee9049-b5bc-4374-b2ce-a80f749c09c7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Project Docs\AI Native\Governance">
+      <UniqueIdentifier>{4a46398c-ca57-4e92-8e66-fc8daa7b917d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Project Docs\AI Native\Memory">
+      <UniqueIdentifier>{9edeeb40-e17b-488b-985d-0cb0dd69bc16}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Project Docs\AI Native\Specs\VFX">
+      <UniqueIdentifier>{39943d3a-fcc6-4c0a-983e-e330aa5903d1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Project Docs\Misc">
+      <UniqueIdentifier>{9736ce1c-d998-4aa6-af2c-12948b2077ab}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{492e0939-46ba-4c18-ab09-0030ab9deffa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Effects">
+      <UniqueIdentifier>{b5539686-c388-4f1a-b48f-761c052d9b3e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Effects\Supporting Assets">
+      <UniqueIdentifier>{d4d2f15e-57f3-4d42-9fc2-7e5d24428e37}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Effects\Runtime Effects">
+      <UniqueIdentifier>{2fcd2c76-45e1-4c20-9bf1-8ad5c041ccf3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Terrain">
+      <UniqueIdentifier>{cd36e4ae-6da2-4fd1-a855-015b7d051d2d}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

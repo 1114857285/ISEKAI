@@ -1,0 +1,28 @@
+{
+  "schema": "ai.native.agent_host_profiles.v1",
+  "defaultProfile": "design",
+  "profiles": {
+    "design": {
+      "schema": "ai.native.agent_host_config.v1",
+      "provider": {
+        "id": "openai-responses",
+        "model": "YOUR_GPT_MODEL",
+        "endpoint": "https://api.openai.com/v1/responses",
+        "apiKeyEnv": "AI_NATIVE_GPT_API_KEY"
+      },
+      "persistence": { "enabled": true },
+      "budgets": { "maxSteps": 12, "timeoutMs": 60000, "maxTokens": 8192 }
+    },
+    "construction": {
+      "schema": "ai.native.agent_host_config.v1",
+      "provider": {
+        "id": "deepseek-chat",
+        "model": "YOUR_DEEPSEEK_MODEL",
+        "endpoint": "https://api.deepseek.com/chat/completions",
+        "apiKeyEnv": "AI_NATIVE_DEEPSEEK_API_KEY"
+      },
+      "persistence": { "enabled": true },
+      "budgets": { "maxSteps": 12, "timeoutMs": 300000, "maxTokens": 32768, "maxResponseBytes": 16777216 }
+    }
+  }
+}

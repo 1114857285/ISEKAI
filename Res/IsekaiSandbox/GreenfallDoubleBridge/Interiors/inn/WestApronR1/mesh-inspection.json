@@ -1,0 +1,40 @@
+{
+  "scope": "offline standalone resource checks; no loading, gameplay or final visual claims",
+  "manifestSha256": "1abc776cf1085d65198b6078c23e982567e0e39bf27abba08d4d5632d2277b9a",
+  "ok": true,
+  "candidateNotMountedOnR2": true,
+  "terrainSha256": "31a47c894b1ee11904e2e9971240170a546f8ec277fb1680bbb868cadf358fa0",
+  "apron": {
+    "triangles": 6134,
+    "topTri": 3610,
+    "actualGLBTopSamples": 101080,
+    "clearAboveTerrainMeters": [
+      0.0045073,
+      0.0149593
+    ],
+    "minimumCapOrBevelNormalY": 0.7375852,
+    "nearestXToThreshold": 517.9299997,
+    "remainingToOriginalThresholdMeters": 0.0700003,
+    "peakLast40mmWorldY": 1.0944823,
+    "existingNativeFloorY": 1.1,
+    "sourceFloorOwner": "inn-vertical-part-1"
+  },
+  "sign": {
+    "triangles": 424,
+    "actualOutwardTankardCapTriangles": [
+      20,
+      20
+    ],
+    "supportedCornersWorldY": [
+      1.0632775,
+      1.0600039,
+      1.0618707,
+      1.0585971
+    ],
+    "assetWorldY": [
+      1.0289372651467483,
+      3.6979373505900064
+    ],
+    "originalWestDoorClearanceNotChanged": true
+  }
+}

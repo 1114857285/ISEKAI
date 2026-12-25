@@ -1,0 +1,596 @@
+{
+  "schema": "ai.native.room_sketch_bundle.v0.1",
+  "sketch": {
+    "schema": "ai.native.room_sketch.v0.6",
+    "id": "isekai-council-study-v1-witness-court",
+    "title": "日璃绿洲议会 · 公开听证",
+    "revision": 0,
+    "units": "meters",
+    "history": [],
+    "levels": [
+      {
+        "id": "l-ground",
+        "name": "草案相对地面",
+        "elevationMeters": 0.3
+      }
+    ],
+    "rooms": [
+      {
+        "id": "r-witness",
+        "name": "见证门庭",
+        "purpose": "来客可直接离开，不预先承诺阵营。",
+        "x": -11,
+        "y": 6,
+        "w": 12,
+        "h": 10,
+        "levelId": "l-ground",
+        "environment": "outdoor"
+      },
+      {
+        "id": "r-court",
+        "name": "公开听证露庭",
+        "purpose": "由庭院看得到议案陈列与听证入口，左右席不挤压回路。",
+        "x": -11,
+        "y": -6,
+        "w": 14,
+        "h": 12,
+        "levelId": "l-ground",
+        "environment": "outdoor"
+      },
+      {
+        "id": "r-hall",
+        "name": "棱镜议事厅",
+        "purpose": "在听证席区分陈述者和见证人；提交政治决定才改变状态。",
+        "x": -5,
+        "y": -16,
+        "w": 12,
+        "h": 10,
+        "levelId": "l-ground",
+        "environment": "indoor"
+      },
+      {
+        "id": "r-record",
+        "name": "契约档案廊",
+        "purpose": "查看结果和先前约定，不再给一份加工委托。",
+        "x": 3,
+        "y": -4,
+        "w": 9,
+        "h": 8,
+        "levelId": "l-ground",
+        "environment": "indoor"
+      }
+    ],
+    "doors": [
+      {
+        "id": "d-witness-court",
+        "roomId": "r-witness",
+        "otherRoomId": "r-court",
+        "side": "north",
+        "at": 0.5,
+        "width": 3
+      },
+      {
+        "id": "d-court-hall",
+        "roomId": "r-court",
+        "otherRoomId": "r-hall",
+        "side": "north",
+        "at": 0.7142857142857143,
+        "width": 3
+      },
+      {
+        "id": "d-court-record",
+        "roomId": "r-court",
+        "otherRoomId": "r-record",
+        "side": "east",
+        "at": 0.5,
+        "width": 2.1
+      }
+    ],
+    "startRoomId": "r-witness",
+    "goalRoomId": "r-hall",
+    "verticalConnections": [],
+    "floorVoids": [],
+    "outdoorRegion": {
+      "schema": "ai.native.outdoor_region.v1",
+      "id": "isekai-council-study-v1-witness-court-exterior",
+      "revision": 0,
+      "name": "听证露庭",
+      "prompt": "从旁听到参与。此处负责区域议约而非绿洲生产：见证席看议案、听证厅议决；对政治无兴趣可以退出。",
+      "strokes": [
+        {
+          "radiusMeters": 21.5,
+          "points": [
+            [
+              0.5,
+              -17.5
+            ]
+          ]
+        },
+        {
+          "radiusMeters": 21.5,
+          "points": [
+            [
+              0.5,
+              -6.5
+            ]
+          ]
+        },
+        {
+          "radiusMeters": 21.5,
+          "points": [
+            [
+              0.5,
+              4.5
+            ]
+          ]
+        }
+      ]
+    },
+    "outdoorConnections": {
+      "schema": "ai.native.outdoor_connections.v1",
+      "authoringId": "24f833f2-6d94-f5d6-12e0-aa2fdd830a2f",
+      "terrainPortals": [
+        {
+          "id": "outer-approach",
+          "kind": "terrain_threshold",
+          "roomId": "r-witness",
+          "edgeIndex": 2,
+          "at": 0.5,
+          "width": 3.6,
+          "roadId": "arrival-road",
+          "padId": "outer-approach-pad"
+        }
+      ],
+      "terrainRoads": [
+        {
+          "id": "arrival-road",
+          "terrainPortalId": "outer-approach",
+          "widthMeters": 3,
+          "polyline": [
+            [
+              -11,
+              -29
+            ],
+            [
+              -11,
+              -24
+            ],
+            [
+              -5,
+              -20.5
+            ],
+            [
+              -5,
+              -16
+            ]
+          ]
+        }
+      ],
+      "terrainJunctions": [],
+      "primaryTerrainPortalId": "outer-approach",
+      "targetRoomId": "r-hall"
+    }
+  },
+  "graph": {
+    "schema": "ai.native.room_sketch_design_graph.v0.1",
+    "source": {
+      "schema": "ai.native.room_sketch.v0.6",
+      "documentId": "isekai-council-study-v1-witness-court",
+      "revision": 0,
+      "kind": "structured_room_canvas"
+    },
+    "spaces": [
+      {
+        "id": "r-witness",
+        "name": "见证门庭",
+        "purpose": "来客可直接离开，不预先承诺阵营。",
+        "environment": "outdoor",
+        "sketchBounds": {
+          "x": -11,
+          "y": 6,
+          "width": 12,
+          "depth": 10
+        },
+        "intentOwner": "developer"
+      },
+      {
+        "id": "r-court",
+        "name": "公开听证露庭",
+        "purpose": "由庭院看得到议案陈列与听证入口，左右席不挤压回路。",
+        "environment": "outdoor",
+        "sketchBounds": {
+          "x": -11,
+          "y": -6,
+          "width": 14,
+          "depth": 12
+        },
+        "intentOwner": "developer"
+      },
+      {
+        "id": "r-hall",
+        "name": "棱镜议事厅",
+        "purpose": "在听证席区分陈述者和见证人；提交政治决定才改变状态。",
+        "environment": "indoor",
+        "sketchBounds": {
+          "x": -5,
+          "y": -16,
+          "width": 12,
+          "depth": 10
+        },
+        "intentOwner": "developer"
+      },
+      {
+        "id": "r-record",
+        "name": "契约档案廊",
+        "purpose": "查看结果和先前约定，不再给一份加工委托。",
+        "environment": "indoor",
+        "sketchBounds": {
+          "x": 3,
+          "y": -4,
+          "width": 9,
+          "depth": 8
+        },
+        "intentOwner": "developer"
+      }
+    ],
+    "portals": [
+      {
+        "id": "d-witness-court",
+        "roomId": "r-witness",
+        "otherRoomId": "r-court",
+        "side": "north",
+        "at": 0.5,
+        "width": 3
+      },
+      {
+        "id": "d-court-hall",
+        "roomId": "r-court",
+        "otherRoomId": "r-hall",
+        "side": "north",
+        "at": 0.7142857142857143,
+        "width": 3
+      },
+      {
+        "id": "d-court-record",
+        "roomId": "r-court",
+        "otherRoomId": "r-record",
+        "side": "east",
+        "at": 0.5,
+        "width": 2.1
+      }
+    ],
+    "levels": [
+      {
+        "id": "l-ground",
+        "name": "草案相对地面",
+        "elevationMeters": 0.3
+      }
+    ],
+    "verticalConnections": [],
+    "floorVoids": [],
+    "spaceLevels": [
+      {
+        "roomId": "r-witness",
+        "levelId": "l-ground"
+      },
+      {
+        "roomId": "r-court",
+        "levelId": "l-ground"
+      },
+      {
+        "roomId": "r-hall",
+        "levelId": "l-ground"
+      },
+      {
+        "roomId": "r-record",
+        "levelId": "l-ground"
+      }
+    ],
+    "nativeCompilationStatus": "vertical_runtime_lowering_pending",
+    "startRoomId": "r-witness",
+    "goalRoomId": "r-hall",
+    "findings": [],
+    "routeTestGoalStatus": "specified_not_runtime_verified",
+    "interpretation": {
+      "policyId": "same_level_only_v0.5",
+      "sourceRevision": 0,
+      "requiresAcceptance": false,
+      "canApply": false,
+      "changes": [],
+      "proposedSpaces": [
+        {
+          "id": "r-witness",
+          "name": "见证门庭",
+          "purpose": "来客可直接离开，不预先承诺阵营。",
+          "x": -11,
+          "y": 6,
+          "w": 12,
+          "h": 10,
+          "levelId": "l-ground",
+          "environment": "outdoor"
+        },
+        {
+          "id": "r-court",
+          "name": "公开听证露庭",
+          "purpose": "由庭院看得到议案陈列与听证入口，左右席不挤压回路。",
+          "x": -11,
+          "y": -6,
+          "w": 14,
+          "h": 12,
+          "levelId": "l-ground",
+          "environment": "outdoor"
+        },
+        {
+          "id": "r-hall",
+          "name": "棱镜议事厅",
+          "purpose": "在听证席区分陈述者和见证人；提交政治决定才改变状态。",
+          "x": -5,
+          "y": -16,
+          "w": 12,
+          "h": 10,
+          "levelId": "l-ground",
+          "environment": "indoor"
+        },
+        {
+          "id": "r-record",
+          "name": "契约档案廊",
+          "purpose": "查看结果和先前约定，不再给一份加工委托。",
+          "x": 3,
+          "y": -4,
+          "w": 9,
+          "h": 8,
+          "levelId": "l-ground",
+          "environment": "indoor"
+        }
+      ],
+      "proposedPortals": [
+        {
+          "id": "d-witness-court",
+          "roomId": "r-witness",
+          "otherRoomId": "r-court",
+          "side": "north",
+          "at": 0.5,
+          "width": 3
+        },
+        {
+          "id": "d-court-hall",
+          "roomId": "r-court",
+          "otherRoomId": "r-hall",
+          "side": "north",
+          "at": 0.7142857142857143,
+          "width": 3
+        },
+        {
+          "id": "d-court-record",
+          "roomId": "r-court",
+          "otherRoomId": "r-record",
+          "side": "east",
+          "at": 0.5,
+          "width": 2.1
+        }
+      ]
+    },
+    "doorMergeProposal": {
+      "requiresAcceptance": false,
+      "groups": []
+    },
+    "status": "authoring_ready_pending_native",
+    "runtimeVerified": false,
+    "actorPlaytestAuthorized": false
+  },
+  "constructionPlan": null,
+  "roomThemeRequest": {
+    "schema": "ai.native.room_theme_request.v0.2",
+    "status": "authoring_input_only",
+    "source": {
+      "mapId": "isekai-council-study-v1-witness-court",
+      "units": "meters",
+      "coordinateConvention": "sketch_x_right_y_down_to_world_x_right_z_negative",
+      "rooms": [
+        {
+          "roomId": "r-witness",
+          "name": "见证门庭",
+          "levelId": "l-ground",
+          "environment": "outdoor",
+          "promptUnits": [
+            {
+              "id": "r-witness/purpose",
+              "text": "来客可直接离开，不预先承诺阵营。"
+            }
+          ],
+          "outline": [
+            [
+              -11,
+              6
+            ],
+            [
+              1,
+              6
+            ],
+            [
+              1,
+              16
+            ],
+            [
+              -11,
+              16
+            ]
+          ],
+          "grossAreaM2": 120,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-witness-court"
+          ]
+        },
+        {
+          "roomId": "r-court",
+          "name": "公开听证露庭",
+          "levelId": "l-ground",
+          "environment": "outdoor",
+          "promptUnits": [
+            {
+              "id": "r-court/purpose",
+              "text": "由庭院看得到议案陈列与听证入口，左右席不挤压回路。"
+            }
+          ],
+          "outline": [
+            [
+              -11,
+              -6
+            ],
+            [
+              3,
+              -6
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              -11,
+              6
+            ]
+          ],
+          "grossAreaM2": 168,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-witness-court",
+            "d-court-hall",
+            "d-court-record"
+          ]
+        },
+        {
+          "roomId": "r-hall",
+          "name": "棱镜议事厅",
+          "levelId": "l-ground",
+          "environment": "indoor",
+          "promptUnits": [
+            {
+              "id": "r-hall/purpose",
+              "text": "在听证席区分陈述者和见证人；提交政治决定才改变状态。"
+            }
+          ],
+          "outline": [
+            [
+              -5,
+              -16
+            ],
+            [
+              7,
+              -16
+            ],
+            [
+              7,
+              -6
+            ],
+            [
+              -5,
+              -6
+            ]
+          ],
+          "grossAreaM2": 120,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-court-hall"
+          ]
+        },
+        {
+          "roomId": "r-record",
+          "name": "契约档案廊",
+          "levelId": "l-ground",
+          "environment": "indoor",
+          "promptUnits": [
+            {
+              "id": "r-record/purpose",
+              "text": "查看结果和先前约定，不再给一份加工委托。"
+            }
+          ],
+          "outline": [
+            [
+              3,
+              -4
+            ],
+            [
+              12,
+              -4
+            ],
+            [
+              12,
+              4
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "grossAreaM2": 72,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-court-record"
+          ]
+        }
+      ],
+      "doors": [
+        {
+          "id": "d-witness-court",
+          "roomId": "r-witness",
+          "otherRoomId": "r-court",
+          "side": "north",
+          "at": 0.5,
+          "width": 3
+        },
+        {
+          "id": "d-court-hall",
+          "roomId": "r-court",
+          "otherRoomId": "r-hall",
+          "side": "north",
+          "at": 0.7142857142857143,
+          "width": 3
+        },
+        {
+          "id": "d-court-record",
+          "roomId": "r-court",
+          "otherRoomId": "r-record",
+          "side": "east",
+          "at": 0.5,
+          "width": 2.1
+        }
+      ],
+      "levels": [
+        {
+          "id": "l-ground",
+          "name": "草案相对地面",
+          "elevationMeters": 0.3
+        }
+      ],
+      "verticalConnections": [],
+      "floorVoids": [],
+      "startRoomId": "r-witness",
+      "goalRoomId": "r-hall"
+    },
+    "roomsWithPrompt": 4,
+    "missingPromptRoomIds": [],
+    "activityIntent": {
+      "schema": "ai.native.purpose_outcome_intent.v1",
+      "status": "not_requested",
+      "mapId": "isekai-council-study-v1-witness-court",
+      "sourceRevision": 0,
+      "intent": null,
+      "findings": [],
+      "runtimeVerified": false,
+      "actorPlaytestAuthorized": false
+    },
+    "areaMeaning": "gross_outline_not_usable_area",
+    "derivedDataPolicy": "recompute_from_sketch_on_import",
+    "designGenerated": false,
+    "runtimeVerified": false,
+    "actorPlaytestAuthorized": false
+  },
+  "derivedDataPolicy": "recompute_from_sketch_on_import",
+  "runtimeVerified": false,
+  "actorPlaytestAuthorized": false
+}

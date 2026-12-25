@@ -1,0 +1,13 @@
+DX12_PREFAB 1
+prefabId gameplay.portal
+actorType 3
+kind 3
+scale 0.95 0.16 0.95
+color 0.15 0.78 0.95 1
+collider 1
+role 2
+material 0
+trigger 1
+dynamic 0
+destination 0 0 6
+end

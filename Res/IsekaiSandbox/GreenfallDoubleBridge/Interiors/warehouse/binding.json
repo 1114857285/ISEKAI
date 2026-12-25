@@ -1,0 +1,538 @@
+{
+  "schema": "isekai.greenfall.service_interior.binding.v1",
+  "status": "offline_candidate_not_runtime_verified",
+  "buildingId": "warehouse",
+  "authoredVisuals": {
+    "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/service-authoring.v1.json",
+    "sha256": "59afcb137120ff801393d11155b1856e24267a7eeaad04bfe713076cab6be1df"
+  },
+  "town": {
+    "path": "Docs/MapBriefs20261122/GreenfallMarketTown/town-design.v1.json",
+    "sha256": "d97f07bd7aa6710efb9ca0a07e4f74d3cfd0654ff3dac6b835c81b45946a9268"
+  },
+  "source": {
+    "path": "Docs/MapBriefs20261122/GreenfallMarketTown/WarehouseInterior/warehouse.room-sketch.json",
+    "sha256": "e009f53d98b7fab61361c42bb6df1bcc968c353b884d10acde1028c85ecf49bb"
+  },
+  "geometry": {
+    "path": "Docs/MapBriefs20261122/GreenfallMarketTown/WarehouseInterior/offline-273-b/compiled/native.geometry.json",
+    "sha256": "18283f21d39d4f7257d2ef03d491b63671f3dab3ea5510b9aba646084cc556f7"
+  },
+  "runtimeVerified": false,
+  "actorPlaytestAuthorized": false,
+  "door": {
+    "at": [
+      472,
+      0.43,
+      -32
+    ],
+    "outward": [
+      0,
+      0,
+      1
+    ],
+    "width": 3.20000005,
+    "height": 2.020000095
+  },
+  "floorFoundation": null,
+  "assets": [
+    {
+      "id": "warehouse-shell",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/warehouse/shell.glb",
+      "sha256": "7f098a04cacd9b5ed651e168e5a30227d985841dea56cb282264246ddd70a34c",
+      "localBounds": {
+        "min": [
+          -7.199999809265137,
+          -0.4000000059604645,
+          -11.1899995803833
+        ],
+        "max": [
+          4.199999809265137,
+          5.800000190734863,
+          0.1899999976158142
+        ]
+      },
+      "worldPosition": [
+        472,
+        0.43,
+        -32
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "warehouse-equipment",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/warehouse/equipment.glb",
+      "sha256": "18db41ac2c6ca9abb7a897143de32f1dcc55da46deddb2932b62938da1ba1bd9",
+      "localBounds": {
+        "min": [
+          -6.462800025939941,
+          0,
+          -9.805999755859375
+        ],
+        "max": [
+          3.677999973297119,
+          1.0800000429153442,
+          -5.760000228881836
+        ]
+      },
+      "worldPosition": [
+        472,
+        0.43,
+        -32
+      ],
+      "yawRadians": 0
+    }
+  ],
+  "colliders": [
+    {
+      "id": "warehouse-vertical-part-1",
+      "role": "Ground",
+      "worldCenter": [
+        470.5,
+        0.22999999699999998,
+        -34
+      ],
+      "sizeMeters": [
+        11,
+        0.400000006,
+        4
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "warehouse-vertical-part-2",
+      "role": "Wall",
+      "worldCenter": [
+        470.5,
+        3.8300001000000004,
+        -34
+      ],
+      "sizeMeters": [
+        11,
+        0.400000095,
+        4
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "warehouse-vertical-part-3",
+      "role": "Ground",
+      "worldCenter": [
+        468.0999999,
+        0.22999999699999998,
+        -39.5
+      ],
+      "sizeMeters": [
+        6.19999981,
+        0.400000006,
+        7
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "warehouse-vertical-part-4",
+      "role": "Wall",
+      "worldCenter": [
+        468.0999999,
+        3.8300001000000004,
+        -39.5
+      ],
+      "sizeMeters": [
+        6.19999981,
+        0.400000095,
+        7
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "warehouse-vertical-part-5",
+      "role": "Ground",
+      "worldCenter": [
+        473.60000002,
+        0.22999999699999998,
+        -39.5
+      ],
+      "sizeMeters": [
+        4.80000019,
+        0.400000006,
+        7
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "warehouse-vertical-part-6",
+      "role": "Wall",
+      "worldCenter": [
+        473.60000002,
+        3.8300001000000004,
+        -39.5
+      ],
+      "sizeMeters": [
+        4.80000019,
+        0.400000095,
+        7
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "warehouse-vertical-part-8",
+      "role": "Wall",
+      "worldCenter": [
+        469.79999995000003,
+        2.03000002,
+        -32
+      ],
+      "sizeMeters": [
+        1.19999993,
+        3.20000005,
+        0.200000003
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "warehouse-vertical-part-9",
+      "role": "Wall",
+      "worldCenter": [
+        472,
+        3.04000013,
+        -32
+      ],
+      "sizeMeters": [
+        3.20000005,
+        1.18000007,
+        0.200000003
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "warehouse-vertical-part-10",
+      "role": "Wall",
+      "worldCenter": [
+        474.20000004999997,
+        2.03000002,
+        -32
+      ],
+      "sizeMeters": [
+        1.19999993,
+        3.20000005,
+        0.200000003
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "warehouse-vertical-part-11",
+      "role": "Wall",
+      "worldCenter": [
+        467.0999999,
+        2.03000002,
+        -32
+      ],
+      "sizeMeters": [
+        4.19999981,
+        3.20000005,
+        0.200000003
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "warehouse-vertical-part-12",
+      "role": "Wall",
+      "worldCenter": [
+        475.4000001,
+        2.03000002,
+        -32
+      ],
+      "sizeMeters": [
+        1.20000005,
+        3.20000005,
+        0.200000003
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "warehouse-vertical-part-13",
+      "role": "Wall",
+      "worldCenter": [
+        465.94999981,
+        2.03000002,
+        -36
+      ],
+      "sizeMeters": [
+        1.9000001,
+        3.20000005,
+        0.199999809
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "warehouse-vertical-part-14",
+      "role": "Wall",
+      "worldCenter": [
+        468.30000019,
+        3.04000013,
+        -36
+      ],
+      "sizeMeters": [
+        2.80000019,
+        1.18000007,
+        0.199999809
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "warehouse-vertical-part-15",
+      "role": "Wall",
+      "worldCenter": [
+        470.45000017,
+        2.03000002,
+        -36
+      ],
+      "sizeMeters": [
+        1.49999976,
+        3.20000005,
+        0.199999809
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "warehouse-vertical-part-16",
+      "role": "Wall",
+      "worldCenter": [
+        471.9549998939,
+        2.03000002,
+        -36
+      ],
+      "sizeMeters": [
+        1.50999975,
+        3.20000005,
+        0.199999809
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "warehouse-vertical-part-17",
+      "role": "Wall",
+      "worldCenter": [
+        473.90999985,
+        3.04000013,
+        -36
+      ],
+      "sizeMeters": [
+        2.4000001,
+        1.18000007,
+        0.199999809
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "warehouse-vertical-part-18",
+      "role": "Wall",
+      "worldCenter": [
+        475.55499983,
+        2.03000002,
+        -36
+      ],
+      "sizeMeters": [
+        0.890000105,
+        3.20000005,
+        0.199999809
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "warehouse-vertical-part-19",
+      "role": "Wall",
+      "worldCenter": [
+        468.0999999,
+        2.03000002,
+        -43
+      ],
+      "sizeMeters": [
+        6.19999981,
+        3.20000005,
+        0.200000763
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "warehouse-vertical-part-20",
+      "role": "Wall",
+      "worldCenter": [
+        473.60000002,
+        2.03000002,
+        -43
+      ],
+      "sizeMeters": [
+        4.80000019,
+        3.20000005,
+        0.200000763
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "warehouse-vertical-part-21",
+      "role": "Wall",
+      "worldCenter": [
+        465,
+        2.03000002,
+        -34
+      ],
+      "sizeMeters": [
+        0.199999809,
+        3.20000005,
+        4
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "warehouse-vertical-part-22",
+      "role": "Wall",
+      "worldCenter": [
+        465,
+        2.03000002,
+        -39.5
+      ],
+      "sizeMeters": [
+        0.199999809,
+        3.20000005,
+        7
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "warehouse-vertical-part-24",
+      "role": "Wall",
+      "worldCenter": [
+        471.199999988,
+        2.03000002,
+        -39.5
+      ],
+      "sizeMeters": [
+        0.200000048,
+        3.20000005,
+        7
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "warehouse-vertical-part-26",
+      "role": "Wall",
+      "worldCenter": [
+        476,
+        2.03000002,
+        -34
+      ],
+      "sizeMeters": [
+        0.199999809,
+        3.20000005,
+        4
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "warehouse-vertical-part-27",
+      "role": "Wall",
+      "worldCenter": [
+        476,
+        2.03000002,
+        -39.5
+      ],
+      "sizeMeters": [
+        0.199999809,
+        3.20000005,
+        7
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "warehouse-work-dry-grain-pallet",
+      "role": "Wall",
+      "worldCenter": [
+        466.25,
+        0.8254999865964054,
+        -40.19999980926514
+      ],
+      "sizeMeters": [
+        1.4256000518798828,
+        0.740999972447753,
+        3.2119998931884766
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "warehouse-work-sorting-table",
+      "role": "Wall",
+      "worldCenter": [
+        468.5,
+        0.9700000214576721,
+        -41.299999713897705
+      ],
+      "sizeMeters": [
+        1.935999870300293,
+        1.0800000429153442,
+        0.880000114440918
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "warehouse-work-relief-crate-desk",
+      "role": "Wall",
+      "worldCenter": [
+        473.69999998807907,
+        0.9700000214576721,
+        -40.5
+      ],
+      "sizeMeters": [
+        2.0679999589920044,
+        1.0800000429153442,
+        0.9680004119873047
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "warehouse-work-completed-issue-pallet",
+      "role": "Wall",
+      "worldCenter": [
+        475.14999997615814,
+        0.7509999920800328,
+        -38.420000076293945
+      ],
+      "sizeMeters": [
+        1.055999994277954,
+        0.5919999834150076,
+        1.3199996948242188
+      ],
+      "yawRadians": 0
+    }
+  ],
+  "services": [
+    {
+      "id": "Isekai.Greenfall.Relief.Interact.Granary",
+      "kind": "staticProp",
+      "purpose": "verify and deliver the existing relief crate",
+      "at": [
+        473.78,
+        0.43,
+        -39.12
+      ],
+      "yaw": 0
+    }
+  ],
+  "variantAssets": [],
+  "retirePrefixes": [
+    "Isekai.Greenfall.Lakeside.granary.",
+    "Isekai.Greenfall.Asset.Granary.WestField."
+  ],
+  "retireStaticVisualIds": [],
+  "staticAuthorSanity": {
+    "anchorChecks": [
+      {
+        "id": "Isekai.Greenfall.Relief.Interact.Granary",
+        "minimumObstacleClearanceMeters": 0.8429495659716787,
+        "closest": "warehouse-work-completed-issue-pallet",
+        "aboveStandingRadius": true
+      }
+    ]
+  },
+  "unresolved": []
+}

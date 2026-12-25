@@ -1,0 +1,77 @@
+{
+  "status": "candidate_pending_visible_scope",
+  "source": "IsekaiCastleRoomArchitecture.h",
+  "reference_actor_m": 1.8,
+  "rooms": [
+    {
+      "id": "r-store",
+      "path": "Res/IsekaiSandbox/AssetCandidates/HighridgeStore20261127/highridge-store.glb",
+      "purpose": "西门收货，北门通后院；沿边储物，中部保留双向通道。",
+      "anchor_m": [
+        19.0,
+        2.4,
+        5.0
+      ],
+      "door_m": [
+        2.0,
+        2.62
+      ],
+      "door_local_m": [
+        0.0,
+        0.0,
+        4.0
+      ],
+      "parts": {
+        "DoorFlankSouth:0": "门两旁的实体墙肢，严格留出原净宽。",
+        "DoorFlankNorth:1": "门两旁的实体墙肢，严格留出原净宽。",
+        "DoorLintel:2": "门梁与物理净高使用同一米制尺寸。",
+        "WallEast:3": "真实封闭内外并承接屋顶；渲染与原生体块同尺寸。",
+        "DoorFlankWestNorth:4": "门两旁的实体墙肢，严格留出原净宽。",
+        "DoorFlankEastNorth:5": "门两旁的实体墙肢，严格留出原净宽。",
+        "DoorLintelNorth:6": "门梁与物理净高使用同一米制尺寸。",
+        "WallSouth:7": "真实封闭内外并承接屋顶；渲染与原生体块同尺寸。",
+        "FloorFinish:8": "室内视觉地面；承托仍由有物理署名的原地形负责。",
+        "EaveFascia:9": "承接墙头和实际屋面轮廓；立面阴影。",
+        "RoofCourse:10": "可辨认的层叠屋面；每层均有对应原生阻挡。",
+        "RoofCourse:11": "可辨认的层叠屋面；每层均有对应原生阻挡。",
+        "RoofCourse:12": "可辨认的层叠屋面；每层均有对应原生阻挡。",
+        "RoofCourse:13": "可辨认的层叠屋面；每层均有对应原生阻挡。",
+        "RoofCourse:14": "可辨认的层叠屋面；每层均有对应原生阻挡。",
+        "RoofCourse:15": "可辨认的层叠屋面；每层均有对应原生阻挡。",
+        "RoofTie:16": "室内可见横向木枋，保持玩家头部和门洞净空。",
+        "RoofTie:17": "室内可见横向木枋，保持玩家头部和门洞净空。",
+        "RoofTie:18": "室内可见横向木枋，保持玩家头部和门洞净空。",
+        "Shutters": "关闭的实体木百叶，遮挡与背后实体墙一致；不冒充透光窗口。",
+        "Sill": "压脚线与端部收面，避免每栋像浮放在地表。",
+        "EntryMark": "面向院子的用途符号；不进入开口或握持高度的通道。",
+        "NorthFrame": "后院出入口的木框仅覆在实体墙肢外，净宽与碰撞一致。",
+        "NorthMark": "北门梁上磨白的工具符号；下方无摆件挡路。"
+      },
+      "mesh": {
+        "triangles": 1040,
+        "primitives": 5,
+        "overall_width_height_depth_m": [
+          10.84,
+          5.058,
+          8.84
+        ],
+        "same_units_as_standing_actor": [
+          6.022,
+          2.81,
+          4.911
+        ],
+        "sha256": "42df7faf0ecbb2af9005b683160b7d6b653f6b87ed898e4637242b3905024eb5",
+        "bytes": 654004
+      },
+      "north_door_m": [
+        2.4,
+        2.62
+      ],
+      "north_door_local_m": [
+        5.0,
+        0.0,
+        8.0
+      ]
+    }
+  ]
+}

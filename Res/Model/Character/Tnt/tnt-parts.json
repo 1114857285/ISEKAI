@@ -1,0 +1,8399 @@
+{
+  "version": 1,
+  "modelSha256": "3a2a1e042c802127a9a440b4397e16b7cd4f355fc5fef59cd7258c8b1eedc900",
+  "clipsSha256": "ca24f7875890aae62ce1e8b83e59a569dcc590a72750cea4234244e19dcc53f6",
+  "fps": 60,
+  "durationsFrames": {
+    "TntIdle": 120,
+    "TntWalk": 56,
+    "TntRun": 42,
+    "TntCast": 69,
+    "TntHit": 30,
+    "TntTurn": 60
+  },
+  "joints": 41,
+  "parts": {
+    "TNT.Crown.Comb": {
+      "family": "Crown",
+      "purpose": "连接发冠和发旋的覆绒夹座",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 63,
+      "min": [
+        -0.02500000037252903,
+        1.5811938047409058,
+        -0.04232135787606239
+      ],
+      "max": [
+        0.02500000037252903,
+        1.631221890449524,
+        0.09721305966377258
+      ],
+      "batch": 0,
+      "firstVertex": 0,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Crown.Frame.Left-1": {
+      "family": "Crown",
+      "purpose": "铭牌四角金扣",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 80,
+      "min": [
+        -0.05680737644433975,
+        1.5950003862380981,
+        0.14814446866512299
+      ],
+      "max": [
+        -0.04919262230396271,
+        1.6029996871948242,
+        0.15385553240776062
+      ],
+      "batch": 1,
+      "firstVertex": 0,
+      "material": "TNT.Brass"
+    },
+    "TNT.Crown.Frame.Left-1.Stitch": {
+      "family": "Crown",
+      "purpose": "角上的固定针脚把牌缝回绸带",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 49,
+      "min": [
+        -0.0675075426697731,
+        1.5903922319412231,
+        0.12459782510995865
+      ],
+      "max": [
+        -0.05182351917028427,
+        1.6001569032669067,
+        0.15241895616054535
+      ],
+      "batch": 2,
+      "firstVertex": 0,
+      "material": "TNT.Milk"
+    },
+    "TNT.Crown.Frame.Left1": {
+      "family": "Crown",
+      "purpose": "铭牌四角金扣",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 80,
+      "min": [
+        -0.05680737644433975,
+        1.627000331878662,
+        0.14814446866512299
+      ],
+      "max": [
+        -0.04919262230396271,
+        1.6349996328353882,
+        0.15385553240776062
+      ],
+      "batch": 1,
+      "firstVertex": 80,
+      "material": "TNT.Brass"
+    },
+    "TNT.Crown.Frame.Left1.Stitch": {
+      "family": "Crown",
+      "purpose": "角上的固定针脚把牌缝回绸带",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 49,
+      "min": [
+        -0.0675075426697731,
+        1.6298431158065796,
+        0.12459782510995865
+      ],
+      "max": [
+        -0.05182351917028427,
+        1.6396077871322632,
+        0.15241895616054535
+      ],
+      "batch": 2,
+      "firstVertex": 49,
+      "material": "TNT.Milk"
+    },
+    "TNT.Crown.Frame.Right-1": {
+      "family": "Crown",
+      "purpose": "铭牌四角金扣",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 80,
+      "min": [
+        0.04919262230396271,
+        1.5950003862380981,
+        0.14814446866512299
+      ],
+      "max": [
+        0.05680737644433975,
+        1.6029996871948242,
+        0.15385553240776062
+      ],
+      "batch": 1,
+      "firstVertex": 160,
+      "material": "TNT.Brass"
+    },
+    "TNT.Crown.Frame.Right-1.Stitch": {
+      "family": "Crown",
+      "purpose": "角上的固定针脚把牌缝回绸带",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 49,
+      "min": [
+        0.05182351917028427,
+        1.5903922319412231,
+        0.12459782510995865
+      ],
+      "max": [
+        0.0675075426697731,
+        1.6001569032669067,
+        0.15241895616054535
+      ],
+      "batch": 2,
+      "firstVertex": 98,
+      "material": "TNT.Milk"
+    },
+    "TNT.Crown.Frame.Right1": {
+      "family": "Crown",
+      "purpose": "铭牌四角金扣",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 80,
+      "min": [
+        0.04919262230396271,
+        1.627000331878662,
+        0.14814446866512299
+      ],
+      "max": [
+        0.05680737644433975,
+        1.6349996328353882,
+        0.15385553240776062
+      ],
+      "batch": 1,
+      "firstVertex": 240,
+      "material": "TNT.Brass"
+    },
+    "TNT.Crown.Frame.Right1.Stitch": {
+      "family": "Crown",
+      "purpose": "角上的固定针脚把牌缝回绸带",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 49,
+      "min": [
+        0.05182351917028427,
+        1.6298431158065796,
+        0.12459782510995865
+      ],
+      "max": [
+        0.0675075426697731,
+        1.6396077871322632,
+        0.15241895616054535
+      ],
+      "batch": 2,
+      "firstVertex": 147,
+      "material": "TNT.Milk"
+    },
+    "TNT.Crown.Left.Chain": {
+      "family": "Crown",
+      "purpose": "链子随耳侧挂饰独立摆动",
+      "joints": [
+        "LeftDrop"
+      ],
+      "vertices": 35,
+      "min": [
+        -0.2143927961587906,
+        1.3841750621795654,
+        0.08289814740419388
+      ],
+      "max": [
+        -0.19750414788722992,
+        1.4898592233657837,
+        0.11706742644309998
+      ],
+      "batch": 1,
+      "firstVertex": 320,
+      "material": "TNT.Brass"
+    },
+    "TNT.Crown.Left.Drop.enamel": {
+      "family": "Crown",
+      "purpose": "金色爱心吊坠",
+      "joints": [
+        "LeftDrop"
+      ],
+      "vertices": 392,
+      "min": [
+        -0.22154000401496887,
+        1.3574312925338745,
+        0.1174200028181076
+      ],
+      "max": [
+        -0.1904599964618683,
+        1.3855206966400146,
+        0.12455999851226807
+      ],
+      "batch": 3,
+      "firstVertex": 0,
+      "material": "TNT.Frost"
+    },
+    "TNT.Crown.Left.Drop.gold": {
+      "family": "Crown",
+      "purpose": "金色爱心吊坠",
+      "joints": [
+        "LeftDrop"
+      ],
+      "vertices": 392,
+      "min": [
+        -0.22699999809265137,
+        1.352312445640564,
+        0.11343000084161758
+      ],
+      "max": [
+        -0.1850000023841858,
+        1.3902711868286133,
+        0.12056999653577805
+      ],
+      "batch": 1,
+      "firstVertex": 355,
+      "material": "TNT.Brass"
+    },
+    "TNT.Crown.Left.eye.Brass": {
+      "family": "Crown",
+      "purpose": "眼形徽记：从正面识发结、从背面识书包",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 560,
+      "min": [
+        -0.261819988489151,
+        1.4852076768875122,
+        0.08038099855184555
+      ],
+      "max": [
+        -0.16218000650405884,
+        1.5447924137115479,
+        0.08761899918317795
+      ],
+      "batch": 1,
+      "firstVertex": 747,
+      "material": "TNT.Brass"
+    },
+    "TNT.Crown.Left.eye.Ink": {
+      "family": "Crown",
+      "purpose": "眼形徽记：从正面识发结、从背面识书包",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 560,
+      "min": [
+        -0.2571670114994049,
+        1.487990140914917,
+        0.08334200084209442
+      ],
+      "max": [
+        -0.16683299839496613,
+        1.5420098304748535,
+        0.09058000147342682
+      ],
+      "batch": 4,
+      "firstVertex": 0,
+      "material": "TNT.Ink"
+    },
+    "TNT.Crown.Left.eye.Milk": {
+      "family": "Crown",
+      "purpose": "眼形徽记：从正面识发结、从背面识书包",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 560,
+      "min": [
+        -0.2500700056552887,
+        1.4922341108322144,
+        0.08630300313234329
+      ],
+      "max": [
+        -0.17393000423908234,
+        1.5377658605575562,
+        0.09354099631309509
+      ],
+      "batch": 2,
+      "firstVertex": 196,
+      "material": "TNT.Milk"
+    },
+    "TNT.Crown.Left.glint": {
+      "family": "Crown",
+      "purpose": "小高光提示徽章凸面",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 200,
+      "min": [
+        -0.209303617477417,
+        1.517397403717041,
+        0.09901126474142075
+      ],
+      "max": [
+        -0.2016303837299347,
+        1.526702642440796,
+        0.10141873359680176
+      ],
+      "batch": 2,
+      "firstVertex": 756,
+      "material": "TNT.Milk"
+    },
+    "TNT.Crown.Left.glintSmall": {
+      "family": "Crown",
+      "purpose": "虹膜下半反光",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 80,
+      "min": [
+        -0.22215093672275543,
+        1.5070571899414062,
+        0.09845668822526932
+      ],
+      "max": [
+        -0.21839305758476257,
+        1.511192798614502,
+        0.10140930861234665
+      ],
+      "batch": 3,
+      "firstVertex": 392,
+      "material": "TNT.Frost"
+    },
+    "TNT.Crown.Left.iris.Cranberry1": {
+      "family": "Crown",
+      "purpose": "眼形徽记：从正面识发结、从背面识书包",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 208,
+      "min": [
+        -0.2287457287311554,
+        1.496256709098816,
+        0.09133206307888031
+      ],
+      "max": [
+        -0.19525426626205444,
+        1.5337432622909546,
+        0.09753593057394028
+      ],
+      "batch": 5,
+      "firstVertex": 0,
+      "material": "TNT.Cranberry"
+    },
+    "TNT.Crown.Left.iris.Ink0": {
+      "family": "Crown",
+      "purpose": "眼形徽记：从正面识发结、从背面识书包",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 208,
+      "min": [
+        -0.23118311166763306,
+        1.4935286045074463,
+        0.08935806900262833
+      ],
+      "max": [
+        -0.19281688332557678,
+        1.5364713668823242,
+        0.0955619364976883
+      ],
+      "batch": 4,
+      "firstVertex": 560,
+      "material": "TNT.Ink"
+    },
+    "TNT.Crown.Left.iris.Ink2": {
+      "family": "Crown",
+      "purpose": "眼形徽记：从正面识发结、从背面识书包",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 200,
+      "min": [
+        -0.2218398153781891,
+        1.5039864778518677,
+        0.09330606460571289
+      ],
+      "max": [
+        -0.20216019451618195,
+        1.5260134935379028,
+        0.09950993210077286
+      ],
+      "batch": 4,
+      "firstVertex": 768,
+      "material": "TNT.Ink"
+    },
+    "TNT.Crown.Left.Link0": {
+      "family": "Crown",
+      "purpose": "镂分点帮助读取摆幅",
+      "joints": [
+        "LeftDrop"
+      ],
+      "vertices": 80,
+      "min": [
+        -0.20571106672286987,
+        1.4460006952285767,
+        0.08828893303871155
+      ],
+      "max": [
+        -0.1942889392375946,
+        1.4619992971420288,
+        0.09971106797456741
+      ],
+      "batch": 1,
+      "firstVertex": 1307,
+      "material": "TNT.Brass"
+    },
+    "TNT.Crown.Left.Link1": {
+      "family": "Crown",
+      "purpose": "镂分点帮助读取摆幅",
+      "joints": [
+        "LeftDrop"
+      ],
+      "vertices": 80,
+      "min": [
+        -0.2067110687494278,
+        1.4220006465911865,
+        0.09428893774747849
+      ],
+      "max": [
+        -0.19528894126415253,
+        1.4379993677139282,
+        0.10571106523275375
+      ],
+      "batch": 1,
+      "firstVertex": 1387,
+      "material": "TNT.Brass"
+    },
+    "TNT.Crown.Left.Link2": {
+      "family": "Crown",
+      "purpose": "镂分点帮助读取摆幅",
+      "joints": [
+        "LeftDrop"
+      ],
+      "vertices": 80,
+      "min": [
+        -0.20771107077598572,
+        1.3980005979537964,
+        0.10028893500566483
+      ],
+      "max": [
+        -0.19628892838954926,
+        1.413999319076538,
+        0.1117110624909401
+      ],
+      "batch": 1,
+      "firstVertex": 1467,
+      "material": "TNT.Brass"
+    },
+    "TNT.Crown.Left.Pin.enamel": {
+      "family": "Crown",
+      "purpose": "左额非对称发卡",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 392,
+      "min": [
+        -0.10605999827384949,
+        1.4648187160491943,
+        0.1553799957036972
+      ],
+      "max": [
+        -0.07794000208377838,
+        1.4902329444885254,
+        0.16184000670909882
+      ],
+      "batch": 3,
+      "firstVertex": 472,
+      "material": "TNT.Frost"
+    },
+    "TNT.Crown.Left.Pin.gold": {
+      "family": "Crown",
+      "purpose": "左额非对称发卡",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 392,
+      "min": [
+        -0.11100000143051147,
+        1.460187554359436,
+        0.1517699956893921
+      ],
+      "max": [
+        -0.0729999989271164,
+        1.4945310354232788,
+        0.1582300066947937
+      ],
+      "batch": 1,
+      "firstVertex": 1547,
+      "material": "TNT.Brass"
+    },
+    "TNT.Crown.Left.Posy0": {
+      "family": "Crown",
+      "purpose": "白色小花区分发带与头发",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 80,
+      "min": [
+        -0.17475922405719757,
+        1.5310004949569702,
+        0.10719262063503265
+      ],
+      "max": [
+        -0.16524077951908112,
+        1.542999505996704,
+        0.1148073747754097
+      ],
+      "batch": 2,
+      "firstVertex": 956,
+      "material": "TNT.Milk"
+    },
+    "TNT.Crown.Left.Posy1": {
+      "family": "Crown",
+      "purpose": "白色小花区分发带与头发",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 80,
+      "min": [
+        -0.1685403734445572,
+        1.5395599603652954,
+        0.10719262063503265
+      ],
+      "max": [
+        -0.15902192890644073,
+        1.5515589714050293,
+        0.1148073747754097
+      ],
+      "batch": 2,
+      "firstVertex": 1036,
+      "material": "TNT.Milk"
+    },
+    "TNT.Crown.Left.Posy2": {
+      "family": "Crown",
+      "purpose": "白色小花区分发带与头发",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 80,
+      "min": [
+        -0.15847806632518768,
+        1.5362905263900757,
+        0.10719262063503265
+      ],
+      "max": [
+        -0.14895962178707123,
+        1.5482895374298096,
+        0.1148073747754097
+      ],
+      "batch": 2,
+      "firstVertex": 1116,
+      "material": "TNT.Milk"
+    },
+    "TNT.Crown.Left.Posy3": {
+      "family": "Crown",
+      "purpose": "白色小花区分发带与头发",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 80,
+      "min": [
+        -0.15847806632518768,
+        1.5257104635238647,
+        0.10719262063503265
+      ],
+      "max": [
+        -0.14895962178707123,
+        1.5377094745635986,
+        0.1148073747754097
+      ],
+      "batch": 2,
+      "firstVertex": 1196,
+      "material": "TNT.Milk"
+    },
+    "TNT.Crown.Left.Posy4": {
+      "family": "Crown",
+      "purpose": "白色小花区分发带与头发",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 80,
+      "min": [
+        -0.1685403734445572,
+        1.522441029548645,
+        0.10719262063503265
+      ],
+      "max": [
+        -0.15902192890644073,
+        1.534440040588379,
+        0.1148073747754097
+      ],
+      "batch": 2,
+      "firstVertex": 1276,
+      "material": "TNT.Milk"
+    },
+    "TNT.Crown.Left.Rosette.0": {
+      "family": "Crown",
+      "purpose": "眼形发饰背后交叠的缎带花瓣，藏住马尾接缝",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 55,
+      "min": [
+        -0.2917502522468567,
+        1.5055832862854004,
+        0.04908553510904312
+      ],
+      "max": [
+        -0.21734561026096344,
+        1.5509220361709595,
+        0.07946138828992844
+      ],
+      "batch": 0,
+      "firstVertex": 63,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Crown.Left.Rosette.1": {
+      "family": "Crown",
+      "purpose": "眼形发饰背后交叠的缎带花瓣，藏住马尾接缝",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 55,
+      "min": [
+        -0.2588289678096771,
+        1.5187040567398071,
+        0.046479593962430954
+      ],
+      "max": [
+        -0.21086832880973816,
+        1.5814340114593506,
+        0.07926470786333084
+      ],
+      "batch": 6,
+      "firstVertex": 0,
+      "material": "TNT.Bow"
+    },
+    "TNT.Crown.Left.Rosette.2": {
+      "family": "Crown",
+      "purpose": "眼形发饰背后交叠的缎带花瓣，藏住马尾接缝",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 55,
+      "min": [
+        -0.2214166671037674,
+        1.5203455686569214,
+        0.048875294625759125
+      ],
+      "max": [
+        -0.1760779470205307,
+        1.5918670892715454,
+        0.07941804081201553
+      ],
+      "batch": 0,
+      "firstVertex": 118,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Crown.Left.Rosette.3": {
+      "family": "Crown",
+      "purpose": "眼形发饰背后交叠的缎带花瓣，藏住马尾接缝",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 55,
+      "min": [
+        -0.20829591155052185,
+        1.5138683319091797,
+        0.04677709937095642
+      ],
+      "max": [
+        -0.14559577405452728,
+        1.5618289709091187,
+        0.07928374409675598
+      ],
+      "batch": 6,
+      "firstVertex": 55,
+      "material": "TNT.Bow"
+    },
+    "TNT.Crown.Left.Rosette.4": {
+      "family": "Crown",
+      "purpose": "眼形发饰背后交叠的缎带花瓣，藏住马尾接缝",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 55,
+      "min": [
+        -0.2066543847322464,
+        1.479077935218811,
+        0.04908553510904312
+      ],
+      "max": [
+        -0.13224975764751434,
+        1.5244166851043701,
+        0.07946138828992844
+      ],
+      "batch": 0,
+      "firstVertex": 173,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Crown.Left.Rosette.5": {
+      "family": "Crown",
+      "purpose": "眼形发饰背后交叠的缎带花瓣，藏住马尾接缝",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 55,
+      "min": [
+        -0.21313166618347168,
+        1.44856595993042,
+        0.046479593962430954
+      ],
+      "max": [
+        -0.16517102718353271,
+        1.5112959146499634,
+        0.07926470786333084
+      ],
+      "batch": 6,
+      "firstVertex": 110,
+      "material": "TNT.Bow"
+    },
+    "TNT.Crown.Left.Rosette.6": {
+      "family": "Crown",
+      "purpose": "眼形发饰背后交叠的缎带花瓣，藏住马尾接缝",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 55,
+      "min": [
+        -0.24792206287384033,
+        1.438132882118225,
+        0.048875294625759125
+      ],
+      "max": [
+        -0.20258332788944244,
+        1.5096544027328491,
+        0.07941804081201553
+      ],
+      "batch": 0,
+      "firstVertex": 228,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Crown.Left.Rosette.7": {
+      "family": "Crown",
+      "purpose": "眼形发饰背后交叠的缎带花瓣，藏住马尾接缝",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 55,
+      "min": [
+        -0.27840423583984375,
+        1.4681710004806519,
+        0.04677709937095642
+      ],
+      "max": [
+        -0.21570409834384918,
+        1.5161316394805908,
+        0.07928374409675598
+      ],
+      "batch": 6,
+      "firstVertex": 165,
+      "material": "TNT.Bow"
+    },
+    "TNT.Crown.Left.RosetteLoop-1": {
+      "family": "Crown",
+      "purpose": "发圈外缘小空环，影子不连成球",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 168,
+      "min": [
+        -0.1964079886674881,
+        1.5183988809585571,
+        0.0011030505411326885
+      ],
+      "max": [
+        -0.13833467662334442,
+        1.5928453207015991,
+        0.05544468015432358
+      ],
+      "batch": 5,
+      "firstVertex": 208,
+      "material": "TNT.Cranberry"
+    },
+    "TNT.Crown.Left.RosetteLoop1": {
+      "family": "Crown",
+      "purpose": "发圈外缘小空环，影子不连成球",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 168,
+      "min": [
+        -0.28602883219718933,
+        1.5182468891143799,
+        0.0011030505411326885
+      ],
+      "max": [
+        -0.22741977870464325,
+        1.5930651426315308,
+        0.05544468015432358
+      ],
+      "batch": 5,
+      "firstVertex": 376,
+      "material": "TNT.Cranberry"
+    },
+    "TNT.Crown.Left.Stud": {
+      "family": "Crown",
+      "purpose": "花心小铆钉",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 80,
+      "min": [
+        -0.16575922071933746,
+        1.5320004224777222,
+        0.11119262129068375
+      ],
+      "max": [
+        -0.156240776181221,
+        1.5419995784759521,
+        0.11880737543106079
+      ],
+      "batch": 1,
+      "firstVertex": 1939,
+      "material": "TNT.Brass"
+    },
+    "TNT.Crown.Left.Tie": {
+      "family": "Crown",
+      "purpose": "双尾束口连接发根",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 192,
+      "min": [
+        -0.25950244069099426,
+        1.4540046453475952,
+        -0.09684912860393524
+      ],
+      "max": [
+        -0.13849754631519318,
+        1.567995309829712,
+        0.054849132895469666
+      ],
+      "batch": 0,
+      "firstVertex": 283,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Crown.Ribbon.knot": {
+      "family": "Crown",
+      "purpose": "大蝴蝶结为正面主剪影",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 200,
+      "min": [
+        -0.03242224454879761,
+        1.5709706544876099,
+        0.05715998262166977
+      ],
+      "max": [
+        0.03242224454879761,
+        1.655029296875,
+        0.14084002375602722
+      ],
+      "batch": 0,
+      "firstVertex": 475,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Crown.Ribbon.Left": {
+      "family": "Crown",
+      "purpose": "大蝴蝶结为正面主剪影",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 265,
+      "min": [
+        -0.15516793727874756,
+        1.568452000617981,
+        0.05291607603430748
+      ],
+      "max": [
+        -0.008560320362448692,
+        1.7140840291976929,
+        0.1491900235414505
+      ],
+      "batch": 6,
+      "firstVertex": 220,
+      "material": "TNT.Bow"
+    },
+    "TNT.Crown.Ribbon.Pintuck.Left-1": {
+      "family": "Crown",
+      "purpose": "蝴蝶结捏褶压线收束于中央，保持前后体积",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 91,
+      "min": [
+        -0.11919139325618744,
+        1.602206826210022,
+        0.1312868446111679
+      ],
+      "max": [
+        -0.020361172035336494,
+        1.612135887145996,
+        0.14244920015335083
+      ],
+      "batch": 0,
+      "firstVertex": 675,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Crown.Ribbon.Pintuck.Left1": {
+      "family": "Crown",
+      "purpose": "蝴蝶结捏褶压线收束于中央，保持前后体积",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 91,
+      "min": [
+        -0.11923279613256454,
+        1.620361566543579,
+        0.12092652916908264
+      ],
+      "max": [
+        -0.020105889067053795,
+        1.6665862798690796,
+        0.13208957016468048
+      ],
+      "batch": 0,
+      "firstVertex": 766,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Crown.Ribbon.Pintuck.Right-1": {
+      "family": "Crown",
+      "purpose": "蝴蝶结捏褶压线收束于中央，保持前后体积",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 91,
+      "min": [
+        0.020361172035336494,
+        1.602206826210022,
+        0.1312868446111679
+      ],
+      "max": [
+        0.11919139325618744,
+        1.612135887145996,
+        0.14244920015335083
+      ],
+      "batch": 0,
+      "firstVertex": 857,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Crown.Ribbon.Pintuck.Right1": {
+      "family": "Crown",
+      "purpose": "蝴蝶结捏褶压线收束于中央，保持前后体积",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 91,
+      "min": [
+        0.020105889067053795,
+        1.620361566543579,
+        0.12092652916908264
+      ],
+      "max": [
+        0.11923279613256454,
+        1.6665862798690796,
+        0.13208957016468048
+      ],
+      "batch": 0,
+      "firstVertex": 948,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Crown.Ribbon.Right": {
+      "family": "Crown",
+      "purpose": "大蝴蝶结为正面主剪影",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 265,
+      "min": [
+        0.008560320362448692,
+        1.568452000617981,
+        0.05291607603430748
+      ],
+      "max": [
+        0.15516793727874756,
+        1.7140840291976929,
+        0.1491900235414505
+      ],
+      "batch": 6,
+      "firstVertex": 485,
+      "material": "TNT.Bow"
+    },
+    "TNT.Crown.Right.Chain": {
+      "family": "Crown",
+      "purpose": "链子随耳侧挂饰独立摆动",
+      "joints": [
+        "RightDrop"
+      ],
+      "vertices": 35,
+      "min": [
+        0.19750414788722992,
+        1.3841750621795654,
+        0.08289814740419388
+      ],
+      "max": [
+        0.2143927961587906,
+        1.4898592233657837,
+        0.11706742644309998
+      ],
+      "batch": 1,
+      "firstVertex": 2019,
+      "material": "TNT.Brass"
+    },
+    "TNT.Crown.Right.Drop.enamel": {
+      "family": "Crown",
+      "purpose": "金色爱心吊坠",
+      "joints": [
+        "RightDrop"
+      ],
+      "vertices": 392,
+      "min": [
+        0.1904599964618683,
+        1.3574312925338745,
+        0.1174200028181076
+      ],
+      "max": [
+        0.22154000401496887,
+        1.3855206966400146,
+        0.12455999851226807
+      ],
+      "batch": 3,
+      "firstVertex": 864,
+      "material": "TNT.Frost"
+    },
+    "TNT.Crown.Right.Drop.gold": {
+      "family": "Crown",
+      "purpose": "金色爱心吊坠",
+      "joints": [
+        "RightDrop"
+      ],
+      "vertices": 392,
+      "min": [
+        0.1850000023841858,
+        1.352312445640564,
+        0.11343000084161758
+      ],
+      "max": [
+        0.22699999809265137,
+        1.3902711868286133,
+        0.12056999653577805
+      ],
+      "batch": 1,
+      "firstVertex": 2054,
+      "material": "TNT.Brass"
+    },
+    "TNT.Crown.Right.eye.Brass": {
+      "family": "Crown",
+      "purpose": "眼形徽记：从正面识发结、从背面识书包",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 560,
+      "min": [
+        0.16218000650405884,
+        1.4852076768875122,
+        0.08038099855184555
+      ],
+      "max": [
+        0.261819988489151,
+        1.5447924137115479,
+        0.08761899918317795
+      ],
+      "batch": 1,
+      "firstVertex": 2446,
+      "material": "TNT.Brass"
+    },
+    "TNT.Crown.Right.eye.Ink": {
+      "family": "Crown",
+      "purpose": "眼形徽记：从正面识发结、从背面识书包",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 560,
+      "min": [
+        0.16683299839496613,
+        1.487990140914917,
+        0.08334200084209442
+      ],
+      "max": [
+        0.2571670114994049,
+        1.5420098304748535,
+        0.09058000147342682
+      ],
+      "batch": 4,
+      "firstVertex": 968,
+      "material": "TNT.Ink"
+    },
+    "TNT.Crown.Right.eye.Milk": {
+      "family": "Crown",
+      "purpose": "眼形徽记：从正面识发结、从背面识书包",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 560,
+      "min": [
+        0.17393000423908234,
+        1.4922341108322144,
+        0.08630300313234329
+      ],
+      "max": [
+        0.2500700056552887,
+        1.5377658605575562,
+        0.09354099631309509
+      ],
+      "batch": 2,
+      "firstVertex": 1356,
+      "material": "TNT.Milk"
+    },
+    "TNT.Crown.Right.glint": {
+      "family": "Crown",
+      "purpose": "小高光提示徽章凸面",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 200,
+      "min": [
+        0.21469637751579285,
+        1.517397403717041,
+        0.09901126474142075
+      ],
+      "max": [
+        0.22236962616443634,
+        1.526702642440796,
+        0.10141873359680176
+      ],
+      "batch": 2,
+      "firstVertex": 1916,
+      "material": "TNT.Milk"
+    },
+    "TNT.Crown.Right.glintSmall": {
+      "family": "Crown",
+      "purpose": "虹膜下半反光",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 80,
+      "min": [
+        0.2018490582704544,
+        1.5070571899414062,
+        0.09845668822526932
+      ],
+      "max": [
+        0.20560693740844727,
+        1.511192798614502,
+        0.10140930861234665
+      ],
+      "batch": 3,
+      "firstVertex": 1256,
+      "material": "TNT.Frost"
+    },
+    "TNT.Crown.Right.iris.Cranberry1": {
+      "family": "Crown",
+      "purpose": "眼形徽记：从正面识发结、从背面识书包",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 208,
+      "min": [
+        0.19525426626205444,
+        1.496256709098816,
+        0.09133206307888031
+      ],
+      "max": [
+        0.2287457287311554,
+        1.5337432622909546,
+        0.09753593057394028
+      ],
+      "batch": 5,
+      "firstVertex": 544,
+      "material": "TNT.Cranberry"
+    },
+    "TNT.Crown.Right.iris.Ink0": {
+      "family": "Crown",
+      "purpose": "眼形徽记：从正面识发结、从背面识书包",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 208,
+      "min": [
+        0.19281688332557678,
+        1.4935286045074463,
+        0.08935806900262833
+      ],
+      "max": [
+        0.23118311166763306,
+        1.5364713668823242,
+        0.0955619364976883
+      ],
+      "batch": 4,
+      "firstVertex": 1528,
+      "material": "TNT.Ink"
+    },
+    "TNT.Crown.Right.iris.Ink2": {
+      "family": "Crown",
+      "purpose": "眼形徽记：从正面识发结、从背面识书包",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 200,
+      "min": [
+        0.20216019451618195,
+        1.5039864778518677,
+        0.09330606460571289
+      ],
+      "max": [
+        0.2218398153781891,
+        1.5260134935379028,
+        0.09950993210077286
+      ],
+      "batch": 4,
+      "firstVertex": 1736,
+      "material": "TNT.Ink"
+    },
+    "TNT.Crown.Right.Link0": {
+      "family": "Crown",
+      "purpose": "镂分点帮助读取摆幅",
+      "joints": [
+        "RightDrop"
+      ],
+      "vertices": 80,
+      "min": [
+        0.1942889392375946,
+        1.4460006952285767,
+        0.08828893303871155
+      ],
+      "max": [
+        0.20571106672286987,
+        1.4619992971420288,
+        0.09971106797456741
+      ],
+      "batch": 1,
+      "firstVertex": 3006,
+      "material": "TNT.Brass"
+    },
+    "TNT.Crown.Right.Link1": {
+      "family": "Crown",
+      "purpose": "镂分点帮助读取摆幅",
+      "joints": [
+        "RightDrop"
+      ],
+      "vertices": 80,
+      "min": [
+        0.19528894126415253,
+        1.4220006465911865,
+        0.09428893774747849
+      ],
+      "max": [
+        0.2067110687494278,
+        1.4379993677139282,
+        0.10571106523275375
+      ],
+      "batch": 1,
+      "firstVertex": 3086,
+      "material": "TNT.Brass"
+    },
+    "TNT.Crown.Right.Link2": {
+      "family": "Crown",
+      "purpose": "镂分点帮助读取摆幅",
+      "joints": [
+        "RightDrop"
+      ],
+      "vertices": 80,
+      "min": [
+        0.19628892838954926,
+        1.3980005979537964,
+        0.10028893500566483
+      ],
+      "max": [
+        0.20771107077598572,
+        1.413999319076538,
+        0.1117110624909401
+      ],
+      "batch": 1,
+      "firstVertex": 3166,
+      "material": "TNT.Brass"
+    },
+    "TNT.Crown.Right.Pin-1": {
+      "family": "Crown",
+      "purpose": "与左额心形相对的金色交叉夹",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 21,
+      "min": [
+        0.07422039657831192,
+        1.451584815979004,
+        0.15460780262947083
+      ],
+      "max": [
+        0.11577959358692169,
+        1.4844151735305786,
+        0.17939220368862152
+      ],
+      "batch": 1,
+      "firstVertex": 3246,
+      "material": "TNT.Brass"
+    },
+    "TNT.Crown.Right.Pin1": {
+      "family": "Crown",
+      "purpose": "与左额心形相对的金色交叉夹",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 21,
+      "min": [
+        0.07422040402889252,
+        1.451584815979004,
+        0.15460780262947083
+      ],
+      "max": [
+        0.11577960103750229,
+        1.4844151735305786,
+        0.17939220368862152
+      ],
+      "batch": 1,
+      "firstVertex": 3267,
+      "material": "TNT.Brass"
+    },
+    "TNT.Crown.Right.Posy0": {
+      "family": "Crown",
+      "purpose": "白色小花区分发带与头发",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 80,
+      "min": [
+        0.1472407728433609,
+        1.5310004949569702,
+        0.10719262063503265
+      ],
+      "max": [
+        0.15675921738147736,
+        1.542999505996704,
+        0.1148073747754097
+      ],
+      "batch": 2,
+      "firstVertex": 2116,
+      "material": "TNT.Milk"
+    },
+    "TNT.Crown.Right.Posy1": {
+      "family": "Crown",
+      "purpose": "白色小花区分发带与头发",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 80,
+      "min": [
+        0.15345962345600128,
+        1.5395599603652954,
+        0.10719262063503265
+      ],
+      "max": [
+        0.16297806799411774,
+        1.5515589714050293,
+        0.1148073747754097
+      ],
+      "batch": 2,
+      "firstVertex": 2196,
+      "material": "TNT.Milk"
+    },
+    "TNT.Crown.Right.Posy2": {
+      "family": "Crown",
+      "purpose": "白色小花区分发带与头发",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 80,
+      "min": [
+        0.1635219305753708,
+        1.5362905263900757,
+        0.10719262063503265
+      ],
+      "max": [
+        0.17304037511348724,
+        1.5482895374298096,
+        0.1148073747754097
+      ],
+      "batch": 2,
+      "firstVertex": 2276,
+      "material": "TNT.Milk"
+    },
+    "TNT.Crown.Right.Posy3": {
+      "family": "Crown",
+      "purpose": "白色小花区分发带与头发",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 80,
+      "min": [
+        0.1635219305753708,
+        1.5257104635238647,
+        0.10719262063503265
+      ],
+      "max": [
+        0.17304037511348724,
+        1.5377094745635986,
+        0.1148073747754097
+      ],
+      "batch": 2,
+      "firstVertex": 2356,
+      "material": "TNT.Milk"
+    },
+    "TNT.Crown.Right.Posy4": {
+      "family": "Crown",
+      "purpose": "白色小花区分发带与头发",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 80,
+      "min": [
+        0.15345962345600128,
+        1.522441029548645,
+        0.10719262063503265
+      ],
+      "max": [
+        0.16297806799411774,
+        1.534440040588379,
+        0.1148073747754097
+      ],
+      "batch": 2,
+      "firstVertex": 2436,
+      "material": "TNT.Milk"
+    },
+    "TNT.Crown.Right.Rosette.0": {
+      "family": "Crown",
+      "purpose": "眼形发饰背后交叠的缎带花瓣，藏住马尾接缝",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 55,
+      "min": [
+        0.13224975764751434,
+        1.479077935218811,
+        0.04908553510904312
+      ],
+      "max": [
+        0.2066543847322464,
+        1.5244166851043701,
+        0.07946138828992844
+      ],
+      "batch": 0,
+      "firstVertex": 1039,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Crown.Right.Rosette.1": {
+      "family": "Crown",
+      "purpose": "眼形发饰背后交叠的缎带花瓣，藏住马尾接缝",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 55,
+      "min": [
+        0.1455659717321396,
+        1.5138683319091797,
+        0.046479593962430954
+      ],
+      "max": [
+        0.20829591155052185,
+        1.5618289709091187,
+        0.07926470786333084
+      ],
+      "batch": 6,
+      "firstVertex": 750,
+      "material": "TNT.Bow"
+    },
+    "TNT.Crown.Right.Rosette.2": {
+      "family": "Crown",
+      "purpose": "眼形发饰背后交叠的缎带花瓣，藏住马尾接缝",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 55,
+      "min": [
+        0.1760779470205307,
+        1.5203455686569214,
+        0.048875294625759125
+      ],
+      "max": [
+        0.2214166671037674,
+        1.5918670892715454,
+        0.07941804081201553
+      ],
+      "batch": 0,
+      "firstVertex": 1094,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Crown.Right.Rosette.3": {
+      "family": "Crown",
+      "purpose": "眼形发饰背后交叠的缎带花瓣，藏住马尾接缝",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 55,
+      "min": [
+        0.21086832880973816,
+        1.5187040567398071,
+        0.04677709937095642
+      ],
+      "max": [
+        0.2588289678096771,
+        1.581404209136963,
+        0.07928374409675598
+      ],
+      "batch": 6,
+      "firstVertex": 805,
+      "material": "TNT.Bow"
+    },
+    "TNT.Crown.Right.Rosette.4": {
+      "family": "Crown",
+      "purpose": "眼形发饰背后交叠的缎带花瓣，藏住马尾接缝",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 55,
+      "min": [
+        0.21734561026096344,
+        1.5055832862854004,
+        0.04908553510904312
+      ],
+      "max": [
+        0.2917502522468567,
+        1.5509220361709595,
+        0.07946138828992844
+      ],
+      "batch": 0,
+      "firstVertex": 1149,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Crown.Right.Rosette.5": {
+      "family": "Crown",
+      "purpose": "眼形发饰背后交叠的缎带花瓣，藏住马尾接缝",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 55,
+      "min": [
+        0.21570409834384918,
+        1.4681710004806519,
+        0.046479593962430954
+      ],
+      "max": [
+        0.27843403816223145,
+        1.5161316394805908,
+        0.07926470786333084
+      ],
+      "batch": 6,
+      "firstVertex": 860,
+      "material": "TNT.Bow"
+    },
+    "TNT.Crown.Right.Rosette.6": {
+      "family": "Crown",
+      "purpose": "眼形发饰背后交叠的缎带花瓣，藏住马尾接缝",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 55,
+      "min": [
+        0.20258332788944244,
+        1.438132882118225,
+        0.048875294625759125
+      ],
+      "max": [
+        0.24792206287384033,
+        1.5096544027328491,
+        0.07941804081201553
+      ],
+      "batch": 0,
+      "firstVertex": 1204,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Crown.Right.Rosette.7": {
+      "family": "Crown",
+      "purpose": "眼形发饰背后交叠的缎带花瓣，藏住马尾接缝",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 55,
+      "min": [
+        0.16517102718353271,
+        1.4485957622528076,
+        0.04677709937095642
+      ],
+      "max": [
+        0.21313166618347168,
+        1.5112959146499634,
+        0.07928374409675598
+      ],
+      "batch": 6,
+      "firstVertex": 915,
+      "material": "TNT.Bow"
+    },
+    "TNT.Crown.Right.RosetteLoop-1": {
+      "family": "Crown",
+      "purpose": "发圈外缘小空环，影子不连成球",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 168,
+      "min": [
+        0.1379711776971817,
+        1.5182468891143799,
+        0.0011030505411326885
+      ],
+      "max": [
+        0.19658023118972778,
+        1.5930651426315308,
+        0.05544468015432358
+      ],
+      "batch": 5,
+      "firstVertex": 752,
+      "material": "TNT.Cranberry"
+    },
+    "TNT.Crown.Right.RosetteLoop1": {
+      "family": "Crown",
+      "purpose": "发圈外缘小空环，影子不连成球",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 168,
+      "min": [
+        0.22759202122688293,
+        1.5183988809585571,
+        0.0011030505411326885
+      ],
+      "max": [
+        0.2856653332710266,
+        1.5928453207015991,
+        0.05544468015432358
+      ],
+      "batch": 5,
+      "firstVertex": 920,
+      "material": "TNT.Cranberry"
+    },
+    "TNT.Crown.Right.Stud": {
+      "family": "Crown",
+      "purpose": "花心小铆钉",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 80,
+      "min": [
+        0.156240776181221,
+        1.5320004224777222,
+        0.11119262129068375
+      ],
+      "max": [
+        0.16575922071933746,
+        1.5419995784759521,
+        0.11880737543106079
+      ],
+      "batch": 1,
+      "firstVertex": 3288,
+      "material": "TNT.Brass"
+    },
+    "TNT.Crown.Right.Tie": {
+      "family": "Crown",
+      "purpose": "双尾束口连接发根",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 192,
+      "min": [
+        0.13849754631519318,
+        1.4540046453475952,
+        -0.09684912860393524
+      ],
+      "max": [
+        0.25950244069099426,
+        1.567995309829712,
+        0.054849132895469666
+      ],
+      "batch": 0,
+      "firstVertex": 1259,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Crown.Stud": {
+      "family": "Crown",
+      "purpose": "缎带中央的金色收结",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 116,
+      "min": [
+        -0.011131162755191326,
+        1.6410011053085327,
+        0.10529600083827972
+      ],
+      "max": [
+        0.011131162755191326,
+        1.6669989824295044,
+        0.1287039965391159
+      ],
+      "batch": 1,
+      "firstVertex": 3368,
+      "material": "TNT.Brass"
+    },
+    "TNT.Crown.Tnt": {
+      "family": "Crown",
+      "purpose": "发顶白色金边标牌",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 4,
+      "min": [
+        -0.057999998331069946,
+        1.5959999561309814,
+        0.15000000596046448
+      ],
+      "max": [
+        0.057999998331069946,
+        1.6339999437332153,
+        0.15000000596046448
+      ],
+      "batch": 7,
+      "firstVertex": 0,
+      "material": "TNT.Label"
+    },
+    "TNT.Hair.Crown": {
+      "family": "Hair",
+      "purpose": "发旋底壳，封闭头顶且不盖眼",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 228,
+      "min": [
+        -0.16200000047683716,
+        1.437999963760376,
+        -0.17100000381469727
+      ],
+      "max": [
+        0.16200000047683716,
+        1.6080000400543213,
+        0.1509999930858612
+      ],
+      "batch": 8,
+      "firstVertex": 0,
+      "material": "TNT.HairBase"
+    },
+    "TNT.Hair.Fine.00.0": {
+      "family": "Hair",
+      "purpose": "从刘海分叉，沿发流带出尖端",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 168,
+      "min": [
+        0.004228891339153051,
+        1.3389719724655151,
+        0.07216287404298782
+      ],
+      "max": [
+        0.12188341468572617,
+        1.5882112979888916,
+        0.13567398488521576
+      ],
+      "batch": 9,
+      "firstVertex": 0,
+      "material": "TNT.HairLight"
+    },
+    "TNT.Hair.Fine.00.1": {
+      "family": "Hair",
+      "purpose": "从刘海分叉，沿发流带出尖端",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 168,
+      "min": [
+        0.027713678777217865,
+        1.3407877683639526,
+        0.07217541337013245
+      ],
+      "max": [
+        0.1367611587047577,
+        1.589219331741333,
+        0.1356738805770874
+      ],
+      "batch": 10,
+      "firstVertex": 0,
+      "material": "TNT.HairSun"
+    },
+    "TNT.Hair.Fine.01.0": {
+      "family": "Hair",
+      "purpose": "从刘海分叉，沿发流带出尖端",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 168,
+      "min": [
+        0.00040951010305434465,
+        1.3865526914596558,
+        0.07226027548313141
+      ],
+      "max": [
+        0.11387962847948074,
+        1.5882503986358643,
+        0.14191758632659912
+      ],
+      "batch": 9,
+      "firstVertex": 168,
+      "material": "TNT.HairLight"
+    },
+    "TNT.Hair.Fine.01.1": {
+      "family": "Hair",
+      "purpose": "从刘海分叉，沿发流带出尖端",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 168,
+      "min": [
+        0.023855481296777725,
+        1.3827905654907227,
+        0.07227807492017746
+      ],
+      "max": [
+        0.12875738739967346,
+        1.5892146825790405,
+        0.14191704988479614
+      ],
+      "batch": 10,
+      "firstVertex": 168,
+      "material": "TNT.HairSun"
+    },
+    "TNT.Hair.Fine.02.0": {
+      "family": "Hair",
+      "purpose": "从刘海分叉，沿发流带出尖端",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 168,
+      "min": [
+        -0.006256427615880966,
+        1.4064995050430298,
+        0.07252369076013565
+      ],
+      "max": [
+        0.09387585520744324,
+        1.5883598327636719,
+        0.15578079223632812
+      ],
+      "batch": 9,
+      "firstVertex": 336,
+      "material": "TNT.HairLight"
+    },
+    "TNT.Hair.Fine.02.1": {
+      "family": "Hair",
+      "purpose": "从刘海分叉，沿发流带出尖端",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 168,
+      "min": [
+        0.01712159998714924,
+        1.4095362424850464,
+        0.07255200296640396
+      ],
+      "max": [
+        0.10874950885772705,
+        1.5891900062561035,
+        0.15577958524227142
+      ],
+      "batch": 10,
+      "firstVertex": 336,
+      "material": "TNT.HairSun"
+    },
+    "TNT.Hair.Fine.03.0": {
+      "family": "Hair",
+      "purpose": "从刘海分叉，沿发流带出尖端",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 168,
+      "min": [
+        -0.012341159395873547,
+        1.420570731163025,
+        0.07286873459815979
+      ],
+      "max": [
+        0.06188077852129936,
+        1.5887819528579712,
+        0.17275366187095642
+      ],
+      "batch": 9,
+      "firstVertex": 504,
+      "material": "TNT.HairLight"
+    },
+    "TNT.Hair.Fine.03.1": {
+      "family": "Hair",
+      "purpose": "从刘海分叉，沿发流带出尖端",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 168,
+      "min": [
+        0.010982073843479156,
+        1.4203004837036133,
+        0.07290177792310715
+      ],
+      "max": [
+        0.07675831019878387,
+        1.5891002416610718,
+        0.17275023460388184
+      ],
+      "batch": 10,
+      "firstVertex": 504,
+      "material": "TNT.HairSun"
+    },
+    "TNT.Hair.Fine.04.0": {
+      "family": "Hair",
+      "purpose": "从刘海分叉，沿发流带出尖端",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 168,
+      "min": [
+        -0.016211191192269325,
+        1.4338209629058838,
+        0.07309315353631973
+      ],
+      "max": [
+        0.027423003688454628,
+        1.5890414714813232,
+        0.18446175754070282
+      ],
+      "batch": 9,
+      "firstVertex": 672,
+      "material": "TNT.HairLight"
+    },
+    "TNT.Hair.Fine.04.1": {
+      "family": "Hair",
+      "purpose": "从刘海分叉，沿发流带出尖端",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 168,
+      "min": [
+        0.007010350935161114,
+        1.43109130859375,
+        0.07312319427728653
+      ],
+      "max": [
+        0.04536648094654083,
+        1.5892415046691895,
+        0.18445241451263428
+      ],
+      "batch": 10,
+      "firstVertex": 672,
+      "material": "TNT.HairSun"
+    },
+    "TNT.Hair.Fine.05.0": {
+      "family": "Hair",
+      "purpose": "从刘海分叉，沿发流带出尖端",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 168,
+      "min": [
+        -0.019311774522066116,
+        1.3802849054336548,
+        0.07318831980228424
+      ],
+      "max": [
+        0.012953482568264008,
+        1.5891849994659424,
+        0.1876991242170334
+      ],
+      "batch": 9,
+      "firstVertex": 840,
+      "material": "TNT.HairLight"
+    },
+    "TNT.Hair.Fine.05.1": {
+      "family": "Hair",
+      "purpose": "从刘海分叉，沿发流带出尖端",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 168,
+      "min": [
+        0.0020891763269901276,
+        1.384117603302002,
+        0.07321279495954514
+      ],
+      "max": [
+        0.034002967178821564,
+        1.5893388986587524,
+        0.1876993626356125
+      ],
+      "batch": 10,
+      "firstVertex": 840,
+      "material": "TNT.HairSun"
+    },
+    "TNT.Hair.Fine.06.0": {
+      "family": "Hair",
+      "purpose": "从刘海分叉，沿发流带出尖端",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 168,
+      "min": [
+        -0.026798389852046967,
+        1.3942720890045166,
+        0.0732576996088028
+      ],
+      "max": [
+        -0.015953872352838516,
+        1.5893205404281616,
+        0.18663573265075684
+      ],
+      "batch": 9,
+      "firstVertex": 1008,
+      "material": "TNT.HairLight"
+    },
+    "TNT.Hair.Fine.06.1": {
+      "family": "Hair",
+      "purpose": "从刘海分叉，沿发流带出尖端",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 168,
+      "min": [
+        -0.013418450951576233,
+        1.392021894454956,
+        0.073263980448246
+      ],
+      "max": [
+        0.006950152572244406,
+        1.5893361568450928,
+        0.18663576245307922
+      ],
+      "batch": 10,
+      "firstVertex": 1008,
+      "material": "TNT.HairSun"
+    },
+    "TNT.Hair.Fine.07.0": {
+      "family": "Hair",
+      "purpose": "从刘海分叉，沿发流带出尖端",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 168,
+      "min": [
+        -0.05776134878396988,
+        1.4398009777069092,
+        0.07317699491977692
+      ],
+      "max": [
+        -0.02968388795852661,
+        1.5891832113265991,
+        0.17978064715862274
+      ],
+      "batch": 9,
+      "firstVertex": 1176,
+      "material": "TNT.HairLight"
+    },
+    "TNT.Hair.Fine.07.1": {
+      "family": "Hair",
+      "purpose": "从刘海分叉，沿发流带出尖端",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 168,
+      "min": [
+        -0.04291879013180733,
+        1.438965082168579,
+        0.07316399365663528
+      ],
+      "max": [
+        -0.004430489148944616,
+        1.5891166925430298,
+        0.17978675663471222
+      ],
+      "batch": 10,
+      "firstVertex": 1176,
+      "material": "TNT.HairSun"
+    },
+    "TNT.Hair.Fine.08.0": {
+      "family": "Hair",
+      "purpose": "从刘海分叉，沿发流带出尖端",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 168,
+      "min": [
+        -0.09478770196437836,
+        1.4075785875320435,
+        0.07291273772716522
+      ],
+      "max": [
+        -0.034406065940856934,
+        1.5888302326202393,
+        0.1639970988035202
+      ],
+      "batch": 9,
+      "firstVertex": 1344,
+      "material": "TNT.HairLight"
+    },
+    "TNT.Hair.Fine.08.1": {
+      "family": "Hair",
+      "purpose": "从刘海分叉，沿发流带出尖端",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 168,
+      "min": [
+        -0.07991015911102295,
+        1.4109771251678467,
+        0.0728883296251297
+      ],
+      "max": [
+        -0.00925776269286871,
+        1.5891605615615845,
+        0.16399911046028137
+      ],
+      "batch": 10,
+      "firstVertex": 1344,
+      "material": "TNT.HairSun"
+    },
+    "TNT.Hair.Fine.09.0": {
+      "family": "Hair",
+      "purpose": "从刘海分叉，沿发流带出尖端",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 168,
+      "min": [
+        -0.11178745329380035,
+        1.3904263973236084,
+        0.07267843186855316
+      ],
+      "max": [
+        -0.039227165281772614,
+        1.5886727571487427,
+        0.15386509895324707
+      ],
+      "batch": 9,
+      "firstVertex": 1512,
+      "material": "TNT.HairLight"
+    },
+    "TNT.Hair.Fine.09.1": {
+      "family": "Hair",
+      "purpose": "从刘海分叉，沿发流带出尖端",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 168,
+      "min": [
+        -0.09691335260868073,
+        1.386875867843628,
+        0.07265015691518784
+      ],
+      "max": [
+        -0.014201611280441284,
+        1.5891166925430298,
+        0.15386570990085602
+      ],
+      "batch": 10,
+      "firstVertex": 1512,
+      "material": "TNT.HairSun"
+    },
+    "TNT.Hair.Fine.10.0": {
+      "family": "Hair",
+      "purpose": "从刘海分叉，沿发流带出尖端",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 168,
+      "min": [
+        -0.12879624962806702,
+        1.3616204261779785,
+        0.07237876951694489
+      ],
+      "max": [
+        -0.04647662490606308,
+        1.5883971452713013,
+        0.14192119240760803
+      ],
+      "batch": 9,
+      "firstVertex": 1680,
+      "material": "TNT.HairLight"
+    },
+    "TNT.Hair.Fine.10.1": {
+      "family": "Hair",
+      "purpose": "从刘海分叉，沿发流带出尖端",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 168,
+      "min": [
+        -0.11391880363225937,
+        1.3629223108291626,
+        0.07235626876354218
+      ],
+      "max": [
+        -0.021619606763124466,
+        1.5889660120010376,
+        0.14192141592502594
+      ],
+      "batch": 10,
+      "firstVertex": 1680,
+      "material": "TNT.HairSun"
+    },
+    "TNT.Hair.Fringe.00": {
+      "family": "Hair",
+      "purpose": "成组弧线刘海，眼睛上方留白",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 275,
+      "min": [
+        0.010023104026913643,
+        1.3538497686386108,
+        0.05557548254728317
+      ],
+      "max": [
+        0.14635080099105835,
+        1.5968772172927856,
+        0.13490253686904907
+      ],
+      "batch": 8,
+      "firstVertex": 228,
+      "material": "TNT.HairBase"
+    },
+    "TNT.Hair.Fringe.01": {
+      "family": "Hair",
+      "purpose": "成组弧线刘海，眼睛上方留白",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 275,
+      "min": [
+        0.005572648253291845,
+        1.3948458433151245,
+        0.05591226741671562
+      ],
+      "max": [
+        0.13149799406528473,
+        1.5965454578399658,
+        0.141059011220932
+      ],
+      "batch": 10,
+      "firstVertex": 1848,
+      "material": "TNT.HairSun"
+    },
+    "TNT.Hair.Fringe.02": {
+      "family": "Hair",
+      "purpose": "成组弧线刘海，眼睛上方留白",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 275,
+      "min": [
+        -0.0023079835809767246,
+        1.4168225526809692,
+        0.056912314146757126
+      ],
+      "max": [
+        0.1061212569475174,
+        1.5965213775634766,
+        0.15504956245422363
+      ],
+      "batch": 8,
+      "firstVertex": 503,
+      "material": "TNT.HairBase"
+    },
+    "TNT.Hair.Fringe.03": {
+      "family": "Hair",
+      "purpose": "成组弧线刘海，眼睛上方留白",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 275,
+      "min": [
+        -0.009464055299758911,
+        1.4348572492599487,
+        0.058340124785900116
+      ],
+      "max": [
+        0.07559524476528168,
+        1.5962886810302734,
+        0.17219163477420807
+      ],
+      "batch": 8,
+      "firstVertex": 778,
+      "material": "TNT.HairBase"
+    },
+    "TNT.Hair.Fringe.04": {
+      "family": "Hair",
+      "purpose": "成组弧线刘海，眼睛上方留白",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 275,
+      "min": [
+        -0.013851597905158997,
+        1.4409074783325195,
+        0.059303946793079376
+      ],
+      "max": [
+        0.05684451758861542,
+        1.5965100526809692,
+        0.183953195810318
+      ],
+      "batch": 10,
+      "firstVertex": 2123,
+      "material": "TNT.HairSun"
+    },
+    "TNT.Hair.Fringe.05": {
+      "family": "Hair",
+      "purpose": "成组弧线刘海，眼睛上方留白",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 275,
+      "min": [
+        -0.01718396693468094,
+        1.3928208351135254,
+        0.0597003735601902
+      ],
+      "max": [
+        0.052779704332351685,
+        1.5964828729629517,
+        0.18712083995342255
+      ],
+      "batch": 8,
+      "firstVertex": 1053,
+      "material": "TNT.HairBase"
+    },
+    "TNT.Hair.Fringe.06": {
+      "family": "Hair",
+      "purpose": "成组弧线刘海，眼睛上方留白",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 275,
+      "min": [
+        -0.04589667171239853,
+        1.4068875312805176,
+        0.059946391731500626
+      ],
+      "max": [
+        0.023246899247169495,
+        1.596147060394287,
+        0.18606089055538177
+      ],
+      "batch": 8,
+      "firstVertex": 1328,
+      "material": "TNT.HairBase"
+    },
+    "TNT.Hair.Fringe.07": {
+      "family": "Hair",
+      "purpose": "成组弧线刘海，眼睛上方留白",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 275,
+      "min": [
+        -0.06582589447498322,
+        1.446892261505127,
+        0.05953509360551834
+      ],
+      "max": [
+        -0.005857652053236961,
+        1.5957438945770264,
+        0.17929622530937195
+      ],
+      "batch": 10,
+      "firstVertex": 2398,
+      "material": "TNT.HairSun"
+    },
+    "TNT.Hair.Fringe.08": {
+      "family": "Hair",
+      "purpose": "成组弧线刘海，眼睛上方留白",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 275,
+      "min": [
+        -0.09015409648418427,
+        1.4218213558197021,
+        0.05833505466580391
+      ],
+      "max": [
+        -0.012687125243246555,
+        1.59559166431427,
+        0.1633445769548416
+      ],
+      "batch": 8,
+      "firstVertex": 1603,
+      "material": "TNT.HairBase"
+    },
+    "TNT.Hair.Fringe.09": {
+      "family": "Hair",
+      "purpose": "成组弧线刘海，眼睛上方留白",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 275,
+      "min": [
+        -0.1088302731513977,
+        1.40082585811615,
+        0.05734795331954956
+      ],
+      "max": [
+        -0.018017837777733803,
+        1.5953896045684814,
+        0.1531112790107727
+      ],
+      "batch": 8,
+      "firstVertex": 1878,
+      "material": "TNT.HairBase"
+    },
+    "TNT.Hair.Fringe.10": {
+      "family": "Hair",
+      "purpose": "成组弧线刘海，眼睛上方留白",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 275,
+      "min": [
+        -0.13724075257778168,
+        1.3698631525039673,
+        0.05621536448597908
+      ],
+      "max": [
+        -0.026486003771424294,
+        1.5959700345993042,
+        0.1411210596561432
+      ],
+      "batch": 10,
+      "firstVertex": 2673,
+      "material": "TNT.HairSun"
+    },
+    "TNT.Hair.Left.Lock0": {
+      "family": "Hair",
+      "purpose": "侧发往外翻，不截断眼角下的面颊轮廓",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 260,
+      "min": [
+        -0.1887911558151245,
+        1.2048888206481934,
+        0.04353293031454086
+      ],
+      "max": [
+        -0.09606271237134933,
+        1.5488431453704834,
+        0.15265652537345886
+      ],
+      "batch": 8,
+      "firstVertex": 2153,
+      "material": "TNT.HairBase"
+    },
+    "TNT.Hair.Left.Lock1": {
+      "family": "Hair",
+      "purpose": "侧发往外翻，不截断眼角下的面颊轮廓",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 260,
+      "min": [
+        -0.19779765605926514,
+        1.2277368307113647,
+        0.04354671761393547
+      ],
+      "max": [
+        -0.09024711698293686,
+        1.5517783164978027,
+        0.15252433717250824
+      ],
+      "batch": 10,
+      "firstVertex": 2948,
+      "material": "TNT.HairSun"
+    },
+    "TNT.Hair.Left.Lock2": {
+      "family": "Hair",
+      "purpose": "侧发往外翻，不截断眼角下的面颊轮廓",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 260,
+      "min": [
+        -0.20680399239063263,
+        1.2096138000488281,
+        0.04355498403310776
+      ],
+      "max": [
+        -0.1001141369342804,
+        1.5492695569992065,
+        0.1526729166507721
+      ],
+      "batch": 9,
+      "firstVertex": 1848,
+      "material": "TNT.HairLight"
+    },
+    "TNT.Hair.Left.Lock3": {
+      "family": "Hair",
+      "purpose": "侧发往外翻，不截断眼角下的面颊轮廓",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 260,
+      "min": [
+        -0.21581022441387177,
+        1.183142066001892,
+        0.043558500707149506
+      ],
+      "max": [
+        -0.10441888868808746,
+        1.5477546453475952,
+        0.1532592922449112
+      ],
+      "batch": 11,
+      "firstVertex": 0,
+      "material": "TNT.HairShade"
+    },
+    "TNT.Hair.Left.Temple": {
+      "family": "Hair",
+      "purpose": "从耳前贴回耳垂下方，强调颊侧收束",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 170,
+      "min": [
+        -0.15082865953445435,
+        1.2945955991744995,
+        0.03386489301919937
+      ],
+      "max": [
+        -0.08750120550394058,
+        1.5099714994430542,
+        0.08999930322170258
+      ],
+      "batch": 11,
+      "firstVertex": 260,
+      "material": "TNT.HairShade"
+    },
+    "TNT.Hair.Nape.00": {
+      "family": "Hair",
+      "purpose": "枕部顺头型的短束，不延展到背包",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 250,
+      "min": [
+        0.007129480130970478,
+        1.2768099308013916,
+        -0.08109553158283234
+      ],
+      "max": [
+        0.19727621972560883,
+        1.6082326173782349,
+        0.00440456997603178
+      ],
+      "batch": 11,
+      "firstVertex": 430,
+      "material": "TNT.HairShade"
+    },
+    "TNT.Hair.Nape.01": {
+      "family": "Hair",
+      "purpose": "枕部顺头型的短束，不延展到背包",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 250,
+      "min": [
+        0.005428990349173546,
+        1.270047903060913,
+        -0.11294960975646973
+      ],
+      "max": [
+        0.1863899827003479,
+        1.608468770980835,
+        -0.020807482302188873
+      ],
+      "batch": 8,
+      "firstVertex": 2413,
+      "material": "TNT.HairBase"
+    },
+    "TNT.Hair.Nape.02": {
+      "family": "Hair",
+      "purpose": "枕部顺头型的短束，不延展到背包",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 250,
+      "min": [
+        0.002900340361520648,
+        1.260673999786377,
+        -0.14141717553138733
+      ],
+      "max": [
+        0.1664430797100067,
+        1.6087441444396973,
+        -0.028269538655877113
+      ],
+      "batch": 12,
+      "firstVertex": 0,
+      "material": "TNT.HairWine"
+    },
+    "TNT.Hair.Nape.03": {
+      "family": "Hair",
+      "purpose": "枕部顺头型的短束，不延展到背包",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 250,
+      "min": [
+        0.00028291018679738045,
+        1.25731360912323,
+        -0.1649409979581833
+      ],
+      "max": [
+        0.13939723372459412,
+        1.6088900566101074,
+        -0.03225124254822731
+      ],
+      "batch": 11,
+      "firstVertex": 680,
+      "material": "TNT.HairShade"
+    },
+    "TNT.Hair.Nape.04": {
+      "family": "Hair",
+      "purpose": "枕部顺头型的短束，不延展到背包",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 250,
+      "min": [
+        -0.004527060315012932,
+        1.2630627155303955,
+        -0.18257096409797668
+      ],
+      "max": [
+        0.11085119098424911,
+        1.6090154647827148,
+        -0.03545196354389191
+      ],
+      "batch": 8,
+      "firstVertex": 2663,
+      "material": "TNT.HairBase"
+    },
+    "TNT.Hair.Nape.05": {
+      "family": "Hair",
+      "purpose": "枕部顺头型的短束，不延展到背包",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 250,
+      "min": [
+        -0.015652243047952652,
+        1.2726399898529053,
+        -0.19536493718624115
+      ],
+      "max": [
+        0.0769118070602417,
+        1.6090898513793945,
+        -0.03714393824338913
+      ],
+      "batch": 12,
+      "firstVertex": 250,
+      "material": "TNT.HairWine"
+    },
+    "TNT.Hair.Nape.06": {
+      "family": "Hair",
+      "purpose": "枕部顺头型的短束，不延展到背包",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 250,
+      "min": [
+        -0.041999999433755875,
+        1.2772387266159058,
+        -0.19862502813339233
+      ],
+      "max": [
+        0.039467088878154755,
+        1.609020709991455,
+        -0.037828367203474045
+      ],
+      "batch": 11,
+      "firstVertex": 930,
+      "material": "TNT.HairShade"
+    },
+    "TNT.Hair.Nape.07": {
+      "family": "Hair",
+      "purpose": "枕部顺头型的短束，不延展到背包",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 250,
+      "min": [
+        -0.07623115181922913,
+        1.2726259231567383,
+        -0.19354256987571716
+      ],
+      "max": [
+        0.01512871403247118,
+        1.6087915897369385,
+        -0.03728337213397026
+      ],
+      "batch": 8,
+      "firstVertex": 2913,
+      "material": "TNT.HairBase"
+    },
+    "TNT.Hair.Nape.08": {
+      "family": "Hair",
+      "purpose": "枕部顺头型的短束，不延展到背包",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 250,
+      "min": [
+        -0.10968047380447388,
+        1.2630362510681152,
+        -0.1839390993118286
+      ],
+      "max": [
+        0.005263241473585367,
+        1.6085412502288818,
+        -0.03524594381451607
+      ],
+      "batch": 12,
+      "firstVertex": 500,
+      "material": "TNT.HairWine"
+    },
+    "TNT.Hair.Nape.09": {
+      "family": "Hair",
+      "purpose": "枕部顺头型的短束，不延展到背包",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 250,
+      "min": [
+        -0.14141687750816345,
+        1.2572792768478394,
+        -0.1653633862733841
+      ],
+      "max": [
+        -0.0003555611474439502,
+        1.6084526777267456,
+        -0.03233402594923973
+      ],
+      "batch": 11,
+      "firstVertex": 1180,
+      "material": "TNT.HairShade"
+    },
+    "TNT.Hair.Nape.10": {
+      "family": "Hair",
+      "purpose": "枕部顺头型的短束，不延展到背包",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 250,
+      "min": [
+        -0.1662791222333908,
+        1.2606399059295654,
+        -0.13987834751605988
+      ],
+      "max": [
+        -0.0032626898027956486,
+        1.6084179878234863,
+        -0.028650090098381042
+      ],
+      "batch": 8,
+      "firstVertex": 3163,
+      "material": "TNT.HairBase"
+    },
+    "TNT.Hair.Nape.11": {
+      "family": "Hair",
+      "purpose": "枕部顺头型的短束，不延展到背包",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 250,
+      "min": [
+        -0.18469876050949097,
+        1.2700214385986328,
+        -0.1119958683848381
+      ],
+      "max": [
+        -0.005452352575957775,
+        1.6085455417633057,
+        -0.021777203306555748
+      ],
+      "batch": 12,
+      "firstVertex": 750,
+      "material": "TNT.HairWine"
+    },
+    "TNT.Hair.Nape.12": {
+      "family": "Hair",
+      "purpose": "枕部顺头型的短束，不延展到背包",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 250,
+      "min": [
+        -0.19877783954143524,
+        1.2767949104309082,
+        -0.081752248108387
+      ],
+      "max": [
+        -0.00703620258718729,
+        1.6085180044174194,
+        0.003083225339651108
+      ],
+      "batch": 11,
+      "firstVertex": 1430,
+      "material": "TNT.HairShade"
+    },
+    "TNT.Hair.Right.Lock0": {
+      "family": "Hair",
+      "purpose": "侧发往外翻，不截断眼角下的面颊轮廓",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 260,
+      "min": [
+        0.09553924202919006,
+        1.2046215534210205,
+        0.04353293031454086
+      ],
+      "max": [
+        0.18879622220993042,
+        1.5486246347427368,
+        0.15265652537345886
+      ],
+      "batch": 8,
+      "firstVertex": 3413,
+      "material": "TNT.HairBase"
+    },
+    "TNT.Hair.Right.Lock1": {
+      "family": "Hair",
+      "purpose": "侧发往外翻，不截断眼角下的面颊轮廓",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 260,
+      "min": [
+        0.08946298062801361,
+        1.2273342609405518,
+        0.04354671761393547
+      ],
+      "max": [
+        0.19780103862285614,
+        1.5522364377975464,
+        0.15252433717250824
+      ],
+      "batch": 10,
+      "firstVertex": 3208,
+      "material": "TNT.HairSun"
+    },
+    "TNT.Hair.Right.Lock2": {
+      "family": "Hair",
+      "purpose": "侧发往外翻，不截断眼角下的面颊轮廓",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 260,
+      "min": [
+        0.10006456822156906,
+        1.2094208002090454,
+        0.04355498403310776
+      ],
+      "max": [
+        0.2068057358264923,
+        1.5491929054260254,
+        0.1526729166507721
+      ],
+      "batch": 9,
+      "firstVertex": 2108,
+      "material": "TNT.HairLight"
+    },
+    "TNT.Hair.Right.Lock3": {
+      "family": "Hair",
+      "purpose": "侧发往外翻，不截断眼角下的面颊轮廓",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 260,
+      "min": [
+        0.10465738922357559,
+        1.1830437183380127,
+        0.043558500707149506
+      ],
+      "max": [
+        0.2158103585243225,
+        1.547671914100647,
+        0.1532592922449112
+      ],
+      "batch": 11,
+      "firstVertex": 1680,
+      "material": "TNT.HairShade"
+    },
+    "TNT.Hair.Right.Temple": {
+      "family": "Hair",
+      "purpose": "从耳前贴回耳垂下方，强调颊侧收束",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 170,
+      "min": [
+        0.08684620261192322,
+        1.2945705652236938,
+        0.03386489301919937
+      ],
+      "max": [
+        0.14961828291416168,
+        1.509692907333374,
+        0.08999930322170258
+      ],
+      "batch": 11,
+      "firstVertex": 1940,
+      "material": "TNT.HairShade"
+    },
+    "TNT.Hands.Left.Palm": {
+      "family": "Hands",
+      "purpose": "连续掌型，保留手部插槽可供施法",
+      "joints": [
+        "LeftWrist"
+      ],
+      "vertices": 133,
+      "min": [
+        -0.36500000953674316,
+        0.6880000233650208,
+        0.023000000044703484
+      ],
+      "max": [
+        -0.2879999876022339,
+        0.8069999814033508,
+        0.12099999934434891
+      ],
+      "batch": 13,
+      "firstVertex": 0,
+      "material": "TNT.Skin"
+    },
+    "TNT.Hands.Left.Thumb": {
+      "family": "Hands",
+      "purpose": "分出拇指轮廓，远景能读手心朝向",
+      "joints": [
+        "LeftWrist"
+      ],
+      "vertices": 63,
+      "min": [
+        -0.3335697650909424,
+        0.7284069061279297,
+        0.07518336176872253
+      ],
+      "max": [
+        -0.3004324734210968,
+        0.7768117785453796,
+        0.12439969182014465
+      ],
+      "batch": 13,
+      "firstVertex": 133,
+      "material": "TNT.Skin"
+    },
+    "TNT.Hands.Right.Palm": {
+      "family": "Hands",
+      "purpose": "连续掌型，保留手部插槽可供施法",
+      "joints": [
+        "RightWrist"
+      ],
+      "vertices": 133,
+      "min": [
+        0.2879999876022339,
+        0.6880000233650208,
+        0.023000000044703484
+      ],
+      "max": [
+        0.36500000953674316,
+        0.8069999814033508,
+        0.12099999934434891
+      ],
+      "batch": 13,
+      "firstVertex": 196,
+      "material": "TNT.Skin"
+    },
+    "TNT.Hands.Right.Thumb": {
+      "family": "Hands",
+      "purpose": "分出拇指轮廓，远景能读手心朝向",
+      "joints": [
+        "RightWrist"
+      ],
+      "vertices": 63,
+      "min": [
+        0.3004324734210968,
+        0.7284069061279297,
+        0.07518336176872253
+      ],
+      "max": [
+        0.3335697650909424,
+        0.7768117785453796,
+        0.12439969182014465
+      ],
+      "batch": 13,
+      "firstVertex": 329,
+      "material": "TNT.Skin"
+    },
+    "TNT.Head.Ear.Left": {
+      "family": "Head",
+      "purpose": "人形耳廓，在鬓发之后",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 200,
+      "min": [
+        -0.137246772646904,
+        1.3300024271011353,
+        -0.01377580501139164
+      ],
+      "max": [
+        -0.10075323283672333,
+        1.3879976272583008,
+        0.015775805339217186
+      ],
+      "batch": 13,
+      "firstVertex": 392,
+      "material": "TNT.Skin"
+    },
+    "TNT.Head.Ear.Right": {
+      "family": "Head",
+      "purpose": "人形耳廓，在鬓发之后",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 200,
+      "min": [
+        0.10075323283672333,
+        1.3300024271011353,
+        -0.01377580501139164
+      ],
+      "max": [
+        0.137246772646904,
+        1.3879976272583008,
+        0.015775805339217186
+      ],
+      "batch": 13,
+      "firstVertex": 592,
+      "material": "TNT.Skin"
+    },
+    "TNT.Head.Face": {
+      "family": "Head",
+      "purpose": "红色虹膜、双高光和眉口共用一层脸部 UV，无五官贴片",
+      "joints": [
+        "Head"
+      ],
+      "vertices": 4506,
+      "min": [
+        -0.14225925505161285,
+        1.246999979019165,
+        -0.14900000393390656
+      ],
+      "max": [
+        0.14225925505161285,
+        1.5889999866485596,
+        0.14807242155075073
+      ],
+      "batch": 14,
+      "firstVertex": 0,
+      "material": "TNT.Face"
+    },
+    "TNT.Head.Neck": {
+      "family": "Head",
+      "purpose": "颈部连接，不承载发束",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 136,
+      "min": [
+        -0.061000000685453415,
+        1.1449999809265137,
+        -0.05999999865889549
+      ],
+      "max": [
+        0.061000000685453415,
+        1.305999994277954,
+        0.05999999865889549
+      ],
+      "batch": 13,
+      "firstVertex": 792,
+      "material": "TNT.Skin"
+    },
+    "TNT.Legs.Left.Chain": {
+      "family": "Legs",
+      "purpose": "另一边的垂链",
+      "joints": [
+        "LeftKnee"
+      ],
+      "vertices": 35,
+      "min": [
+        -0.16391818225383759,
+        0.22927802801132202,
+        0.06440483778715134
+      ],
+      "max": [
+        -0.10449088364839554,
+        0.2965928018093109,
+        0.07755611091852188
+      ],
+      "batch": 1,
+      "firstVertex": 3484,
+      "material": "TNT.Brass"
+    },
+    "TNT.Legs.Left.Charm.enamel": {
+      "family": "Legs",
+      "purpose": "腿带中心扣",
+      "joints": [
+        "LeftHip"
+      ],
+      "vertices": 392,
+      "min": [
+        -0.11153999716043472,
+        0.5814312696456909,
+        0.08342000097036362
+      ],
+      "max": [
+        -0.08045999705791473,
+        0.609520673751831,
+        0.09055999666452408
+      ],
+      "batch": 15,
+      "firstVertex": 0,
+      "material": "TNT.Glass"
+    },
+    "TNT.Legs.Left.Charm.gold": {
+      "family": "Legs",
+      "purpose": "腿带中心扣",
+      "joints": [
+        "LeftHip"
+      ],
+      "vertices": 392,
+      "min": [
+        -0.11699999868869781,
+        0.5763124823570251,
+        0.0794299989938736
+      ],
+      "max": [
+        -0.07500000298023224,
+        0.6142711639404297,
+        0.08657000213861465
+      ],
+      "batch": 1,
+      "firstVertex": 3519,
+      "material": "TNT.Brass"
+    },
+    "TNT.Legs.Left.Drop.enamel": {
+      "family": "Legs",
+      "purpose": "袜口心形垂饰",
+      "joints": [
+        "LeftKnee"
+      ],
+      "vertices": 392,
+      "min": [
+        -0.17136000096797943,
+        0.2162874937057495,
+        0.07528000324964523
+      ],
+      "max": [
+        -0.15063999593257904,
+        0.23501376807689667,
+        0.08004000037908554
+      ],
+      "batch": 3,
+      "firstVertex": 1336,
+      "material": "TNT.Frost"
+    },
+    "TNT.Legs.Left.Drop.gold": {
+      "family": "Legs",
+      "purpose": "袜口心形垂饰",
+      "joints": [
+        "LeftKnee"
+      ],
+      "vertices": 392,
+      "min": [
+        -0.17499999701976776,
+        0.21287499368190765,
+        0.07261999696493149
+      ],
+      "max": [
+        -0.1469999998807907,
+        0.23818077147006989,
+        0.07738000154495239
+      ],
+      "batch": 1,
+      "firstVertex": 3911,
+      "material": "TNT.Brass"
+    },
+    "TNT.Legs.Left.Grosgrain": {
+      "family": "Legs",
+      "purpose": "袜口缎带压住褶皱",
+      "joints": [
+        "LeftKnee"
+      ],
+      "vertices": 120,
+      "min": [
+        -0.1850000023841858,
+        0.2809999883174896,
+        -0.07500000298023224
+      ],
+      "max": [
+        -0.03700000047683716,
+        0.3009999990463257,
+        0.07500000298023224
+      ],
+      "batch": 5,
+      "firstVertex": 1088,
+      "material": "TNT.Cranberry"
+    },
+    "TNT.Legs.Left.HeartBand": {
+      "family": "Legs",
+      "purpose": "按正视稿放在角色左侧的扣带",
+      "joints": [
+        "LeftHip"
+      ],
+      "vertices": 88,
+      "min": [
+        -0.16099999845027924,
+        0.5789999961853027,
+        -0.057999998331069946
+      ],
+      "max": [
+        -0.027000000700354576,
+        0.6129999756813049,
+        0.07999999821186066
+      ],
+      "batch": 0,
+      "firstVertex": 1451,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Legs.Left.Leg": {
+      "family": "Legs",
+      "purpose": "短裤内收口到袜口的连续腿面，膝前后相邻双权重",
+      "joints": [
+        "LeftHip",
+        "LeftKnee"
+      ],
+      "vertices": 376,
+      "min": [
+        -0.16200000047683716,
+        0.17000000178813934,
+        -0.07900000363588333
+      ],
+      "max": [
+        -0.014000000432133675,
+        0.7250000238418579,
+        0.07699999958276749
+      ],
+      "batch": 13,
+      "firstVertex": 928,
+      "material": "TNT.Skin"
+    },
+    "TNT.Legs.Left.Socks": {
+      "family": "Legs",
+      "purpose": "堆叠袜口走不同斜向，避免直筒轮廓",
+      "joints": [
+        "LeftKnee"
+      ],
+      "vertices": 885,
+      "min": [
+        -0.19934824109077454,
+        0.12399999797344208,
+        -0.08256135880947113
+      ],
+      "max": [
+        -0.03390054032206535,
+        0.34597572684288025,
+        0.08683499693870544
+      ],
+      "batch": 2,
+      "firstVertex": 2516,
+      "material": "TNT.Milk"
+    },
+    "TNT.Legs.Right.Grosgrain": {
+      "family": "Legs",
+      "purpose": "袜口缎带压住褶皱",
+      "joints": [
+        "RightKnee"
+      ],
+      "vertices": 120,
+      "min": [
+        0.03700000047683716,
+        0.2809999883174896,
+        -0.07500000298023224
+      ],
+      "max": [
+        0.1850000023841858,
+        0.3009999990463257,
+        0.07500000298023224
+      ],
+      "batch": 5,
+      "firstVertex": 1208,
+      "material": "TNT.Cranberry"
+    },
+    "TNT.Legs.Right.Knot.eye.Brass": {
+      "family": "Legs",
+      "purpose": "眼形徽记：从正面识发结、从背面识书包",
+      "joints": [
+        "RightKnee"
+      ],
+      "vertices": 560,
+      "min": [
+        0.08444000035524368,
+        0.27051910758018494,
+        0.08899799734354019
+      ],
+      "max": [
+        0.13955999910831451,
+        0.3034808933734894,
+        0.09300199896097183
+      ],
+      "batch": 1,
+      "firstVertex": 4303,
+      "material": "TNT.Brass"
+    },
+    "TNT.Legs.Right.Knot.eye.Ink": {
+      "family": "Legs",
+      "purpose": "眼形徽记：从正面识发结、从背面识书包",
+      "joints": [
+        "RightKnee"
+      ],
+      "vertices": 560,
+      "min": [
+        0.08701399713754654,
+        0.272058367729187,
+        0.0906360000371933
+      ],
+      "max": [
+        0.13698600232601166,
+        0.3019416332244873,
+        0.09464000165462494
+      ],
+      "batch": 4,
+      "firstVertex": 1936,
+      "material": "TNT.Ink"
+    },
+    "TNT.Legs.Right.Knot.eye.Milk": {
+      "family": "Legs",
+      "purpose": "眼形徽记：从正面识发结、从背面识书包",
+      "joints": [
+        "RightKnee"
+      ],
+      "vertices": 560,
+      "min": [
+        0.09093999862670898,
+        0.2744061052799225,
+        0.0922740027308464
+      ],
+      "max": [
+        0.13305999338626862,
+        0.29959386587142944,
+        0.09627799689769745
+      ],
+      "batch": 2,
+      "firstVertex": 3401,
+      "material": "TNT.Milk"
+    },
+    "TNT.Legs.Right.Knot.glint": {
+      "family": "Legs",
+      "purpose": "小高光提示徽章凸面",
+      "joints": [
+        "RightKnee"
+      ],
+      "vertices": 200,
+      "min": [
+        0.11349160969257355,
+        0.2883262038230896,
+        0.09930410236120224
+      ],
+      "max": [
+        0.11773638427257538,
+        0.2934737801551819,
+        0.10063589364290237
+      ],
+      "batch": 2,
+      "firstVertex": 3961,
+      "material": "TNT.Milk"
+    },
+    "TNT.Legs.Right.Knot.glintSmall": {
+      "family": "Legs",
+      "purpose": "虹膜下半反光",
+      "joints": [
+        "RightKnee"
+      ],
+      "vertices": 80,
+      "min": [
+        0.10638458281755447,
+        0.2826060950756073,
+        0.0989973172545433
+      ],
+      "max": [
+        0.10846341401338577,
+        0.2848939001560211,
+        0.10063068568706512
+      ],
+      "batch": 3,
+      "firstVertex": 1728,
+      "material": "TNT.Frost"
+    },
+    "TNT.Legs.Right.Knot.iris.Cranberry1": {
+      "family": "Legs",
+      "purpose": "眼形徽记：从正面识发结、从背面识书包",
+      "joints": [
+        "RightKnee"
+      ],
+      "vertices": 208,
+      "min": [
+        0.10273640602827072,
+        0.2766313850879669,
+        0.09505603462457657
+      ],
+      "max": [
+        0.12126359343528748,
+        0.2973686158657074,
+        0.0984879657626152
+      ],
+      "batch": 5,
+      "firstVertex": 1328,
+      "material": "TNT.Cranberry"
+    },
+    "TNT.Legs.Right.Knot.iris.Ink0": {
+      "family": "Legs",
+      "purpose": "眼形徽记：从正面识发结、从背面识书包",
+      "joints": [
+        "RightKnee"
+      ],
+      "vertices": 208,
+      "min": [
+        0.10138805955648422,
+        0.2751222252845764,
+        0.09396403282880783
+      ],
+      "max": [
+        0.12261193990707397,
+        0.2988777756690979,
+        0.09739596396684647
+      ],
+      "batch": 4,
+      "firstVertex": 2496,
+      "material": "TNT.Ink"
+    },
+    "TNT.Legs.Right.Knot.iris.Ink2": {
+      "family": "Legs",
+      "purpose": "眼形徽记：从正面识发结、从背面识书包",
+      "joints": [
+        "RightKnee"
+      ],
+      "vertices": 200,
+      "min": [
+        0.10655669867992401,
+        0.28090739250183105,
+        0.0961480364203453
+      ],
+      "max": [
+        0.11744330078363419,
+        0.29309260845184326,
+        0.09957996010780334
+      ],
+      "batch": 4,
+      "firstVertex": 2704,
+      "material": "TNT.Ink"
+    },
+    "TNT.Legs.Right.Knot.knot": {
+      "family": "Legs",
+      "purpose": "一侧袜口小蝴蝶结",
+      "joints": [
+        "RightKnee"
+      ],
+      "vertices": 200,
+      "min": [
+        0.09885584563016891,
+        0.26696106791496277,
+        0.05203783139586449
+      ],
+      "max": [
+        0.12514415383338928,
+        0.301038920879364,
+        0.08596216887235641
+      ],
+      "batch": 0,
+      "firstVertex": 1539,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Legs.Right.Knot.Left": {
+      "family": "Legs",
+      "purpose": "一侧袜口小蝴蝶结",
+      "joints": [
+        "RightKnee"
+      ],
+      "vertices": 265,
+      "min": [
+        0.04909408092498779,
+        0.26594001054763794,
+        0.05031732842326164
+      ],
+      "max": [
+        0.10852959752082825,
+        0.3249799907207489,
+        0.08934730291366577
+      ],
+      "batch": 6,
+      "firstVertex": 970,
+      "material": "TNT.Bow"
+    },
+    "TNT.Legs.Right.Knot.Pintuck.Left-1": {
+      "family": "Legs",
+      "purpose": "蝴蝶结捏褶压线收束于中央，保持前后体积",
+      "joints": [
+        "RightKnee"
+      ],
+      "vertices": 91,
+      "min": [
+        0.06364860385656357,
+        0.2796243727207184,
+        0.0819268524646759
+      ],
+      "max": [
+        0.1037454679608345,
+        0.2838398814201355,
+        0.08661454170942307
+      ],
+      "batch": 0,
+      "firstVertex": 1739,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Legs.Right.Knot.Pintuck.Left1": {
+      "family": "Legs",
+      "purpose": "蝴蝶结捏褶压线收束于中央，保持前后体积",
+      "joints": [
+        "RightKnee"
+      ],
+      "vertices": 91,
+      "min": [
+        0.06360720098018646,
+        0.2869844138622284,
+        0.07772652804851532
+      ],
+      "max": [
+        0.10384896397590637,
+        0.3059062361717224,
+        0.08241468667984009
+      ],
+      "batch": 0,
+      "firstVertex": 1830,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Legs.Right.Knot.Pintuck.Right-1": {
+      "family": "Legs",
+      "purpose": "蝴蝶结捏褶压线收束于中央，保持前后体积",
+      "joints": [
+        "RightKnee"
+      ],
+      "vertices": 91,
+      "min": [
+        0.1202545315027237,
+        0.2796243727207184,
+        0.0819268524646759
+      ],
+      "max": [
+        0.16035139560699463,
+        0.2838398814201355,
+        0.08661454170942307
+      ],
+      "batch": 0,
+      "firstVertex": 1921,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Legs.Right.Knot.Pintuck.Right1": {
+      "family": "Legs",
+      "purpose": "蝴蝶结捏褶压线收束于中央，保持前后体积",
+      "joints": [
+        "RightKnee"
+      ],
+      "vertices": 91,
+      "min": [
+        0.12015103548765182,
+        0.2869844138622284,
+        0.07772652804851532
+      ],
+      "max": [
+        0.16039279103279114,
+        0.3059062361717224,
+        0.08241468667984009
+      ],
+      "batch": 0,
+      "firstVertex": 2012,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Legs.Right.Knot.Right": {
+      "family": "Legs",
+      "purpose": "一侧袜口小蝴蝶结",
+      "joints": [
+        "RightKnee"
+      ],
+      "vertices": 265,
+      "min": [
+        0.11547040194272995,
+        0.26594001054763794,
+        0.05031732842326164
+      ],
+      "max": [
+        0.174905925989151,
+        0.3249799907207489,
+        0.08934730291366577
+      ],
+      "batch": 6,
+      "firstVertex": 1235,
+      "material": "TNT.Bow"
+    },
+    "TNT.Legs.Right.Leg": {
+      "family": "Legs",
+      "purpose": "短裤内收口到袜口的连续腿面，膝前后相邻双权重",
+      "joints": [
+        "RightHip",
+        "RightKnee"
+      ],
+      "vertices": 376,
+      "min": [
+        0.014000000432133675,
+        0.17000000178813934,
+        -0.07900000363588333
+      ],
+      "max": [
+        0.16200000047683716,
+        0.7250000238418579,
+        0.07699999958276749
+      ],
+      "batch": 13,
+      "firstVertex": 1304,
+      "material": "TNT.Skin"
+    },
+    "TNT.Legs.Right.Patch-1": {
+      "family": "Legs",
+      "purpose": "另一侧膝盖交叉贴布",
+      "joints": [
+        "RightHip",
+        "RightKnee"
+      ],
+      "vertices": 56,
+      "min": [
+        0.07697326689958572,
+        0.4249045252799988,
+        0.0681992918252945
+      ],
+      "max": [
+        0.12356051057577133,
+        0.4784812927246094,
+        0.080949567258358
+      ],
+      "batch": 16,
+      "firstVertex": 0,
+      "material": "TNT.Satin"
+    },
+    "TNT.Legs.Right.Patch1": {
+      "family": "Legs",
+      "purpose": "另一侧膝盖交叉贴布",
+      "joints": [
+        "RightHip",
+        "RightKnee"
+      ],
+      "vertices": 56,
+      "min": [
+        0.07706136256456375,
+        0.42436864972114563,
+        0.06818468123674393
+      ],
+      "max": [
+        0.12367475777864456,
+        0.47793394327163696,
+        0.080949567258358
+      ],
+      "batch": 17,
+      "firstVertex": 0,
+      "material": "TNT.Blush"
+    },
+    "TNT.Legs.Right.Socks": {
+      "family": "Legs",
+      "purpose": "堆叠袜口走不同斜向，避免直筒轮廓",
+      "joints": [
+        "RightKnee"
+      ],
+      "vertices": 878,
+      "min": [
+        0.03390054032206535,
+        0.12399999797344208,
+        -0.08256135880947113
+      ],
+      "max": [
+        0.19934824109077454,
+        0.34597572684288025,
+        0.08683499693870544
+      ],
+      "batch": 2,
+      "firstVertex": 4161,
+      "material": "TNT.Milk"
+    },
+    "TNT.Pack.Bag": {
+      "family": "Pack",
+      "purpose": "紫色独眼背包作为后视主标，保留双尾之间的阅读空隙",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 596,
+      "min": [
+        -0.13199999928474426,
+        0.9070063829421997,
+        -0.2199999988079071
+      ],
+      "max": [
+        0.13199999928474426,
+        1.1909935474395752,
+        -0.08799999952316284
+      ],
+      "batch": 18,
+      "firstVertex": 0,
+      "material": "TNT.Bag"
+    },
+    "TNT.Pack.Gem.enamel": {
+      "family": "Pack",
+      "purpose": "背包金色坠扣",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 392,
+      "min": [
+        -0.014800000004470348,
+        1.1181249618530273,
+        -0.2282000035047531
+      ],
+      "max": [
+        0.014800000004470348,
+        1.1448768377304077,
+        -0.22139999270439148
+      ],
+      "batch": 3,
+      "firstVertex": 1808,
+      "material": "TNT.Frost"
+    },
+    "TNT.Pack.Gem.gold": {
+      "family": "Pack",
+      "purpose": "背包金色坠扣",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 392,
+      "min": [
+        -0.019999999552965164,
+        1.1132500171661377,
+        -0.22439999878406525
+      ],
+      "max": [
+        0.019999999552965164,
+        1.149401068687439,
+        -0.2176000028848648
+      ],
+      "batch": 1,
+      "firstVertex": 4863,
+      "material": "TNT.Brass"
+    },
+    "TNT.Pack.Handle": {
+      "family": "Pack",
+      "purpose": "提手与肩带分离",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 144,
+      "min": [
+        -0.051739275455474854,
+        1.1769105195999146,
+        -0.15319888293743134
+      ],
+      "max": [
+        0.051739275455474854,
+        1.2304246425628662,
+        -0.12429478764533997
+      ],
+      "batch": 18,
+      "firstVertex": 596,
+      "material": "TNT.Bag"
+    },
+    "TNT.Pack.Heart.Left.enamel": {
+      "family": "Pack",
+      "purpose": "成对珐琅金坠",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 392,
+      "min": [
+        -0.1472799926996231,
+        0.9097375273704529,
+        -0.2319200038909912
+      ],
+      "max": [
+        -0.11472000181674957,
+        0.9391645193099976,
+        -0.22443999350070953
+      ],
+      "batch": 16,
+      "firstVertex": 56,
+      "material": "TNT.Satin"
+    },
+    "TNT.Pack.Heart.Left.gold": {
+      "family": "Pack",
+      "purpose": "成对珐琅金坠",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 392,
+      "min": [
+        -0.15299999713897705,
+        0.9043750166893005,
+        -0.22774000465869904
+      ],
+      "max": [
+        -0.10899999737739563,
+        0.9441412091255188,
+        -0.22025999426841736
+      ],
+      "batch": 1,
+      "firstVertex": 5255,
+      "material": "TNT.Brass"
+    },
+    "TNT.Pack.Heart.Right.enamel": {
+      "family": "Pack",
+      "purpose": "成对珐琅金坠",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 392,
+      "min": [
+        0.11472000181674957,
+        0.9097375273704529,
+        -0.2319200038909912
+      ],
+      "max": [
+        0.1472799926996231,
+        0.9391645193099976,
+        -0.22443999350070953
+      ],
+      "batch": 16,
+      "firstVertex": 448,
+      "material": "TNT.Satin"
+    },
+    "TNT.Pack.Heart.Right.gold": {
+      "family": "Pack",
+      "purpose": "成对珐琅金坠",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 392,
+      "min": [
+        0.10899999737739563,
+        0.9043750166893005,
+        -0.22774000465869904
+      ],
+      "max": [
+        0.15299999713897705,
+        0.9441412091255188,
+        -0.22025999426841736
+      ],
+      "batch": 1,
+      "firstVertex": 5647,
+      "material": "TNT.Brass"
+    },
+    "TNT.Pack.Mystic.eye.Brass": {
+      "family": "Pack",
+      "purpose": "眼形徽记：从正面识发结、从背面识书包",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 560,
+      "min": [
+        -0.0943399965763092,
+        0.9655846953392029,
+        -0.2508530020713806
+      ],
+      "max": [
+        0.0943399965763092,
+        1.0784152746200562,
+        -0.2371470034122467
+      ],
+      "batch": 1,
+      "firstVertex": 6039,
+      "material": "TNT.Brass"
+    },
+    "TNT.Pack.Mystic.eye.Ink": {
+      "family": "Pack",
+      "purpose": "眼形徽记：从正面识发结、从背面识书包",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 560,
+      "min": [
+        -0.08552899956703186,
+        0.9708536863327026,
+        -0.2564600110054016
+      ],
+      "max": [
+        0.08552899956703186,
+        1.0731463432312012,
+        -0.2427539974451065
+      ],
+      "batch": 4,
+      "firstVertex": 2904,
+      "material": "TNT.Ink"
+    },
+    "TNT.Pack.Mystic.eye.Milk": {
+      "family": "Pack",
+      "purpose": "眼形徽记：从正面识发结、从背面识书包",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 560,
+      "min": [
+        -0.07208999991416931,
+        0.9788901805877686,
+        -0.2620669901371002
+      ],
+      "max": [
+        0.07208999991416931,
+        1.0651098489761353,
+        -0.2483610063791275
+      ],
+      "batch": 2,
+      "firstVertex": 5039,
+      "material": "TNT.Milk"
+    },
+    "TNT.Pack.Mystic.glint": {
+      "family": "Pack",
+      "purpose": "小高光提示徽章凸面",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 200,
+      "min": [
+        0.005105904769152403,
+        1.02653968334198,
+        -0.27698442339897156
+      ],
+      "max": [
+        0.019636094570159912,
+        1.04416024684906,
+        -0.2724255919456482
+      ],
+      "batch": 2,
+      "firstVertex": 5599,
+      "material": "TNT.Milk"
+    },
+    "TNT.Pack.Mystic.glintSmall": {
+      "family": "Pack",
+      "purpose": "虹膜下半反光",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 80,
+      "min": [
+        -0.019221993163228035,
+        1.006959319114685,
+        -0.27696657180786133
+      ],
+      "max": [
+        -0.012106006033718586,
+        1.014790654182434,
+        -0.271375447511673
+      ],
+      "batch": 3,
+      "firstVertex": 2200,
+      "material": "TNT.Frost"
+    },
+    "TNT.Pack.Mystic.iris.Ink0": {
+      "family": "Pack",
+      "purpose": "眼形徽记：从正面识发结、从背面识书包",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 208,
+      "min": [
+        -0.03632547706365585,
+        0.9813414812088013,
+        -0.2658938765525818
+      ],
+      "max": [
+        0.03632547706365585,
+        1.0626585483551025,
+        -0.25414612889289856
+      ],
+      "batch": 4,
+      "firstVertex": 3464,
+      "material": "TNT.Ink"
+    },
+    "TNT.Pack.Mystic.iris.Ink2": {
+      "family": "Pack",
+      "purpose": "眼形徽记：从正面识发结、从背面识书包",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 200,
+      "min": [
+        -0.018632832914590836,
+        1.001144528388977,
+        -0.2733698785305023
+      ],
+      "max": [
+        0.018632832914590836,
+        1.0428555011749268,
+        -0.2616221308708191
+      ],
+      "batch": 4,
+      "firstVertex": 3672,
+      "material": "TNT.Ink"
+    },
+    "TNT.Pack.Mystic.iris.Violet1": {
+      "family": "Pack",
+      "purpose": "眼形徽记：从正面识发结、从背面识书包",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 208,
+      "min": [
+        -0.031710006296634674,
+        0.9865074753761292,
+        -0.26963186264038086
+      ],
+      "max": [
+        0.031710006296634674,
+        1.0574924945831299,
+        -0.25788411498069763
+      ],
+      "batch": 19,
+      "firstVertex": 0,
+      "material": "TNT.Violet"
+    },
+    "TNT.Pack.Mystic.Spur00": {
+      "family": "Pack",
+      "purpose": "十二枚铆钉围绕背眼图案",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 68,
+      "min": [
+        -0.004999999888241291,
+        1.0800005197525024,
+        -0.2475000023841858
+      ],
+      "max": [
+        0.004999999888241291,
+        1.0919995307922363,
+        -0.23849999904632568
+      ],
+      "batch": 1,
+      "firstVertex": 6599,
+      "material": "TNT.Brass"
+    },
+    "TNT.Pack.Mystic.Spur01": {
+      "family": "Pack",
+      "purpose": "十二枚铆钉围绕背眼图案",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 68,
+      "min": [
+        -0.057999998331069946,
+        1.0714261531829834,
+        -0.2475000023841858
+      ],
+      "max": [
+        -0.04800000041723251,
+        1.0834251642227173,
+        -0.23849999904632568
+      ],
+      "batch": 1,
+      "firstVertex": 6667,
+      "material": "TNT.Brass"
+    },
+    "TNT.Pack.Mystic.Spur02": {
+      "family": "Pack",
+      "purpose": "十二枚铆钉围绕背眼图案",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 68,
+      "min": [
+        -0.09679869562387466,
+        1.048000454902649,
+        -0.2475000023841858
+      ],
+      "max": [
+        -0.08679869025945663,
+        1.0599994659423828,
+        -0.23849999904632568
+      ],
+      "batch": 1,
+      "firstVertex": 6735,
+      "material": "TNT.Brass"
+    },
+    "TNT.Pack.Mystic.Spur03": {
+      "family": "Pack",
+      "purpose": "十二枚铆钉围绕背眼图案",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 68,
+      "min": [
+        -0.11100000143051147,
+        1.016000509262085,
+        -0.2475000023841858
+      ],
+      "max": [
+        -0.10100000351667404,
+        1.0279995203018188,
+        -0.23849999904632568
+      ],
+      "batch": 1,
+      "firstVertex": 6803,
+      "material": "TNT.Brass"
+    },
+    "TNT.Pack.Mystic.Spur04": {
+      "family": "Pack",
+      "purpose": "十二枚铆钉围绕背眼图案",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 68,
+      "min": [
+        -0.09679869562387466,
+        0.9840005040168762,
+        -0.2475000023841858
+      ],
+      "max": [
+        -0.08679869025945663,
+        0.9959995150566101,
+        -0.23849999904632568
+      ],
+      "batch": 1,
+      "firstVertex": 6871,
+      "material": "TNT.Brass"
+    },
+    "TNT.Pack.Mystic.Spur05": {
+      "family": "Pack",
+      "purpose": "十二枚铆钉围绕背眼图案",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 68,
+      "min": [
+        -0.057999998331069946,
+        0.9605748653411865,
+        -0.2475000023841858
+      ],
+      "max": [
+        -0.04800000041723251,
+        0.9725738763809204,
+        -0.23849999904632568
+      ],
+      "batch": 1,
+      "firstVertex": 6939,
+      "material": "TNT.Brass"
+    },
+    "TNT.Pack.Mystic.Spur06": {
+      "family": "Pack",
+      "purpose": "十二枚铆钉围绕背眼图案",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 68,
+      "min": [
+        -0.004999999888241291,
+        0.9520004987716675,
+        -0.2475000023841858
+      ],
+      "max": [
+        0.004999999888241291,
+        0.9639995098114014,
+        -0.23849999904632568
+      ],
+      "batch": 1,
+      "firstVertex": 7007,
+      "material": "TNT.Brass"
+    },
+    "TNT.Pack.Mystic.Spur07": {
+      "family": "Pack",
+      "purpose": "十二枚铆钉围绕背眼图案",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 68,
+      "min": [
+        0.04800000041723251,
+        0.9605748653411865,
+        -0.2475000023841858
+      ],
+      "max": [
+        0.057999998331069946,
+        0.9725738763809204,
+        -0.23849999904632568
+      ],
+      "batch": 1,
+      "firstVertex": 7075,
+      "material": "TNT.Brass"
+    },
+    "TNT.Pack.Mystic.Spur08": {
+      "family": "Pack",
+      "purpose": "十二枚铆钉围绕背眼图案",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 68,
+      "min": [
+        0.08679869025945663,
+        0.9840005040168762,
+        -0.2475000023841858
+      ],
+      "max": [
+        0.09679869562387466,
+        0.9959995150566101,
+        -0.23849999904632568
+      ],
+      "batch": 1,
+      "firstVertex": 7143,
+      "material": "TNT.Brass"
+    },
+    "TNT.Pack.Mystic.Spur09": {
+      "family": "Pack",
+      "purpose": "十二枚铆钉围绕背眼图案",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 68,
+      "min": [
+        0.10100000351667404,
+        1.016000509262085,
+        -0.2475000023841858
+      ],
+      "max": [
+        0.11100000143051147,
+        1.0279995203018188,
+        -0.23849999904632568
+      ],
+      "batch": 1,
+      "firstVertex": 7211,
+      "material": "TNT.Brass"
+    },
+    "TNT.Pack.Mystic.Spur10": {
+      "family": "Pack",
+      "purpose": "十二枚铆钉围绕背眼图案",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 68,
+      "min": [
+        0.08679869025945663,
+        1.048000454902649,
+        -0.2475000023841858
+      ],
+      "max": [
+        0.09679869562387466,
+        1.0599994659423828,
+        -0.23849999904632568
+      ],
+      "batch": 1,
+      "firstVertex": 7279,
+      "material": "TNT.Brass"
+    },
+    "TNT.Pack.Mystic.Spur11": {
+      "family": "Pack",
+      "purpose": "十二枚铆钉围绕背眼图案",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 68,
+      "min": [
+        0.04800000041723251,
+        1.0714261531829834,
+        -0.2475000023841858
+      ],
+      "max": [
+        0.057999998331069946,
+        1.0834251642227173,
+        -0.23849999904632568
+      ],
+      "batch": 1,
+      "firstVertex": 7347,
+      "material": "TNT.Brass"
+    },
+    "TNT.Pack.Pocket": {
+      "family": "Pack",
+      "purpose": "前袋分层托起背眼",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 368,
+      "min": [
+        -0.11601746827363968,
+        0.9340037703514099,
+        -0.24073126912117004
+      ],
+      "max": [
+        0.11601746827363968,
+        1.0979962348937988,
+        -0.17726872861385345
+      ],
+      "batch": 20,
+      "firstVertex": 0,
+      "material": "TNT.Lilac"
+    },
+    "TNT.Pack.Tassel.Left": {
+      "family": "Pack",
+      "purpose": "背包下缘短流苏",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 35,
+      "min": [
+        -0.1427684724330902,
+        0.9317240118980408,
+        -0.22694136202335358
+      ],
+      "max": [
+        -0.11630137264728546,
+        1.043806791305542,
+        -0.16702568531036377
+      ],
+      "batch": 1,
+      "firstVertex": 7415,
+      "material": "TNT.Brass"
+    },
+    "TNT.Pack.Tassel.Right": {
+      "family": "Pack",
+      "purpose": "背包下缘短流苏",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 35,
+      "min": [
+        0.11630137264728546,
+        0.9317240118980408,
+        -0.22694136202335358
+      ],
+      "max": [
+        0.1427684724330902,
+        1.043806791305542,
+        -0.16702568531036377
+      ],
+      "batch": 1,
+      "firstVertex": 7450,
+      "material": "TNT.Brass"
+    },
+    "TNT.Pack.Zip.0": {
+      "family": "Pack",
+      "purpose": "上下包袋边缘的拉链包边",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 483,
+      "min": [
+        -0.13770000636577606,
+        0.9032999873161316,
+        -0.16820430755615234
+      ],
+      "max": [
+        0.13770000636577606,
+        1.194699764251709,
+        -0.1617957055568695
+      ],
+      "batch": 19,
+      "firstVertex": 208,
+      "material": "TNT.Violet"
+    },
+    "TNT.Pack.Zip.1": {
+      "family": "Pack",
+      "purpose": "上下包袋边缘的拉链包边",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 483,
+      "min": [
+        -0.1177000030875206,
+        0.9322999715805054,
+        -0.22320429980754852
+      ],
+      "max": [
+        0.1177000030875206,
+        1.0976998805999756,
+        -0.21679569780826569
+      ],
+      "batch": 18,
+      "firstVertex": 740,
+      "material": "TNT.Bag"
+    },
+    "TNT.Pack.ZipHook": {
+      "family": "Pack",
+      "purpose": "拉链心坠的挂绳",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 49,
+      "min": [
+        -0.010600000619888306,
+        1.1369104385375977,
+        -0.2252470701932907
+      ],
+      "max": [
+        0.002447703620418906,
+        1.1907296180725098,
+        -0.19621431827545166
+      ],
+      "batch": 1,
+      "firstVertex": 7485,
+      "material": "TNT.Brass"
+    },
+    "TNT.Shoe.Left.Clasp.enamel": {
+      "family": "Shoe",
+      "purpose": "鞋带外侧金扣",
+      "joints": [
+        "LeftAnkle"
+      ],
+      "vertices": 392,
+      "min": [
+        -0.18362000584602356,
+        0.13698124885559082,
+        0.06125999987125397
+      ],
+      "max": [
+        -0.1643799990415573,
+        0.15436993539333344,
+        0.06567999720573425
+      ],
+      "batch": 3,
+      "firstVertex": 2280,
+      "material": "TNT.Frost"
+    },
+    "TNT.Shoe.Left.Clasp.gold": {
+      "family": "Shoe",
+      "purpose": "鞋带外侧金扣",
+      "joints": [
+        "LeftAnkle"
+      ],
+      "vertices": 392,
+      "min": [
+        -0.18700000643730164,
+        0.13381250202655792,
+        0.058789998292922974
+      ],
+      "max": [
+        -0.16099999845027924,
+        0.15731070935726166,
+        0.06321000307798386
+      ],
+      "batch": 1,
+      "firstVertex": 7534,
+      "material": "TNT.Brass"
+    },
+    "TNT.Shoe.Left.Heel": {
+      "family": "Shoe",
+      "purpose": "鞋跟横带把鞋面和鞋后拉环连接起来",
+      "joints": [
+        "LeftAnkle"
+      ],
+      "vertices": 104,
+      "min": [
+        -0.1889999955892563,
+        0.08500000089406967,
+        -0.0820000022649765
+      ],
+      "max": [
+        -0.05299999937415123,
+        0.11299999803304672,
+        0.08399999886751175
+      ],
+      "batch": 0,
+      "firstVertex": 2103,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Shoe.Left.HeelTab.enamel": {
+      "family": "Shoe",
+      "purpose": "鞋跟红底金扣",
+      "joints": [
+        "LeftAnkle"
+      ],
+      "vertices": 392,
+      "min": [
+        -0.13357999920845032,
+        0.08820624649524689,
+        -0.09111999720335007
+      ],
+      "max": [
+        -0.1084199994802475,
+        0.11094529181718826,
+        -0.0853400006890297
+      ],
+      "batch": 16,
+      "firstVertex": 840,
+      "material": "TNT.Satin"
+    },
+    "TNT.Shoe.Left.HeelTab.gold": {
+      "family": "Shoe",
+      "purpose": "鞋跟红底金扣",
+      "joints": [
+        "LeftAnkle"
+      ],
+      "vertices": 392,
+      "min": [
+        -0.1379999965429306,
+        0.08406250178813934,
+        -0.08788999915122986
+      ],
+      "max": [
+        -0.10400000214576721,
+        0.11479093134403229,
+        -0.08211000263690948
+      ],
+      "batch": 1,
+      "firstVertex": 7926,
+      "material": "TNT.Brass"
+    },
+    "TNT.Shoe.Left.Lace0.-1": {
+      "family": "Shoe",
+      "purpose": "交叉鞋带提供大形之外的识别特征",
+      "joints": [
+        "LeftAnkle"
+      ],
+      "vertices": 35,
+      "min": [
+        -0.15869611501693726,
+        0.10323027521371841,
+        0.11797552555799484
+      ],
+      "max": [
+        -0.08404587209224701,
+        0.12369994074106216,
+        0.1482110470533371
+      ],
+      "batch": 2,
+      "firstVertex": 5799,
+      "material": "TNT.Milk"
+    },
+    "TNT.Shoe.Left.Lace0.1": {
+      "family": "Shoe",
+      "purpose": "交叉鞋带提供大形之外的识别特征",
+      "joints": [
+        "LeftAnkle"
+      ],
+      "vertices": 35,
+      "min": [
+        -0.1579541265964508,
+        0.10323027521371841,
+        0.11797552555799484
+      ],
+      "max": [
+        -0.08330389112234116,
+        0.12369994074106216,
+        0.1482110470533371
+      ],
+      "batch": 2,
+      "firstVertex": 5834,
+      "material": "TNT.Milk"
+    },
+    "TNT.Shoe.Left.Lace1.-1": {
+      "family": "Shoe",
+      "purpose": "交叉鞋带提供大形之外的识别特征",
+      "joints": [
+        "LeftAnkle"
+      ],
+      "vertices": 35,
+      "min": [
+        -0.15869611501693726,
+        0.11723027378320694,
+        0.09597552567720413
+      ],
+      "max": [
+        -0.08404586464166641,
+        0.1376999467611313,
+        0.1262110471725464
+      ],
+      "batch": 2,
+      "firstVertex": 5869,
+      "material": "TNT.Milk"
+    },
+    "TNT.Shoe.Left.Lace1.1": {
+      "family": "Shoe",
+      "purpose": "交叉鞋带提供大形之外的识别特征",
+      "joints": [
+        "LeftAnkle"
+      ],
+      "vertices": 35,
+      "min": [
+        -0.1579541265964508,
+        0.11723027378320694,
+        0.09597552567720413
+      ],
+      "max": [
+        -0.08330389112234116,
+        0.1376999467611313,
+        0.1262110471725464
+      ],
+      "batch": 2,
+      "firstVertex": 5904,
+      "material": "TNT.Milk"
+    },
+    "TNT.Shoe.Left.Lace2.-1": {
+      "family": "Shoe",
+      "purpose": "交叉鞋带提供大形之外的识别特征",
+      "joints": [
+        "LeftAnkle"
+      ],
+      "vertices": 35,
+      "min": [
+        -0.15869611501693726,
+        0.13123027980327606,
+        0.07397552579641342
+      ],
+      "max": [
+        -0.08404586464166641,
+        0.1516999453306198,
+        0.10421105474233627
+      ],
+      "batch": 2,
+      "firstVertex": 5939,
+      "material": "TNT.Milk"
+    },
+    "TNT.Shoe.Left.Lace2.1": {
+      "family": "Shoe",
+      "purpose": "交叉鞋带提供大形之外的识别特征",
+      "joints": [
+        "LeftAnkle"
+      ],
+      "vertices": 35,
+      "min": [
+        -0.1579541265964508,
+        0.13123027980327606,
+        0.07397552579641342
+      ],
+      "max": [
+        -0.08330389112234116,
+        0.1516999453306198,
+        0.10421105474233627
+      ],
+      "batch": 2,
+      "firstVertex": 5974,
+      "material": "TNT.Milk"
+    },
+    "TNT.Shoe.Left.Leather": {
+      "family": "Shoe",
+      "purpose": "红色厚底高帮鞋面和圆鞋头",
+      "joints": [
+        "LeftAnkle"
+      ],
+      "vertices": 272,
+      "min": [
+        -0.19099999964237213,
+        0.0560000017285347,
+        -0.07599999755620956
+      ],
+      "max": [
+        -0.050999999046325684,
+        0.164000004529953,
+        0.20000000298023224
+      ],
+      "batch": 5,
+      "firstVertex": 1536,
+      "material": "TNT.Cranberry"
+    },
+    "TNT.Shoe.Left.Midsole": {
+      "family": "Shoe",
+      "purpose": "白色厚底分离鞋面与地面",
+      "joints": [
+        "LeftAnkle"
+      ],
+      "vertices": 172,
+      "min": [
+        -0.19599999487400055,
+        0.024000000208616257,
+        -0.08100000023841858
+      ],
+      "max": [
+        -0.04600000008940697,
+        0.06599999964237213,
+        0.20499999821186066
+      ],
+      "batch": 2,
+      "firstVertex": 6009,
+      "material": "TNT.Milk"
+    },
+    "TNT.Shoe.Left.Outsole": {
+      "family": "Shoe",
+      "purpose": "外底着地基准为零米",
+      "joints": [
+        "LeftAnkle"
+      ],
+      "vertices": 448,
+      "min": [
+        -0.19300000369548798,
+        0.0,
+        -0.07900000363588333
+      ],
+      "max": [
+        -0.04899999871850014,
+        0.028999999165534973,
+        0.2029999941587448
+      ],
+      "batch": 0,
+      "firstVertex": 2207,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Shoe.Left.Pull": {
+      "family": "Shoe",
+      "purpose": "鞋后跟小拉环",
+      "joints": [
+        "LeftAnkle"
+      ],
+      "vertices": 91,
+      "min": [
+        -0.1264999955892563,
+        0.10220122337341309,
+        -0.09673608839511871
+      ],
+      "max": [
+        -0.11550000309944153,
+        0.19312694668769836,
+        -0.06323897838592529
+      ],
+      "batch": 2,
+      "firstVertex": 6181,
+      "material": "TNT.Milk"
+    },
+    "TNT.Shoe.Left.Stamp": {
+      "family": "Shoe",
+      "purpose": "鞋舌小织标",
+      "joints": [
+        "LeftAnkle"
+      ],
+      "vertices": 4,
+      "min": [
+        -0.14800000190734863,
+        0.1469999998807907,
+        0.08900000154972076
+      ],
+      "max": [
+        -0.09399999678134918,
+        0.16899999976158142,
+        0.08900000154972076
+      ],
+      "batch": 7,
+      "firstVertex": 4,
+      "material": "TNT.Label"
+    },
+    "TNT.Shoe.Left.Toe": {
+      "family": "Shoe",
+      "purpose": "鞋头橡胶保护边",
+      "joints": [
+        "LeftAnkle"
+      ],
+      "vertices": 208,
+      "min": [
+        -0.1823960691690445,
+        0.05300111696124077,
+        0.14527274668216705
+      ],
+      "max": [
+        -0.05960392579436302,
+        0.09499888122081757,
+        0.20072725415229797
+      ],
+      "batch": 2,
+      "firstVertex": 6272,
+      "material": "TNT.Milk"
+    },
+    "TNT.Shoe.Right.Clasp.enamel": {
+      "family": "Shoe",
+      "purpose": "鞋带外侧金扣",
+      "joints": [
+        "RightAnkle"
+      ],
+      "vertices": 392,
+      "min": [
+        0.1643799990415573,
+        0.13698124885559082,
+        0.06125999987125397
+      ],
+      "max": [
+        0.18362000584602356,
+        0.15436993539333344,
+        0.06567999720573425
+      ],
+      "batch": 3,
+      "firstVertex": 2672,
+      "material": "TNT.Frost"
+    },
+    "TNT.Shoe.Right.Clasp.gold": {
+      "family": "Shoe",
+      "purpose": "鞋带外侧金扣",
+      "joints": [
+        "RightAnkle"
+      ],
+      "vertices": 392,
+      "min": [
+        0.16099999845027924,
+        0.13381250202655792,
+        0.058789998292922974
+      ],
+      "max": [
+        0.18700000643730164,
+        0.15731070935726166,
+        0.06321000307798386
+      ],
+      "batch": 1,
+      "firstVertex": 8318,
+      "material": "TNT.Brass"
+    },
+    "TNT.Shoe.Right.Heel": {
+      "family": "Shoe",
+      "purpose": "鞋跟横带把鞋面和鞋后拉环连接起来",
+      "joints": [
+        "RightAnkle"
+      ],
+      "vertices": 104,
+      "min": [
+        0.05299999937415123,
+        0.08500000089406967,
+        -0.0820000022649765
+      ],
+      "max": [
+        0.1889999955892563,
+        0.11299999803304672,
+        0.08399999886751175
+      ],
+      "batch": 0,
+      "firstVertex": 2655,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Shoe.Right.HeelTab.enamel": {
+      "family": "Shoe",
+      "purpose": "鞋跟红底金扣",
+      "joints": [
+        "RightAnkle"
+      ],
+      "vertices": 392,
+      "min": [
+        0.1084199994802475,
+        0.08820624649524689,
+        -0.09111999720335007
+      ],
+      "max": [
+        0.13357999920845032,
+        0.11094529181718826,
+        -0.0853400006890297
+      ],
+      "batch": 16,
+      "firstVertex": 1232,
+      "material": "TNT.Satin"
+    },
+    "TNT.Shoe.Right.HeelTab.gold": {
+      "family": "Shoe",
+      "purpose": "鞋跟红底金扣",
+      "joints": [
+        "RightAnkle"
+      ],
+      "vertices": 392,
+      "min": [
+        0.10400000214576721,
+        0.08406250178813934,
+        -0.08788999915122986
+      ],
+      "max": [
+        0.1379999965429306,
+        0.11479093134403229,
+        -0.08211000263690948
+      ],
+      "batch": 1,
+      "firstVertex": 8710,
+      "material": "TNT.Brass"
+    },
+    "TNT.Shoe.Right.Lace0.-1": {
+      "family": "Shoe",
+      "purpose": "交叉鞋带提供大形之外的识别特征",
+      "joints": [
+        "RightAnkle"
+      ],
+      "vertices": 35,
+      "min": [
+        0.08330389112234116,
+        0.10323027521371841,
+        0.11797552555799484
+      ],
+      "max": [
+        0.1579541265964508,
+        0.12369994074106216,
+        0.1482110470533371
+      ],
+      "batch": 2,
+      "firstVertex": 6480,
+      "material": "TNT.Milk"
+    },
+    "TNT.Shoe.Right.Lace0.1": {
+      "family": "Shoe",
+      "purpose": "交叉鞋带提供大形之外的识别特征",
+      "joints": [
+        "RightAnkle"
+      ],
+      "vertices": 35,
+      "min": [
+        0.08404587209224701,
+        0.10323027521371841,
+        0.11797552555799484
+      ],
+      "max": [
+        0.15869611501693726,
+        0.12369994074106216,
+        0.1482110470533371
+      ],
+      "batch": 2,
+      "firstVertex": 6515,
+      "material": "TNT.Milk"
+    },
+    "TNT.Shoe.Right.Lace1.-1": {
+      "family": "Shoe",
+      "purpose": "交叉鞋带提供大形之外的识别特征",
+      "joints": [
+        "RightAnkle"
+      ],
+      "vertices": 35,
+      "min": [
+        0.08330389112234116,
+        0.11723027378320694,
+        0.09597552567720413
+      ],
+      "max": [
+        0.1579541265964508,
+        0.1376999467611313,
+        0.1262110471725464
+      ],
+      "batch": 2,
+      "firstVertex": 6550,
+      "material": "TNT.Milk"
+    },
+    "TNT.Shoe.Right.Lace1.1": {
+      "family": "Shoe",
+      "purpose": "交叉鞋带提供大形之外的识别特征",
+      "joints": [
+        "RightAnkle"
+      ],
+      "vertices": 35,
+      "min": [
+        0.08404586464166641,
+        0.11723027378320694,
+        0.09597552567720413
+      ],
+      "max": [
+        0.15869611501693726,
+        0.1376999467611313,
+        0.1262110471725464
+      ],
+      "batch": 2,
+      "firstVertex": 6585,
+      "material": "TNT.Milk"
+    },
+    "TNT.Shoe.Right.Lace2.-1": {
+      "family": "Shoe",
+      "purpose": "交叉鞋带提供大形之外的识别特征",
+      "joints": [
+        "RightAnkle"
+      ],
+      "vertices": 35,
+      "min": [
+        0.08330389112234116,
+        0.13123027980327606,
+        0.07397552579641342
+      ],
+      "max": [
+        0.1579541265964508,
+        0.1516999453306198,
+        0.10421105474233627
+      ],
+      "batch": 2,
+      "firstVertex": 6620,
+      "material": "TNT.Milk"
+    },
+    "TNT.Shoe.Right.Lace2.1": {
+      "family": "Shoe",
+      "purpose": "交叉鞋带提供大形之外的识别特征",
+      "joints": [
+        "RightAnkle"
+      ],
+      "vertices": 35,
+      "min": [
+        0.08404586464166641,
+        0.13123027980327606,
+        0.07397552579641342
+      ],
+      "max": [
+        0.15869611501693726,
+        0.1516999453306198,
+        0.10421105474233627
+      ],
+      "batch": 2,
+      "firstVertex": 6655,
+      "material": "TNT.Milk"
+    },
+    "TNT.Shoe.Right.Leather": {
+      "family": "Shoe",
+      "purpose": "红色厚底高帮鞋面和圆鞋头",
+      "joints": [
+        "RightAnkle"
+      ],
+      "vertices": 272,
+      "min": [
+        0.050999999046325684,
+        0.0560000017285347,
+        -0.07599999755620956
+      ],
+      "max": [
+        0.19099999964237213,
+        0.164000004529953,
+        0.20000000298023224
+      ],
+      "batch": 5,
+      "firstVertex": 1808,
+      "material": "TNT.Cranberry"
+    },
+    "TNT.Shoe.Right.Midsole": {
+      "family": "Shoe",
+      "purpose": "白色厚底分离鞋面与地面",
+      "joints": [
+        "RightAnkle"
+      ],
+      "vertices": 172,
+      "min": [
+        0.04600000008940697,
+        0.024000000208616257,
+        -0.08100000023841858
+      ],
+      "max": [
+        0.19599999487400055,
+        0.06599999964237213,
+        0.20499999821186066
+      ],
+      "batch": 2,
+      "firstVertex": 6690,
+      "material": "TNT.Milk"
+    },
+    "TNT.Shoe.Right.Outsole": {
+      "family": "Shoe",
+      "purpose": "外底着地基准为零米",
+      "joints": [
+        "RightAnkle"
+      ],
+      "vertices": 448,
+      "min": [
+        0.04899999871850014,
+        0.0,
+        -0.07900000363588333
+      ],
+      "max": [
+        0.19300000369548798,
+        0.028999999165534973,
+        0.2029999941587448
+      ],
+      "batch": 0,
+      "firstVertex": 2759,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Shoe.Right.Pull": {
+      "family": "Shoe",
+      "purpose": "鞋后跟小拉环",
+      "joints": [
+        "RightAnkle"
+      ],
+      "vertices": 91,
+      "min": [
+        0.11550000309944153,
+        0.10220122337341309,
+        -0.09673608839511871
+      ],
+      "max": [
+        0.1264999955892563,
+        0.19312694668769836,
+        -0.06323897838592529
+      ],
+      "batch": 2,
+      "firstVertex": 6862,
+      "material": "TNT.Milk"
+    },
+    "TNT.Shoe.Right.Stamp": {
+      "family": "Shoe",
+      "purpose": "鞋舌小织标",
+      "joints": [
+        "RightAnkle"
+      ],
+      "vertices": 4,
+      "min": [
+        0.09399999678134918,
+        0.1469999998807907,
+        0.08900000154972076
+      ],
+      "max": [
+        0.14800000190734863,
+        0.16899999976158142,
+        0.08900000154972076
+      ],
+      "batch": 7,
+      "firstVertex": 8,
+      "material": "TNT.Label"
+    },
+    "TNT.Shoe.Right.Toe": {
+      "family": "Shoe",
+      "purpose": "鞋头橡胶保护边",
+      "joints": [
+        "RightAnkle"
+      ],
+      "vertices": 208,
+      "min": [
+        0.05960392579436302,
+        0.05300111696124077,
+        0.14527274668216705
+      ],
+      "max": [
+        0.1823960691690445,
+        0.09499888122081757,
+        0.20072725415229797
+      ],
+      "batch": 2,
+      "firstVertex": 6953,
+      "material": "TNT.Milk"
+    },
+    "TNT.Skirt.Lace": {
+      "family": "Skirt",
+      "purpose": "内层浅色荷叶边分开鞋袜与外裙",
+      "joints": [
+        "Skirt"
+      ],
+      "vertices": 1152,
+      "min": [
+        -0.3266479969024658,
+        0.6524999737739563,
+        -0.2511039972305298
+      ],
+      "max": [
+        0.3266479969024658,
+        0.7239312529563904,
+        0.2511039972305298
+      ],
+      "batch": 17,
+      "firstVertex": 56,
+      "material": "TNT.Blush"
+    },
+    "TNT.Skirt.Lining": {
+      "family": "Skirt",
+      "purpose": "暗色里衬用于内侧转动遮挡",
+      "joints": [
+        "Skirt"
+      ],
+      "vertices": 120,
+      "min": [
+        -0.28999999165534973,
+        0.6759999990463257,
+        -0.2160000056028366
+      ],
+      "max": [
+        0.28999999165534973,
+        0.8849999904632568,
+        0.2160000056028366
+      ],
+      "batch": 21,
+      "firstVertex": 0,
+      "material": "TNT.Chestnut"
+    },
+    "TNT.Skirt.Pleats": {
+      "family": "Skirt",
+      "purpose": "二十四个立体褶裥配十二块交替心形字带，周向UV对准正中",
+      "joints": [
+        "Skirt"
+      ],
+      "vertices": 2880,
+      "min": [
+        -0.3383519947528839,
+        0.6685000061988831,
+        -0.2596159875392914
+      ],
+      "max": [
+        0.3383519947528839,
+        0.9072187542915344,
+        0.2596159875392914
+      ],
+      "batch": 22,
+      "firstVertex": 0,
+      "material": "TNT.Skirt"
+    },
+    "TNT.Skirt.Shorts": {
+      "family": "Skirt",
+      "purpose": "运动内层护住转身与跑步净空",
+      "joints": [
+        "Hips"
+      ],
+      "vertices": 112,
+      "min": [
+        -0.15800000727176666,
+        0.6970000267028809,
+        -0.10899999737739563
+      ],
+      "max": [
+        0.15800000727176666,
+        0.8650000095367432,
+        0.10899999737739563
+      ],
+      "batch": 4,
+      "firstVertex": 3872,
+      "material": "TNT.Ink"
+    },
+    "TNT.Sleeve.Left.Balloon": {
+      "family": "Sleeve",
+      "purpose": "使红色法袖随肘弯曲并逐步过渡至背后的飞袖",
+      "joints": [
+        "LeftElbow",
+        "LeftShoulder"
+      ],
+      "vertices": 253,
+      "min": [
+        -0.375,
+        0.8059999942779541,
+        -0.04899999871850014
+      ],
+      "max": [
+        -0.16200000047683716,
+        1.0789999961853027,
+        0.12200000137090683
+      ],
+      "batch": 5,
+      "firstVertex": 2080,
+      "material": "TNT.Cranberry"
+    },
+    "TNT.Sleeve.Left.Frill": {
+      "family": "Sleeve",
+      "purpose": "手腕褶边给出施法手势起点",
+      "joints": [
+        "LeftElbow"
+      ],
+      "vertices": 395,
+      "min": [
+        -0.39500001072883606,
+        0.7587639093399048,
+        -1.734723475976807e-18
+      ],
+      "max": [
+        -0.24500000476837158,
+        0.8259999752044678,
+        0.13699999451637268
+      ],
+      "batch": 2,
+      "firstVertex": 7161,
+      "material": "TNT.Milk"
+    },
+    "TNT.Sleeve.Left.Lace": {
+      "family": "Sleeve",
+      "purpose": "白色小飞边界定袖口",
+      "joints": [
+        "LeftShoulder"
+      ],
+      "vertices": 372,
+      "min": [
+        -0.30891600251197815,
+        1.0367639064788818,
+        -0.09291599690914154
+      ],
+      "max": [
+        -0.11422000080347061,
+        1.0820000171661377,
+        0.1100040003657341
+      ],
+      "batch": 2,
+      "firstVertex": 7556,
+      "material": "TNT.Milk"
+    },
+    "TNT.Sleeve.Left.Puff": {
+      "family": "Sleeve",
+      "purpose": "短白泡袖与肩关节共享边沿",
+      "joints": [
+        "LeftClavicle",
+        "LeftShoulder"
+      ],
+      "vertices": 244,
+      "min": [
+        -0.2919999957084656,
+        1.0609999895095825,
+        -0.0860000029206276
+      ],
+      "max": [
+        -0.0860000029206276,
+        1.215999960899353,
+        0.10199999809265137
+      ],
+      "batch": 2,
+      "firstVertex": 7928,
+      "material": "TNT.Milk"
+    },
+    "TNT.Sleeve.Left.Ribbon.knot": {
+      "family": "Sleeve",
+      "purpose": "袖结与头顶呼应",
+      "joints": [
+        "LeftElbow"
+      ],
+      "vertices": 200,
+      "min": [
+        -0.32188647985458374,
+        0.7947766184806824,
+        0.1028226986527443
+      ],
+      "max": [
+        -0.30611351132392883,
+        0.8152233362197876,
+        0.12317730486392975
+      ],
+      "batch": 0,
+      "firstVertex": 3207,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Sleeve.Left.Ribbon.Left": {
+      "family": "Sleeve",
+      "purpose": "袖结与头顶呼应",
+      "joints": [
+        "LeftElbow"
+      ],
+      "vertices": 265,
+      "min": [
+        -0.35174354910850525,
+        0.7941640019416809,
+        0.1017903983592987
+      ],
+      "max": [
+        -0.316082239151001,
+        0.829587996006012,
+        0.12520837783813477
+      ],
+      "batch": 6,
+      "firstVertex": 1500,
+      "material": "TNT.Bow"
+    },
+    "TNT.Sleeve.Left.Ribbon.Pintuck.Left-1": {
+      "family": "Sleeve",
+      "purpose": "蝴蝶结捏褶压线收束于中央，保持前后体积",
+      "joints": [
+        "LeftElbow"
+      ],
+      "vertices": 91,
+      "min": [
+        -0.3430313766002655,
+        0.8023746013641357,
+        0.12064685672521591
+      ],
+      "max": [
+        -0.3189527094364166,
+        0.8050318360328674,
+        0.12356872111558914
+      ],
+      "batch": 0,
+      "firstVertex": 3407,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Sleeve.Left.Ribbon.Pintuck.Left1": {
+      "family": "Sleeve",
+      "purpose": "蝴蝶结捏褶压线收束于中央，保持前后体积",
+      "joints": [
+        "LeftElbow"
+      ],
+      "vertices": 91,
+      "min": [
+        -0.3430728018283844,
+        0.8067906498908997,
+        0.1181265264749527
+      ],
+      "max": [
+        -0.31889063119888306,
+        0.8182662725448608,
+        0.12104881554841995
+      ],
+      "batch": 0,
+      "firstVertex": 3498,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Sleeve.Left.Ribbon.Pintuck.Right-1": {
+      "family": "Sleeve",
+      "purpose": "蝴蝶结捏褶压线收束于中央，保持前后体积",
+      "joints": [
+        "LeftElbow"
+      ],
+      "vertices": 91,
+      "min": [
+        -0.30904728174209595,
+        0.8023746013641357,
+        0.12064685672521591
+      ],
+      "max": [
+        -0.28496861457824707,
+        0.8050318360328674,
+        0.12356872111558914
+      ],
+      "batch": 0,
+      "firstVertex": 3589,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Sleeve.Left.Ribbon.Pintuck.Right1": {
+      "family": "Sleeve",
+      "purpose": "蝴蝶结捏褶压线收束于中央，保持前后体积",
+      "joints": [
+        "LeftElbow"
+      ],
+      "vertices": 91,
+      "min": [
+        -0.3091093599796295,
+        0.8067906498908997,
+        0.1181265264749527
+      ],
+      "max": [
+        -0.2849271893501282,
+        0.8182662725448608,
+        0.12104881554841995
+      ],
+      "batch": 0,
+      "firstVertex": 3680,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Sleeve.Left.Ribbon.Right": {
+      "family": "Sleeve",
+      "purpose": "袖结与头顶呼应",
+      "joints": [
+        "LeftElbow"
+      ],
+      "vertices": 265,
+      "min": [
+        -0.3119177520275116,
+        0.7941640019416809,
+        0.1017903983592987
+      ],
+      "max": [
+        -0.2762564420700073,
+        0.829587996006012,
+        0.12520837783813477
+      ],
+      "batch": 6,
+      "firstVertex": 1765,
+      "material": "TNT.Bow"
+    },
+    "TNT.Sleeve.Left.Rose.enamel": {
+      "family": "Sleeve",
+      "purpose": "两袖红心珐琅",
+      "joints": [
+        "LeftShoulder"
+      ],
+      "vertices": 392,
+      "min": [
+        -0.2225400060415268,
+        1.0964312553405762,
+        0.1044199988245964
+      ],
+      "max": [
+        -0.1914599984884262,
+        1.1245206594467163,
+        0.11156000196933746
+      ],
+      "batch": 15,
+      "firstVertex": 392,
+      "material": "TNT.Glass"
+    },
+    "TNT.Sleeve.Left.Rose.gold": {
+      "family": "Sleeve",
+      "purpose": "两袖红心珐琅",
+      "joints": [
+        "LeftShoulder"
+      ],
+      "vertices": 392,
+      "min": [
+        -0.2280000001192093,
+        1.0913125276565552,
+        0.10042999684810638
+      ],
+      "max": [
+        -0.1860000044107437,
+        1.129271149635315,
+        0.10756999999284744
+      ],
+      "batch": 1,
+      "firstVertex": 9102,
+      "material": "TNT.Brass"
+    },
+    "TNT.Sleeve.Left.Stitch0": {
+      "family": "Sleeve",
+      "purpose": "双缝线标出前臂朝向",
+      "joints": [
+        "LeftElbow",
+        "LeftShoulder"
+      ],
+      "vertices": 49,
+      "min": [
+        -0.32929620146751404,
+        0.8402462601661682,
+        0.06417924165725708
+      ],
+      "max": [
+        -0.25174209475517273,
+        1.031715989112854,
+        0.13398027420043945
+      ],
+      "batch": 2,
+      "firstVertex": 8172,
+      "material": "TNT.Milk"
+    },
+    "TNT.Sleeve.Left.Stitch1": {
+      "family": "Sleeve",
+      "purpose": "双缝线标出前臂朝向",
+      "joints": [
+        "LeftElbow",
+        "LeftShoulder"
+      ],
+      "vertices": 49,
+      "min": [
+        -0.34029620885849,
+        0.8402462601661682,
+        0.06417924165725708
+      ],
+      "max": [
+        -0.2627421021461487,
+        1.031715989112854,
+        0.13398027420043945
+      ],
+      "batch": 1,
+      "firstVertex": 9494,
+      "material": "TNT.Brass"
+    },
+    "TNT.Sleeve.Left.Trim": {
+      "family": "Sleeve",
+      "purpose": "滚边把重叠层分开",
+      "joints": [
+        "LeftShoulder"
+      ],
+      "vertices": 280,
+      "min": [
+        -0.30464398860931396,
+        1.054763913154602,
+        -0.09505199640989304
+      ],
+      "max": [
+        -0.11454000324010849,
+        1.0700000524520874,
+        0.1121399998664856
+      ],
+      "batch": 5,
+      "firstVertex": 2333,
+      "material": "TNT.Cranberry"
+    },
+    "TNT.Sleeve.Left.Twin-1.enamel": {
+      "family": "Sleeve",
+      "purpose": "白袖下缘的一对小桃心",
+      "joints": [
+        "LeftShoulder"
+      ],
+      "vertices": 392,
+      "min": [
+        -0.17728999257087708,
+        1.0871031284332275,
+        0.09717000275850296
+      ],
+      "max": [
+        -0.16471000015735626,
+        1.0984725952148438,
+        0.10006000101566315
+      ],
+      "batch": 5,
+      "firstVertex": 2613,
+      "material": "TNT.Cranberry"
+    },
+    "TNT.Sleeve.Left.Twin-1.gold": {
+      "family": "Sleeve",
+      "purpose": "白袖下缘的一对小桃心",
+      "joints": [
+        "LeftShoulder"
+      ],
+      "vertices": 392,
+      "min": [
+        -0.17949999868869781,
+        1.085031270980835,
+        0.09555500000715256
+      ],
+      "max": [
+        -0.16249999403953552,
+        1.1003954410552979,
+        0.09844499826431274
+      ],
+      "batch": 1,
+      "firstVertex": 9543,
+      "material": "TNT.Brass"
+    },
+    "TNT.Sleeve.Left.Twin1.enamel": {
+      "family": "Sleeve",
+      "purpose": "白袖下缘的一对小桃心",
+      "joints": [
+        "LeftShoulder"
+      ],
+      "vertices": 392,
+      "min": [
+        -0.2392899990081787,
+        1.0871031284332275,
+        0.09717000275850296
+      ],
+      "max": [
+        -0.2267100065946579,
+        1.0984725952148438,
+        0.10006000101566315
+      ],
+      "batch": 5,
+      "firstVertex": 3005,
+      "material": "TNT.Cranberry"
+    },
+    "TNT.Sleeve.Left.Twin1.gold": {
+      "family": "Sleeve",
+      "purpose": "白袖下缘的一对小桃心",
+      "joints": [
+        "LeftShoulder"
+      ],
+      "vertices": 392,
+      "min": [
+        -0.24150000512599945,
+        1.085031270980835,
+        0.09555500000715256
+      ],
+      "max": [
+        -0.22450000047683716,
+        1.1003954410552979,
+        0.09844499826431274
+      ],
+      "batch": 1,
+      "firstVertex": 9935,
+      "material": "TNT.Brass"
+    },
+    "TNT.Sleeve.Right.Balloon": {
+      "family": "Sleeve",
+      "purpose": "使红色法袖随肘弯曲并逐步过渡至背后的飞袖",
+      "joints": [
+        "RightElbow",
+        "RightShoulder"
+      ],
+      "vertices": 253,
+      "min": [
+        0.16200000047683716,
+        0.8059999942779541,
+        -0.04899999871850014
+      ],
+      "max": [
+        0.375,
+        1.0789999961853027,
+        0.12200000137090683
+      ],
+      "batch": 5,
+      "firstVertex": 3397,
+      "material": "TNT.Cranberry"
+    },
+    "TNT.Sleeve.Right.Frill": {
+      "family": "Sleeve",
+      "purpose": "手腕褶边给出施法手势起点",
+      "joints": [
+        "RightElbow"
+      ],
+      "vertices": 395,
+      "min": [
+        0.24500000476837158,
+        0.7587639093399048,
+        -1.734723475976807e-18
+      ],
+      "max": [
+        0.39500001072883606,
+        0.8259999752044678,
+        0.13699999451637268
+      ],
+      "batch": 2,
+      "firstVertex": 8221,
+      "material": "TNT.Milk"
+    },
+    "TNT.Sleeve.Right.Lace": {
+      "family": "Sleeve",
+      "purpose": "白色小飞边界定袖口",
+      "joints": [
+        "RightShoulder"
+      ],
+      "vertices": 372,
+      "min": [
+        0.11422000080347061,
+        1.0367639064788818,
+        -0.09291599690914154
+      ],
+      "max": [
+        0.30891600251197815,
+        1.0820000171661377,
+        0.1100040003657341
+      ],
+      "batch": 2,
+      "firstVertex": 8616,
+      "material": "TNT.Milk"
+    },
+    "TNT.Sleeve.Right.Puff": {
+      "family": "Sleeve",
+      "purpose": "短白泡袖与肩关节共享边沿",
+      "joints": [
+        "RightClavicle",
+        "RightShoulder"
+      ],
+      "vertices": 244,
+      "min": [
+        0.0860000029206276,
+        1.0609999895095825,
+        -0.0860000029206276
+      ],
+      "max": [
+        0.2919999957084656,
+        1.215999960899353,
+        0.10199999809265137
+      ],
+      "batch": 2,
+      "firstVertex": 8988,
+      "material": "TNT.Milk"
+    },
+    "TNT.Sleeve.Right.Ribbon.knot": {
+      "family": "Sleeve",
+      "purpose": "袖结与头顶呼应",
+      "joints": [
+        "RightElbow"
+      ],
+      "vertices": 200,
+      "min": [
+        0.30611351132392883,
+        0.7947766184806824,
+        0.1028226986527443
+      ],
+      "max": [
+        0.32188647985458374,
+        0.8152233362197876,
+        0.12317730486392975
+      ],
+      "batch": 0,
+      "firstVertex": 3771,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Sleeve.Right.Ribbon.Left": {
+      "family": "Sleeve",
+      "purpose": "袖结与头顶呼应",
+      "joints": [
+        "RightElbow"
+      ],
+      "vertices": 265,
+      "min": [
+        0.2762564420700073,
+        0.7941640019416809,
+        0.1017903983592987
+      ],
+      "max": [
+        0.3119177520275116,
+        0.829587996006012,
+        0.12520837783813477
+      ],
+      "batch": 6,
+      "firstVertex": 2030,
+      "material": "TNT.Bow"
+    },
+    "TNT.Sleeve.Right.Ribbon.Pintuck.Left-1": {
+      "family": "Sleeve",
+      "purpose": "蝴蝶结捏褶压线收束于中央，保持前后体积",
+      "joints": [
+        "RightElbow"
+      ],
+      "vertices": 91,
+      "min": [
+        0.28496861457824707,
+        0.8023746013641357,
+        0.12064685672521591
+      ],
+      "max": [
+        0.30904728174209595,
+        0.8050318360328674,
+        0.12356872111558914
+      ],
+      "batch": 0,
+      "firstVertex": 3971,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Sleeve.Right.Ribbon.Pintuck.Left1": {
+      "family": "Sleeve",
+      "purpose": "蝴蝶结捏褶压线收束于中央，保持前后体积",
+      "joints": [
+        "RightElbow"
+      ],
+      "vertices": 91,
+      "min": [
+        0.2849271893501282,
+        0.8067906498908997,
+        0.1181265264749527
+      ],
+      "max": [
+        0.3091093599796295,
+        0.8182662725448608,
+        0.12104881554841995
+      ],
+      "batch": 0,
+      "firstVertex": 4062,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Sleeve.Right.Ribbon.Pintuck.Right-1": {
+      "family": "Sleeve",
+      "purpose": "蝴蝶结捏褶压线收束于中央，保持前后体积",
+      "joints": [
+        "RightElbow"
+      ],
+      "vertices": 91,
+      "min": [
+        0.3189527094364166,
+        0.8023746013641357,
+        0.12064685672521591
+      ],
+      "max": [
+        0.3430313766002655,
+        0.8050318360328674,
+        0.12356872111558914
+      ],
+      "batch": 0,
+      "firstVertex": 4153,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Sleeve.Right.Ribbon.Pintuck.Right1": {
+      "family": "Sleeve",
+      "purpose": "蝴蝶结捏褶压线收束于中央，保持前后体积",
+      "joints": [
+        "RightElbow"
+      ],
+      "vertices": 91,
+      "min": [
+        0.31889063119888306,
+        0.8067906498908997,
+        0.1181265264749527
+      ],
+      "max": [
+        0.3430728018283844,
+        0.8182662725448608,
+        0.12104881554841995
+      ],
+      "batch": 0,
+      "firstVertex": 4244,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Sleeve.Right.Ribbon.Right": {
+      "family": "Sleeve",
+      "purpose": "袖结与头顶呼应",
+      "joints": [
+        "RightElbow"
+      ],
+      "vertices": 265,
+      "min": [
+        0.316082239151001,
+        0.7941640019416809,
+        0.1017903983592987
+      ],
+      "max": [
+        0.35174354910850525,
+        0.829587996006012,
+        0.12520837783813477
+      ],
+      "batch": 6,
+      "firstVertex": 2295,
+      "material": "TNT.Bow"
+    },
+    "TNT.Sleeve.Right.Rose.enamel": {
+      "family": "Sleeve",
+      "purpose": "两袖红心珐琅",
+      "joints": [
+        "RightShoulder"
+      ],
+      "vertices": 392,
+      "min": [
+        0.1914599984884262,
+        1.0964312553405762,
+        0.1044199988245964
+      ],
+      "max": [
+        0.2225400060415268,
+        1.1245206594467163,
+        0.11156000196933746
+      ],
+      "batch": 15,
+      "firstVertex": 784,
+      "material": "TNT.Glass"
+    },
+    "TNT.Sleeve.Right.Rose.gold": {
+      "family": "Sleeve",
+      "purpose": "两袖红心珐琅",
+      "joints": [
+        "RightShoulder"
+      ],
+      "vertices": 392,
+      "min": [
+        0.1860000044107437,
+        1.0913125276565552,
+        0.10042999684810638
+      ],
+      "max": [
+        0.2280000001192093,
+        1.129271149635315,
+        0.10756999999284744
+      ],
+      "batch": 1,
+      "firstVertex": 10327,
+      "material": "TNT.Brass"
+    },
+    "TNT.Sleeve.Right.Stitch0": {
+      "family": "Sleeve",
+      "purpose": "双缝线标出前臂朝向",
+      "joints": [
+        "RightElbow",
+        "RightShoulder"
+      ],
+      "vertices": 49,
+      "min": [
+        0.25174209475517273,
+        0.8402462601661682,
+        0.06417924165725708
+      ],
+      "max": [
+        0.32929620146751404,
+        1.031715989112854,
+        0.13398027420043945
+      ],
+      "batch": 2,
+      "firstVertex": 9232,
+      "material": "TNT.Milk"
+    },
+    "TNT.Sleeve.Right.Stitch1": {
+      "family": "Sleeve",
+      "purpose": "双缝线标出前臂朝向",
+      "joints": [
+        "RightElbow",
+        "RightShoulder"
+      ],
+      "vertices": 49,
+      "min": [
+        0.2627421021461487,
+        0.8402462601661682,
+        0.06417924165725708
+      ],
+      "max": [
+        0.34029620885849,
+        1.031715989112854,
+        0.13398027420043945
+      ],
+      "batch": 1,
+      "firstVertex": 10719,
+      "material": "TNT.Brass"
+    },
+    "TNT.Sleeve.Right.Trim": {
+      "family": "Sleeve",
+      "purpose": "滚边把重叠层分开",
+      "joints": [
+        "RightShoulder"
+      ],
+      "vertices": 280,
+      "min": [
+        0.11454000324010849,
+        1.054763913154602,
+        -0.09505199640989304
+      ],
+      "max": [
+        0.30464398860931396,
+        1.0700000524520874,
+        0.1121399998664856
+      ],
+      "batch": 5,
+      "firstVertex": 3650,
+      "material": "TNT.Cranberry"
+    },
+    "TNT.Sleeve.Right.Twin-1.enamel": {
+      "family": "Sleeve",
+      "purpose": "白袖下缘的一对小桃心",
+      "joints": [
+        "RightShoulder"
+      ],
+      "vertices": 392,
+      "min": [
+        0.16471000015735626,
+        1.0871031284332275,
+        0.09717000275850296
+      ],
+      "max": [
+        0.17728999257087708,
+        1.0984725952148438,
+        0.10006000101566315
+      ],
+      "batch": 5,
+      "firstVertex": 3930,
+      "material": "TNT.Cranberry"
+    },
+    "TNT.Sleeve.Right.Twin-1.gold": {
+      "family": "Sleeve",
+      "purpose": "白袖下缘的一对小桃心",
+      "joints": [
+        "RightShoulder"
+      ],
+      "vertices": 392,
+      "min": [
+        0.16249999403953552,
+        1.085031270980835,
+        0.09555500000715256
+      ],
+      "max": [
+        0.17949999868869781,
+        1.1003954410552979,
+        0.09844499826431274
+      ],
+      "batch": 1,
+      "firstVertex": 10768,
+      "material": "TNT.Brass"
+    },
+    "TNT.Sleeve.Right.Twin1.enamel": {
+      "family": "Sleeve",
+      "purpose": "白袖下缘的一对小桃心",
+      "joints": [
+        "RightShoulder"
+      ],
+      "vertices": 392,
+      "min": [
+        0.2267100065946579,
+        1.0871031284332275,
+        0.09717000275850296
+      ],
+      "max": [
+        0.2392899990081787,
+        1.0984725952148438,
+        0.10006000101566315
+      ],
+      "batch": 5,
+      "firstVertex": 4322,
+      "material": "TNT.Cranberry"
+    },
+    "TNT.Sleeve.Right.Twin1.gold": {
+      "family": "Sleeve",
+      "purpose": "白袖下缘的一对小桃心",
+      "joints": [
+        "RightShoulder"
+      ],
+      "vertices": 392,
+      "min": [
+        0.22450000047683716,
+        1.085031270980835,
+        0.09555500000715256
+      ],
+      "max": [
+        0.24150000512599945,
+        1.1003954410552979,
+        0.09844499826431274
+      ],
+      "batch": 1,
+      "firstVertex": 11160,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tails.Left.Fly00": {
+      "family": "Tails",
+      "purpose": "细束破开外侧剪影，发尖内收并向上卷",
+      "joints": [
+        "LeftCurl1",
+        "LeftCurl2",
+        "LeftCurl3",
+        "LeftCurl4"
+      ],
+      "vertices": 328,
+      "min": [
+        -0.5151901841163635,
+        0.7133042216300964,
+        -0.21573033928871155
+      ],
+      "max": [
+        -0.19472721219062805,
+        1.5675849914550781,
+        -0.053240083158016205
+      ],
+      "batch": 9,
+      "firstVertex": 2368,
+      "material": "TNT.HairLight"
+    },
+    "TNT.Tails.Left.Fly01": {
+      "family": "Tails",
+      "purpose": "细束破开外侧剪影，发尖内收并向上卷",
+      "joints": [
+        "LeftCurl1",
+        "LeftCurl2",
+        "LeftCurl3",
+        "LeftCurl4"
+      ],
+      "vertices": 328,
+      "min": [
+        -0.532728374004364,
+        0.6981604099273682,
+        -0.1747022271156311
+      ],
+      "max": [
+        -0.19514364004135132,
+        1.5563232898712158,
+        -0.010385280475020409
+      ],
+      "batch": 8,
+      "firstVertex": 3673,
+      "material": "TNT.HairBase"
+    },
+    "TNT.Tails.Left.Fly02": {
+      "family": "Tails",
+      "purpose": "细束破开外侧剪影，发尖内收并向上卷",
+      "joints": [
+        "LeftCurl1",
+        "LeftCurl2",
+        "LeftCurl3",
+        "LeftCurl4"
+      ],
+      "vertices": 328,
+      "min": [
+        -0.5502516031265259,
+        0.6830241680145264,
+        -0.21715693175792694
+      ],
+      "max": [
+        -0.19569692015647888,
+        1.5448607206344604,
+        -0.056659720838069916
+      ],
+      "batch": 8,
+      "firstVertex": 4001,
+      "material": "TNT.HairBase"
+    },
+    "TNT.Tails.Left.Fly03": {
+      "family": "Tails",
+      "purpose": "细束破开外侧剪影，发尖内收并向上卷",
+      "joints": [
+        "LeftCurl1",
+        "LeftCurl2",
+        "LeftCurl3",
+        "LeftCurl4"
+      ],
+      "vertices": 328,
+      "min": [
+        -0.5677570700645447,
+        0.6678897738456726,
+        -0.1708306521177292
+      ],
+      "max": [
+        -0.19553160667419434,
+        1.5379633903503418,
+        -0.011994187720119953
+      ],
+      "batch": 9,
+      "firstVertex": 2696,
+      "material": "TNT.HairLight"
+    },
+    "TNT.Tails.Left.Fly04": {
+      "family": "Tails",
+      "purpose": "细束破开外侧剪影，发尖内收并向上卷",
+      "joints": [
+        "LeftCurl1",
+        "LeftCurl2",
+        "LeftCurl3",
+        "LeftCurl4"
+      ],
+      "vertices": 328,
+      "min": [
+        -0.5852414965629578,
+        0.6527556777000427,
+        -0.21804217994213104
+      ],
+      "max": [
+        -0.19524775445461273,
+        1.5378845930099487,
+        -0.05433524027466774
+      ],
+      "batch": 8,
+      "firstVertex": 4329,
+      "material": "TNT.HairBase"
+    },
+    "TNT.Tails.Left.Wave00": {
+      "family": "Tails",
+      "purpose": "双尾立体主卷；只在本侧相邻发骨间过渡，留出肩臂和背包净空",
+      "joints": [
+        "LeftCurl1",
+        "LeftCurl2",
+        "LeftCurl3",
+        "LeftCurl4"
+      ],
+      "vertices": 451,
+      "min": [
+        -0.556410014629364,
+        0.7438264489173889,
+        -0.28983190655708313
+      ],
+      "max": [
+        -0.19385582208633423,
+        1.5574990510940552,
+        -0.027783945202827454
+      ],
+      "batch": 10,
+      "firstVertex": 3468,
+      "material": "TNT.HairSun"
+    },
+    "TNT.Tails.Left.Wave01": {
+      "family": "Tails",
+      "purpose": "双尾立体主卷；只在本侧相邻发骨间过渡，留出肩臂和背包净空",
+      "joints": [
+        "LeftCurl1",
+        "LeftCurl2",
+        "LeftCurl3",
+        "LeftCurl4"
+      ],
+      "vertices": 451,
+      "min": [
+        -0.5163162350654602,
+        0.7374696135520935,
+        -0.3511989414691925
+      ],
+      "max": [
+        -0.18444779515266418,
+        1.5570952892303467,
+        -0.031138382852077484
+      ],
+      "batch": 8,
+      "firstVertex": 4657,
+      "material": "TNT.HairBase"
+    },
+    "TNT.Tails.Left.Wave02": {
+      "family": "Tails",
+      "purpose": "双尾立体主卷；只在本侧相邻发骨间过渡，留出肩臂和背包净空",
+      "joints": [
+        "LeftCurl1",
+        "LeftCurl2",
+        "LeftCurl3",
+        "LeftCurl4"
+      ],
+      "vertices": 451,
+      "min": [
+        -0.45973125100135803,
+        0.5616141557693481,
+        -0.37012454867362976
+      ],
+      "max": [
+        -0.16683754324913025,
+        1.5559108257293701,
+        -0.03471425548195839
+      ],
+      "batch": 11,
+      "firstVertex": 2110,
+      "material": "TNT.HairShade"
+    },
+    "TNT.Tails.Left.Wave03": {
+      "family": "Tails",
+      "purpose": "双尾立体主卷；只在本侧相邻发骨间过渡，留出肩臂和背包净空",
+      "joints": [
+        "LeftCurl1",
+        "LeftCurl2",
+        "LeftCurl3",
+        "LeftCurl4"
+      ],
+      "vertices": 451,
+      "min": [
+        -0.416312575340271,
+        0.6423594951629639,
+        -0.3341667652130127
+      ],
+      "max": [
+        -0.15341976284980774,
+        1.5550447702407837,
+        -0.03684995695948601
+      ],
+      "batch": 8,
+      "firstVertex": 5108,
+      "material": "TNT.HairBase"
+    },
+    "TNT.Tails.Left.Wave04": {
+      "family": "Tails",
+      "purpose": "双尾立体主卷；只在本侧相邻发骨间过渡，留出肩臂和背包净空",
+      "joints": [
+        "LeftCurl1",
+        "LeftCurl2",
+        "LeftCurl3",
+        "LeftCurl4"
+      ],
+      "vertices": 451,
+      "min": [
+        -0.40958696603775024,
+        0.782435417175293,
+        -0.26305538415908813
+      ],
+      "max": [
+        -0.15390154719352722,
+        1.555248737335205,
+        -0.03503727167844772
+      ],
+      "batch": 11,
+      "firstVertex": 2561,
+      "material": "TNT.HairShade"
+    },
+    "TNT.Tails.Left.Wave05": {
+      "family": "Tails",
+      "purpose": "双尾立体主卷；只在本侧相邻发骨间过渡，留出肩臂和背包净空",
+      "joints": [
+        "LeftCurl1",
+        "LeftCurl2",
+        "LeftCurl3",
+        "LeftCurl4"
+      ],
+      "vertices": 451,
+      "min": [
+        -0.4556907117366791,
+        0.6383535861968994,
+        -0.21898721158504486
+      ],
+      "max": [
+        -0.16993319988250732,
+        1.5561530590057373,
+        -0.028789864853024483
+      ],
+      "batch": 8,
+      "firstVertex": 5559,
+      "material": "TNT.HairBase"
+    },
+    "TNT.Tails.Left.Wave06": {
+      "family": "Tails",
+      "purpose": "双尾立体主卷；只在本侧相邻发骨间过渡，留出肩臂和背包净空",
+      "joints": [
+        "LeftCurl1",
+        "LeftCurl2",
+        "LeftCurl3",
+        "LeftCurl4"
+      ],
+      "vertices": 451,
+      "min": [
+        -0.5065240859985352,
+        0.5677329301834106,
+        -0.2277357131242752
+      ],
+      "max": [
+        -0.18825049698352814,
+        1.5577163696289062,
+        -0.02619299478828907
+      ],
+      "batch": 10,
+      "firstVertex": 3919,
+      "material": "TNT.HairSun"
+    },
+    "TNT.Tails.Right.Fly00": {
+      "family": "Tails",
+      "purpose": "细束破开外侧剪影，发尖内收并向上卷",
+      "joints": [
+        "RightCurl1",
+        "RightCurl2",
+        "RightCurl3",
+        "RightCurl4"
+      ],
+      "vertices": 328,
+      "min": [
+        0.19480293989181519,
+        0.714637041091919,
+        -0.21573033928871155
+      ],
+      "max": [
+        0.5126839876174927,
+        1.566609501838684,
+        -0.053240083158016205
+      ],
+      "batch": 9,
+      "firstVertex": 3024,
+      "material": "TNT.HairLight"
+    },
+    "TNT.Tails.Right.Fly01": {
+      "family": "Tails",
+      "purpose": "细束破开外侧剪影，发尖内收并向上卷",
+      "joints": [
+        "RightCurl1",
+        "RightCurl2",
+        "RightCurl3",
+        "RightCurl4"
+      ],
+      "vertices": 328,
+      "min": [
+        0.19516894221305847,
+        0.6995933651924133,
+        -0.1747022271156311
+      ],
+      "max": [
+        0.5302082896232605,
+        1.555586338043213,
+        -0.010385280475020409
+      ],
+      "batch": 8,
+      "firstVertex": 6010,
+      "material": "TNT.HairBase"
+    },
+    "TNT.Tails.Right.Fly02": {
+      "family": "Tails",
+      "purpose": "细束破开外侧剪影，发尖内收并向上卷",
+      "joints": [
+        "RightCurl1",
+        "RightCurl2",
+        "RightCurl3",
+        "RightCurl4"
+      ],
+      "vertices": 328,
+      "min": [
+        0.19567471742630005,
+        0.6843599081039429,
+        -0.21715693175792694
+      ],
+      "max": [
+        0.5477427840232849,
+        1.5440863370895386,
+        -0.056659720838069916
+      ],
+      "batch": 8,
+      "firstVertex": 6338,
+      "material": "TNT.HairBase"
+    },
+    "TNT.Tails.Right.Fly03": {
+      "family": "Tails",
+      "purpose": "细束破开外侧剪影，发尖内收并向上卷",
+      "joints": [
+        "RightCurl1",
+        "RightCurl2",
+        "RightCurl3",
+        "RightCurl4"
+      ],
+      "vertices": 328,
+      "min": [
+        0.19553671777248383,
+        0.6693074107170105,
+        -0.1708306521177292
+      ],
+      "max": [
+        0.5652629137039185,
+        1.5377932786941528,
+        -0.011994187720119953
+      ],
+      "batch": 9,
+      "firstVertex": 3352,
+      "material": "TNT.HairLight"
+    },
+    "TNT.Tails.Right.Fly04": {
+      "family": "Tails",
+      "purpose": "细束破开外侧剪影，发尖内收并向上卷",
+      "joints": [
+        "RightCurl1",
+        "RightCurl2",
+        "RightCurl3",
+        "RightCurl4"
+      ],
+      "vertices": 328,
+      "min": [
+        0.1953141689300537,
+        0.6540268063545227,
+        -0.21804217994213104
+      ],
+      "max": [
+        0.5828586220741272,
+        1.5377508401870728,
+        -0.05433524027466774
+      ],
+      "batch": 8,
+      "firstVertex": 6666,
+      "material": "TNT.HairBase"
+    },
+    "TNT.Tails.Right.Wave00": {
+      "family": "Tails",
+      "purpose": "双尾立体主卷；只在本侧相邻发骨间过渡，留出肩臂和背包净空",
+      "joints": [
+        "RightCurl1",
+        "RightCurl2",
+        "RightCurl3",
+        "RightCurl4"
+      ],
+      "vertices": 451,
+      "min": [
+        0.19385582208633423,
+        0.715753972530365,
+        -0.28989601135253906
+      ],
+      "max": [
+        0.556410014629364,
+        1.5574990510940552,
+        -0.027783945202827454
+      ],
+      "batch": 10,
+      "firstVertex": 4370,
+      "material": "TNT.HairSun"
+    },
+    "TNT.Tails.Right.Wave01": {
+      "family": "Tails",
+      "purpose": "双尾立体主卷；只在本侧相邻发骨间过渡，留出肩臂和背包净空",
+      "joints": [
+        "RightCurl1",
+        "RightCurl2",
+        "RightCurl3",
+        "RightCurl4"
+      ],
+      "vertices": 451,
+      "min": [
+        0.18444779515266418,
+        0.7093604207038879,
+        -0.35122185945510864
+      ],
+      "max": [
+        0.5163108110427856,
+        1.5570952892303467,
+        -0.031138382852077484
+      ],
+      "batch": 8,
+      "firstVertex": 6994,
+      "material": "TNT.HairBase"
+    },
+    "TNT.Tails.Right.Wave02": {
+      "family": "Tails",
+      "purpose": "双尾立体主卷；只在本侧相邻发骨间过渡，留出肩臂和背包净空",
+      "joints": [
+        "RightCurl1",
+        "RightCurl2",
+        "RightCurl3",
+        "RightCurl4"
+      ],
+      "vertices": 451,
+      "min": [
+        0.16683754324913025,
+        0.5336999893188477,
+        -0.37012454867362976
+      ],
+      "max": [
+        0.45972776412963867,
+        1.5559108257293701,
+        -0.03471425548195839
+      ],
+      "batch": 11,
+      "firstVertex": 3012,
+      "material": "TNT.HairShade"
+    },
+    "TNT.Tails.Right.Wave03": {
+      "family": "Tails",
+      "purpose": "双尾立体主卷；只在本侧相邻发骨间过渡，留出肩臂和背包净空",
+      "joints": [
+        "RightCurl1",
+        "RightCurl2",
+        "RightCurl3",
+        "RightCurl4"
+      ],
+      "vertices": 451,
+      "min": [
+        0.15341976284980774,
+        0.614203691482544,
+        -0.3341667652130127
+      ],
+      "max": [
+        0.4163059890270233,
+        1.5550447702407837,
+        -0.03684995695948601
+      ],
+      "batch": 8,
+      "firstVertex": 7445,
+      "material": "TNT.HairBase"
+    },
+    "TNT.Tails.Right.Wave04": {
+      "family": "Tails",
+      "purpose": "双尾立体主卷；只在本侧相邻发骨间过渡，留出肩臂和背包净空",
+      "joints": [
+        "RightCurl1",
+        "RightCurl2",
+        "RightCurl3",
+        "RightCurl4"
+      ],
+      "vertices": 451,
+      "min": [
+        0.15390154719352722,
+        0.7543550729751587,
+        -0.26305538415908813
+      ],
+      "max": [
+        0.4095853567123413,
+        1.555248737335205,
+        -0.03503727167844772
+      ],
+      "batch": 11,
+      "firstVertex": 3463,
+      "material": "TNT.HairShade"
+    },
+    "TNT.Tails.Right.Wave05": {
+      "family": "Tails",
+      "purpose": "双尾立体主卷；只在本侧相邻发骨间过渡，留出肩臂和背包净空",
+      "joints": [
+        "RightCurl1",
+        "RightCurl2",
+        "RightCurl3",
+        "RightCurl4"
+      ],
+      "vertices": 451,
+      "min": [
+        0.16993319988250732,
+        0.6103535890579224,
+        -0.21898721158504486
+      ],
+      "max": [
+        0.4556853771209717,
+        1.5561530590057373,
+        -0.028789864853024483
+      ],
+      "batch": 8,
+      "firstVertex": 7896,
+      "material": "TNT.HairBase"
+    },
+    "TNT.Tails.Right.Wave06": {
+      "family": "Tails",
+      "purpose": "双尾立体主卷；只在本侧相邻发骨间过渡，留出肩臂和背包净空",
+      "joints": [
+        "RightCurl1",
+        "RightCurl2",
+        "RightCurl3",
+        "RightCurl4"
+      ],
+      "vertices": 451,
+      "min": [
+        0.18825049698352814,
+        0.5397329330444336,
+        -0.227739617228508
+      ],
+      "max": [
+        0.5065207481384277,
+        1.5577163696289062,
+        -0.02619299478828907
+      ],
+      "batch": 10,
+      "firstVertex": 4821,
+      "material": "TNT.HairSun"
+    },
+    "TNT.Tunic.Buckle.enamel": {
+      "family": "Tunic",
+      "purpose": "正面大心扣",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 392,
+      "min": [
+        -0.01923999935388565,
+        1.160962462425232,
+        0.1125200018286705
+      ],
+      "max": [
+        0.01923999935388565,
+        1.1957398653030396,
+        0.12135999649763107
+      ],
+      "batch": 15,
+      "firstVertex": 1176,
+      "material": "TNT.Glass"
+    },
+    "TNT.Tunic.Buckle.gold": {
+      "family": "Tunic",
+      "purpose": "正面大心扣",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 392,
+      "min": [
+        -0.026000000536441803,
+        1.1546250581741333,
+        0.10757999867200851
+      ],
+      "max": [
+        0.026000000536441803,
+        1.201621413230896,
+        0.11642000079154968
+      ],
+      "batch": 1,
+      "firstVertex": 11552,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.Button00": {
+      "family": "Tunic",
+      "purpose": "一排金色对襟扣",
+      "joints": [
+        "Chest",
+        "Spine"
+      ],
+      "vertices": 68,
+      "min": [
+        -0.004999999888241291,
+        1.0560003519058228,
+        0.0989999994635582
+      ],
+      "max": [
+        0.004999999888241291,
+        1.0659996271133423,
+        0.10899999737739563
+      ],
+      "batch": 1,
+      "firstVertex": 11944,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.Button01": {
+      "family": "Tunic",
+      "purpose": "一排金色对襟扣",
+      "joints": [
+        "Chest",
+        "Spine"
+      ],
+      "vertices": 68,
+      "min": [
+        -0.004999999888241291,
+        1.0370004177093506,
+        0.0989999994635582
+      ],
+      "max": [
+        0.004999999888241291,
+        1.0469995737075806,
+        0.10899999737739563
+      ],
+      "batch": 1,
+      "firstVertex": 12012,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.Button02": {
+      "family": "Tunic",
+      "purpose": "一排金色对襟扣",
+      "joints": [
+        "Chest",
+        "Spine"
+      ],
+      "vertices": 68,
+      "min": [
+        -0.004999999888241291,
+        1.0180003643035889,
+        0.0989999994635582
+      ],
+      "max": [
+        0.004999999888241291,
+        1.0279996395111084,
+        0.10899999737739563
+      ],
+      "batch": 1,
+      "firstVertex": 12080,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.Charm.enamel": {
+      "family": "Tunic",
+      "purpose": "颈带心形金属坠",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 392,
+      "min": [
+        -0.01257999986410141,
+        1.2162061929702759,
+        0.06533999741077423
+      ],
+      "max": [
+        0.01257999986410141,
+        1.2389452457427979,
+        0.0711200013756752
+      ],
+      "batch": 15,
+      "firstVertex": 1568,
+      "material": "TNT.Glass"
+    },
+    "TNT.Tunic.Charm.gold": {
+      "family": "Tunic",
+      "purpose": "颈带心形金属坠",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 392,
+      "min": [
+        -0.017000000923871994,
+        1.2120624780654907,
+        0.06210999935865402
+      ],
+      "max": [
+        0.017000000923871994,
+        1.242790937423706,
+        0.06789000332355499
+      ],
+      "batch": 1,
+      "firstVertex": 12148,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.Choker": {
+      "family": "Tunic",
+      "purpose": "深色颈带将下巴和衣领分开",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 88,
+      "min": [
+        -0.05700000002980232,
+        1.218999981880188,
+        -0.05700000002980232
+      ],
+      "max": [
+        0.05700000002980232,
+        1.246999979019165,
+        0.05700000002980232
+      ],
+      "batch": 4,
+      "firstVertex": 3984,
+      "material": "TNT.Ink"
+    },
+    "TNT.Tunic.Collar": {
+      "family": "Tunic",
+      "purpose": "白色半立领向下接心扣",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 136,
+      "min": [
+        -0.11500000208616257,
+        1.184000015258789,
+        -0.09700000286102295
+      ],
+      "max": [
+        0.11500000208616257,
+        1.2289999723434448,
+        0.09700000286102295
+      ],
+      "batch": 2,
+      "firstVertex": 9281,
+      "material": "TNT.Milk"
+    },
+    "TNT.Tunic.Label": {
+      "family": "Tunic",
+      "purpose": "格纹衣胸前有独立铭牌",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 4,
+      "min": [
+        -0.04699999839067459,
+        1.0779999494552612,
+        0.11599999666213989
+      ],
+      "max": [
+        0.04699999839067459,
+        1.1160000562667847,
+        0.11599999666213989
+      ],
+      "batch": 7,
+      "firstVertex": 12,
+      "material": "TNT.Label"
+    },
+    "TNT.Tunic.LaceHem0": {
+      "family": "Tunic",
+      "purpose": "黑色颈带两侧的包边压线",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 486,
+      "min": [
+        -0.05871190130710602,
+        1.2373428344726562,
+        -0.05871190130710602
+      ],
+      "max": [
+        0.05871190130710602,
+        1.2447999715805054,
+        0.058710623532533646
+      ],
+      "batch": 1,
+      "firstVertex": 12540,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.LaceHem1": {
+      "family": "Tunic",
+      "purpose": "黑色颈带两侧的包边压线",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 486,
+      "min": [
+        -0.06171189993619919,
+        1.2133487462997437,
+        -0.06171189993619919
+      ],
+      "max": [
+        0.06171189993619919,
+        1.2207999229431152,
+        0.06171061843633652
+      ],
+      "batch": 0,
+      "firstVertex": 4335,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Tunic.LaceHem2": {
+      "family": "Tunic",
+      "purpose": "黑色颈带两侧的包边压线",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 486,
+      "min": [
+        -0.0707119032740593,
+        1.2103668451309204,
+        -0.0707119032740593
+      ],
+      "max": [
+        0.0707119032740593,
+        1.2177999019622803,
+        0.07071060687303543
+      ],
+      "batch": 17,
+      "firstVertex": 1208,
+      "material": "TNT.Blush"
+    },
+    "TNT.Tunic.Left.Buckle0": {
+      "family": "Tunic",
+      "purpose": "调节扣跨包带前侧，连接小包与肩带",
+      "joints": [
+        "Chest",
+        "Spine"
+      ],
+      "vertices": 63,
+      "min": [
+        -0.10615000128746033,
+        1.02640962600708,
+        0.0924980491399765
+      ],
+      "max": [
+        -0.06385000050067902,
+        1.053643822669983,
+        0.09622195363044739
+      ],
+      "batch": 1,
+      "firstVertex": 13026,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.Left.Buckle1": {
+      "family": "Tunic",
+      "purpose": "调节扣跨包带前侧，连接小包与肩带",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 63,
+      "min": [
+        -0.12415000051259995,
+        1.1054096221923828,
+        0.0924980491399765
+      ],
+      "max": [
+        -0.08184999972581863,
+        1.1326438188552856,
+        0.09622195363044739
+      ],
+      "batch": 1,
+      "firstVertex": 13089,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.Left.Clasp.enamel": {
+      "family": "Tunic",
+      "purpose": "肩带金扣",
+      "joints": [
+        "Chest",
+        "Spine"
+      ],
+      "vertices": 392,
+      "min": [
+        -0.09083999693393707,
+        1.0048999786376953,
+        0.09132000058889389
+      ],
+      "max": [
+        -0.06716000288724899,
+        1.0263015031814575,
+        0.09675999730825424
+      ],
+      "batch": 3,
+      "firstVertex": 3064,
+      "material": "TNT.Frost"
+    },
+    "TNT.Tunic.Left.Clasp.gold": {
+      "family": "Tunic",
+      "purpose": "肩带金扣",
+      "joints": [
+        "Chest",
+        "Spine"
+      ],
+      "vertices": 392,
+      "min": [
+        -0.0949999988079071,
+        1.0010000467300415,
+        0.08827999979257584
+      ],
+      "max": [
+        -0.06300000101327896,
+        1.0299209356307983,
+        0.09371999651193619
+      ],
+      "batch": 1,
+      "firstVertex": 13152,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.Left.Collar": {
+      "family": "Tunic",
+      "purpose": "尖领包住肩颈，指向心扣",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 90,
+      "min": [
+        -0.13931186497211456,
+        1.1641632318496704,
+        -0.007367068435996771
+      ],
+      "max": [
+        -0.016452398151159286,
+        1.2164796590805054,
+        0.11080171167850494
+      ],
+      "batch": 2,
+      "firstVertex": 9417,
+      "material": "TNT.Milk"
+    },
+    "TNT.Tunic.Left.Edge0": {
+      "family": "Tunic",
+      "purpose": "包边给出肩带厚度与纵向走向",
+      "joints": [
+        "Chest",
+        "Spine"
+      ],
+      "vertices": 246,
+      "min": [
+        -0.12788976728916168,
+        0.9320409893989563,
+        -0.12380920350551605
+      ],
+      "max": [
+        -0.0870262086391449,
+        1.224204182624817,
+        0.10630670934915543
+      ],
+      "batch": 19,
+      "firstVertex": 691,
+      "material": "TNT.Violet"
+    },
+    "TNT.Tunic.Left.Edge1": {
+      "family": "Tunic",
+      "purpose": "包边给出肩带厚度与纵向走向",
+      "joints": [
+        "Chest",
+        "Spine"
+      ],
+      "vertices": 246,
+      "min": [
+        -0.1068907082080841,
+        0.9242047071456909,
+        -0.12438324093818665
+      ],
+      "max": [
+        -0.06608369201421738,
+        1.2242982387542725,
+        0.1066102534532547
+      ],
+      "batch": 20,
+      "firstVertex": 368,
+      "material": "TNT.Lilac"
+    },
+    "TNT.Tunic.Left.Harness": {
+      "family": "Tunic",
+      "purpose": "包带贴着格纹经过肩峰向后接入包体",
+      "joints": [
+        "Chest",
+        "Spine"
+      ],
+      "vertices": 535,
+      "min": [
+        -0.13019490242004395,
+        0.923775851726532,
+        -0.12293251603841782
+      ],
+      "max": [
+        -0.06403922289609909,
+        1.222790241241455,
+        0.10478191077709198
+      ],
+      "batch": 18,
+      "firstVertex": 1223,
+      "material": "TNT.Bag"
+    },
+    "TNT.Tunic.Left.Rivet0": {
+      "family": "Tunic",
+      "purpose": "连续金色带扣固定点",
+      "joints": [
+        "Spine"
+      ],
+      "vertices": 68,
+      "min": [
+        -0.1096000000834465,
+        0.9254003167152405,
+        0.09099999815225601
+      ],
+      "max": [
+        -0.10239999741315842,
+        0.9325997233390808,
+        0.0949999988079071
+      ],
+      "batch": 1,
+      "firstVertex": 13544,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.Left.Rivet1": {
+      "family": "Tunic",
+      "purpose": "连续金色带扣固定点",
+      "joints": [
+        "Spine"
+      ],
+      "vertices": 68,
+      "min": [
+        -0.08959999680519104,
+        0.9764003157615662,
+        0.09399999678134918
+      ],
+      "max": [
+        -0.08240000158548355,
+        0.9835997223854065,
+        0.09799999743700027
+      ],
+      "batch": 1,
+      "firstVertex": 13612,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.Left.Rivet2": {
+      "family": "Tunic",
+      "purpose": "连续金色带扣固定点",
+      "joints": [
+        "Chest",
+        "Spine"
+      ],
+      "vertices": 68,
+      "min": [
+        -0.08160000294446945,
+        1.0104002952575684,
+        0.0860000029206276
+      ],
+      "max": [
+        -0.07440000027418137,
+        1.0175997018814087,
+        0.09000000357627869
+      ],
+      "batch": 1,
+      "firstVertex": 13680,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.Left.Rivet3": {
+      "family": "Tunic",
+      "purpose": "连续金色带扣固定点",
+      "joints": [
+        "Chest",
+        "Spine"
+      ],
+      "vertices": 68,
+      "min": [
+        -0.09560000151395798,
+        1.0724003314971924,
+        0.10400000214576721
+      ],
+      "max": [
+        -0.08839999884366989,
+        1.0795997381210327,
+        0.1080000028014183
+      ],
+      "batch": 1,
+      "firstVertex": 13748,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.Left.Rivet4": {
+      "family": "Tunic",
+      "purpose": "连续金色带扣固定点",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 68,
+      "min": [
+        -0.10859999805688858,
+        1.1224002838134766,
+        0.09399999678134918
+      ],
+      "max": [
+        -0.10140000283718109,
+        1.129599690437317,
+        0.09799999743700027
+      ],
+      "batch": 1,
+      "firstVertex": 13816,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.Left.Rivet5": {
+      "family": "Tunic",
+      "purpose": "连续金色带扣固定点",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 68,
+      "min": [
+        -0.11659999936819077,
+        1.1664003133773804,
+        0.07500000298023224
+      ],
+      "max": [
+        -0.10939999669790268,
+        1.1735997200012207,
+        0.07900000363588333
+      ],
+      "batch": 1,
+      "firstVertex": 13884,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.Porcelain": {
+      "family": "Tunic",
+      "purpose": "完整白色衬衣，保留袖窿与腰褶",
+      "joints": [
+        "Chest",
+        "Spine"
+      ],
+      "vertices": 460,
+      "min": [
+        -0.15600000321865082,
+        0.8569999933242798,
+        -0.08699999749660492
+      ],
+      "max": [
+        0.15600000321865082,
+        1.222000002861023,
+        0.08699999749660492
+      ],
+      "batch": 2,
+      "firstVertex": 9507,
+      "material": "TNT.Milk"
+    },
+    "TNT.Tunic.Right.Buckle0": {
+      "family": "Tunic",
+      "purpose": "调节扣跨包带前侧，连接小包与肩带",
+      "joints": [
+        "Chest",
+        "Spine"
+      ],
+      "vertices": 63,
+      "min": [
+        0.06385000050067902,
+        1.02640962600708,
+        0.0924980491399765
+      ],
+      "max": [
+        0.10615000128746033,
+        1.053643822669983,
+        0.09622195363044739
+      ],
+      "batch": 1,
+      "firstVertex": 13952,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.Right.Buckle1": {
+      "family": "Tunic",
+      "purpose": "调节扣跨包带前侧，连接小包与肩带",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 63,
+      "min": [
+        0.08184999972581863,
+        1.1054096221923828,
+        0.0924980491399765
+      ],
+      "max": [
+        0.12415000051259995,
+        1.1326438188552856,
+        0.09622195363044739
+      ],
+      "batch": 1,
+      "firstVertex": 14015,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.Right.Clasp.enamel": {
+      "family": "Tunic",
+      "purpose": "肩带金扣",
+      "joints": [
+        "Chest",
+        "Spine"
+      ],
+      "vertices": 392,
+      "min": [
+        0.06716000288724899,
+        1.0048999786376953,
+        0.09132000058889389
+      ],
+      "max": [
+        0.09083999693393707,
+        1.0263015031814575,
+        0.09675999730825424
+      ],
+      "batch": 3,
+      "firstVertex": 3456,
+      "material": "TNT.Frost"
+    },
+    "TNT.Tunic.Right.Clasp.gold": {
+      "family": "Tunic",
+      "purpose": "肩带金扣",
+      "joints": [
+        "Chest",
+        "Spine"
+      ],
+      "vertices": 392,
+      "min": [
+        0.06300000101327896,
+        1.0010000467300415,
+        0.08827999979257584
+      ],
+      "max": [
+        0.0949999988079071,
+        1.0299209356307983,
+        0.09371999651193619
+      ],
+      "batch": 1,
+      "firstVertex": 14078,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.Right.Collar": {
+      "family": "Tunic",
+      "purpose": "尖领包住肩颈，指向心扣",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 90,
+      "min": [
+        0.016452398151159286,
+        1.1641632318496704,
+        -0.007367068435996771
+      ],
+      "max": [
+        0.13931186497211456,
+        1.2164796590805054,
+        0.11080171167850494
+      ],
+      "batch": 2,
+      "firstVertex": 9967,
+      "material": "TNT.Milk"
+    },
+    "TNT.Tunic.Right.Edge0": {
+      "family": "Tunic",
+      "purpose": "包边给出肩带厚度与纵向走向",
+      "joints": [
+        "Chest",
+        "Spine"
+      ],
+      "vertices": 246,
+      "min": [
+        0.06635163724422455,
+        0.9242486357688904,
+        -0.12438324093818665
+      ],
+      "max": [
+        0.10714543610811234,
+        1.2245033979415894,
+        0.1066102534532547
+      ],
+      "batch": 19,
+      "firstVertex": 937,
+      "material": "TNT.Violet"
+    },
+    "TNT.Tunic.Right.Edge1": {
+      "family": "Tunic",
+      "purpose": "包边给出肩带厚度与纵向走向",
+      "joints": [
+        "Chest",
+        "Spine"
+      ],
+      "vertices": 246,
+      "min": [
+        0.08729268610477448,
+        0.9320836067199707,
+        -0.12380920350551605
+      ],
+      "max": [
+        0.12814483046531677,
+        1.22434663772583,
+        0.10630670934915543
+      ],
+      "batch": 20,
+      "firstVertex": 614,
+      "material": "TNT.Lilac"
+    },
+    "TNT.Tunic.Right.Harness": {
+      "family": "Tunic",
+      "purpose": "包带贴着格纹经过肩峰向后接入包体",
+      "joints": [
+        "Chest",
+        "Spine"
+      ],
+      "vertices": 535,
+      "min": [
+        0.06403922289609909,
+        0.923775851726532,
+        -0.12293251603841782
+      ],
+      "max": [
+        0.13019490242004395,
+        1.222790241241455,
+        0.10478191077709198
+      ],
+      "batch": 18,
+      "firstVertex": 1758,
+      "material": "TNT.Bag"
+    },
+    "TNT.Tunic.Right.Rivet0": {
+      "family": "Tunic",
+      "purpose": "连续金色带扣固定点",
+      "joints": [
+        "Spine"
+      ],
+      "vertices": 68,
+      "min": [
+        0.10239999741315842,
+        0.9254003167152405,
+        0.09099999815225601
+      ],
+      "max": [
+        0.1096000000834465,
+        0.9325997233390808,
+        0.0949999988079071
+      ],
+      "batch": 1,
+      "firstVertex": 14470,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.Right.Rivet1": {
+      "family": "Tunic",
+      "purpose": "连续金色带扣固定点",
+      "joints": [
+        "Spine"
+      ],
+      "vertices": 68,
+      "min": [
+        0.08240000158548355,
+        0.9764003157615662,
+        0.09399999678134918
+      ],
+      "max": [
+        0.08959999680519104,
+        0.9835997223854065,
+        0.09799999743700027
+      ],
+      "batch": 1,
+      "firstVertex": 14538,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.Right.Rivet2": {
+      "family": "Tunic",
+      "purpose": "连续金色带扣固定点",
+      "joints": [
+        "Chest",
+        "Spine"
+      ],
+      "vertices": 68,
+      "min": [
+        0.07440000027418137,
+        1.0104002952575684,
+        0.0860000029206276
+      ],
+      "max": [
+        0.08160000294446945,
+        1.0175997018814087,
+        0.09000000357627869
+      ],
+      "batch": 1,
+      "firstVertex": 14606,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.Right.Rivet3": {
+      "family": "Tunic",
+      "purpose": "连续金色带扣固定点",
+      "joints": [
+        "Chest",
+        "Spine"
+      ],
+      "vertices": 68,
+      "min": [
+        0.08839999884366989,
+        1.0724003314971924,
+        0.10400000214576721
+      ],
+      "max": [
+        0.09560000151395798,
+        1.0795997381210327,
+        0.1080000028014183
+      ],
+      "batch": 1,
+      "firstVertex": 14674,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.Right.Rivet4": {
+      "family": "Tunic",
+      "purpose": "连续金色带扣固定点",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 68,
+      "min": [
+        0.10140000283718109,
+        1.1224002838134766,
+        0.09399999678134918
+      ],
+      "max": [
+        0.10859999805688858,
+        1.129599690437317,
+        0.09799999743700027
+      ],
+      "batch": 1,
+      "firstVertex": 14742,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.Right.Rivet5": {
+      "family": "Tunic",
+      "purpose": "连续金色带扣固定点",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 68,
+      "min": [
+        0.10939999669790268,
+        1.1664003133773804,
+        0.07500000298023224
+      ],
+      "max": [
+        0.11659999936819077,
+        1.1735997200012207,
+        0.07900000363588333
+      ],
+      "batch": 1,
+      "firstVertex": 14810,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.Rose.-1": {
+      "family": "Tunic",
+      "purpose": "颈圈蕾丝沿下缘分瓣，给中心吊坠留白",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 91,
+      "min": [
+        0.010685274377465248,
+        1.2120000123977661,
+        0.049521636217832565
+      ],
+      "max": [
+        0.03450389206409454,
+        1.2355531454086304,
+        0.061366353183984756
+      ],
+      "batch": 17,
+      "firstVertex": 1694,
+      "material": "TNT.Blush"
+    },
+    "TNT.Tunic.Rose.-1.Stone": {
+      "family": "Tunic",
+      "purpose": "交替珐琅花心",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 68,
+      "min": [
+        0.01896100677549839,
+        1.22700035572052,
+        0.05235665291547775
+      ],
+      "max": [
+        0.026961006224155426,
+        1.2369996309280396,
+        0.06035665050148964
+      ],
+      "batch": 15,
+      "firstVertex": 1960,
+      "material": "TNT.Glass"
+    },
+    "TNT.Tunic.Rose.-2": {
+      "family": "Tunic",
+      "purpose": "颈圈蕾丝沿下缘分瓣，给中心吊坠留白",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 91,
+      "min": [
+        0.03215104714035988,
+        1.2120000123977661,
+        0.032980043441057205
+      ],
+      "max": [
+        0.05134117603302002,
+        1.2355692386627197,
+        0.05190058425068855
+      ],
+      "batch": 17,
+      "firstVertex": 1785,
+      "material": "TNT.Blush"
+    },
+    "TNT.Tunic.Rose.-2.Stone": {
+      "family": "Tunic",
+      "purpose": "交替珐琅花心",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 68,
+      "min": [
+        0.03842640668153763,
+        1.22700035572052,
+        0.03913351520895958
+      ],
+      "max": [
+        0.04642640799283981,
+        1.2369996309280396,
+        0.047133512794971466
+      ],
+      "batch": 1,
+      "firstVertex": 14878,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.Rose.-3": {
+      "family": "Tunic",
+      "purpose": "颈圈蕾丝沿下缘分瓣，给中心吊坠留白",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 91,
+      "min": [
+        0.048417508602142334,
+        1.2120000123977661,
+        0.011154722422361374
+      ],
+      "max": [
+        0.06065581366419792,
+        1.2355732917785645,
+        0.034786343574523926
+      ],
+      "batch": 17,
+      "firstVertex": 1876,
+      "material": "TNT.Blush"
+    },
+    "TNT.Tunic.Rose.-3.Stone": {
+      "family": "Tunic",
+      "purpose": "交替珐琅花心",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 68,
+      "min": [
+        0.0514327734708786,
+        1.22700035572052,
+        0.01934368908405304
+      ],
+      "max": [
+        0.05943277105689049,
+        1.2369996309280396,
+        0.027343688532710075
+      ],
+      "batch": 15,
+      "firstVertex": 2028,
+      "material": "TNT.Glass"
+    },
+    "TNT.Tunic.Rose.-4": {
+      "family": "Tunic",
+      "purpose": "颈圈蕾丝沿下缘分瓣，给中心吊坠留白",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 91,
+      "min": [
+        0.05702202022075653,
+        1.2120000123977661,
+        -0.012641317211091518
+      ],
+      "max": [
+        0.06195427477359772,
+        1.2355387210845947,
+        0.012641317211091518
+      ],
+      "batch": 17,
+      "firstVertex": 1967,
+      "material": "TNT.Blush"
+    },
+    "TNT.Tunic.Rose.-4.Stone": {
+      "family": "Tunic",
+      "purpose": "交替珐琅花心",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 68,
+      "min": [
+        0.0560000017285347,
+        1.22700035572052,
+        -0.004000000189989805
+      ],
+      "max": [
+        0.06400000303983688,
+        1.2369996309280396,
+        0.004000000189989805
+      ],
+      "batch": 1,
+      "firstVertex": 14946,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.Rose.-5": {
+      "family": "Tunic",
+      "purpose": "颈圈蕾丝沿下缘分瓣，给中心吊坠留白",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 91,
+      "min": [
+        0.048417508602142334,
+        1.2120000123977661,
+        -0.034786343574523926
+      ],
+      "max": [
+        0.06065581366419792,
+        1.2355732917785645,
+        -0.011154722422361374
+      ],
+      "batch": 17,
+      "firstVertex": 2058,
+      "material": "TNT.Blush"
+    },
+    "TNT.Tunic.Rose.-5.Stone": {
+      "family": "Tunic",
+      "purpose": "交替珐琅花心",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 68,
+      "min": [
+        0.0514327734708786,
+        1.22700035572052,
+        -0.027343688532710075
+      ],
+      "max": [
+        0.05943277105689049,
+        1.2369996309280396,
+        -0.01934368908405304
+      ],
+      "batch": 15,
+      "firstVertex": 2096,
+      "material": "TNT.Glass"
+    },
+    "TNT.Tunic.Rose.0": {
+      "family": "Tunic",
+      "purpose": "颈圈蕾丝沿下缘分瓣，给中心吊坠留白",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 91,
+      "min": [
+        -0.012720547616481781,
+        1.2120000123977661,
+        0.058273255825042725
+      ],
+      "max": [
+        0.012720547616481781,
+        1.2355608940124512,
+        0.06273204833269119
+      ],
+      "batch": 17,
+      "firstVertex": 2149,
+      "material": "TNT.Blush"
+    },
+    "TNT.Tunic.Rose.0.Stone": {
+      "family": "Tunic",
+      "purpose": "交替珐琅花心",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 68,
+      "min": [
+        -0.004000000189989805,
+        1.22700035572052,
+        0.05700000002980232
+      ],
+      "max": [
+        0.004000000189989805,
+        1.2369996309280396,
+        0.06499999761581421
+      ],
+      "batch": 1,
+      "firstVertex": 15014,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.Rose.1": {
+      "family": "Tunic",
+      "purpose": "颈圈蕾丝沿下缘分瓣，给中心吊坠留白",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 91,
+      "min": [
+        -0.03450389206409454,
+        1.2120000123977661,
+        0.049521636217832565
+      ],
+      "max": [
+        -0.010685274377465248,
+        1.2355531454086304,
+        0.061366353183984756
+      ],
+      "batch": 17,
+      "firstVertex": 2240,
+      "material": "TNT.Blush"
+    },
+    "TNT.Tunic.Rose.1.Stone": {
+      "family": "Tunic",
+      "purpose": "交替珐琅花心",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 68,
+      "min": [
+        -0.026961006224155426,
+        1.22700035572052,
+        0.05235665291547775
+      ],
+      "max": [
+        -0.01896100677549839,
+        1.2369996309280396,
+        0.06035665050148964
+      ],
+      "batch": 15,
+      "firstVertex": 2164,
+      "material": "TNT.Glass"
+    },
+    "TNT.Tunic.Rose.2": {
+      "family": "Tunic",
+      "purpose": "颈圈蕾丝沿下缘分瓣，给中心吊坠留白",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 91,
+      "min": [
+        -0.05134117603302002,
+        1.2120000123977661,
+        0.032980043441057205
+      ],
+      "max": [
+        -0.03215104714035988,
+        1.2355692386627197,
+        0.05190058425068855
+      ],
+      "batch": 17,
+      "firstVertex": 2331,
+      "material": "TNT.Blush"
+    },
+    "TNT.Tunic.Rose.2.Stone": {
+      "family": "Tunic",
+      "purpose": "交替珐琅花心",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 68,
+      "min": [
+        -0.04642640799283981,
+        1.22700035572052,
+        0.03913351520895958
+      ],
+      "max": [
+        -0.03842640668153763,
+        1.2369996309280396,
+        0.047133512794971466
+      ],
+      "batch": 1,
+      "firstVertex": 15082,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.Rose.3": {
+      "family": "Tunic",
+      "purpose": "颈圈蕾丝沿下缘分瓣，给中心吊坠留白",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 91,
+      "min": [
+        -0.06065581366419792,
+        1.2120000123977661,
+        0.011154722422361374
+      ],
+      "max": [
+        -0.048417508602142334,
+        1.2355732917785645,
+        0.034786343574523926
+      ],
+      "batch": 17,
+      "firstVertex": 2422,
+      "material": "TNT.Blush"
+    },
+    "TNT.Tunic.Rose.3.Stone": {
+      "family": "Tunic",
+      "purpose": "交替珐琅花心",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 68,
+      "min": [
+        -0.05943277105689049,
+        1.22700035572052,
+        0.01934368908405304
+      ],
+      "max": [
+        -0.0514327734708786,
+        1.2369996309280396,
+        0.027343688532710075
+      ],
+      "batch": 15,
+      "firstVertex": 2232,
+      "material": "TNT.Glass"
+    },
+    "TNT.Tunic.Rose.4": {
+      "family": "Tunic",
+      "purpose": "颈圈蕾丝沿下缘分瓣，给中心吊坠留白",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 91,
+      "min": [
+        -0.06195427477359772,
+        1.2120000123977661,
+        -0.012641317211091518
+      ],
+      "max": [
+        -0.05702202022075653,
+        1.2355387210845947,
+        0.012641317211091518
+      ],
+      "batch": 17,
+      "firstVertex": 2513,
+      "material": "TNT.Blush"
+    },
+    "TNT.Tunic.Rose.4.Stone": {
+      "family": "Tunic",
+      "purpose": "交替珐琅花心",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 68,
+      "min": [
+        -0.06400000303983688,
+        1.22700035572052,
+        -0.004000000189989805
+      ],
+      "max": [
+        -0.0560000017285347,
+        1.2369996309280396,
+        0.004000000189989805
+      ],
+      "batch": 1,
+      "firstVertex": 15150,
+      "material": "TNT.Brass"
+    },
+    "TNT.Tunic.Rose.5": {
+      "family": "Tunic",
+      "purpose": "颈圈蕾丝沿下缘分瓣，给中心吊坠留白",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 91,
+      "min": [
+        -0.06065581366419792,
+        1.2120000123977661,
+        -0.034786343574523926
+      ],
+      "max": [
+        -0.048417508602142334,
+        1.2355732917785645,
+        -0.011154722422361374
+      ],
+      "batch": 17,
+      "firstVertex": 2604,
+      "material": "TNT.Blush"
+    },
+    "TNT.Tunic.Rose.5.Stone": {
+      "family": "Tunic",
+      "purpose": "交替珐琅花心",
+      "joints": [
+        "Neck"
+      ],
+      "vertices": 68,
+      "min": [
+        -0.05943277105689049,
+        1.22700035572052,
+        -0.027343688532710075
+      ],
+      "max": [
+        -0.0514327734708786,
+        1.2369996309280396,
+        -0.01934368908405304
+      ],
+      "batch": 15,
+      "firstVertex": 2300,
+      "material": "TNT.Glass"
+    },
+    "TNT.Tunic.Tab": {
+      "family": "Tunic",
+      "purpose": "格纹中央的铭牌垫片",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 224,
+      "min": [
+        -0.05167214572429657,
+        1.066001057624817,
+        0.09705674648284912
+      ],
+      "max": [
+        0.05167214572429657,
+        1.1259989738464355,
+        0.1149432584643364
+      ],
+      "batch": 0,
+      "firstVertex": 4821,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Tunic.Tartan": {
+      "family": "Tunic",
+      "purpose": "正面红黑格纹短外衣，按周向铺布",
+      "joints": [
+        "Chest",
+        "Spine"
+      ],
+      "vertices": 253,
+      "min": [
+        -0.15399999916553497,
+        1.0010000467300415,
+        -0.10199999809265137
+      ],
+      "max": [
+        0.15399999916553497,
+        1.1510000228881836,
+        0.1120000034570694
+      ],
+      "batch": 23,
+      "firstVertex": 0,
+      "material": "TNT.Tartan"
+    },
+    "TNT.Tunic.Welt0": {
+      "family": "Tunic",
+      "purpose": "上下滚边固定格纹裁片",
+      "joints": [
+        "Chest",
+        "Spine"
+      ],
+      "vertices": 136,
+      "min": [
+        -0.12099999934434891,
+        0.9940000176429749,
+        -0.09099999815225601
+      ],
+      "max": [
+        0.12099999934434891,
+        1.0089999437332153,
+        0.09099999815225601
+      ],
+      "batch": 4,
+      "firstVertex": 4072,
+      "material": "TNT.Ink"
+    },
+    "TNT.Tunic.Welt1": {
+      "family": "Tunic",
+      "purpose": "上下滚边固定格纹裁片",
+      "joints": [
+        "Chest"
+      ],
+      "vertices": 136,
+      "min": [
+        -0.14800000190734863,
+        1.1430000066757202,
+        -0.09600000083446503
+      ],
+      "max": [
+        0.14800000190734863,
+        1.1579999923706055,
+        0.09600000083446503
+      ],
+      "batch": 4,
+      "firstVertex": 4208,
+      "material": "TNT.Ink"
+    },
+    "TNT.Waist.Belt": {
+      "family": "Waist",
+      "purpose": "高腰腰带分隔衬衣与百褶裙",
+      "joints": [
+        "Hips"
+      ],
+      "vertices": 136,
+      "min": [
+        -0.1459999978542328,
+        0.890999972820282,
+        -0.11100000143051147
+      ],
+      "max": [
+        0.1459999978542328,
+        0.925000011920929,
+        0.11100000143051147
+      ],
+      "batch": 4,
+      "firstVertex": 4344,
+      "material": "TNT.Ink"
+    },
+    "TNT.Waist.Pouch": {
+      "family": "Waist",
+      "purpose": "印章腰包，独立闭合包片",
+      "joints": [
+        "Hips"
+      ],
+      "vertices": 216,
+      "min": [
+        -0.1436462253332138,
+        0.803001880645752,
+        0.11814835667610168
+      ],
+      "max": [
+        -0.020353781059384346,
+        0.9249981045722961,
+        0.1698516458272934
+      ],
+      "batch": 5,
+      "firstVertex": 4714,
+      "material": "TNT.Cranberry"
+    },
+    "TNT.Waist.Rivet-1": {
+      "family": "Waist",
+      "purpose": "腰包翻盖铆钉",
+      "joints": [
+        "Hips"
+      ],
+      "vertices": 68,
+      "min": [
+        -0.0430000014603138,
+        0.8950003981590271,
+        0.16500000655651093
+      ],
+      "max": [
+        -0.032999999821186066,
+        0.9049996137619019,
+        0.17299999296665192
+      ],
+      "batch": 1,
+      "firstVertex": 15218,
+      "material": "TNT.Brass"
+    },
+    "TNT.Waist.Rivet1": {
+      "family": "Waist",
+      "purpose": "腰包翻盖铆钉",
+      "joints": [
+        "Hips"
+      ],
+      "vertices": 68,
+      "min": [
+        -0.13099999725818634,
+        0.8950003981590271,
+        0.16500000655651093
+      ],
+      "max": [
+        -0.12099999934434891,
+        0.9049996137619019,
+        0.17299999296665192
+      ],
+      "batch": 1,
+      "firstVertex": 15286,
+      "material": "TNT.Brass"
+    },
+    "TNT.Waist.Side.knot": {
+      "family": "Waist",
+      "purpose": "腰侧小红结平衡另一侧腰包",
+      "joints": [
+        "Hips"
+      ],
+      "vertices": 200,
+      "min": [
+        0.03841770812869072,
+        0.8923931121826172,
+        0.09647242724895477
+      ],
+      "max": [
+        0.0655822902917862,
+        0.9276068806648254,
+        0.13152757287025452
+      ],
+      "batch": 0,
+      "firstVertex": 5045,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Waist.Side.Left": {
+      "family": "Waist",
+      "purpose": "腰侧小红结平衡另一侧腰包",
+      "joints": [
+        "Hips"
+      ],
+      "vertices": 265,
+      "min": [
+        -0.013002783991396427,
+        0.8913379907608032,
+        0.09469456970691681
+      ],
+      "max": [
+        0.048413921147584915,
+        0.9523460268974304,
+        0.13502554595470428
+      ],
+      "batch": 6,
+      "firstVertex": 2560,
+      "material": "TNT.Bow"
+    },
+    "TNT.Waist.Side.Pintuck.Left-1": {
+      "family": "Waist",
+      "purpose": "蝴蝶结捏褶压线收束于中央，保持前后体积",
+      "joints": [
+        "Hips"
+      ],
+      "vertices": 91,
+      "min": [
+        0.002038606908172369,
+        0.9054785370826721,
+        0.127366840839386
+      ],
+      "max": [
+        0.043470315635204315,
+        0.9098238348960876,
+        0.132201686501503
+      ],
+      "batch": 0,
+      "firstVertex": 5245,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Waist.Side.Pintuck.Left1": {
+      "family": "Waist",
+      "purpose": "蝴蝶结捏褶压线收束于中央，保持前后体积",
+      "joints": [
+        "Hips"
+      ],
+      "vertices": 91,
+      "min": [
+        0.001997202169150114,
+        0.9130839109420776,
+        0.1230265274643898
+      ],
+      "max": [
+        0.04357725381851196,
+        0.9326262474060059,
+        0.1278618425130844
+      ],
+      "batch": 0,
+      "firstVertex": 5336,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Waist.Side.Pintuck.Right-1": {
+      "family": "Waist",
+      "purpose": "蝴蝶结捏褶压线收束于中央，保持前后体积",
+      "joints": [
+        "Hips"
+      ],
+      "vertices": 91,
+      "min": [
+        0.0605296827852726,
+        0.9054785370826721,
+        0.127366840839386
+      ],
+      "max": [
+        0.1019613966345787,
+        0.9098238348960876,
+        0.132201686501503
+      ],
+      "batch": 0,
+      "firstVertex": 5427,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Waist.Side.Pintuck.Right1": {
+      "family": "Waist",
+      "purpose": "蝴蝶结捏褶压线收束于中央，保持前后体积",
+      "joints": [
+        "Hips"
+      ],
+      "vertices": 91,
+      "min": [
+        0.06042274460196495,
+        0.9130839109420776,
+        0.1230265274643898
+      ],
+      "max": [
+        0.10200279951095581,
+        0.9326262474060059,
+        0.1278618425130844
+      ],
+      "batch": 0,
+      "firstVertex": 5518,
+      "material": "TNT.Velvet"
+    },
+    "TNT.Waist.Side.Right": {
+      "family": "Waist",
+      "purpose": "腰侧小红结平衡另一侧腰包",
+      "joints": [
+        "Hips"
+      ],
+      "vertices": 265,
+      "min": [
+        0.0555860809981823,
+        0.8913379907608032,
+        0.09469456970691681
+      ],
+      "max": [
+        0.11700278520584106,
+        0.9523460268974304,
+        0.13502554595470428
+      ],
+      "batch": 6,
+      "firstVertex": 2825,
+      "material": "TNT.Bow"
+    },
+    "TNT.Waist.Stamp": {
+      "family": "Waist",
+      "purpose": "随身包标识",
+      "joints": [
+        "Hips"
+      ],
+      "vertices": 4,
+      "min": [
+        -0.12399999797344208,
+        0.8510000109672546,
+        0.1720000058412552
+      ],
+      "max": [
+        -0.03999999910593033,
+        0.8849999904632568,
+        0.1720000058412552
+      ],
+      "batch": 7,
+      "firstVertex": 16,
+      "material": "TNT.Label"
+    }
+  },
+  "primitives": 24,
+  "triangles": 113654
+}

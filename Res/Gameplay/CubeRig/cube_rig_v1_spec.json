@@ -1,0 +1,67 @@
+{
+  "format": "ISEKAI_CUBE_RIG_SPEC",
+  "version": 2,
+  "retargetMode": "cube-aware-segment-direction",
+  "shapeProfile": "compact-clearance-v2",
+  "coordinateSystem": "left-handed-x-right-y-up-z-forward",
+  "sourceCoordinateSystem": "blender-world-x-left-y-back-z-up",
+  "nodes": [
+    { "name": "Root", "parent": null, "position": [0.0, 0.0, 0.0], "sourceBone": null },
+    { "name": "Hips", "parent": "Root", "position": [0.0, 1.00, 0.0], "sourceBone": "Hips" },
+    { "name": "Spine", "parent": "Hips", "position": [0.0, 0.18, 0.0], "sourceBone": "Spine" },
+    { "name": "Chest", "parent": "Spine", "position": [0.0, 0.20, 0.0], "sourceBone": "Spine2" },
+    { "name": "Neck", "parent": "Chest", "position": [0.0, 0.22, 0.0], "sourceBone": "Neck" },
+    { "name": "Head", "parent": "Neck", "position": [0.0, 0.20, 0.0], "sourceBone": "Head" },
+
+    { "name": "LeftClavicle", "parent": "Chest", "position": [-0.30, 0.15, 0.02], "sourceBone": "LeftShoulder" },
+    { "name": "LeftShoulder", "parent": "LeftClavicle", "position": [-0.18, -0.03, 0.0], "sourceBone": "LeftArm" },
+    { "name": "LeftElbow", "parent": "LeftShoulder", "position": [0.0, -0.36, 0.0], "sourceBone": "LeftForeArm" },
+    { "name": "LeftWrist", "parent": "LeftElbow", "position": [0.0, -0.34, 0.03], "sourceBone": "LeftHand" },
+    { "name": "LeftHandSocket", "parent": "LeftWrist", "position": [0.0, -0.08, 0.02], "sourceBone": null },
+
+    { "name": "RightClavicle", "parent": "Chest", "position": [0.30, 0.15, 0.02], "sourceBone": "RightShoulder" },
+    { "name": "RightShoulder", "parent": "RightClavicle", "position": [0.18, -0.03, 0.0], "sourceBone": "RightArm" },
+    { "name": "RightElbow", "parent": "RightShoulder", "position": [0.0, -0.36, 0.0], "sourceBone": "RightForeArm" },
+    { "name": "RightWrist", "parent": "RightElbow", "position": [0.0, -0.34, 0.03], "sourceBone": "RightHand" },
+    { "name": "RightHandSocket", "parent": "RightWrist", "position": [0.0, -0.08, 0.02], "sourceBone": null },
+
+    { "name": "LeftHip", "parent": "Hips", "position": [-0.17, -0.08, 0.0], "sourceBone": "LeftUpLeg" },
+    { "name": "LeftKnee", "parent": "LeftHip", "position": [0.0, -0.41, 0.0], "sourceBone": "LeftLeg" },
+    { "name": "LeftAnkle", "parent": "LeftKnee", "position": [0.0, -0.38, 0.06], "sourceBone": "LeftFoot" },
+    { "name": "LeftFootSocket", "parent": "LeftAnkle", "position": [0.0, -0.04, 0.10], "sourceBone": "LeftToeBase" },
+
+    { "name": "RightHip", "parent": "Hips", "position": [0.17, -0.08, 0.0], "sourceBone": "RightUpLeg" },
+    { "name": "RightKnee", "parent": "RightHip", "position": [0.0, -0.41, 0.0], "sourceBone": "RightLeg" },
+    { "name": "RightAnkle", "parent": "RightKnee", "position": [0.0, -0.38, 0.06], "sourceBone": "RightFoot" },
+    { "name": "RightFootSocket", "parent": "RightAnkle", "position": [0.0, -0.04, 0.10], "sourceBone": "RightToeBase" },
+
+    { "name": "BackSocket", "parent": "Chest", "position": [0.0, -0.04, -0.26], "sourceBone": null },
+    { "name": "WeaponGrip", "parent": "RightHandSocket", "position": [0.04, 0.0, 0.08], "sourceBone": null },
+    { "name": "WeaponTip", "parent": "WeaponGrip", "position": [0.0, 1.46, 0.0], "sourceBone": null },
+    { "name": "ShieldGrip", "parent": "LeftHandSocket", "position": [-0.05, 0.10, 0.22], "sourceBone": null },
+    { "name": "ShieldFront", "parent": "ShieldGrip", "position": [0.0, 0.0, 0.16], "sourceBone": null }
+  ],
+  "sourceBoneAliases": {
+    "Hips": ["mixamorig:Hips", "Hips", "hips"],
+    "Spine": ["mixamorig:Spine", "Spine", "spine_01"],
+    "Spine2": ["mixamorig:Spine2", "Spine2", "spine_03", "Chest", "chest"],
+    "Neck": ["mixamorig:Neck", "Neck", "neck_01"],
+    "Head": ["mixamorig:Head", "Head", "head"],
+    "LeftShoulder": ["mixamorig:LeftShoulder", "LeftShoulder", "clavicle_l"],
+    "LeftArm": ["mixamorig:LeftArm", "LeftArm", "LeftUpperArm", "upperarm_l"],
+    "LeftForeArm": ["mixamorig:LeftForeArm", "LeftForeArm", "lowerarm_l"],
+    "LeftHand": ["mixamorig:LeftHand", "LeftHand", "hand_l"],
+    "RightShoulder": ["mixamorig:RightShoulder", "RightShoulder", "clavicle_r"],
+    "RightArm": ["mixamorig:RightArm", "RightArm", "RightUpperArm", "upperarm_r"],
+    "RightForeArm": ["mixamorig:RightForeArm", "RightForeArm", "lowerarm_r"],
+    "RightHand": ["mixamorig:RightHand", "RightHand", "hand_r"],
+    "LeftUpLeg": ["mixamorig:LeftUpLeg", "LeftUpLeg", "thigh_l"],
+    "LeftLeg": ["mixamorig:LeftLeg", "LeftLeg", "calf_l"],
+    "LeftFoot": ["mixamorig:LeftFoot", "LeftFoot", "foot_l"],
+    "LeftToeBase": ["mixamorig:LeftToeBase", "LeftToeBase", "ball_l"],
+    "RightUpLeg": ["mixamorig:RightUpLeg", "RightUpLeg", "thigh_r"],
+    "RightLeg": ["mixamorig:RightLeg", "RightLeg", "calf_r"],
+    "RightFoot": ["mixamorig:RightFoot", "RightFoot", "foot_r"],
+    "RightToeBase": ["mixamorig:RightToeBase", "RightToeBase", "ball_r"]
+  }
+}

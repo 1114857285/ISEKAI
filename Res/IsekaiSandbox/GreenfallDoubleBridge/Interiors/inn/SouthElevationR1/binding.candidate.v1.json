@@ -1,0 +1,882 @@
+{
+  "schema": "isekai.greenfall.service_interior.binding.v1",
+  "status": "offline_candidate_not_runtime_verified",
+  "buildingId": "inn",
+  "authoredVisuals": {
+    "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/service-authoring.v1.json",
+    "sha256": "59afcb137120ff801393d11155b1856e24267a7eeaad04bfe713076cab6be1df"
+  },
+  "town": {
+    "path": "Docs/MapBriefs20261122/GreenfallMarketTown/town-design.v1.json",
+    "sha256": "d97f07bd7aa6710efb9ca0a07e4f74d3cfd0654ff3dac6b835c81b45946a9268"
+  },
+  "source": {
+    "path": "Docs/MapBriefs20261122/GreenfallMarketTown/InnInterior/inn.room-sketch.json",
+    "sha256": "40bd036edd2850c083c6963a478814699c1d456d53d904f79a72ea8771b2604e"
+  },
+  "geometry": {
+    "path": "Docs/MapBriefs20261122/GreenfallMarketTown/InnInterior/offline-273-b/cooked/realized/native.geometry.json",
+    "sha256": "82291ea66b9a8e97f3f31081df3154f33802eee01992763b86d4f0789dc8725c"
+  },
+  "runtimeVerified": false,
+  "actorPlaytestAuthorized": false,
+  "door": {
+    "at": [
+      518,
+      1.1,
+      -1
+    ],
+    "outward": [
+      -1,
+      0,
+      0
+    ],
+    "width": 2.5999999,
+    "height": 2.020000095
+  },
+  "floorFoundation": null,
+  "assets": [
+    {
+      "id": "inn-batch-floor",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/inn/render-batches/floor.glb",
+      "sha256": "f534fad3c1527b65f6dff8703d1bace303dad4cee6340a87a0d6b3a595034107",
+      "localBounds": {
+        "min": [
+          -0.1274999976158142,
+          -0.4000000059604645,
+          -7.127500057220459
+        ],
+        "max": [
+          27.127500534057617,
+          0.012000003829598427,
+          13.127500534057617
+        ]
+      },
+      "worldPosition": [
+        518,
+        1.1,
+        -1
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-batch-architecture",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/inn/SouthElevationR1/inn-architecture-south-r1.glb",
+      "sha256": "95ed656766cd30cad21b348778ab8ec1d3cf842274b00afbf3c05ac858c3195c",
+      "localBounds": {
+        "min": [
+          -0.20000000298023224,
+          -4.999999969612645e-9,
+          -7.190000057220459
+        ],
+        "max": [
+          27.200000762939453,
+          6.349999904632568,
+          13.348999977111816
+        ]
+      },
+      "worldPosition": [
+        518,
+        1.1,
+        -1
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-batch-equipment",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/inn/render-batches/equipment.glb",
+      "sha256": "4eb838f81799a27e367485ecb209ee6ad7ea7e223f03d6ba7d6ec009ce9dd71b",
+      "localBounds": {
+        "min": [
+          0.27000004053115845,
+          0,
+          -6.177999973297119
+        ],
+        "max": [
+          25.166400909423828,
+          3.059999942779541,
+          12.578840255737305
+        ]
+      },
+      "worldPosition": [
+        518,
+        1.1,
+        -1
+      ],
+      "yawRadians": 0
+    }
+  ],
+  "colliders": [
+    {
+      "id": "inn-vertical-part-1",
+      "role": "Ground",
+      "worldCenter": [
+        520.5,
+        0.8999999970000001,
+        -1
+      ],
+      "sizeMeters": [
+        5,
+        0.400000006,
+        6
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-2",
+      "role": "Wall",
+      "worldCenter": [
+        520.5,
+        4.5000001,
+        -1
+      ],
+      "sizeMeters": [
+        5,
+        0.400000095,
+        6
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-3",
+      "role": "Ground",
+      "worldCenter": [
+        526,
+        0.8999999970000001,
+        7
+      ],
+      "sizeMeters": [
+        16,
+        0.400000006,
+        10
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-4",
+      "role": "Ground",
+      "worldCenter": [
+        528.5,
+        0.8999999970000001,
+        -1
+      ],
+      "sizeMeters": [
+        11,
+        0.400000006,
+        6
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-5",
+      "role": "Ground",
+      "worldCenter": [
+        526,
+        0.8999999970000001,
+        -6
+      ],
+      "sizeMeters": [
+        16,
+        0.400000006,
+        4
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-6",
+      "role": "Wall",
+      "worldCenter": [
+        526,
+        4.5000001,
+        7
+      ],
+      "sizeMeters": [
+        16,
+        0.400000095,
+        10
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-7",
+      "role": "Wall",
+      "worldCenter": [
+        528.5,
+        4.5000001,
+        -1
+      ],
+      "sizeMeters": [
+        11,
+        0.400000095,
+        6
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-8",
+      "role": "Wall",
+      "worldCenter": [
+        526,
+        4.5000001,
+        -6
+      ],
+      "sizeMeters": [
+        16,
+        0.400000095,
+        4
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-9",
+      "role": "Ground",
+      "worldCenter": [
+        537,
+        0.8999999970000001,
+        -4.5
+      ],
+      "sizeMeters": [
+        6,
+        0.400000006,
+        7
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-10",
+      "role": "Wall",
+      "worldCenter": [
+        537,
+        4.5000001,
+        -4.5
+      ],
+      "sizeMeters": [
+        6,
+        0.400000095,
+        7
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-11",
+      "role": "Ground",
+      "worldCenter": [
+        539.5,
+        0.8999999970000001,
+        5.5
+      ],
+      "sizeMeters": [
+        11,
+        0.400000006,
+        13
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-12",
+      "role": "Wall",
+      "worldCenter": [
+        539.5,
+        4.5000001,
+        5.5
+      ],
+      "sizeMeters": [
+        11,
+        0.400000095,
+        13
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-13",
+      "role": "Wall",
+      "worldCenter": [
+        526,
+        2.70000002,
+        12
+      ],
+      "sizeMeters": [
+        16,
+        3.20000005,
+        0.200000763
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-14",
+      "role": "Wall",
+      "worldCenter": [
+        539.5,
+        2.70000002,
+        12
+      ],
+      "sizeMeters": [
+        11,
+        3.20000005,
+        0.200000763
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-16",
+      "role": "Wall",
+      "worldCenter": [
+        520.5,
+        2.70000002,
+        2
+      ],
+      "sizeMeters": [
+        5,
+        3.20000005,
+        0.199999809
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-17",
+      "role": "Wall",
+      "worldCenter": [
+        537,
+        2.70000002,
+        -1
+      ],
+      "sizeMeters": [
+        6,
+        3.20000005,
+        0.200000003
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-18",
+      "role": "Wall",
+      "worldCenter": [
+        542.5,
+        2.70000002,
+        -1
+      ],
+      "sizeMeters": [
+        5,
+        3.20000005,
+        0.200000003
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-20",
+      "role": "Wall",
+      "worldCenter": [
+        520.5,
+        2.70000002,
+        -4
+      ],
+      "sizeMeters": [
+        5,
+        3.20000005,
+        0.199999809
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-21",
+      "role": "Wall",
+      "worldCenter": [
+        526,
+        2.70000002,
+        -8
+      ],
+      "sizeMeters": [
+        16,
+        3.20000005,
+        0.199999809
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-22",
+      "role": "Wall",
+      "worldCenter": [
+        537,
+        2.70000002,
+        -8
+      ],
+      "sizeMeters": [
+        6,
+        3.20000005,
+        0.199999809
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-24",
+      "role": "Wall",
+      "worldCenter": [
+        518,
+        2.70000002,
+        1.1500001000000002
+      ],
+      "sizeMeters": [
+        0.200000003,
+        3.20000005,
+        1.70000005
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-25",
+      "role": "Wall",
+      "worldCenter": [
+        518,
+        3.71000013,
+        -1
+      ],
+      "sizeMeters": [
+        0.200000003,
+        1.18000007,
+        2.5999999
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-26",
+      "role": "Wall",
+      "worldCenter": [
+        518,
+        2.70000002,
+        -3.1500001
+      ],
+      "sizeMeters": [
+        0.200000003,
+        3.20000005,
+        1.70000005
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-27",
+      "role": "Wall",
+      "worldCenter": [
+        518,
+        2.70000002,
+        7
+      ],
+      "sizeMeters": [
+        0.200000003,
+        3.20000005,
+        10
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-28",
+      "role": "Wall",
+      "worldCenter": [
+        518,
+        2.70000002,
+        -6
+      ],
+      "sizeMeters": [
+        0.200000003,
+        3.20000005,
+        4
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-29",
+      "role": "Wall",
+      "worldCenter": [
+        523,
+        2.70000002,
+        1.25
+      ],
+      "sizeMeters": [
+        0.199999809,
+        3.20000005,
+        1.5
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-30",
+      "role": "Wall",
+      "worldCenter": [
+        523,
+        3.71000013,
+        -1
+      ],
+      "sizeMeters": [
+        0.199999809,
+        1.18000007,
+        3
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-31",
+      "role": "Wall",
+      "worldCenter": [
+        523,
+        2.70000002,
+        -3.25
+      ],
+      "sizeMeters": [
+        0.199999809,
+        3.20000005,
+        1.5
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-32",
+      "role": "Wall",
+      "worldCenter": [
+        534,
+        2.70000002,
+        -2.04999995
+      ],
+      "sizeMeters": [
+        0.200000763,
+        3.20000005,
+        2.0999999
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-33",
+      "role": "Wall",
+      "worldCenter": [
+        534,
+        3.71000013,
+        -4.5
+      ],
+      "sizeMeters": [
+        0.200000763,
+        1.18000007,
+        2.80000019
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-34",
+      "role": "Wall",
+      "worldCenter": [
+        534,
+        2.70000002,
+        -6.94999981
+      ],
+      "sizeMeters": [
+        0.200000763,
+        3.20000005,
+        2.0999999
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-35",
+      "role": "Wall",
+      "worldCenter": [
+        534,
+        2.70000002,
+        9.3500004
+      ],
+      "sizeMeters": [
+        0.200000763,
+        3.20000005,
+        5.30000019
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-36",
+      "role": "Wall",
+      "worldCenter": [
+        534,
+        3.71000013,
+        5.5
+      ],
+      "sizeMeters": [
+        0.200000763,
+        1.18000007,
+        2.39999962
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-37",
+      "role": "Wall",
+      "worldCenter": [
+        534,
+        2.70000002,
+        1.6500001000000002
+      ],
+      "sizeMeters": [
+        0.200000763,
+        3.20000005,
+        5.30000019
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-38",
+      "role": "Wall",
+      "worldCenter": [
+        540,
+        2.70000002,
+        -4.5
+      ],
+      "sizeMeters": [
+        0.200000763,
+        3.20000005,
+        7
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-vertical-part-39",
+      "role": "Wall",
+      "worldCenter": [
+        545,
+        2.70000002,
+        5.5
+      ],
+      "sizeMeters": [
+        0.200000763,
+        3.20000005,
+        13
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-auto-4d6ff8d709-waiting-1",
+      "role": "Wall",
+      "worldCenter": [
+        520.5,
+        1.397500014,
+        1.2699999800000001
+      ],
+      "sizeMeters": [
+        1.87,
+        0.594999969,
+        0.660000026
+      ],
+      "yawRadians": 3.14159274
+    },
+    {
+      "id": "inn-work-serving-bar",
+      "role": "Wall",
+      "worldCenter": [
+        530.6500000953674,
+        1.8004999797791243,
+        -6.25
+      ],
+      "sizeMeters": [
+        4.664000511169434,
+        1.2809999622404575,
+        0.880000114440918
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-work-bar-stores",
+      "role": "Wall",
+      "worldCenter": [
+        538.6999998092651,
+        2.1499999523162843,
+        -6.099999904632568
+      ],
+      "sizeMeters": [
+        1.1000003814697266,
+        2.0999999046325684,
+        2.1560001373291016
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-work-common-refectory",
+      "role": "Wall",
+      "worldCenter": [
+        526.8999998569489,
+        1.650000011920929,
+        4.200000166893005
+      ],
+      "sizeMeters": [
+        2.992000102996826,
+        1.100000023841858,
+        3.917760133743286
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-work-common-refectory-two",
+      "role": "Wall",
+      "worldCenter": [
+        529.6000003814697,
+        1.650000011920929,
+        9.550000190734863
+      ],
+      "sizeMeters": [
+        3.0799999237060547,
+        1.100000023841858,
+        4.057680130004883
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-work-quiet-refectory",
+      "role": "Wall",
+      "worldCenter": [
+        541.6499996185303,
+        1.650000011920929,
+        6.900000095367432
+      ],
+      "sizeMeters": [
+        2.3759994506835938,
+        1.100000023841858,
+        4.197600364685059
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "inn-work-quiet-fireplace",
+      "role": "Wall",
+      "worldCenter": [
+        542.1500005722046,
+        2.4300000429153443,
+        10.782999992370605
+      ],
+      "sizeMeters": [
+        2.0328006744384766,
+        2.6600000858306885,
+        1.3530006408691406
+      ],
+      "yawRadians": 0
+    }
+  ],
+  "services": [
+    {
+      "id": "Isekai.Greenfall.Tavern.Interact.Counter",
+      "kind": "staticProp",
+      "purpose": "ask for road rumours",
+      "at": [
+        530.6,
+        1.1,
+        -4.48
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "Isekai.Greenfall.Tavern.Interact.Sign",
+      "kind": "staticProp",
+      "purpose": "identify the public house",
+      "at": [
+        519.1,
+        1.1,
+        -3.1
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "Isekai.Greenfall.Tavern.Npc.TavernKeeper",
+      "kind": "voxelActor",
+      "purpose": "existing innkeeper",
+      "at": [
+        530.95,
+        1.1,
+        -7.47
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "Isekai.Greenfall.Tavern.Npc.Traveler",
+      "kind": "voxelActor",
+      "purpose": "existing road-news traveller",
+      "at": [
+        525,
+        1.1,
+        5.7
+      ],
+      "yaw": 1.2
+    },
+    {
+      "id": "Isekai.Greenfall.Tavern.Npc.Merchant",
+      "kind": "voxelActor",
+      "purpose": "existing tavern merchant",
+      "at": [
+        535.4,
+        1.1,
+        7.199999999999999
+      ],
+      "yaw": -1.65
+    },
+    {
+      "id": "Isekai.Greenfall.Tavern.Npc.Adventurer",
+      "kind": "voxelActor",
+      "purpose": "existing tavern adventurer",
+      "at": [
+        539,
+        1.1,
+        6.8
+      ],
+      "yaw": -1.15
+    }
+  ],
+  "variantAssets": [],
+  "retirePrefixes": [
+    "Isekai.Greenfall.Lakeside.tavern.",
+    "Isekai.Greenfall.Asset.Tavern.WarmRumorRoom."
+  ],
+  "retireStaticVisualIds": [],
+  "staticAuthorSanity": {
+    "anchorChecks": [
+      {
+        "id": "Isekai.Greenfall.Tavern.Interact.Counter",
+        "minimumObstacleClearanceMeters": 1.3299999427795406,
+        "closest": "inn-work-serving-bar",
+        "aboveStandingRadius": true
+      },
+      {
+        "id": "Isekai.Greenfall.Tavern.Interact.Sign",
+        "minimumObstacleClearanceMeters": 0.8000000955,
+        "closest": "inn-vertical-part-20",
+        "aboveStandingRadius": true
+      },
+      {
+        "id": "Isekai.Greenfall.Tavern.Npc.TavernKeeper",
+        "minimumObstacleClearanceMeters": 0.43000009550000023,
+        "closest": "inn-vertical-part-21",
+        "aboveStandingRadius": true
+      },
+      {
+        "id": "Isekai.Greenfall.Tavern.Npc.Traveler",
+        "minimumObstacleClearanceMeters": 0.40399980545043945,
+        "closest": "inn-work-common-refectory",
+        "aboveStandingRadius": true
+      },
+      {
+        "id": "Isekai.Greenfall.Tavern.Npc.Merchant",
+        "minimumObstacleClearanceMeters": 1.2999996184999774,
+        "closest": "inn-vertical-part-35",
+        "aboveStandingRadius": true
+      },
+      {
+        "id": "Isekai.Greenfall.Tavern.Npc.Adventurer",
+        "minimumObstacleClearanceMeters": 1.4619998931884766,
+        "closest": "inn-work-quiet-refectory",
+        "aboveStandingRadius": true
+      }
+    ]
+  },
+  "unresolved": [],
+  "renderBatchProvenance": {
+    "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/inn/render-batches/editable-source-index.json",
+    "sha256": "372ee2eb075719d9a70bce4579a1c3d5ba832b4a9def3a873745444904f22e42"
+  },
+  "candidateOnly": {
+    "designSha256": "a12ebb56930821fd0278ad75ce2f927fef79895402731cb3a09c396807f5267e",
+    "baselineBindingSha256": "413e5031184ab549d07f11d378325492acc4b5e70f68160de161b53ce8e954a6",
+    "baselineArchitectureSha256": "287b0009505a27d8e9fdab993eb677e70887345c43669a536e827fc70a9983af",
+    "sourceProof": "Docs/IsekaiSandbox/Evidence/GreenfallWholeTown20261123/NorthValleyLive08/manual-044909708.png",
+    "runtimeVerified": false
+  }
+}

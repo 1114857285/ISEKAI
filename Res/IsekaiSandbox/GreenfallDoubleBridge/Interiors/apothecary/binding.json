@@ -1,0 +1,1177 @@
+{
+  "schema": "isekai.greenfall.service_interior.binding.v1",
+  "status": "offline_candidate_not_runtime_verified",
+  "buildingId": "apothecary",
+  "authoredVisuals": {
+    "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/service-authoring.v1.json",
+    "sha256": "59afcb137120ff801393d11155b1856e24267a7eeaad04bfe713076cab6be1df"
+  },
+  "town": {
+    "path": "Docs/MapBriefs20261122/GreenfallMarketTown/town-design.v1.json",
+    "sha256": "d97f07bd7aa6710efb9ca0a07e4f74d3cfd0654ff3dac6b835c81b45946a9268"
+  },
+  "source": {
+    "path": "Docs/MapBriefs20261122/GreenfallMarketTown/ApothecaryInterior/apothecary-street-pad.room-sketch.json",
+    "sha256": "ac5752990a18b30f7588e75756fb211aba641f5fe5eba0ce98b8d4c6c4c5a82c"
+  },
+  "geometry": {
+    "path": "Docs/MapBriefs20261122/GreenfallMarketTown/ApothecaryInterior/street-pad-native-b/cooked/realized/native.geometry.json",
+    "sha256": "00a2a58bf2f8d4b48af44bdee24cef2fd787c9cb332ff44628ff85a3084c57b2"
+  },
+  "runtimeVerified": false,
+  "actorPlaytestAuthorized": false,
+  "door": {
+    "at": [
+      479,
+      0.65,
+      -53
+    ],
+    "outward": [
+      1,
+      0,
+      0
+    ],
+    "width": 2,
+    "height": 2.020000095
+  },
+  "floorFoundation": {
+    "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownGround/ApothecaryFoundationR1/foundation-authoring.json",
+    "sha256": "27f7b1ea1aa01f1d7596dda28b958298201b2ee9d33a1cf3542e38065df9920a"
+  },
+  "assets": [
+    {
+      "id": "apothecary-auto-235c0c0323-counter-1",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/noble.reception-desk-1.0.0.glb",
+      "sha256": "611b955933289bdbb67ec95c7ba920405a893d4202398ad2b75b397c10194285",
+      "localBounds": {
+        "min": [
+          -1.35000002,
+          0,
+          -0.495000005
+        ],
+        "max": [
+          1.35000002,
+          1.13499999,
+          0.495000005
+        ]
+      },
+      "worldPosition": [
+        476.1500001,
+        0.65,
+        -53.855000019
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-auto-235c0c0323-waiting-1",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/noble.bench-1.0.0.glb",
+      "sha256": "35a13d91615fc162e5c9a4f70f7593e8890bc0e4e7b382de2963e58e8bca6fcd",
+      "localBounds": {
+        "min": [
+          -0.935000002,
+          0,
+          -0.330000013
+        ],
+        "max": [
+          0.935000002,
+          0.594999969,
+          0.330000013
+        ]
+      },
+      "worldPosition": [
+        476.70000004999997,
+        0.6500000295,
+        -45.73000002
+      ],
+      "yawRadians": 3.14159274
+    },
+    {
+      "id": "apothecary-decor-7afb893c1f5f08",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/noble.framed-landscape-1.0.0.glb",
+      "sha256": "4127ea07453ba5147e0c8ed815585915524886e844e9cecae57cd4f91ce07021",
+      "localBounds": {
+        "min": [
+          -0.745000005,
+          0,
+          -0.0700000003
+        ],
+        "max": [
+          0.745000005,
+          1.11999989,
+          0.0700000003
+        ]
+      },
+      "worldPosition": [
+        476.05750012,
+        2.040000105,
+        -45.30999994
+      ],
+      "yawRadians": 3.14159274
+    },
+    {
+      "id": "apothecary-decor-8530a4e3fa93c1",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/noble.wall-clock-1.0.0.glb",
+      "sha256": "1a93c9affa3f8cc0ac8155c2d90b5a4e308239f4cad7d0771d785eb848e9f2a1",
+      "localBounds": {
+        "min": [
+          -0.230000004,
+          0,
+          -0.1105
+        ],
+        "max": [
+          0.230000004,
+          1.05999994,
+          0.1105
+        ]
+      },
+      "worldPosition": [
+        474.75049973,
+        2.26999989,
+        -53.756249905
+      ],
+      "yawRadians": 1.57079637
+    },
+    {
+      "id": "apothecary-decor-ede76a54316854",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/noble.closed-shutter-1.0.0.glb",
+      "sha256": "8bb134a2292a0107c18f019bf6d570bc24edd288e2e27036b3599b373c03ea39",
+      "localBounds": {
+        "min": [
+          -0.699999988,
+          0,
+          -0.125
+        ],
+        "max": [
+          0.699999988,
+          1.66999996,
+          0.125
+        ]
+      },
+      "worldPosition": [
+        478.030000091,
+        1.86499997,
+        -45.36500025
+      ],
+      "yawRadians": 3.14159274
+    },
+    {
+      "id": "apothecary-decor-cd45e098c1a585",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/noble.chandelier-1.0.0.glb",
+      "sha256": "1622b7b3b1778158d2a100e34db815824fd0c3ea87453036e805cfde8181733f",
+      "localBounds": {
+        "min": [
+          -0.46608451,
+          0,
+          -0.417749882
+        ],
+        "max": [
+          0.46608451,
+          0.920000017,
+          0.417749882
+        ]
+      },
+      "worldPosition": [
+        476.1500001,
+        2.7899998914999995,
+        -53.855000019
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-decor-67b1c5c6546340",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/noble.wall-clock-1.0.0.glb",
+      "sha256": "1a93c9affa3f8cc0ac8155c2d90b5a4e308239f4cad7d0771d785eb848e9f2a1",
+      "localBounds": {
+        "min": [
+          -0.230000004,
+          0,
+          -0.1105
+        ],
+        "max": [
+          0.230000004,
+          1.05999994,
+          0.1105
+        ]
+      },
+      "worldPosition": [
+        468.3505001,
+        2.26999989,
+        -50.5
+      ],
+      "yawRadians": 1.57079637
+    },
+    {
+      "id": "apothecary-decor-48b03fc347cb40",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/noble.closed-shutter-1.0.0.glb",
+      "sha256": "8bb134a2292a0107c18f019bf6d570bc24edd288e2e27036b3599b373c03ea39",
+      "localBounds": {
+        "min": [
+          -0.699999988,
+          0,
+          -0.125
+        ],
+        "max": [
+          0.699999988,
+          1.66999996,
+          0.125
+        ]
+      },
+      "worldPosition": [
+        468.9700003,
+        1.86499997,
+        -45.36500025
+      ],
+      "yawRadians": 3.14159274
+    },
+    {
+      "id": "apothecary-decor-be86766ebb5b21",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/noble.service-pendant-1.0.0.glb",
+      "sha256": "77d94553ee96550b5d80a160b342ea24e27a1de2b597ac4f20c527c858e563e6",
+      "localBounds": {
+        "min": [
+          -0.319999993,
+          0,
+          -0.319999993
+        ],
+        "max": [
+          0.319999993,
+          0.791499972,
+          0.319999993
+        ]
+      },
+      "worldPosition": [
+        468.9425001,
+        2.9185001539999997,
+        -52.609999895
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-decor-zone-32dac0e2404fd1",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/noble.chandelier-1.0.0.glb",
+      "sha256": "1622b7b3b1778158d2a100e34db815824fd0c3ea87453036e805cfde8181733f",
+      "localBounds": {
+        "min": [
+          -0.46608451,
+          0,
+          -0.417749882
+        ],
+        "max": [
+          0.46608451,
+          0.920000017,
+          0.417749882
+        ]
+      },
+      "worldPosition": [
+        478.164999962,
+        2.7899998914999995,
+        -47.19999981
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-decor-zone-9d8b996017d2bd",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/noble.service-pendant-1.0.0.glb",
+      "sha256": "77d94553ee96550b5d80a160b342ea24e27a1de2b597ac4f20c527c858e563e6",
+      "localBounds": {
+        "min": [
+          -0.319999993,
+          0,
+          -0.319999993
+        ],
+        "max": [
+          0.319999993,
+          0.791499972,
+          0.319999993
+        ]
+      },
+      "worldPosition": [
+        473.81499958,
+        2.9185001539999997,
+        -47.19999981
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-finish-fa64b2ee9d951e",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.wall.d66cb520f96504-1.0.0.glb",
+      "sha256": "eecfa1c646977adbe371a1506a1ab56c5c6b51c58c3f5178381ea7432fb797a0",
+      "localBounds": {
+        "min": [
+          -2.27999997,
+          0,
+          -0.0600000024
+        ],
+        "max": [
+          2.27999997,
+          3.18000007,
+          0.0600000024
+        ]
+      },
+      "worldPosition": [
+        476.70000004999997,
+        0.6599999849999999,
+        -45.16200018
+      ],
+      "yawRadians": 3.14159274
+    },
+    {
+      "id": "apothecary-finish-68f70e56d5a225",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.wall.104236e938ff26-1.0.0.glb",
+      "sha256": "37075f054fc89ba1e346d53ae982a31613f1d8fbf7214898ba02408c9c12eba3",
+      "localBounds": {
+        "min": [
+          -0.379999995,
+          0,
+          -0.0600000024
+        ],
+        "max": [
+          0.379999995,
+          3.18000007,
+          0.0600000024
+        ]
+      },
+      "worldPosition": [
+        478.838000059,
+        0.6599999849999999,
+        -51.60000002
+      ],
+      "yawRadians": -1.57079637
+    },
+    {
+      "id": "apothecary-finish-8022cd3d271686",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.wall.104236e938ff26-1.0.0.glb",
+      "sha256": "37075f054fc89ba1e346d53ae982a31613f1d8fbf7214898ba02408c9c12eba3",
+      "localBounds": {
+        "min": [
+          -0.379999995,
+          0,
+          -0.0600000024
+        ],
+        "max": [
+          0.379999995,
+          3.18000007,
+          0.0600000024
+        ]
+      },
+      "worldPosition": [
+        478.838000059,
+        0.6599999849999999,
+        -54.4000001
+      ],
+      "yawRadians": -1.57079637
+    },
+    {
+      "id": "apothecary-finish-b8bd5872e3727d",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.wall.060958d26139b2-1.0.0.glb",
+      "sha256": "0df4f3d7ecf8880fadd5137baf179a766854d1cc12efb6c3cde8f7fbb386f682",
+      "localBounds": {
+        "min": [
+          -3.07999992,
+          0,
+          -0.0600000024
+        ],
+        "max": [
+          3.07999992,
+          3.18000007,
+          0.0600000024
+        ]
+      },
+      "worldPosition": [
+        478.838000059,
+        0.6599999849999999,
+        -48.0999999
+      ],
+      "yawRadians": -1.57079637
+    },
+    {
+      "id": "apothecary-finish-b6f7ae81930faa",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.wall.33e304b45405fe-1.0.0.glb",
+      "sha256": "e6cc05521d6a71be6c657e16db2817ca00dffde7bcd3435325ceee833cd54336",
+      "localBounds": {
+        "min": [
+          -0.579999983,
+          0,
+          -0.0600000024
+        ],
+        "max": [
+          0.579999983,
+          3.18000007,
+          0.0600000024
+        ]
+      },
+      "worldPosition": [
+        478.838000059,
+        0.6599999849999999,
+        -55.4000001
+      ],
+      "yawRadians": -1.57079637
+    },
+    {
+      "id": "apothecary-finish-cc17d83f2b86b4",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.wall.d66cb520f96504-1.0.0.glb",
+      "sha256": "eecfa1c646977adbe371a1506a1ab56c5c6b51c58c3f5178381ea7432fb797a0",
+      "localBounds": {
+        "min": [
+          -2.27999997,
+          0,
+          -0.0600000024
+        ],
+        "max": [
+          2.27999997,
+          3.18000007,
+          0.0600000024
+        ]
+      },
+      "worldPosition": [
+        476.70000004999997,
+        0.6599999849999999,
+        -55.8380003
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-finish-63b73c260cccc8",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.wall.ba81741ef3e552-1.0.0.glb",
+      "sha256": "423cdcab7dda922f7f58840d4199ecdec44736497a3b55fe5f6ab0f8c505cf55",
+      "localBounds": {
+        "min": [
+          -0.667500019,
+          0,
+          -0.0600000024
+        ],
+        "max": [
+          0.667500019,
+          3.18000007,
+          0.0600000024
+        ]
+      },
+      "worldPosition": [
+        474.56200027,
+        0.6599999849999999,
+        -45.6875
+      ],
+      "yawRadians": 1.57079637
+    },
+    {
+      "id": "apothecary-finish-44dc2f55d84a67",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.wall.3ff2eb30e75000-1.0.0.glb",
+      "sha256": "d6d432b912736fb7840c16d2cbdbc0fc66469378e28e61beb6112c6ad67e349e",
+      "localBounds": {
+        "min": [
+          -3.96749997,
+          0,
+          -0.0600000024
+        ],
+        "max": [
+          3.96749997,
+          3.18000007,
+          0.0600000024
+        ]
+      },
+      "worldPosition": [
+        474.56200027,
+        0.6599999849999999,
+        -52.012499809
+      ],
+      "yawRadians": 1.57079637
+    },
+    {
+      "id": "apothecary-finish-d760c0a3daa540",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.floor.e65cbbfd61a91d-1.0.0.glb",
+      "sha256": "315bbfa200bc8785ef70ad63fe012e44785f0eb46f87841b009b2977d8b97f63",
+      "localBounds": {
+        "min": [
+          -2.26999998,
+          0,
+          -5.46999979
+        ],
+        "max": [
+          2.26999998,
+          0.0500000007,
+          5.46999979
+        ]
+      },
+      "worldPosition": [
+        476.70000004999997,
+        0.61200000315,
+        -50.5
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-finish-e12ef2364c6a7e",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.ceiling.84cf8191a4a1d9-1.0.0.glb",
+      "sha256": "6c148b7a2d258438c7ae58c6a54108e186f30575376f7f78cf8d19126e90d76e",
+      "localBounds": {
+        "min": [
+          -2.1500001,
+          0,
+          -5.3499999
+        ],
+        "max": [
+          2.1500001,
+          0.129999995,
+          5.3499999
+        ]
+      },
+      "worldPosition": [
+        476.70000004999997,
+        3.7179999025,
+        -50.5
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-finish-7e4433794e5a1b",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.wall.afff7990288343-1.0.0.glb",
+      "sha256": "877b08b2226fafa99e6d883fa175ac412146d6b5513dceaef0134522eacd4a01",
+      "localBounds": {
+        "min": [
+          -3.18000007,
+          0,
+          -0.0600000024
+        ],
+        "max": [
+          3.18000007,
+          3.18000007,
+          0.0600000024
+        ]
+      },
+      "worldPosition": [
+        471.19999981,
+        0.6599999849999999,
+        -45.16200018
+      ],
+      "yawRadians": 3.14159274
+    },
+    {
+      "id": "apothecary-finish-fbcdd29d7e4fdc",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.wall.804ecacc9774ca-1.0.0.glb",
+      "sha256": "56a500887d6de1b6123d95393f63935d8e1de0ecb3094de391aa5dfabfa0c162",
+      "localBounds": {
+        "min": [
+          -0.667500019,
+          0,
+          -0.0600000024
+        ],
+        "max": [
+          0.667500019,
+          3.18000007,
+          0.0600000024
+        ]
+      },
+      "worldPosition": [
+        474.23799992,
+        0.6599999849999999,
+        -45.6875
+      ],
+      "yawRadians": -1.57079637
+    },
+    {
+      "id": "apothecary-finish-63c7298ea67f0d",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.wall.acc718908ed26d-1.0.0.glb",
+      "sha256": "4b17f33470dcb64912626e94556218f9f25d383d1d37e7775b65fffca895ead2",
+      "localBounds": {
+        "min": [
+          -3.96749997,
+          0,
+          -0.0600000024
+        ],
+        "max": [
+          3.96749997,
+          3.18000007,
+          0.0600000024
+        ]
+      },
+      "worldPosition": [
+        474.23799992,
+        0.6599999849999999,
+        -52.012499809
+      ],
+      "yawRadians": -1.57079637
+    },
+    {
+      "id": "apothecary-finish-d1e0b375accece",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.wall.afff7990288343-1.0.0.glb",
+      "sha256": "877b08b2226fafa99e6d883fa175ac412146d6b5513dceaef0134522eacd4a01",
+      "localBounds": {
+        "min": [
+          -3.18000007,
+          0,
+          -0.0600000024
+        ],
+        "max": [
+          3.18000007,
+          3.18000007,
+          0.0600000024
+        ]
+      },
+      "worldPosition": [
+        471.19999981,
+        0.6599999849999999,
+        -55.8380003
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-finish-147915058d9e3e",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.wall.0ebe76f71afa72-1.0.0.glb",
+      "sha256": "33f9c51a5c7190ea9b9529065bd78748cc8d8f0f0513a366d23599e03911d359",
+      "localBounds": {
+        "min": [
+          -5.48000002,
+          0,
+          -0.0600000024
+        ],
+        "max": [
+          5.48000002,
+          3.18000007,
+          0.0600000024
+        ]
+      },
+      "worldPosition": [
+        468.1620007,
+        0.6599999849999999,
+        -50.5
+      ],
+      "yawRadians": 1.57079637
+    },
+    {
+      "id": "apothecary-finish-040f1259678171",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.floor.93195a0eee3664-1.0.0.glb",
+      "sha256": "bd238796e9ae464f894338c4b77f1f431309ff7ed3a63f54656c7772995d017f",
+      "localBounds": {
+        "min": [
+          -3.17000008,
+          0,
+          -5.46999979
+        ],
+        "max": [
+          3.17000008,
+          0.0500000007,
+          5.46999979
+        ]
+      },
+      "worldPosition": [
+        471.19999981,
+        0.61200000315,
+        -50.5
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-finish-90d878459e36d2",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.ceiling.96698d8ed4607e-1.0.0.glb",
+      "sha256": "a3b45da15b01c5966cf6669707017e3b70c58e68ab602406e975b6c0a5d3d480",
+      "localBounds": {
+        "min": [
+          -3.04999995,
+          0,
+          -5.3499999
+        ],
+        "max": [
+          3.04999995,
+          0.129999995,
+          5.3499999
+        ]
+      },
+      "worldPosition": [
+        471.19999981,
+        3.7179999025,
+        -50.5
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-shell",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/shell.glb",
+      "sha256": "9fb95816670d801a1c6417d837657b9588f3dca86391382aa0349a78fb3dd0a7",
+      "localBounds": {
+        "min": [
+          -11.199999809265137,
+          -0.4000000059604645,
+          -3.190000057220459
+        ],
+        "max": [
+          0.20000000298023224,
+          5.650000095367432,
+          8.1899995803833
+        ]
+      },
+      "worldPosition": [
+        479,
+        0.65,
+        -53
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-equipment",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/equipment.glb",
+      "sha256": "16209bce99bb8cc39d3d57dfb1c5965fed27be0ba34734793737e22c7fe62d5d",
+      "localBounds": {
+        "min": [
+          -10.548999786376953,
+          0,
+          -2.4800000190734863
+        ],
+        "max": [
+          -6.190999984741211,
+          2.0999999046325684,
+          5.590099811553955
+        ]
+      },
+      "worldPosition": [
+        479,
+        0.65,
+        -53
+      ],
+      "yawRadians": 0
+    }
+  ],
+  "colliders": [
+    {
+      "id": "apothecary-vertical-part-1",
+      "role": "Ground",
+      "worldCenter": [
+        476.70000004999997,
+        0.44999999700000004,
+        -50.5
+      ],
+      "sizeMeters": [
+        4.5999999,
+        0.400000006,
+        11
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-vertical-part-2",
+      "role": "Wall",
+      "worldCenter": [
+        476.70000004999997,
+        4.0500001,
+        -50.5
+      ],
+      "sizeMeters": [
+        4.5999999,
+        0.400000095,
+        11
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-vertical-part-3",
+      "role": "Ground",
+      "worldCenter": [
+        471.19999981,
+        0.44999999700000004,
+        -50.5
+      ],
+      "sizeMeters": [
+        6.4000001,
+        0.400000006,
+        11
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-vertical-part-4",
+      "role": "Wall",
+      "worldCenter": [
+        471.19999981,
+        4.0500001,
+        -50.5
+      ],
+      "sizeMeters": [
+        6.4000001,
+        0.400000095,
+        11
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-vertical-part-5",
+      "role": "Wall",
+      "worldCenter": [
+        476.70000004999997,
+        2.25000002,
+        -45
+      ],
+      "sizeMeters": [
+        4.5999999,
+        3.20000005,
+        0.200000286
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-vertical-part-6",
+      "role": "Wall",
+      "worldCenter": [
+        471.19999981,
+        2.25000002,
+        -45
+      ],
+      "sizeMeters": [
+        6.4000001,
+        3.20000005,
+        0.200000286
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-vertical-part-9",
+      "role": "Wall",
+      "worldCenter": [
+        476.70000004999997,
+        2.25000002,
+        -56
+      ],
+      "sizeMeters": [
+        4.5999999,
+        3.20000005,
+        0.199999809
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-vertical-part-10",
+      "role": "Wall",
+      "worldCenter": [
+        471.19999981,
+        2.25000002,
+        -56
+      ],
+      "sizeMeters": [
+        6.4000001,
+        3.20000005,
+        0.199999809
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-vertical-part-11",
+      "role": "Wall",
+      "worldCenter": [
+        468,
+        2.25000002,
+        -50.5
+      ],
+      "sizeMeters": [
+        0.200000763,
+        3.20000005,
+        11
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-vertical-part-12",
+      "role": "Wall",
+      "worldCenter": [
+        474.4000001,
+        2.25000002,
+        -45.6875
+      ],
+      "sizeMeters": [
+        0.199999809,
+        3.20000005,
+        1.375
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-vertical-part-13",
+      "role": "Wall",
+      "worldCenter": [
+        474.4000001,
+        3.26000013,
+        -47.19999981
+      ],
+      "sizeMeters": [
+        0.199999809,
+        1.18000007,
+        1.64999962
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-vertical-part-14",
+      "role": "Wall",
+      "worldCenter": [
+        474.4000001,
+        2.25000002,
+        -52.012499809
+      ],
+      "sizeMeters": [
+        0.199999809,
+        3.20000005,
+        7.97500038
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-vertical-part-15",
+      "role": "Wall",
+      "worldCenter": [
+        479,
+        2.25000002,
+        -51.60000002
+      ],
+      "sizeMeters": [
+        0.200000003,
+        3.20000005,
+        0.799999952
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-vertical-part-16",
+      "role": "Wall",
+      "worldCenter": [
+        479,
+        3.26000013,
+        -53
+      ],
+      "sizeMeters": [
+        0.200000003,
+        1.18000007,
+        2
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-vertical-part-17",
+      "role": "Wall",
+      "worldCenter": [
+        479,
+        2.25000002,
+        -54.39999998
+      ],
+      "sizeMeters": [
+        0.200000003,
+        3.20000005,
+        0.799999952
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-vertical-part-18",
+      "role": "Wall",
+      "worldCenter": [
+        479,
+        2.25000002,
+        -48.0999999
+      ],
+      "sizeMeters": [
+        0.200000003,
+        3.20000005,
+        6.19999981
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-vertical-part-19",
+      "role": "Wall",
+      "worldCenter": [
+        479,
+        2.25000002,
+        -55.4000001
+      ],
+      "sizeMeters": [
+        0.200000003,
+        3.20000005,
+        1.20000005
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-auto-235c0c0323-counter-1",
+      "role": "Wall",
+      "worldCenter": [
+        476.1500001,
+        1.217499995,
+        -53.855000019
+      ],
+      "sizeMeters": [
+        2.70000005,
+        1.13499999,
+        0.99000001
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-auto-235c0c0323-waiting-1",
+      "role": "Wall",
+      "worldCenter": [
+        476.70000004999997,
+        0.9475000140000001,
+        -45.73000002
+      ],
+      "sizeMeters": [
+        1.87,
+        0.594999969,
+        0.660000026
+      ],
+      "yawRadians": 3.14159274
+    },
+    {
+      "id": "apothecary-work-mortar",
+      "role": "Wall",
+      "worldCenter": [
+        468.94999980926514,
+        1.2824999928474425,
+        -50.44499999284744
+      ],
+      "sizeMeters": [
+        0.9680004119873047,
+        1.2649999856948853,
+        2.0679999589920044
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-work-cauldron",
+      "role": "Wall",
+      "worldCenter": [
+        468.9425001144409,
+        1.2349999785423278,
+        -52.60999999940395
+      ],
+      "sizeMeters": [
+        0.9070606231689453,
+        1.1699999570846558,
+        1.5058560073375702
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-work-clarifier",
+      "role": "Wall",
+      "worldCenter": [
+        472.3250000476837,
+        1.4099999904632567,
+        -54.42500005662441
+      ],
+      "sizeMeters": [
+        0.9679999351501465,
+        1.5199999809265137,
+        2.0680001080036163
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-work-drying-cabinet",
+      "role": "Wall",
+      "worldCenter": [
+        468.8250002861023,
+        1.699999952316284,
+        -54.60000002384186
+      ],
+      "sizeMeters": [
+        0.7480001449584961,
+        2.0999999046325684,
+        1.7599999904632568
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "apothecary-work-botanical-sort",
+      "role": "Wall",
+      "worldCenter": [
+        468.84009981155396,
+        1.174999976158142,
+        -48.25250005722046
+      ],
+      "sizeMeters": [
+        0.7743997573852539,
+        1.0499999523162842,
+        1.6851997375488281
+      ],
+      "yawRadians": 0
+    }
+  ],
+  "services": [
+    {
+      "id": "Isekai.Greenfall.Industry.MoonleafApothecary.Interact.Workbench",
+      "kind": "staticProp",
+      "purpose": "formulae, ingredient and lore counter",
+      "at": [
+        476.15,
+        0.65,
+        -52.55
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "Isekai.Greenfall.Industry.MoonleafApothecary.Interact.ManualMortar",
+      "kind": "staticProp",
+      "purpose": "grind raw ingredients",
+      "at": [
+        470.35,
+        0.65,
+        -50.445
+      ],
+      "yaw": 1.5707963268
+    },
+    {
+      "id": "Isekai.Greenfall.Industry.MoonleafApothecary.Interact.ManualCauldron",
+      "kind": "staticProp",
+      "purpose": "control brew heat",
+      "at": [
+        470.35,
+        0.65,
+        -52.61
+      ],
+      "yaw": 1.5707963268
+    },
+    {
+      "id": "Isekai.Greenfall.Industry.MoonleafApothecary.Interact.ManualClarification",
+      "kind": "staticProp",
+      "purpose": "clarify and complete the batch",
+      "at": [
+        472.67,
+        0.65,
+        -52.55
+      ],
+      "yaw": 0
+    }
+  ],
+  "variantAssets": [],
+  "retirePrefixes": [
+    "Isekai.Greenfall.Asset.Industry.MoonleafApothecary."
+  ],
+  "retireStaticVisualIds": [
+    "Isekai.Greenfall.Path.EastLaneToMoonleaf"
+  ],
+  "staticAuthorSanity": {
+    "anchorChecks": [
+      {
+        "id": "Isekai.Greenfall.Industry.MoonleafApothecary.Interact.Workbench",
+        "minimumObstacleClearanceMeters": 0.8100000140000048,
+        "closest": "apothecary-auto-235c0c0323-counter-1",
+        "aboveStandingRadius": true
+      },
+      {
+        "id": "Isekai.Greenfall.Industry.MoonleafApothecary.Interact.ManualMortar",
+        "minimumObstacleClearanceMeters": 0.9159999847412337,
+        "closest": "apothecary-work-mortar",
+        "aboveStandingRadius": true
+      },
+      {
+        "id": "Isekai.Greenfall.Industry.MoonleafApothecary.Interact.ManualCauldron",
+        "minimumObstacleClearanceMeters": 0.9539695739746321,
+        "closest": "apothecary-work-cauldron",
+        "aboveStandingRadius": true
+      },
+      {
+        "id": "Isekai.Greenfall.Industry.MoonleafApothecary.Interact.ManualClarification",
+        "minimumObstacleClearanceMeters": 0.8410000026226072,
+        "closest": "apothecary-work-clarifier",
+        "aboveStandingRadius": true
+      }
+    ]
+  },
+  "unresolved": []
+}

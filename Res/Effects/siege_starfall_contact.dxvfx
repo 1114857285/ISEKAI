@@ -1,0 +1,152 @@
+system siege_starfall_contact
+duration 0.88
+
+emitter fracture_hot_facet
+renderer TextureAtlas
+blend Alpha
+facing CameraBillboard
+sortMode DepthBackToFront
+texture Res/Effects/slash/texture/T_Fire_M_BW.PNG
+atlas 1 1 0
+burst 3
+duration 0.045
+lifetime 0.075 0.16
+velocity 0.1 0.82
+velocityCone 46
+gravity 0.1
+drag 1.65
+size 0.075 0.025
+aspect 0.96
+emissive 4.6
+bloom 0.9
+softness 1
+moduleFlags 3
+curlNoise 1.06 2.8
+vortex 1.45 1.2
+angularVelocity 0.26
+offset 0 0.12 0
+jitter 0.12 0.09 0.12
+sizeOverLife 0 0.17 0.19 0.62 1 0.002
+colorOverLife 0 1 0.98 0.79 1 0.40 1 0.48 0.06 0.89 1 0.82 0.1 0.008 0
+emissiveOverLife 0 14 0.18 10.5 0.66 4.8 1 0
+end
+
+emitter fracture_pressure_edge
+renderer Ring
+blend Additive
+burst 1
+duration 0.026
+lifetime 0.21 0.21
+velocity 0 0
+emissive 1.35
+bloom 0.83
+softness 0.85
+colorOverLife 0 1 0.98 0.72 0.67 0.34 1 0.67 0.12 0.32 1 1 0.28 0.045 0
+sizeOverLife 0 0.17 0.48 1.48 1 2.08
+end
+
+emitter fracture_seeds
+renderer Spark
+blend Additive
+facing CameraBillboard
+sortMode DepthBackToFront
+atlas 4 4 0
+burst 21
+duration 0.035
+lifetime 0.09 0.22
+velocity 3.2 9.5
+velocityCone 90
+gravity -1.4
+drag 5.6
+size 0.009 0
+aspect 2.8
+emissive 14.5
+bloom 2.75
+softness 1
+offset 0 0 0
+jitter 0.12 0.06 0.12
+sizeOverLife 0 0.056 0.16 0.11 1 0
+colorOverLife 0 1 1 1 1 0.14 1 0.56 0.1 0.94 1 0.7 0.04 0.01 0
+emissiveOverLife 0 18 0.14 9.2 1 0
+end
+
+emitter fracture_ejecta
+renderer Spark
+blend Additive
+facing CameraBillboard
+sortMode DepthBackToFront
+atlas 4 4 0
+burst 42
+duration 0.11
+lifetime 0.12 0.40
+velocity 8 24
+velocityCone 88
+gravity -5.8
+drag 2
+size 0.01 0
+aspect 7
+emissive 8.8
+bloom 2.08
+softness 1
+moduleFlags 1
+curlNoise 0.38 6.8
+offset 0 0 0
+jitter 0.28 0.14 0.28
+sizeOverLife 0 0.088 0.18 0.18 1 0
+colorOverLife 0 1 0.96 0.66 1 0.18 1 0.28 0.035 0.9 1 0.52 0.025 0.006 0
+emissiveOverLife 0 11 0.18 7.4 1 0
+end
+
+emitter fracture_afterglow
+renderer Spark
+blend Additive
+facing CameraBillboard
+sortMode DepthBackToFront
+atlas 4 4 0
+burst 24
+duration 0.3
+lifetime 0.23 0.74
+velocity 2.5 11
+velocityCone 76
+gravity -14
+drag 0.88
+size 0.008 0
+aspect 5.8
+emissive 4.6
+bloom 1.3
+softness 1
+moduleFlags 1
+curlNoise 0.82 2.8
+offset 0 0 0
+jitter 0.62 0.32 0.62
+sizeOverLife 0 0.048 0.38 0.072 1 0
+colorOverLife 0 1 0.42 0.055 0.96 0.38 0.7 0.09 0.012 0.72 1 0.18 0.008 0.002 0
+end
+
+emitter fracture_dust
+renderer Smoke
+blend Alpha
+facing CameraBillboard
+sortMode DepthBackToFront
+texture Res/Effects/slash/texture/T_SmokeCircle_00_512pix.PNG
+noiseTexture Res/Effects/slash/texture/T_Sand_M_00.PNG
+atlas 1 1 0
+burst 15
+duration 0.12
+lifetime 0.28 0.72
+velocity 1.1 6.4
+velocityCone 86
+gravity -0.42
+drag 1.18
+size 0.052 0.46
+aspect 1.28
+emissive 0
+bloom 0.03
+softness 1
+moduleFlags 1
+curlNoise 1.34 2.6
+offset 0 0 0
+jitter 0.42 0.1 0.42
+sizeOverLife 0 0.10 0.38 0.45 1 0.64
+colorOverLife 0 0.48 0.34 0.2 0.42 0.36 0.26 0.18 0.2 0.28 1 0.12 0.08 0.055 0
+end

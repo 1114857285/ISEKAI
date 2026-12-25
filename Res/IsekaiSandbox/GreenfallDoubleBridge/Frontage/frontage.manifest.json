@@ -1,0 +1,222 @@
+{
+  "schema": "isekai.double_bridge.south_frontage.asset.v1",
+  "status": "offline_asset_candidate_not_bound",
+  "asset": "Res/IsekaiSandbox/GreenfallDoubleBridge/Frontage/double-bridge-south-frontage.glb",
+  "sha256": "cf3c5e64d78acc41d0aea0f7fc9536b68d5af7c42331fc2934ef7594e5251b43",
+  "bytes": 99996,
+  "pinnedInputs": {
+    "design": "d97f07bd7aa6710efb9ca0a07e4f74d3cfd0654ff3dac6b835c81b45946a9268",
+    "terrain": "1e3c4dca15fb77ada9034a4de236cee8931ae790610450e82017034549e5a25c",
+    "binding": "3cd78c32bbbdc492db63d41511d079aadb961bfd4e211e0655811e822a37484b"
+  },
+  "placement": {
+    "id": "SouthGateFrontage",
+    "at": [
+      517,
+      0,
+      30
+    ],
+    "yaw": 0,
+    "scale": [
+      1,
+      1,
+      1
+    ]
+  },
+  "authorOriginXZ": [
+    394,
+    -113
+  ],
+  "terrain": {
+    "grid": [
+      415.875,
+      -64.5
+    ],
+    "step": 1.125,
+    "n": 129,
+    "triangleDiagonal": "00–11"
+  },
+  "sides": [
+    {
+      "id": "West",
+      "stations": [
+        [
+          147.7,
+          118.46
+        ],
+        [
+          146.9,
+          118.07
+        ],
+        [
+          143,
+          118.07
+        ],
+        [
+          138.1,
+          118.07
+        ],
+        [
+          137.35,
+          118.58
+        ],
+        [
+          136.65,
+          119.34
+        ]
+      ],
+      "roadInnerFromCentre": 2.82
+    },
+    {
+      "id": "East",
+      "stations": [
+        [
+          147.72,
+          126.35
+        ],
+        [
+          147,
+          126.9
+        ],
+        [
+          143.14,
+          126.91
+        ],
+        [
+          142.96,
+          126.88
+        ],
+        [
+          142.71,
+          127.76
+        ],
+        [
+          142.12,
+          127.91
+        ],
+        [
+          135.2,
+          127.91
+        ],
+        [
+          134.1,
+          127.56
+        ],
+        [
+          133.68,
+          126.6
+        ]
+      ],
+      "roadInnerFromCentre": 2.82
+    }
+  ],
+  "roadPreservedWidth": 5.4,
+  "routeClearanceFromProtectedEdge": {
+    "arrival": 0.119999999999993,
+    "north-link": 48.08105204543215,
+    "market-crossing": 37.045846422659004,
+    "mill-access": 87.07251490738265,
+    "yard-access": 48.53994034595786,
+    "notice-start": 2.032499047981581,
+    "inn": 14.586871223309343,
+    "chemist": 79.87450398744384,
+    "market-shop": 36.685791901676296,
+    "smith-access": 14.880187885188487,
+    "homestead-lane": 0.7800000000000011,
+    "east-row": 30.270779027276,
+    "quay-return": 1.532499047981581
+  },
+  "nearestPlotMargins": {
+    "guild": 60.745492013811194,
+    "inn": 8.680000000000007,
+    "apothecary": 76.7597427041024,
+    "mill": 84.71218861533444,
+    "warehouse": 67.01640172375716,
+    "merchant": 37.68000000000001,
+    "smith": 14.327529445092765,
+    "pumphouse": 93.42857646352105,
+    "workshop-w1": 108.89405355665662,
+    "workshop-w2": 103.97458776066391,
+    "worker-w3": 118.90096256969495,
+    "worker-w4": 90.61564379289041,
+    "worker-w5": 82.31728190361972,
+    "south-s1": 16.584779166452584,
+    "south-s2": 8.480501164435974,
+    "south-s3": 0.09000000000000341,
+    "south-s4": 9.090000000000003,
+    "south-s5": 28.30342028801466,
+    "south-s6": 0.06999999999999318,
+    "south-s7": 0.07127066512257167,
+    "south-s8": 24.313948671493083,
+    "market-s9": 27.61843768209926,
+    "market-s10": 36.905811195528536,
+    "north-n1": 97.72151656620971,
+    "north-n2": 95.52243087359115,
+    "north-n3": 93.85741739468438,
+    "north-n4": 91.75954882190736,
+    "north-n5": 84.71400356493606,
+    "east-e1": 72.55689078233715,
+    "east-e2": 60.68940269931811,
+    "east-e3": 49.74659385324788,
+    "east-e4": 40.0140425350901,
+    "quay-q1": 47.64215465320601,
+    "quay-q2": 35.99326186941105,
+    "repair-home": 16.551208415097673,
+    "modelhouse-node": 45.04378314484698,
+    "bloom-node": 42.49427726176785
+  },
+  "nearbyNativeHullClearances": {
+    "south-s6": 0.9535000038146819,
+    "south-s7": 1.042559206846468,
+    "south-s3": 1.7735000038146893,
+    "south-s4": 10.77350000381469,
+    "south-s8": 25.69126240768536,
+    "SouthGateWestPier": 4.500000000000028,
+    "SouthGateEastPier": 4.480000000000018
+  },
+  "protectedPointClearances": {
+    "arrival": 3.6264031767027736,
+    "return": 6.88409761697203,
+    "clerk": 12.432139799728771,
+    "notice": 59.55346169619362,
+    "merchant": 53.23636069454785,
+    "reception": 79.35323559880847,
+    "staff": 81.51626478807772,
+    "report": 75.02073580017729
+  },
+  "topology": {
+    "colliderProxies": 0,
+    "terrainChanges": 0,
+    "gameplayChanges": 0
+  },
+  "texture": {
+    "generated": 1,
+    "baseColorSpace": "sRGB",
+    "pixels": [
+      256,
+      256
+    ],
+    "tileMetres": 1.6,
+    "pixelsPerMetre": 160
+  },
+  "readback": {
+    "samples": 13083,
+    "maxVisualRise": 0.02700002257029155,
+    "minVisualRise": 0.0022999769846592244,
+    "triangles": 623,
+    "vertices": 959,
+    "localBounds": {
+      "min": [
+        -4.929999828338623,
+        0.6575003266334534,
+        -9.319999694824219
+      ],
+      "max": [
+        4.909999847412109,
+        0.7676985263824463,
+        4.71999979019165
+      ]
+    }
+  },
+  "runtimeVerified": false
+}

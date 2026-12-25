@@ -1,0 +1,131 @@
+{
+  "source": "Tools/SettlementDesign/Export-MistbankNorthWard.cpp --service",
+  "state": "host_bound_pending_visual_review",
+  "unit": "m",
+  "playerHeightM": 1.8,
+  "sha256": "ebecdf86525d25ce2a3d70a4fb25da2ccdb7cd353758f3f08eaa697286a6ed96",
+  "bytes": 3839768,
+  "embeddedMaps": 45,
+  "buildings": [
+    {
+      "id": "Mistbank.TollHouse",
+      "modelBoundsM": [
+        -28.405,
+        1.53,
+        56.592,
+        -10.595,
+        8.905,
+        66.408
+      ],
+      "triangles": 4076,
+      "nativeFootprintM": [
+        -28.0,
+        -11.0,
+        57.0,
+        66.0
+      ],
+      "doorClearanceM": [
+        [
+          2.8,
+          2.68
+        ],
+        [
+          3.0,
+          2.68
+        ]
+      ],
+      "use": "toll",
+      "nativeFixtures": 3
+    },
+    {
+      "id": "Mistbank.MarketHall",
+      "modelBoundsM": [
+        32.255,
+        1.41,
+        122.225,
+        49.745,
+        11.955,
+        135.775
+      ],
+      "triangles": 5232,
+      "nativeFootprintM": [
+        33.0,
+        49.0,
+        123.0,
+        135.0
+      ],
+      "doorClearanceM": [
+        [
+          3.8,
+          2.68
+        ],
+        [
+          3.4,
+          2.68
+        ]
+      ],
+      "use": "market",
+      "nativeFixtures": 4
+    },
+    {
+      "id": "Mistbank.TextileWorkshop",
+      "modelBoundsM": [
+        32.495,
+        1.65,
+        157.465,
+        53.505,
+        9.685,
+        177.535
+      ],
+      "triangles": 6052,
+      "nativeFootprintM": [
+        33.0,
+        53.0,
+        158.0,
+        177.0
+      ],
+      "doorClearanceM": [
+        [
+          2.9,
+          2.68
+        ],
+        [
+          3.0,
+          2.68
+        ]
+      ],
+      "use": "textile",
+      "nativeFixtures": 4
+    },
+    {
+      "id": "Mistbank.CivicHall",
+      "modelBoundsM": [
+        -32.595,
+        3.33,
+        272.902,
+        -7.405,
+        14.905,
+        287.098
+      ],
+      "triangles": 4572,
+      "nativeFootprintM": [
+        -32.0,
+        -8.0,
+        273.5,
+        286.5
+      ],
+      "doorClearanceM": [
+        [
+          3.6,
+          2.68
+        ],
+        [
+          2.6,
+          2.68
+        ]
+      ],
+      "use": "civic",
+      "nativeFixtures": 4
+    }
+  ]
+}

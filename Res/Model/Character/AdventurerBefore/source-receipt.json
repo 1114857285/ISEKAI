@@ -1,0 +1,2073 @@
+{
+  "schema": "isekai.adventurer-before-export.v1",
+  "blender": "5.1.1",
+  "stockGeometryBasis": "source Blender Z-up metres, faces -Y; Blender glTF export Y-up, faces +Z; no rescale",
+  "gameGeometryBasis": "Y-up +Z forward, H=diag(-1,1,1,1); left joint X negative, reverse triangle winding, no scale change",
+  "sourcePose": "rest; neutral atlas UV offset (0,0); all DCC actions withheld",
+  "assets": {
+    "player-wayfarer": {
+      "sha256": "3a3cbeddf66f0cd10d6f66a989fb174320d12ac971be0a395bd6688e7f42c824",
+      "bytes": 1251964,
+      "boundsMetersGltfXYZ": [
+        [
+          -0.3490000069141388,
+          0.0,
+          -0.24613074958324432
+        ],
+        [
+          0.3490000069141388,
+          1.7999999523162842,
+          0.18700000643730164
+        ]
+      ],
+      "meshes": [
+        "Player.ear.L",
+        "Player.ear.R",
+        "Player.hair.cowlick",
+        "Player.hair.crown",
+        "Player.hair.fringe.00",
+        "Player.hair.fringe.01",
+        "Player.hair.fringe.02",
+        "Player.hair.fringe.03",
+        "Player.hair.fringe.04",
+        "Player.hair.fringe.05",
+        "Player.hair.hairline.flick.R",
+        "Player.hair.mantle.00",
+        "Player.hair.mantle.01",
+        "Player.hair.mantle.02",
+        "Player.hair.mantle.03",
+        "Player.hair.mantle.04",
+        "Player.hair.mantle.05",
+        "Player.hair.mantle.06",
+        "Player.hair.mantle.07",
+        "Player.hair.mantle.08",
+        "Player.hair.nape.00",
+        "Player.hair.nape.01",
+        "Player.hair.nape.02",
+        "Player.hair.nape.03",
+        "Player.hair.nape.04",
+        "Player.hair.nape.05",
+        "Player.hair.nape.06",
+        "Player.hair.nape.07",
+        "Player.hair.occipital.flick",
+        "Player.hair.part.sweep",
+        "Player.head.cranium",
+        "Player.head.neck",
+        "player.belt",
+        "player.belt.fastener",
+        "player.body.hips",
+        "player.body.shirt",
+        "player.collar",
+        "player.jacket.back",
+        "player.jacket.left.front",
+        "player.jacket.left.side",
+        "player.jacket.right.front",
+        "player.jacket.right.side",
+        "player.left.arm.fore",
+        "player.left.arm.upper",
+        "player.left.boot.cuff",
+        "player.left.boot.sole",
+        "player.left.boot.upper",
+        "player.left.hand",
+        "player.left.shin",
+        "player.left.sleeve.cap",
+        "player.left.thigh",
+        "player.left.wrist.cuff",
+        "player.right.arm.fore",
+        "player.right.arm.upper",
+        "player.right.boot.cuff",
+        "player.right.boot.sole",
+        "player.right.boot.upper",
+        "player.right.hand",
+        "player.right.shin",
+        "player.right.sleeve.cap",
+        "player.right.thigh",
+        "player.right.wrist.cuff",
+        "player.skirts.left",
+        "player.skirts.right"
+      ],
+      "vertices": 17456,
+      "triangles": 9274,
+      "materials": [
+        "HeroWear / Boot welt",
+        "HeroWear / Chestnut hide",
+        "HeroWear / Folded boot hide",
+        "HeroWear / Indigo drill",
+        "HeroWear / Oiled leather",
+        "HeroWear / Traveller skin",
+        "HeroWear / Twill trousers",
+        "HeroWear / Warm linen",
+        "HeroWear / Worn leather edges",
+        "Player.ear.fold.L",
+        "Player.ear.fold.R",
+        "Player.face.painted",
+        "Player.hair.0",
+        "Player.hair.1",
+        "Player.hair.2",
+        "Player.skin"
+      ],
+      "weightedJoints": [
+        "Chest",
+        "Head",
+        "Hips",
+        "LeftAnkle",
+        "LeftClavicle",
+        "LeftElbow",
+        "LeftHip",
+        "LeftKnee",
+        "LeftShoulder",
+        "LeftWrist",
+        "Neck",
+        "RightAnkle",
+        "RightClavicle",
+        "RightElbow",
+        "RightHip",
+        "RightKnee",
+        "RightShoulder",
+        "RightWrist",
+        "Spine"
+      ],
+      "joints": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Chest",
+        "Neck",
+        "Head",
+        "LeftClavicle",
+        "LeftShoulder",
+        "LeftElbow",
+        "LeftWrist",
+        "LeftHandSocket",
+        "ShieldGrip",
+        "ShieldFront",
+        "RightClavicle",
+        "RightShoulder",
+        "RightElbow",
+        "RightWrist",
+        "RightHandSocket",
+        "WeaponGrip",
+        "WeaponTip",
+        "BackSocket",
+        "LeftHip",
+        "LeftKnee",
+        "LeftAnkle",
+        "LeftFootSocket",
+        "RightHip",
+        "RightKnee",
+        "RightAnkle",
+        "RightFootSocket"
+      ],
+      "jointBindPositionsMetersXYZ": {
+        "Root": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Hips": [
+          0.0,
+          0.9399999976158142,
+          -0.0020000000949949026
+        ],
+        "Spine": [
+          0.0,
+          1.100000023841858,
+          -1.1640803876389327e-09
+        ],
+        "Chest": [
+          0.0,
+          1.2400001287460327,
+          -1.2944656457847259e-09
+        ],
+        "Neck": [
+          0.0,
+          1.3320002555847168,
+          -1.2944656457847259e-09
+        ],
+        "Head": [
+          0.0,
+          1.4200001955032349,
+          -1.2944656457847259e-09
+        ],
+        "LeftClavicle": [
+          0.07000000029802322,
+          1.323000192642212,
+          -1.2944656457847259e-09
+        ],
+        "LeftShoulder": [
+          0.18800006806850433,
+          1.3500001430511475,
+          -8.635920423216703e-09
+        ],
+        "LeftElbow": [
+          0.25600001215934753,
+          1.0910001993179321,
+          0.002999982563778758
+        ],
+        "LeftWrist": [
+          0.3020000159740448,
+          0.8950000405311584,
+          0.013999995775520802
+        ],
+        "LeftHandSocket": [
+          0.3020000159740448,
+          0.815000057220459,
+          0.03399999439716339
+        ],
+        "ShieldGrip": [
+          0.35200005769729614,
+          0.9150000810623169,
+          0.2539999783039093
+        ],
+        "ShieldFront": [
+          0.35200005769729614,
+          0.9150000214576721,
+          0.4139999747276306
+        ],
+        "RightClavicle": [
+          -0.07000000029802322,
+          1.323000192642212,
+          -1.2944656457847259e-09
+        ],
+        "RightShoulder": [
+          -0.18800006806850433,
+          1.3500001430511475,
+          -8.635920423216703e-09
+        ],
+        "RightElbow": [
+          -0.25600001215934753,
+          1.0910001993179321,
+          0.002999982563778758
+        ],
+        "RightWrist": [
+          -0.3020000159740448,
+          0.8950000405311584,
+          0.013999995775520802
+        ],
+        "RightHandSocket": [
+          -0.3020000159740448,
+          0.815000057220459,
+          0.03399999439716339
+        ],
+        "WeaponGrip": [
+          -0.34200000762939453,
+          0.815000057220459,
+          0.11399998515844345
+        ],
+        "WeaponTip": [
+          -0.3420001268386841,
+          2.2749998569488525,
+          0.11400000005960464
+        ],
+        "BackSocket": [
+          0.0,
+          1.200000286102295,
+          -0.25999993085861206
+        ],
+        "LeftHip": [
+          0.10000000149011612,
+          0.9099999666213989,
+          -0.0020000010263174772
+        ],
+        "LeftKnee": [
+          0.12500005960464478,
+          0.5099998116493225,
+          0.006999921053647995
+        ],
+        "LeftAnkle": [
+          0.14500002562999725,
+          0.12999999523162842,
+          -0.012000175192952156
+        ],
+        "LeftFootSocket": [
+          0.14500032365322113,
+          0.09000004082918167,
+          0.0879998505115509
+        ],
+        "RightHip": [
+          -0.10000000149011612,
+          0.9099999666213989,
+          -0.0020000010263174772
+        ],
+        "RightKnee": [
+          -0.12500005960464478,
+          0.5099998116493225,
+          0.006999921053647995
+        ],
+        "RightAnkle": [
+          -0.14500002562999725,
+          0.12999999523162842,
+          -0.012000175192952156
+        ],
+        "RightFootSocket": [
+          -0.14500032365322113,
+          0.09000004082918167,
+          0.0879998505115509
+        ]
+      },
+      "faceAtlas": {
+        "sourceImage": "Player.FacePresets",
+        "sha256PackedAndEmbedded": "1fd9a3155d712a386f184bdff57ad4d2e1bfc735dbd248c602f01688bd4be745",
+        "dimensions": [
+          3136,
+          1568
+        ],
+        "texCoord": 1
+      },
+      "sourceJointHeadsMetersBlenderXYZ": {
+        "Root": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Hips": [
+          0.0,
+          0.0020000000949949026,
+          0.9399999976158142
+        ],
+        "Spine": [
+          0.0,
+          0.0,
+          1.100000023841858
+        ],
+        "Chest": [
+          0.0,
+          0.0,
+          1.2400000095367432
+        ],
+        "Neck": [
+          0.0,
+          0.0,
+          1.3320000171661377
+        ],
+        "Head": [
+          0.0,
+          0.0,
+          1.4199999570846558
+        ],
+        "LeftClavicle": [
+          0.07000000029802322,
+          0.0,
+          1.3229999542236328
+        ],
+        "LeftShoulder": [
+          0.18799999356269836,
+          0.0,
+          1.350000023841858
+        ],
+        "LeftElbow": [
+          0.25600001215934753,
+          -0.003000000026077032,
+          1.090999960899353
+        ],
+        "LeftWrist": [
+          0.3019999861717224,
+          -0.014000000432133675,
+          0.8949999809265137
+        ],
+        "LeftHandSocket": [
+          0.3019999861717224,
+          -0.03400000184774399,
+          0.8149999976158142
+        ],
+        "ShieldGrip": [
+          0.35199999809265137,
+          -0.2540000081062317,
+          0.9150000214576721
+        ],
+        "ShieldFront": [
+          0.35199999809265137,
+          -0.414000004529953,
+          0.9150000214576721
+        ],
+        "RightClavicle": [
+          -0.07000000029802322,
+          0.0,
+          1.3229999542236328
+        ],
+        "RightShoulder": [
+          -0.18799999356269836,
+          0.0,
+          1.350000023841858
+        ],
+        "RightElbow": [
+          -0.25600001215934753,
+          -0.003000000026077032,
+          1.090999960899353
+        ],
+        "RightWrist": [
+          -0.3019999861717224,
+          -0.014000000432133675,
+          0.8949999809265137
+        ],
+        "RightHandSocket": [
+          -0.3019999861717224,
+          -0.03400000184774399,
+          0.8149999976158142
+        ],
+        "WeaponGrip": [
+          -0.34199997782707214,
+          -0.11400000005960464,
+          0.8149999976158142
+        ],
+        "WeaponTip": [
+          -0.34199997782707214,
+          -0.11400000005960464,
+          2.2750000953674316
+        ],
+        "BackSocket": [
+          0.0,
+          0.25999999046325684,
+          1.2000000476837158
+        ],
+        "LeftHip": [
+          0.10000000149011612,
+          0.0020000000949949026,
+          0.9100000262260437
+        ],
+        "LeftKnee": [
+          0.125,
+          -0.007000000216066837,
+          0.5099999904632568
+        ],
+        "LeftAnkle": [
+          0.14499999582767487,
+          0.012000000104308128,
+          0.12999999523162842
+        ],
+        "LeftFootSocket": [
+          0.14499999582767487,
+          -0.08799999952316284,
+          0.08999999612569809
+        ],
+        "RightHip": [
+          -0.10000000149011612,
+          0.0020000000949949026,
+          0.9100000262260437
+        ],
+        "RightKnee": [
+          -0.125,
+          -0.007000000216066837,
+          0.5099999904632568
+        ],
+        "RightAnkle": [
+          -0.14499999582767487,
+          0.012000000104308128,
+          0.12999999523162842
+        ],
+        "RightFootSocket": [
+          -0.14499999582767487,
+          -0.08799999952316284,
+          0.08999999612569809
+        ]
+      },
+      "sourceJointParents": {
+        "Root": null,
+        "Hips": "Root",
+        "Spine": "Hips",
+        "Chest": "Spine",
+        "Neck": "Chest",
+        "Head": "Neck",
+        "LeftClavicle": "Chest",
+        "LeftShoulder": "LeftClavicle",
+        "LeftElbow": "LeftShoulder",
+        "LeftWrist": "LeftElbow",
+        "LeftHandSocket": "LeftWrist",
+        "ShieldGrip": "LeftHandSocket",
+        "ShieldFront": "ShieldGrip",
+        "RightClavicle": "Chest",
+        "RightShoulder": "RightClavicle",
+        "RightElbow": "RightShoulder",
+        "RightWrist": "RightElbow",
+        "RightHandSocket": "RightWrist",
+        "WeaponGrip": "RightHandSocket",
+        "WeaponTip": "WeaponGrip",
+        "BackSocket": "Chest",
+        "LeftHip": "Hips",
+        "LeftKnee": "LeftHip",
+        "LeftAnkle": "LeftKnee",
+        "LeftFootSocket": "LeftAnkle",
+        "RightHip": "Hips",
+        "RightKnee": "RightHip",
+        "RightAnkle": "RightKnee",
+        "RightFootSocket": "RightAnkle"
+      },
+      "source": "Docs/IsekaiSandbox/Art/HeroLook20261128/FrontHairReview20261128/player-wayfarer-front-hair-review.blend",
+      "sourceSha256": "e70bd8e987faf9c0e696b4e8dda0f532d39b4f501588b2e691f7b81c6fa5c48e",
+      "asset": "Res/Model/Character/AdventurerBefore/player-wayfarer.glb",
+      "game": {
+        "sha256": "02b30bc79a6901d3df18e5e86cc203c0f22ab76599a4067465e1ea42f9644b78",
+        "bytes": 1251972,
+        "boundsMetersGltfXYZ": [
+          [
+            -0.3490000069141388,
+            0.0,
+            -0.24613074958324432
+          ],
+          [
+            0.3490000069141388,
+            1.7999999523162842,
+            0.18700000643730164
+          ]
+        ],
+        "meshes": [
+          "Player.ear.L",
+          "Player.ear.R",
+          "Player.hair.cowlick",
+          "Player.hair.crown",
+          "Player.hair.fringe.00",
+          "Player.hair.fringe.01",
+          "Player.hair.fringe.02",
+          "Player.hair.fringe.03",
+          "Player.hair.fringe.04",
+          "Player.hair.fringe.05",
+          "Player.hair.hairline.flick.R",
+          "Player.hair.mantle.00",
+          "Player.hair.mantle.01",
+          "Player.hair.mantle.02",
+          "Player.hair.mantle.03",
+          "Player.hair.mantle.04",
+          "Player.hair.mantle.05",
+          "Player.hair.mantle.06",
+          "Player.hair.mantle.07",
+          "Player.hair.mantle.08",
+          "Player.hair.nape.00",
+          "Player.hair.nape.01",
+          "Player.hair.nape.02",
+          "Player.hair.nape.03",
+          "Player.hair.nape.04",
+          "Player.hair.nape.05",
+          "Player.hair.nape.06",
+          "Player.hair.nape.07",
+          "Player.hair.occipital.flick",
+          "Player.hair.part.sweep",
+          "Player.head.cranium",
+          "Player.head.neck",
+          "player.belt",
+          "player.belt.fastener",
+          "player.body.hips",
+          "player.body.shirt",
+          "player.collar",
+          "player.jacket.back",
+          "player.jacket.left.front",
+          "player.jacket.left.side",
+          "player.jacket.right.front",
+          "player.jacket.right.side",
+          "player.left.arm.fore",
+          "player.left.arm.upper",
+          "player.left.boot.cuff",
+          "player.left.boot.sole",
+          "player.left.boot.upper",
+          "player.left.hand",
+          "player.left.shin",
+          "player.left.sleeve.cap",
+          "player.left.thigh",
+          "player.left.wrist.cuff",
+          "player.right.arm.fore",
+          "player.right.arm.upper",
+          "player.right.boot.cuff",
+          "player.right.boot.sole",
+          "player.right.boot.upper",
+          "player.right.hand",
+          "player.right.shin",
+          "player.right.sleeve.cap",
+          "player.right.thigh",
+          "player.right.wrist.cuff",
+          "player.skirts.left",
+          "player.skirts.right"
+        ],
+        "vertices": 17456,
+        "triangles": 9274,
+        "materials": [
+          "HeroWear / Boot welt",
+          "HeroWear / Chestnut hide",
+          "HeroWear / Folded boot hide",
+          "HeroWear / Indigo drill",
+          "HeroWear / Oiled leather",
+          "HeroWear / Traveller skin",
+          "HeroWear / Twill trousers",
+          "HeroWear / Warm linen",
+          "HeroWear / Worn leather edges",
+          "Player.ear.fold.L",
+          "Player.ear.fold.R",
+          "Player.face.painted",
+          "Player.hair.0",
+          "Player.hair.1",
+          "Player.hair.2",
+          "Player.skin"
+        ],
+        "weightedJoints": [
+          "Chest",
+          "Head",
+          "Hips",
+          "LeftAnkle",
+          "LeftClavicle",
+          "LeftElbow",
+          "LeftHip",
+          "LeftKnee",
+          "LeftShoulder",
+          "LeftWrist",
+          "Neck",
+          "RightAnkle",
+          "RightClavicle",
+          "RightElbow",
+          "RightHip",
+          "RightKnee",
+          "RightShoulder",
+          "RightWrist",
+          "Spine"
+        ],
+        "joints": [
+          "Root",
+          "Hips",
+          "Spine",
+          "Chest",
+          "Neck",
+          "Head",
+          "LeftClavicle",
+          "LeftShoulder",
+          "LeftElbow",
+          "LeftWrist",
+          "LeftHandSocket",
+          "ShieldGrip",
+          "ShieldFront",
+          "RightClavicle",
+          "RightShoulder",
+          "RightElbow",
+          "RightWrist",
+          "RightHandSocket",
+          "WeaponGrip",
+          "WeaponTip",
+          "BackSocket",
+          "LeftHip",
+          "LeftKnee",
+          "LeftAnkle",
+          "LeftFootSocket",
+          "RightHip",
+          "RightKnee",
+          "RightAnkle",
+          "RightFootSocket"
+        ],
+        "jointBindPositionsMetersXYZ": {
+          "Root": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Hips": [
+            0.0,
+            0.9399999976158142,
+            -0.0020000000949949026
+          ],
+          "Spine": [
+            0.0,
+            1.100000023841858,
+            -1.1640803876389327e-09
+          ],
+          "Chest": [
+            0.0,
+            1.2400001287460327,
+            -1.2944656457847259e-09
+          ],
+          "Neck": [
+            0.0,
+            1.3320002555847168,
+            -1.2944656457847259e-09
+          ],
+          "Head": [
+            0.0,
+            1.4200001955032349,
+            -1.2944656457847259e-09
+          ],
+          "LeftClavicle": [
+            -0.07000000029802322,
+            1.323000192642212,
+            -1.2944656457847259e-09
+          ],
+          "LeftShoulder": [
+            -0.18800006806850433,
+            1.3500001430511475,
+            -8.635920423216703e-09
+          ],
+          "LeftElbow": [
+            -0.25600001215934753,
+            1.0910001993179321,
+            0.002999982563778758
+          ],
+          "LeftWrist": [
+            -0.3020000159740448,
+            0.8950000405311584,
+            0.013999995775520802
+          ],
+          "LeftHandSocket": [
+            -0.3020000159740448,
+            0.815000057220459,
+            0.03399999439716339
+          ],
+          "ShieldGrip": [
+            -0.35200005769729614,
+            0.9150000810623169,
+            0.2539999783039093
+          ],
+          "ShieldFront": [
+            -0.35200005769729614,
+            0.9150000214576721,
+            0.4139999747276306
+          ],
+          "RightClavicle": [
+            0.07000000029802322,
+            1.323000192642212,
+            -1.2944656457847259e-09
+          ],
+          "RightShoulder": [
+            0.18800006806850433,
+            1.3500001430511475,
+            -8.635920423216703e-09
+          ],
+          "RightElbow": [
+            0.25600001215934753,
+            1.0910001993179321,
+            0.002999982563778758
+          ],
+          "RightWrist": [
+            0.3020000159740448,
+            0.8950000405311584,
+            0.013999995775520802
+          ],
+          "RightHandSocket": [
+            0.3020000159740448,
+            0.815000057220459,
+            0.03399999439716339
+          ],
+          "WeaponGrip": [
+            0.34200000762939453,
+            0.815000057220459,
+            0.11399998515844345
+          ],
+          "WeaponTip": [
+            0.3420001268386841,
+            2.2749998569488525,
+            0.11400000005960464
+          ],
+          "BackSocket": [
+            0.0,
+            1.200000286102295,
+            -0.25999993085861206
+          ],
+          "LeftHip": [
+            -0.10000000149011612,
+            0.9099999666213989,
+            -0.0020000010263174772
+          ],
+          "LeftKnee": [
+            -0.12500005960464478,
+            0.5099998116493225,
+            0.006999921053647995
+          ],
+          "LeftAnkle": [
+            -0.14500002562999725,
+            0.12999999523162842,
+            -0.012000175192952156
+          ],
+          "LeftFootSocket": [
+            -0.14500032365322113,
+            0.09000004082918167,
+            0.0879998505115509
+          ],
+          "RightHip": [
+            0.10000000149011612,
+            0.9099999666213989,
+            -0.0020000010263174772
+          ],
+          "RightKnee": [
+            0.12500005960464478,
+            0.5099998116493225,
+            0.006999921053647995
+          ],
+          "RightAnkle": [
+            0.14500002562999725,
+            0.12999999523162842,
+            -0.012000175192952156
+          ],
+          "RightFootSocket": [
+            0.14500032365322113,
+            0.09000004082918167,
+            0.0879998505115509
+          ]
+        },
+        "faceAtlas": {
+          "sourceImage": "Player.FacePresets",
+          "sha256PackedAndEmbedded": "1fd9a3155d712a386f184bdff57ad4d2e1bfc735dbd248c602f01688bd4be745",
+          "dimensions": [
+            3136,
+            1568
+          ],
+          "texCoord": 1
+        },
+        "sourceJointHeadsMetersBlenderXYZ": {
+          "Root": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Hips": [
+            0.0,
+            0.0020000000949949026,
+            0.9399999976158142
+          ],
+          "Spine": [
+            0.0,
+            0.0,
+            1.100000023841858
+          ],
+          "Chest": [
+            0.0,
+            0.0,
+            1.2400000095367432
+          ],
+          "Neck": [
+            0.0,
+            0.0,
+            1.3320000171661377
+          ],
+          "Head": [
+            0.0,
+            0.0,
+            1.4199999570846558
+          ],
+          "LeftClavicle": [
+            0.07000000029802322,
+            0.0,
+            1.3229999542236328
+          ],
+          "LeftShoulder": [
+            0.18799999356269836,
+            0.0,
+            1.350000023841858
+          ],
+          "LeftElbow": [
+            0.25600001215934753,
+            -0.003000000026077032,
+            1.090999960899353
+          ],
+          "LeftWrist": [
+            0.3019999861717224,
+            -0.014000000432133675,
+            0.8949999809265137
+          ],
+          "LeftHandSocket": [
+            0.3019999861717224,
+            -0.03400000184774399,
+            0.8149999976158142
+          ],
+          "ShieldGrip": [
+            0.35199999809265137,
+            -0.2540000081062317,
+            0.9150000214576721
+          ],
+          "ShieldFront": [
+            0.35199999809265137,
+            -0.414000004529953,
+            0.9150000214576721
+          ],
+          "RightClavicle": [
+            -0.07000000029802322,
+            0.0,
+            1.3229999542236328
+          ],
+          "RightShoulder": [
+            -0.18799999356269836,
+            0.0,
+            1.350000023841858
+          ],
+          "RightElbow": [
+            -0.25600001215934753,
+            -0.003000000026077032,
+            1.090999960899353
+          ],
+          "RightWrist": [
+            -0.3019999861717224,
+            -0.014000000432133675,
+            0.8949999809265137
+          ],
+          "RightHandSocket": [
+            -0.3019999861717224,
+            -0.03400000184774399,
+            0.8149999976158142
+          ],
+          "WeaponGrip": [
+            -0.34199997782707214,
+            -0.11400000005960464,
+            0.8149999976158142
+          ],
+          "WeaponTip": [
+            -0.34199997782707214,
+            -0.11400000005960464,
+            2.2750000953674316
+          ],
+          "BackSocket": [
+            0.0,
+            0.25999999046325684,
+            1.2000000476837158
+          ],
+          "LeftHip": [
+            0.10000000149011612,
+            0.0020000000949949026,
+            0.9100000262260437
+          ],
+          "LeftKnee": [
+            0.125,
+            -0.007000000216066837,
+            0.5099999904632568
+          ],
+          "LeftAnkle": [
+            0.14499999582767487,
+            0.012000000104308128,
+            0.12999999523162842
+          ],
+          "LeftFootSocket": [
+            0.14499999582767487,
+            -0.08799999952316284,
+            0.08999999612569809
+          ],
+          "RightHip": [
+            -0.10000000149011612,
+            0.0020000000949949026,
+            0.9100000262260437
+          ],
+          "RightKnee": [
+            -0.125,
+            -0.007000000216066837,
+            0.5099999904632568
+          ],
+          "RightAnkle": [
+            -0.14499999582767487,
+            0.012000000104308128,
+            0.12999999523162842
+          ],
+          "RightFootSocket": [
+            -0.14499999582767487,
+            -0.08799999952316284,
+            0.08999999612569809
+          ]
+        },
+        "sourceJointParents": {
+          "Root": null,
+          "Hips": "Root",
+          "Spine": "Hips",
+          "Chest": "Spine",
+          "Neck": "Chest",
+          "Head": "Neck",
+          "LeftClavicle": "Chest",
+          "LeftShoulder": "LeftClavicle",
+          "LeftElbow": "LeftShoulder",
+          "LeftWrist": "LeftElbow",
+          "LeftHandSocket": "LeftWrist",
+          "ShieldGrip": "LeftHandSocket",
+          "ShieldFront": "ShieldGrip",
+          "RightClavicle": "Chest",
+          "RightShoulder": "RightClavicle",
+          "RightElbow": "RightShoulder",
+          "RightWrist": "RightElbow",
+          "RightHandSocket": "RightWrist",
+          "WeaponGrip": "RightHandSocket",
+          "WeaponTip": "WeaponGrip",
+          "BackSocket": "Chest",
+          "LeftHip": "Hips",
+          "LeftKnee": "LeftHip",
+          "LeftAnkle": "LeftKnee",
+          "LeftFootSocket": "LeftAnkle",
+          "RightHip": "Hips",
+          "RightKnee": "RightHip",
+          "RightAnkle": "RightKnee",
+          "RightFootSocket": "RightAnkle"
+        },
+        "asset": "Res/Model/Character/AdventurerBefore/player-wayfarer-game.glb",
+        "reflectedAccessors": 351
+      }
+    },
+    "nia-rainpaw": {
+      "sha256": "d7d26a7a5f1ad9f1fa0a1aa024889fe9607a9a9de3f485c38b94b0c89e30a116",
+      "bytes": 1350536,
+      "boundsMetersGltfXYZ": [
+        [
+          -0.3490000069141388,
+          0.0,
+          -0.3659999966621399
+        ],
+        [
+          0.3490000069141388,
+          1.8250000476837158,
+          0.18700000643730164
+        ]
+      ],
+      "meshes": [
+        "Nia.ear.L",
+        "Nia.ear.R",
+        "Nia.hair.cheek.under.R",
+        "Nia.hair.crown",
+        "Nia.hair.fringe.00",
+        "Nia.hair.fringe.01",
+        "Nia.hair.fringe.02",
+        "Nia.hair.fringe.03",
+        "Nia.hair.fringe.04",
+        "Nia.hair.fringe.05",
+        "Nia.hair.mantle.00",
+        "Nia.hair.mantle.01",
+        "Nia.hair.mantle.02",
+        "Nia.hair.mantle.03",
+        "Nia.hair.mantle.04",
+        "Nia.hair.mantle.05",
+        "Nia.hair.mantle.06",
+        "Nia.hair.mantle.07",
+        "Nia.hair.mantle.08",
+        "Nia.hair.nape.00",
+        "Nia.hair.nape.01",
+        "Nia.hair.nape.02",
+        "Nia.hair.nape.03",
+        "Nia.hair.nape.04",
+        "Nia.hair.nape.05",
+        "Nia.hair.nape.06",
+        "Nia.hair.nape.07",
+        "Nia.hair.occipital.flick",
+        "Nia.hair.part.sweep",
+        "Nia.hair.temple.feather.L",
+        "Nia.head.cranium",
+        "Nia.head.neck",
+        "nia.belt",
+        "nia.belt.fastener",
+        "nia.body.hips",
+        "nia.body.shirt",
+        "nia.collar",
+        "nia.jacket.back",
+        "nia.jacket.left.front",
+        "nia.jacket.left.side",
+        "nia.jacket.right.front",
+        "nia.jacket.right.side",
+        "nia.left.arm.fore",
+        "nia.left.arm.upper",
+        "nia.left.boot.cuff",
+        "nia.left.boot.sole",
+        "nia.left.boot.upper",
+        "nia.left.hand",
+        "nia.left.shin",
+        "nia.left.sleeve.cap",
+        "nia.left.sleeve.facing",
+        "nia.left.sleeve.lower",
+        "nia.left.thigh",
+        "nia.left.wrist.cuff",
+        "nia.right.arm.fore",
+        "nia.right.arm.upper",
+        "nia.right.boot.cuff",
+        "nia.right.boot.sole",
+        "nia.right.boot.upper",
+        "nia.right.hand",
+        "nia.right.shin",
+        "nia.right.sleeve.cap",
+        "nia.right.sleeve.facing",
+        "nia.right.sleeve.lower",
+        "nia.right.thigh",
+        "nia.right.wrist.cuff",
+        "nia.skirts.left",
+        "nia.skirts.right",
+        "nia.tail"
+      ],
+      "vertices": 19038,
+      "triangles": 10086,
+      "materials": [
+        "HeroWear / Aged fastening",
+        "HeroWear / Ash lilac tail",
+        "HeroWear / Bone piping",
+        "HeroWear / Boot welt",
+        "HeroWear / Folded boot hide",
+        "HeroWear / Nia skin",
+        "HeroWear / Oiled leather",
+        "HeroWear / Overcoat reverse",
+        "HeroWear / Petrol wool",
+        "HeroWear / Twill trousers",
+        "HeroWear / Warm linen",
+        "Nia.ear.bowl.L",
+        "Nia.ear.bowl.R",
+        "Nia.ear.lining.L",
+        "Nia.ear.lining.R",
+        "Nia.ear.outer.L",
+        "Nia.ear.outer.R",
+        "Nia.face.painted",
+        "Nia.hair.0",
+        "Nia.hair.1",
+        "Nia.hair.2",
+        "Nia.hair.3",
+        "Nia.skin"
+      ],
+      "weightedJoints": [
+        "Chest",
+        "Head",
+        "Hips",
+        "LeftAnkle",
+        "LeftClavicle",
+        "LeftElbow",
+        "LeftHip",
+        "LeftKnee",
+        "LeftShoulder",
+        "LeftWrist",
+        "Neck",
+        "RightAnkle",
+        "RightClavicle",
+        "RightElbow",
+        "RightHip",
+        "RightKnee",
+        "RightShoulder",
+        "RightWrist",
+        "Spine",
+        "Tail01",
+        "Tail02",
+        "Tail03"
+      ],
+      "joints": [
+        "Root",
+        "Hips",
+        "Spine",
+        "Chest",
+        "Neck",
+        "Head",
+        "LeftClavicle",
+        "LeftShoulder",
+        "LeftElbow",
+        "LeftWrist",
+        "LeftHandSocket",
+        "ShieldGrip",
+        "ShieldFront",
+        "RightClavicle",
+        "RightShoulder",
+        "RightElbow",
+        "RightWrist",
+        "RightHandSocket",
+        "WeaponGrip",
+        "WeaponTip",
+        "BackSocket",
+        "LeftHip",
+        "LeftKnee",
+        "LeftAnkle",
+        "LeftFootSocket",
+        "RightHip",
+        "RightKnee",
+        "RightAnkle",
+        "RightFootSocket",
+        "Tail01",
+        "Tail02",
+        "Tail03"
+      ],
+      "jointBindPositionsMetersXYZ": {
+        "Root": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Hips": [
+          0.0,
+          0.9399999976158142,
+          -0.0020000000949949026
+        ],
+        "Spine": [
+          0.0,
+          1.100000023841858,
+          -1.1640803876389327e-09
+        ],
+        "Chest": [
+          0.0,
+          1.2400001287460327,
+          -1.2944656457847259e-09
+        ],
+        "Neck": [
+          0.0,
+          1.3320002555847168,
+          -1.2944656457847259e-09
+        ],
+        "Head": [
+          0.0,
+          1.4200001955032349,
+          -1.2944656457847259e-09
+        ],
+        "LeftClavicle": [
+          0.07000000029802322,
+          1.323000192642212,
+          -1.2944656457847259e-09
+        ],
+        "LeftShoulder": [
+          0.18800006806850433,
+          1.3500001430511475,
+          -8.635920423216703e-09
+        ],
+        "LeftElbow": [
+          0.25600001215934753,
+          1.0910001993179321,
+          0.002999982563778758
+        ],
+        "LeftWrist": [
+          0.3020000159740448,
+          0.8950000405311584,
+          0.013999995775520802
+        ],
+        "LeftHandSocket": [
+          0.3020000159740448,
+          0.815000057220459,
+          0.03399999439716339
+        ],
+        "ShieldGrip": [
+          0.35200005769729614,
+          0.9150000810623169,
+          0.2539999783039093
+        ],
+        "ShieldFront": [
+          0.35200005769729614,
+          0.9150000214576721,
+          0.4139999747276306
+        ],
+        "RightClavicle": [
+          -0.07000000029802322,
+          1.323000192642212,
+          -1.2944656457847259e-09
+        ],
+        "RightShoulder": [
+          -0.18800006806850433,
+          1.3500001430511475,
+          -8.635920423216703e-09
+        ],
+        "RightElbow": [
+          -0.25600001215934753,
+          1.0910001993179321,
+          0.002999982563778758
+        ],
+        "RightWrist": [
+          -0.3020000159740448,
+          0.8950000405311584,
+          0.013999995775520802
+        ],
+        "RightHandSocket": [
+          -0.3020000159740448,
+          0.815000057220459,
+          0.03399999439716339
+        ],
+        "WeaponGrip": [
+          -0.34200000762939453,
+          0.815000057220459,
+          0.11399998515844345
+        ],
+        "WeaponTip": [
+          -0.3420001268386841,
+          2.2749998569488525,
+          0.11400000005960464
+        ],
+        "BackSocket": [
+          0.0,
+          1.200000286102295,
+          -0.25999993085861206
+        ],
+        "LeftHip": [
+          0.10000000149011612,
+          0.9099999666213989,
+          -0.0020000010263174772
+        ],
+        "LeftKnee": [
+          0.12500005960464478,
+          0.5099998116493225,
+          0.006999921053647995
+        ],
+        "LeftAnkle": [
+          0.14500002562999725,
+          0.12999999523162842,
+          -0.012000175192952156
+        ],
+        "LeftFootSocket": [
+          0.14500032365322113,
+          0.09000004082918167,
+          0.0879998505115509
+        ],
+        "RightHip": [
+          -0.10000000149011612,
+          0.9099999666213989,
+          -0.0020000010263174772
+        ],
+        "RightKnee": [
+          -0.12500005960464478,
+          0.5099998116493225,
+          0.006999921053647995
+        ],
+        "RightAnkle": [
+          -0.14500002562999725,
+          0.12999999523162842,
+          -0.012000175192952156
+        ],
+        "RightFootSocket": [
+          -0.14500032365322113,
+          0.09000004082918167,
+          0.0879998505115509
+        ],
+        "Tail01": [
+          0.0,
+          0.9300000071525574,
+          -0.0949999988079071
+        ],
+        "Tail02": [
+          0.0,
+          0.7599999904632568,
+          -0.20999997854232788
+        ],
+        "Tail03": [
+          0.0,
+          0.5799999237060547,
+          -0.28599995374679565
+        ]
+      },
+      "faceAtlas": {
+        "sourceImage": "Nia.FacePresets",
+        "sha256PackedAndEmbedded": "10ef50cbe4a896d6b547cd689310059d65a75e4bb1216b058b374b117cf427c5",
+        "dimensions": [
+          3136,
+          1568
+        ],
+        "texCoord": 1
+      },
+      "sourceJointHeadsMetersBlenderXYZ": {
+        "Root": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "Hips": [
+          0.0,
+          0.0020000000949949026,
+          0.9399999976158142
+        ],
+        "Spine": [
+          0.0,
+          0.0,
+          1.100000023841858
+        ],
+        "Chest": [
+          0.0,
+          0.0,
+          1.2400000095367432
+        ],
+        "Neck": [
+          0.0,
+          0.0,
+          1.3320000171661377
+        ],
+        "Head": [
+          0.0,
+          0.0,
+          1.4199999570846558
+        ],
+        "LeftClavicle": [
+          0.07000000029802322,
+          0.0,
+          1.3229999542236328
+        ],
+        "LeftShoulder": [
+          0.18799999356269836,
+          0.0,
+          1.350000023841858
+        ],
+        "LeftElbow": [
+          0.25600001215934753,
+          -0.003000000026077032,
+          1.090999960899353
+        ],
+        "LeftWrist": [
+          0.3019999861717224,
+          -0.014000000432133675,
+          0.8949999809265137
+        ],
+        "LeftHandSocket": [
+          0.3019999861717224,
+          -0.03400000184774399,
+          0.8149999976158142
+        ],
+        "ShieldGrip": [
+          0.35199999809265137,
+          -0.2540000081062317,
+          0.9150000214576721
+        ],
+        "ShieldFront": [
+          0.35199999809265137,
+          -0.414000004529953,
+          0.9150000214576721
+        ],
+        "RightClavicle": [
+          -0.07000000029802322,
+          0.0,
+          1.3229999542236328
+        ],
+        "RightShoulder": [
+          -0.18799999356269836,
+          0.0,
+          1.350000023841858
+        ],
+        "RightElbow": [
+          -0.25600001215934753,
+          -0.003000000026077032,
+          1.090999960899353
+        ],
+        "RightWrist": [
+          -0.3019999861717224,
+          -0.014000000432133675,
+          0.8949999809265137
+        ],
+        "RightHandSocket": [
+          -0.3019999861717224,
+          -0.03400000184774399,
+          0.8149999976158142
+        ],
+        "WeaponGrip": [
+          -0.34199997782707214,
+          -0.11400000005960464,
+          0.8149999976158142
+        ],
+        "WeaponTip": [
+          -0.34199997782707214,
+          -0.11400000005960464,
+          2.2750000953674316
+        ],
+        "BackSocket": [
+          0.0,
+          0.25999999046325684,
+          1.2000000476837158
+        ],
+        "LeftHip": [
+          0.10000000149011612,
+          0.0020000000949949026,
+          0.9100000262260437
+        ],
+        "LeftKnee": [
+          0.125,
+          -0.007000000216066837,
+          0.5099999904632568
+        ],
+        "LeftAnkle": [
+          0.14499999582767487,
+          0.012000000104308128,
+          0.12999999523162842
+        ],
+        "LeftFootSocket": [
+          0.14499999582767487,
+          -0.08799999952316284,
+          0.08999999612569809
+        ],
+        "RightHip": [
+          -0.10000000149011612,
+          0.0020000000949949026,
+          0.9100000262260437
+        ],
+        "RightKnee": [
+          -0.125,
+          -0.007000000216066837,
+          0.5099999904632568
+        ],
+        "RightAnkle": [
+          -0.14499999582767487,
+          0.012000000104308128,
+          0.12999999523162842
+        ],
+        "RightFootSocket": [
+          -0.14499999582767487,
+          -0.08799999952316284,
+          0.08999999612569809
+        ],
+        "Tail01": [
+          0.0,
+          0.0949999988079071,
+          0.9300000071525574
+        ],
+        "Tail02": [
+          0.0,
+          0.20999999344348907,
+          0.7599999904632568
+        ],
+        "Tail03": [
+          0.0,
+          0.28600001335144043,
+          0.5799999833106995
+        ]
+      },
+      "sourceJointParents": {
+        "Root": null,
+        "Hips": "Root",
+        "Spine": "Hips",
+        "Chest": "Spine",
+        "Neck": "Chest",
+        "Head": "Neck",
+        "LeftClavicle": "Chest",
+        "LeftShoulder": "LeftClavicle",
+        "LeftElbow": "LeftShoulder",
+        "LeftWrist": "LeftElbow",
+        "LeftHandSocket": "LeftWrist",
+        "ShieldGrip": "LeftHandSocket",
+        "ShieldFront": "ShieldGrip",
+        "RightClavicle": "Chest",
+        "RightShoulder": "RightClavicle",
+        "RightElbow": "RightShoulder",
+        "RightWrist": "RightElbow",
+        "RightHandSocket": "RightWrist",
+        "WeaponGrip": "RightHandSocket",
+        "WeaponTip": "WeaponGrip",
+        "BackSocket": "Chest",
+        "LeftHip": "Hips",
+        "LeftKnee": "LeftHip",
+        "LeftAnkle": "LeftKnee",
+        "LeftFootSocket": "LeftAnkle",
+        "RightHip": "Hips",
+        "RightKnee": "RightHip",
+        "RightAnkle": "RightKnee",
+        "RightFootSocket": "RightAnkle",
+        "Tail01": "Hips",
+        "Tail02": "Tail01",
+        "Tail03": "Tail02"
+      },
+      "source": "Docs/IsekaiSandbox/Art/HeroLook20261128/FrontHairReview20261128/nia-rainpaw-front-hair-review.blend",
+      "sourceSha256": "469279b59e470e80af68af40e09316fcd3751efed93d7cd3dbf23c87d92a5ed1",
+      "asset": "Res/Model/Character/AdventurerBefore/nia-rainpaw.glb",
+      "game": {
+        "sha256": "eac98aa0fdae00f6375856707d72f8a9d28b3ac478d4b82a71bf2c5d4594c246",
+        "bytes": 1350548,
+        "boundsMetersGltfXYZ": [
+          [
+            -0.3490000069141388,
+            0.0,
+            -0.3659999966621399
+          ],
+          [
+            0.3490000069141388,
+            1.8250000476837158,
+            0.18700000643730164
+          ]
+        ],
+        "meshes": [
+          "Nia.ear.L",
+          "Nia.ear.R",
+          "Nia.hair.cheek.under.R",
+          "Nia.hair.crown",
+          "Nia.hair.fringe.00",
+          "Nia.hair.fringe.01",
+          "Nia.hair.fringe.02",
+          "Nia.hair.fringe.03",
+          "Nia.hair.fringe.04",
+          "Nia.hair.fringe.05",
+          "Nia.hair.mantle.00",
+          "Nia.hair.mantle.01",
+          "Nia.hair.mantle.02",
+          "Nia.hair.mantle.03",
+          "Nia.hair.mantle.04",
+          "Nia.hair.mantle.05",
+          "Nia.hair.mantle.06",
+          "Nia.hair.mantle.07",
+          "Nia.hair.mantle.08",
+          "Nia.hair.nape.00",
+          "Nia.hair.nape.01",
+          "Nia.hair.nape.02",
+          "Nia.hair.nape.03",
+          "Nia.hair.nape.04",
+          "Nia.hair.nape.05",
+          "Nia.hair.nape.06",
+          "Nia.hair.nape.07",
+          "Nia.hair.occipital.flick",
+          "Nia.hair.part.sweep",
+          "Nia.hair.temple.feather.L",
+          "Nia.head.cranium",
+          "Nia.head.neck",
+          "nia.belt",
+          "nia.belt.fastener",
+          "nia.body.hips",
+          "nia.body.shirt",
+          "nia.collar",
+          "nia.jacket.back",
+          "nia.jacket.left.front",
+          "nia.jacket.left.side",
+          "nia.jacket.right.front",
+          "nia.jacket.right.side",
+          "nia.left.arm.fore",
+          "nia.left.arm.upper",
+          "nia.left.boot.cuff",
+          "nia.left.boot.sole",
+          "nia.left.boot.upper",
+          "nia.left.hand",
+          "nia.left.shin",
+          "nia.left.sleeve.cap",
+          "nia.left.sleeve.facing",
+          "nia.left.sleeve.lower",
+          "nia.left.thigh",
+          "nia.left.wrist.cuff",
+          "nia.right.arm.fore",
+          "nia.right.arm.upper",
+          "nia.right.boot.cuff",
+          "nia.right.boot.sole",
+          "nia.right.boot.upper",
+          "nia.right.hand",
+          "nia.right.shin",
+          "nia.right.sleeve.cap",
+          "nia.right.sleeve.facing",
+          "nia.right.sleeve.lower",
+          "nia.right.thigh",
+          "nia.right.wrist.cuff",
+          "nia.skirts.left",
+          "nia.skirts.right",
+          "nia.tail"
+        ],
+        "vertices": 19038,
+        "triangles": 10086,
+        "materials": [
+          "HeroWear / Aged fastening",
+          "HeroWear / Ash lilac tail",
+          "HeroWear / Bone piping",
+          "HeroWear / Boot welt",
+          "HeroWear / Folded boot hide",
+          "HeroWear / Nia skin",
+          "HeroWear / Oiled leather",
+          "HeroWear / Overcoat reverse",
+          "HeroWear / Petrol wool",
+          "HeroWear / Twill trousers",
+          "HeroWear / Warm linen",
+          "Nia.ear.bowl.L",
+          "Nia.ear.bowl.R",
+          "Nia.ear.lining.L",
+          "Nia.ear.lining.R",
+          "Nia.ear.outer.L",
+          "Nia.ear.outer.R",
+          "Nia.face.painted",
+          "Nia.hair.0",
+          "Nia.hair.1",
+          "Nia.hair.2",
+          "Nia.hair.3",
+          "Nia.skin"
+        ],
+        "weightedJoints": [
+          "Chest",
+          "Head",
+          "Hips",
+          "LeftAnkle",
+          "LeftClavicle",
+          "LeftElbow",
+          "LeftHip",
+          "LeftKnee",
+          "LeftShoulder",
+          "LeftWrist",
+          "Neck",
+          "RightAnkle",
+          "RightClavicle",
+          "RightElbow",
+          "RightHip",
+          "RightKnee",
+          "RightShoulder",
+          "RightWrist",
+          "Spine",
+          "Tail01",
+          "Tail02",
+          "Tail03"
+        ],
+        "joints": [
+          "Root",
+          "Hips",
+          "Spine",
+          "Chest",
+          "Neck",
+          "Head",
+          "LeftClavicle",
+          "LeftShoulder",
+          "LeftElbow",
+          "LeftWrist",
+          "LeftHandSocket",
+          "ShieldGrip",
+          "ShieldFront",
+          "RightClavicle",
+          "RightShoulder",
+          "RightElbow",
+          "RightWrist",
+          "RightHandSocket",
+          "WeaponGrip",
+          "WeaponTip",
+          "BackSocket",
+          "LeftHip",
+          "LeftKnee",
+          "LeftAnkle",
+          "LeftFootSocket",
+          "RightHip",
+          "RightKnee",
+          "RightAnkle",
+          "RightFootSocket",
+          "Tail01",
+          "Tail02",
+          "Tail03"
+        ],
+        "jointBindPositionsMetersXYZ": {
+          "Root": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Hips": [
+            0.0,
+            0.9399999976158142,
+            -0.0020000000949949026
+          ],
+          "Spine": [
+            0.0,
+            1.100000023841858,
+            -1.1640803876389327e-09
+          ],
+          "Chest": [
+            0.0,
+            1.2400001287460327,
+            -1.2944656457847259e-09
+          ],
+          "Neck": [
+            0.0,
+            1.3320002555847168,
+            -1.2944656457847259e-09
+          ],
+          "Head": [
+            0.0,
+            1.4200001955032349,
+            -1.2944656457847259e-09
+          ],
+          "LeftClavicle": [
+            -0.07000000029802322,
+            1.323000192642212,
+            -1.2944656457847259e-09
+          ],
+          "LeftShoulder": [
+            -0.18800006806850433,
+            1.3500001430511475,
+            -8.635920423216703e-09
+          ],
+          "LeftElbow": [
+            -0.25600001215934753,
+            1.0910001993179321,
+            0.002999982563778758
+          ],
+          "LeftWrist": [
+            -0.3020000159740448,
+            0.8950000405311584,
+            0.013999995775520802
+          ],
+          "LeftHandSocket": [
+            -0.3020000159740448,
+            0.815000057220459,
+            0.03399999439716339
+          ],
+          "ShieldGrip": [
+            -0.35200005769729614,
+            0.9150000810623169,
+            0.2539999783039093
+          ],
+          "ShieldFront": [
+            -0.35200005769729614,
+            0.9150000214576721,
+            0.4139999747276306
+          ],
+          "RightClavicle": [
+            0.07000000029802322,
+            1.323000192642212,
+            -1.2944656457847259e-09
+          ],
+          "RightShoulder": [
+            0.18800006806850433,
+            1.3500001430511475,
+            -8.635920423216703e-09
+          ],
+          "RightElbow": [
+            0.25600001215934753,
+            1.0910001993179321,
+            0.002999982563778758
+          ],
+          "RightWrist": [
+            0.3020000159740448,
+            0.8950000405311584,
+            0.013999995775520802
+          ],
+          "RightHandSocket": [
+            0.3020000159740448,
+            0.815000057220459,
+            0.03399999439716339
+          ],
+          "WeaponGrip": [
+            0.34200000762939453,
+            0.815000057220459,
+            0.11399998515844345
+          ],
+          "WeaponTip": [
+            0.3420001268386841,
+            2.2749998569488525,
+            0.11400000005960464
+          ],
+          "BackSocket": [
+            0.0,
+            1.200000286102295,
+            -0.25999993085861206
+          ],
+          "LeftHip": [
+            -0.10000000149011612,
+            0.9099999666213989,
+            -0.0020000010263174772
+          ],
+          "LeftKnee": [
+            -0.12500005960464478,
+            0.5099998116493225,
+            0.006999921053647995
+          ],
+          "LeftAnkle": [
+            -0.14500002562999725,
+            0.12999999523162842,
+            -0.012000175192952156
+          ],
+          "LeftFootSocket": [
+            -0.14500032365322113,
+            0.09000004082918167,
+            0.0879998505115509
+          ],
+          "RightHip": [
+            0.10000000149011612,
+            0.9099999666213989,
+            -0.0020000010263174772
+          ],
+          "RightKnee": [
+            0.12500005960464478,
+            0.5099998116493225,
+            0.006999921053647995
+          ],
+          "RightAnkle": [
+            0.14500002562999725,
+            0.12999999523162842,
+            -0.012000175192952156
+          ],
+          "RightFootSocket": [
+            0.14500032365322113,
+            0.09000004082918167,
+            0.0879998505115509
+          ],
+          "Tail01": [
+            0.0,
+            0.9300000071525574,
+            -0.0949999988079071
+          ],
+          "Tail02": [
+            0.0,
+            0.7599999904632568,
+            -0.20999997854232788
+          ],
+          "Tail03": [
+            0.0,
+            0.5799999237060547,
+            -0.28599995374679565
+          ]
+        },
+        "faceAtlas": {
+          "sourceImage": "Nia.FacePresets",
+          "sha256PackedAndEmbedded": "10ef50cbe4a896d6b547cd689310059d65a75e4bb1216b058b374b117cf427c5",
+          "dimensions": [
+            3136,
+            1568
+          ],
+          "texCoord": 1
+        },
+        "sourceJointHeadsMetersBlenderXYZ": {
+          "Root": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "Hips": [
+            0.0,
+            0.0020000000949949026,
+            0.9399999976158142
+          ],
+          "Spine": [
+            0.0,
+            0.0,
+            1.100000023841858
+          ],
+          "Chest": [
+            0.0,
+            0.0,
+            1.2400000095367432
+          ],
+          "Neck": [
+            0.0,
+            0.0,
+            1.3320000171661377
+          ],
+          "Head": [
+            0.0,
+            0.0,
+            1.4199999570846558
+          ],
+          "LeftClavicle": [
+            0.07000000029802322,
+            0.0,
+            1.3229999542236328
+          ],
+          "LeftShoulder": [
+            0.18799999356269836,
+            0.0,
+            1.350000023841858
+          ],
+          "LeftElbow": [
+            0.25600001215934753,
+            -0.003000000026077032,
+            1.090999960899353
+          ],
+          "LeftWrist": [
+            0.3019999861717224,
+            -0.014000000432133675,
+            0.8949999809265137
+          ],
+          "LeftHandSocket": [
+            0.3019999861717224,
+            -0.03400000184774399,
+            0.8149999976158142
+          ],
+          "ShieldGrip": [
+            0.35199999809265137,
+            -0.2540000081062317,
+            0.9150000214576721
+          ],
+          "ShieldFront": [
+            0.35199999809265137,
+            -0.414000004529953,
+            0.9150000214576721
+          ],
+          "RightClavicle": [
+            -0.07000000029802322,
+            0.0,
+            1.3229999542236328
+          ],
+          "RightShoulder": [
+            -0.18799999356269836,
+            0.0,
+            1.350000023841858
+          ],
+          "RightElbow": [
+            -0.25600001215934753,
+            -0.003000000026077032,
+            1.090999960899353
+          ],
+          "RightWrist": [
+            -0.3019999861717224,
+            -0.014000000432133675,
+            0.8949999809265137
+          ],
+          "RightHandSocket": [
+            -0.3019999861717224,
+            -0.03400000184774399,
+            0.8149999976158142
+          ],
+          "WeaponGrip": [
+            -0.34199997782707214,
+            -0.11400000005960464,
+            0.8149999976158142
+          ],
+          "WeaponTip": [
+            -0.34199997782707214,
+            -0.11400000005960464,
+            2.2750000953674316
+          ],
+          "BackSocket": [
+            0.0,
+            0.25999999046325684,
+            1.2000000476837158
+          ],
+          "LeftHip": [
+            0.10000000149011612,
+            0.0020000000949949026,
+            0.9100000262260437
+          ],
+          "LeftKnee": [
+            0.125,
+            -0.007000000216066837,
+            0.5099999904632568
+          ],
+          "LeftAnkle": [
+            0.14499999582767487,
+            0.012000000104308128,
+            0.12999999523162842
+          ],
+          "LeftFootSocket": [
+            0.14499999582767487,
+            -0.08799999952316284,
+            0.08999999612569809
+          ],
+          "RightHip": [
+            -0.10000000149011612,
+            0.0020000000949949026,
+            0.9100000262260437
+          ],
+          "RightKnee": [
+            -0.125,
+            -0.007000000216066837,
+            0.5099999904632568
+          ],
+          "RightAnkle": [
+            -0.14499999582767487,
+            0.012000000104308128,
+            0.12999999523162842
+          ],
+          "RightFootSocket": [
+            -0.14499999582767487,
+            -0.08799999952316284,
+            0.08999999612569809
+          ],
+          "Tail01": [
+            0.0,
+            0.0949999988079071,
+            0.9300000071525574
+          ],
+          "Tail02": [
+            0.0,
+            0.20999999344348907,
+            0.7599999904632568
+          ],
+          "Tail03": [
+            0.0,
+            0.28600001335144043,
+            0.5799999833106995
+          ]
+        },
+        "sourceJointParents": {
+          "Root": null,
+          "Hips": "Root",
+          "Spine": "Hips",
+          "Chest": "Spine",
+          "Neck": "Chest",
+          "Head": "Neck",
+          "LeftClavicle": "Chest",
+          "LeftShoulder": "LeftClavicle",
+          "LeftElbow": "LeftShoulder",
+          "LeftWrist": "LeftElbow",
+          "LeftHandSocket": "LeftWrist",
+          "ShieldGrip": "LeftHandSocket",
+          "ShieldFront": "ShieldGrip",
+          "RightClavicle": "Chest",
+          "RightShoulder": "RightClavicle",
+          "RightElbow": "RightShoulder",
+          "RightWrist": "RightElbow",
+          "RightHandSocket": "RightWrist",
+          "WeaponGrip": "RightHandSocket",
+          "WeaponTip": "WeaponGrip",
+          "BackSocket": "Chest",
+          "LeftHip": "Hips",
+          "LeftKnee": "LeftHip",
+          "LeftAnkle": "LeftKnee",
+          "LeftFootSocket": "LeftAnkle",
+          "RightHip": "Hips",
+          "RightKnee": "RightHip",
+          "RightAnkle": "RightKnee",
+          "RightFootSocket": "RightAnkle",
+          "Tail01": "Hips",
+          "Tail02": "Tail01",
+          "Tail03": "Tail02"
+        },
+        "asset": "Res/Model/Character/AdventurerBefore/nia-rainpaw-game.glb",
+        "reflectedAccessors": 375
+      }
+    }
+  }
+}

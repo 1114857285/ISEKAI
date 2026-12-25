@@ -1,0 +1,5 @@
+# Hashes in source_index.json refer to these exact distributable bytes.
+*.cuberigclip text eol=lf
+*.cuberigmanifest text eol=lf
+source_index.json text eol=lf
+*.cubedetail binary

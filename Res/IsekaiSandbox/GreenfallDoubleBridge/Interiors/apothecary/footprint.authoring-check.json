@@ -1,0 +1,34 @@
+{
+  "buildingId": "apothecary",
+  "status": "static_interior_projection_only",
+  "gridMeters": 0.12,
+  "clearanceRadius": 0.375,
+  "notes": "Orthogonal box projection and 0.12m sample grid. Door approach origin already inside. No native contacts, real door motion, terrain, Controller, scene, graphics or gameplay asserted.",
+  "interiorDoorSeedWorldXZ": [
+    478.28,
+    -53
+  ],
+  "samples": 4958,
+  "results": [
+    {
+      "id": "Isekai.Greenfall.Industry.MoonleafApothecary.Interact.Workbench",
+      "nearestSupportedWalkCostMeters": 2.16,
+      "status": "candidate_reachable"
+    },
+    {
+      "id": "Isekai.Greenfall.Industry.MoonleafApothecary.Interact.ManualMortar",
+      "nearestSupportedWalkCostMeters": 15.84,
+      "status": "candidate_reachable"
+    },
+    {
+      "id": "Isekai.Greenfall.Industry.MoonleafApothecary.Interact.ManualCauldron",
+      "nearestSupportedWalkCostMeters": 18,
+      "status": "candidate_reachable"
+    },
+    {
+      "id": "Isekai.Greenfall.Industry.MoonleafApothecary.Interact.ManualClarification",
+      "nearestSupportedWalkCostMeters": 15.6,
+      "status": "candidate_reachable"
+    }
+  ]
+}

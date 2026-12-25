@@ -1,0 +1,587 @@
+{
+  "schema": "ai.native.room_sketch_bundle.v0.1",
+  "sketch": {
+    "schema": "ai.native.room_sketch.v0.6",
+    "id": "isekai-ironford-study-v1-iron-receiving",
+    "title": "铁渡城 · 铁料入城",
+    "revision": 0,
+    "units": "meters",
+    "history": [],
+    "levels": [
+      {
+        "id": "l-ground",
+        "name": "草案相对地面",
+        "elevationMeters": 0.3
+      }
+    ],
+    "rooms": [
+      {
+        "id": "r-weigh",
+        "name": "货车检斤场",
+        "purpose": "从铁渡门进入，留出车道与徒步入口。",
+        "x": -13,
+        "y": 3,
+        "w": 14,
+        "h": 12,
+        "levelId": "l-ground",
+        "environment": "outdoor"
+      },
+      {
+        "id": "r-forge",
+        "name": "天铁锻造间",
+        "purpose": "可看见炉口与修整台的不同用途；原料来自风隘。",
+        "x": 1,
+        "y": 0,
+        "w": 12,
+        "h": 12,
+        "levelId": "l-ground",
+        "environment": "indoor"
+      },
+      {
+        "id": "r-dispatch",
+        "name": "公会交接前院",
+        "purpose": "只需交差的玩家能绕过炉间。",
+        "x": -13,
+        "y": -7,
+        "w": 12,
+        "h": 10,
+        "levelId": "l-ground",
+        "environment": "outdoor"
+      },
+      {
+        "id": "r-office",
+        "name": "区域行会堂",
+        "purpose": "接取或回报区域委托，不重复锻造付款。",
+        "x": -11,
+        "y": -15,
+        "w": 10,
+        "h": 8,
+        "levelId": "l-ground",
+        "environment": "indoor"
+      }
+    ],
+    "doors": [
+      {
+        "id": "d-weigh-forge",
+        "roomId": "r-weigh",
+        "otherRoomId": "r-forge",
+        "side": "east",
+        "at": 0.375,
+        "width": 3
+      },
+      {
+        "id": "d-weigh-dispatch",
+        "roomId": "r-weigh",
+        "otherRoomId": "r-dispatch",
+        "side": "north",
+        "at": 0.42857142857142855,
+        "width": 3.5
+      },
+      {
+        "id": "d-dispatch-office",
+        "roomId": "r-dispatch",
+        "otherRoomId": "r-office",
+        "side": "north",
+        "at": 0.5833333333333334,
+        "width": 2.4
+      }
+    ],
+    "startRoomId": "r-weigh",
+    "goalRoomId": "r-forge",
+    "verticalConnections": [],
+    "floorVoids": [],
+    "outdoorRegion": {
+      "schema": "ai.native.outdoor_region.v1",
+      "id": "isekai-ironford-study-v1-iron-receiving-exterior",
+      "revision": 0,
+      "name": "炉前装卸院",
+      "prompt": "检斤坡口与公会快线。区域生产和契约中心：从运料到锻造，看清货物在哪里加工，也能直接交差离开。",
+      "strokes": [
+        {
+          "radiusMeters": 23,
+          "points": [
+            [
+              0,
+              -15
+            ]
+          ]
+        },
+        {
+          "radiusMeters": 23,
+          "points": [
+            [
+              0,
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    "outdoorConnections": {
+      "schema": "ai.native.outdoor_connections.v1",
+      "authoringId": "e6b3db22-face-9369-12ca-3a3c12469382",
+      "terrainPortals": [
+        {
+          "id": "outer-approach",
+          "kind": "terrain_threshold",
+          "roomId": "r-weigh",
+          "edgeIndex": 2,
+          "at": 0.5,
+          "width": 3.6,
+          "roadId": "arrival-road",
+          "padId": "outer-approach-pad"
+        }
+      ],
+      "terrainRoads": [
+        {
+          "id": "arrival-road",
+          "terrainPortalId": "outer-approach",
+          "widthMeters": 3,
+          "polyline": [
+            [
+              -12,
+              -28
+            ],
+            [
+              -12,
+              -23
+            ],
+            [
+              -6,
+              -19.5
+            ],
+            [
+              -6,
+              -15
+            ]
+          ]
+        }
+      ],
+      "terrainJunctions": [],
+      "primaryTerrainPortalId": "outer-approach",
+      "targetRoomId": "r-forge"
+    }
+  },
+  "graph": {
+    "schema": "ai.native.room_sketch_design_graph.v0.1",
+    "source": {
+      "schema": "ai.native.room_sketch.v0.6",
+      "documentId": "isekai-ironford-study-v1-iron-receiving",
+      "revision": 0,
+      "kind": "structured_room_canvas"
+    },
+    "spaces": [
+      {
+        "id": "r-weigh",
+        "name": "货车检斤场",
+        "purpose": "从铁渡门进入，留出车道与徒步入口。",
+        "environment": "outdoor",
+        "sketchBounds": {
+          "x": -13,
+          "y": 3,
+          "width": 14,
+          "depth": 12
+        },
+        "intentOwner": "developer"
+      },
+      {
+        "id": "r-forge",
+        "name": "天铁锻造间",
+        "purpose": "可看见炉口与修整台的不同用途；原料来自风隘。",
+        "environment": "indoor",
+        "sketchBounds": {
+          "x": 1,
+          "y": 0,
+          "width": 12,
+          "depth": 12
+        },
+        "intentOwner": "developer"
+      },
+      {
+        "id": "r-dispatch",
+        "name": "公会交接前院",
+        "purpose": "只需交差的玩家能绕过炉间。",
+        "environment": "outdoor",
+        "sketchBounds": {
+          "x": -13,
+          "y": -7,
+          "width": 12,
+          "depth": 10
+        },
+        "intentOwner": "developer"
+      },
+      {
+        "id": "r-office",
+        "name": "区域行会堂",
+        "purpose": "接取或回报区域委托，不重复锻造付款。",
+        "environment": "indoor",
+        "sketchBounds": {
+          "x": -11,
+          "y": -15,
+          "width": 10,
+          "depth": 8
+        },
+        "intentOwner": "developer"
+      }
+    ],
+    "portals": [
+      {
+        "id": "d-weigh-forge",
+        "roomId": "r-weigh",
+        "otherRoomId": "r-forge",
+        "side": "east",
+        "at": 0.375,
+        "width": 3
+      },
+      {
+        "id": "d-weigh-dispatch",
+        "roomId": "r-weigh",
+        "otherRoomId": "r-dispatch",
+        "side": "north",
+        "at": 0.42857142857142855,
+        "width": 3.5
+      },
+      {
+        "id": "d-dispatch-office",
+        "roomId": "r-dispatch",
+        "otherRoomId": "r-office",
+        "side": "north",
+        "at": 0.5833333333333334,
+        "width": 2.4
+      }
+    ],
+    "levels": [
+      {
+        "id": "l-ground",
+        "name": "草案相对地面",
+        "elevationMeters": 0.3
+      }
+    ],
+    "verticalConnections": [],
+    "floorVoids": [],
+    "spaceLevels": [
+      {
+        "roomId": "r-weigh",
+        "levelId": "l-ground"
+      },
+      {
+        "roomId": "r-forge",
+        "levelId": "l-ground"
+      },
+      {
+        "roomId": "r-dispatch",
+        "levelId": "l-ground"
+      },
+      {
+        "roomId": "r-office",
+        "levelId": "l-ground"
+      }
+    ],
+    "nativeCompilationStatus": "vertical_runtime_lowering_pending",
+    "startRoomId": "r-weigh",
+    "goalRoomId": "r-forge",
+    "findings": [],
+    "routeTestGoalStatus": "specified_not_runtime_verified",
+    "interpretation": {
+      "policyId": "same_level_only_v0.5",
+      "sourceRevision": 0,
+      "requiresAcceptance": false,
+      "canApply": false,
+      "changes": [],
+      "proposedSpaces": [
+        {
+          "id": "r-weigh",
+          "name": "货车检斤场",
+          "purpose": "从铁渡门进入，留出车道与徒步入口。",
+          "x": -13,
+          "y": 3,
+          "w": 14,
+          "h": 12,
+          "levelId": "l-ground",
+          "environment": "outdoor"
+        },
+        {
+          "id": "r-forge",
+          "name": "天铁锻造间",
+          "purpose": "可看见炉口与修整台的不同用途；原料来自风隘。",
+          "x": 1,
+          "y": 0,
+          "w": 12,
+          "h": 12,
+          "levelId": "l-ground",
+          "environment": "indoor"
+        },
+        {
+          "id": "r-dispatch",
+          "name": "公会交接前院",
+          "purpose": "只需交差的玩家能绕过炉间。",
+          "x": -13,
+          "y": -7,
+          "w": 12,
+          "h": 10,
+          "levelId": "l-ground",
+          "environment": "outdoor"
+        },
+        {
+          "id": "r-office",
+          "name": "区域行会堂",
+          "purpose": "接取或回报区域委托，不重复锻造付款。",
+          "x": -11,
+          "y": -15,
+          "w": 10,
+          "h": 8,
+          "levelId": "l-ground",
+          "environment": "indoor"
+        }
+      ],
+      "proposedPortals": [
+        {
+          "id": "d-weigh-forge",
+          "roomId": "r-weigh",
+          "otherRoomId": "r-forge",
+          "side": "east",
+          "at": 0.375,
+          "width": 3
+        },
+        {
+          "id": "d-weigh-dispatch",
+          "roomId": "r-weigh",
+          "otherRoomId": "r-dispatch",
+          "side": "north",
+          "at": 0.42857142857142855,
+          "width": 3.5
+        },
+        {
+          "id": "d-dispatch-office",
+          "roomId": "r-dispatch",
+          "otherRoomId": "r-office",
+          "side": "north",
+          "at": 0.5833333333333334,
+          "width": 2.4
+        }
+      ]
+    },
+    "doorMergeProposal": {
+      "requiresAcceptance": false,
+      "groups": []
+    },
+    "status": "authoring_ready_pending_native",
+    "runtimeVerified": false,
+    "actorPlaytestAuthorized": false
+  },
+  "constructionPlan": null,
+  "roomThemeRequest": {
+    "schema": "ai.native.room_theme_request.v0.2",
+    "status": "authoring_input_only",
+    "source": {
+      "mapId": "isekai-ironford-study-v1-iron-receiving",
+      "units": "meters",
+      "coordinateConvention": "sketch_x_right_y_down_to_world_x_right_z_negative",
+      "rooms": [
+        {
+          "roomId": "r-weigh",
+          "name": "货车检斤场",
+          "levelId": "l-ground",
+          "environment": "outdoor",
+          "promptUnits": [
+            {
+              "id": "r-weigh/purpose",
+              "text": "从铁渡门进入，留出车道与徒步入口。"
+            }
+          ],
+          "outline": [
+            [
+              -13,
+              3
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              15
+            ],
+            [
+              -13,
+              15
+            ]
+          ],
+          "grossAreaM2": 168,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-weigh-forge",
+            "d-weigh-dispatch"
+          ]
+        },
+        {
+          "roomId": "r-forge",
+          "name": "天铁锻造间",
+          "levelId": "l-ground",
+          "environment": "indoor",
+          "promptUnits": [
+            {
+              "id": "r-forge/purpose",
+              "text": "可看见炉口与修整台的不同用途；原料来自风隘。"
+            }
+          ],
+          "outline": [
+            [
+              1,
+              0
+            ],
+            [
+              13,
+              0
+            ],
+            [
+              13,
+              12
+            ],
+            [
+              1,
+              12
+            ]
+          ],
+          "grossAreaM2": 144,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-weigh-forge"
+          ]
+        },
+        {
+          "roomId": "r-dispatch",
+          "name": "公会交接前院",
+          "levelId": "l-ground",
+          "environment": "outdoor",
+          "promptUnits": [
+            {
+              "id": "r-dispatch/purpose",
+              "text": "只需交差的玩家能绕过炉间。"
+            }
+          ],
+          "outline": [
+            [
+              -13,
+              -7
+            ],
+            [
+              -1,
+              -7
+            ],
+            [
+              -1,
+              3
+            ],
+            [
+              -13,
+              3
+            ]
+          ],
+          "grossAreaM2": 120,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-weigh-dispatch",
+            "d-dispatch-office"
+          ]
+        },
+        {
+          "roomId": "r-office",
+          "name": "区域行会堂",
+          "levelId": "l-ground",
+          "environment": "indoor",
+          "promptUnits": [
+            {
+              "id": "r-office/purpose",
+              "text": "接取或回报区域委托，不重复锻造付款。"
+            }
+          ],
+          "outline": [
+            [
+              -11,
+              -15
+            ],
+            [
+              -1,
+              -15
+            ],
+            [
+              -1,
+              -7
+            ],
+            [
+              -11,
+              -7
+            ]
+          ],
+          "grossAreaM2": 80,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-dispatch-office"
+          ]
+        }
+      ],
+      "doors": [
+        {
+          "id": "d-weigh-forge",
+          "roomId": "r-weigh",
+          "otherRoomId": "r-forge",
+          "side": "east",
+          "at": 0.375,
+          "width": 3
+        },
+        {
+          "id": "d-weigh-dispatch",
+          "roomId": "r-weigh",
+          "otherRoomId": "r-dispatch",
+          "side": "north",
+          "at": 0.42857142857142855,
+          "width": 3.5
+        },
+        {
+          "id": "d-dispatch-office",
+          "roomId": "r-dispatch",
+          "otherRoomId": "r-office",
+          "side": "north",
+          "at": 0.5833333333333334,
+          "width": 2.4
+        }
+      ],
+      "levels": [
+        {
+          "id": "l-ground",
+          "name": "草案相对地面",
+          "elevationMeters": 0.3
+        }
+      ],
+      "verticalConnections": [],
+      "floorVoids": [],
+      "startRoomId": "r-weigh",
+      "goalRoomId": "r-forge"
+    },
+    "roomsWithPrompt": 4,
+    "missingPromptRoomIds": [],
+    "activityIntent": {
+      "schema": "ai.native.purpose_outcome_intent.v1",
+      "status": "not_requested",
+      "mapId": "isekai-ironford-study-v1-iron-receiving",
+      "sourceRevision": 0,
+      "intent": null,
+      "findings": [],
+      "runtimeVerified": false,
+      "actorPlaytestAuthorized": false
+    },
+    "areaMeaning": "gross_outline_not_usable_area",
+    "derivedDataPolicy": "recompute_from_sketch_on_import",
+    "designGenerated": false,
+    "runtimeVerified": false,
+    "actorPlaytestAuthorized": false
+  },
+  "derivedDataPolicy": "recompute_from_sketch_on_import",
+  "runtimeVerified": false,
+  "actorPlaytestAuthorized": false
+}

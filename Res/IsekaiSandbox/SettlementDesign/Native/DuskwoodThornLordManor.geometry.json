@@ -1,0 +1,524 @@
+{
+  "valid": true,
+  "error": "",
+  "topologyPreflightSatisfied": false,
+  "runtimeVerified": false,
+  "actorPlaytestAuthorized": false,
+  "parts": [
+    {
+      "partId": "vertical-part-0",
+      "levelId": "l-ground",
+      "roomId": "r-lantern",
+      "sourceId": "r-lantern",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "floor_slab",
+      "position": [
+        3,
+        0.100000009,
+        -12
+      ],
+      "size": [
+        10,
+        0.400000006,
+        12
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-1",
+      "levelId": "l-ground",
+      "roomId": "r-hearth",
+      "sourceId": "r-hearth",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "floor_slab",
+      "position": [
+        5,
+        0.100000009,
+        1
+      ],
+      "size": [
+        14,
+        0.400000006,
+        14
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-2",
+      "levelId": "l-ground",
+      "roomId": "r-pantry",
+      "sourceId": "r-pantry",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "floor_slab",
+      "position": [
+        -7,
+        0.100000009,
+        -2
+      ],
+      "size": [
+        10,
+        0.400000006,
+        8
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-3",
+      "levelId": "l-ground",
+      "roomId": "r-pantry",
+      "sourceId": "r-pantry",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "roof_slab",
+      "position": [
+        -7,
+        3.70000005,
+        -2
+      ],
+      "size": [
+        10,
+        0.400000095,
+        8
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-4",
+      "levelId": "l-ground",
+      "roomId": "r-hall",
+      "sourceId": "r-hall",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "floor_slab",
+      "position": [
+        4,
+        0.100000009,
+        13
+      ],
+      "size": [
+        12,
+        0.400000006,
+        10
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-5",
+      "levelId": "l-ground",
+      "roomId": "r-hall",
+      "sourceId": "r-hall",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "roof_slab",
+      "position": [
+        4,
+        3.70000005,
+        13
+      ],
+      "size": [
+        12,
+        0.400000095,
+        10
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-6",
+      "levelId": "l-ground",
+      "roomId": "r-hall",
+      "sourceId": "r-hall",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "room_wall",
+      "position": [
+        4,
+        1.89999998,
+        18
+      ],
+      "size": [
+        12,
+        3.20000005,
+        0.200000763
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-7",
+      "levelId": "l-ground",
+      "roomId": "r-hearth",
+      "sourceId": "r-hearth",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "site_guard",
+      "position": [
+        11,
+        0.899999976,
+        8
+      ],
+      "size": [
+        2,
+        1.20000005,
+        0.200000286
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-8",
+      "levelId": "l-ground",
+      "roomId": "r-hearth",
+      "sourceId": "r-hearth",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "room_wall",
+      "position": [
+        0.299999952,
+        1.89999998,
+        8
+      ],
+      "size": [
+        4.5999999,
+        3.20000005,
+        0.200000286
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-9",
+      "levelId": "l-ground",
+      "roomId": "r-hearth",
+      "sourceId": "r-hearth",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "door_lintel",
+      "position": [
+        4,
+        2.90999985,
+        8
+      ],
+      "size": [
+        2.80000019,
+        1.18000007,
+        0.200000286
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-10",
+      "levelId": "l-ground",
+      "roomId": "r-hearth",
+      "sourceId": "r-hearth",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "room_wall",
+      "position": [
+        7.69999981,
+        1.89999998,
+        8
+      ],
+      "size": [
+        4.5999999,
+        3.20000005,
+        0.200000286
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-11",
+      "levelId": "l-ground",
+      "roomId": "r-pantry",
+      "sourceId": "r-pantry",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "room_wall",
+      "position": [
+        -7,
+        1.89999998,
+        2
+      ],
+      "size": [
+        10,
+        3.20000005,
+        0.199999928
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-12",
+      "levelId": "l-ground",
+      "roomId": "r-lantern",
+      "sourceId": "r-lantern",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "site_guard",
+      "position": [
+        -0.25,
+        0.899999976,
+        -6
+      ],
+      "size": [
+        3.5,
+        1.20000005,
+        0.199999809
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-13",
+      "levelId": "l-ground",
+      "roomId": "r-lantern",
+      "sourceId": "r-lantern",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "site_guard",
+      "position": [
+        6.25,
+        0.899999976,
+        -6
+      ],
+      "size": [
+        3.5,
+        1.20000005,
+        0.199999809
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-14",
+      "levelId": "l-ground",
+      "roomId": "r-hearth",
+      "sourceId": "r-hearth",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "site_guard",
+      "position": [
+        10,
+        0.899999976,
+        -6
+      ],
+      "size": [
+        4,
+        1.20000005,
+        0.199999809
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-15",
+      "levelId": "l-ground",
+      "roomId": "r-pantry",
+      "sourceId": "r-pantry",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "room_wall",
+      "position": [
+        -7,
+        1.89999998,
+        -6
+      ],
+      "size": [
+        10,
+        3.20000005,
+        0.199999809
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-16",
+      "levelId": "l-ground",
+      "roomId": "r-lantern",
+      "sourceId": "r-lantern",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "site_guard",
+      "position": [
+        3,
+        0.899999976,
+        -18
+      ],
+      "size": [
+        10,
+        1.20000005,
+        0.200000763
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-17",
+      "levelId": "l-ground",
+      "roomId": "r-pantry",
+      "sourceId": "r-pantry",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "room_wall",
+      "position": [
+        -12,
+        1.89999998,
+        -2
+      ],
+      "size": [
+        0.200000763,
+        3.20000005,
+        8
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-18",
+      "levelId": "l-ground",
+      "roomId": "r-lantern",
+      "sourceId": "r-lantern",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "site_guard",
+      "position": [
+        -2,
+        0.899999976,
+        -12
+      ],
+      "size": [
+        0.199999928,
+        1.20000005,
+        12
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-19",
+      "levelId": "l-ground",
+      "roomId": "r-hearth",
+      "sourceId": "r-hearth",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "site_guard",
+      "position": [
+        -2,
+        0.899999976,
+        5
+      ],
+      "size": [
+        0.199999928,
+        1.20000005,
+        6
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-20",
+      "levelId": "l-ground",
+      "roomId": "r-hearth",
+      "sourceId": "r-hearth",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "room_wall",
+      "position": [
+        -2,
+        1.89999998,
+        0.550000012
+      ],
+      "size": [
+        0.199999928,
+        3.20000005,
+        2.9000001
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-21",
+      "levelId": "l-ground",
+      "roomId": "r-hearth",
+      "sourceId": "r-hearth",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "door_lintel",
+      "position": [
+        -2,
+        2.90999985,
+        -2
+      ],
+      "size": [
+        0.199999928,
+        1.18000007,
+        2.19999981
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-22",
+      "levelId": "l-ground",
+      "roomId": "r-hearth",
+      "sourceId": "r-hearth",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "room_wall",
+      "position": [
+        -2,
+        1.89999998,
+        -4.55000019
+      ],
+      "size": [
+        0.199999928,
+        3.20000005,
+        2.9000001
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-23",
+      "levelId": "l-ground",
+      "roomId": "r-hall",
+      "sourceId": "r-hall",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "room_wall",
+      "position": [
+        -2,
+        1.89999998,
+        13
+      ],
+      "size": [
+        0.199999928,
+        3.20000005,
+        10
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-24",
+      "levelId": "l-ground",
+      "roomId": "r-lantern",
+      "sourceId": "r-lantern",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "site_guard",
+      "position": [
+        8,
+        0.899999976,
+        -12
+      ],
+      "size": [
+        0.200000286,
+        1.20000005,
+        12
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-25",
+      "levelId": "l-ground",
+      "roomId": "r-hall",
+      "sourceId": "r-hall",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "room_wall",
+      "position": [
+        10,
+        1.89999998,
+        13
+      ],
+      "size": [
+        0.200000763,
+        3.20000005,
+        10
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-26",
+      "levelId": "l-ground",
+      "roomId": "r-hearth",
+      "sourceId": "r-hearth",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "site_guard",
+      "position": [
+        12,
+        0.899999976,
+        1
+      ],
+      "size": [
+        0.200000763,
+        1.20000005,
+        14
+      ],
+      "colliderRequested": true
+    }
+  ],
+  "openings": [],
+  "terrainPortals": []
+}

@@ -1,0 +1,862 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{12b06c99-8841-4c71-a08c-47dcbfd51818}</ProjectGuid>
+    <RootNamespace>Codes</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <ProjectName>ISEKAI</ProjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <DX12JoltLibReadyFile>$(ProjectDir)ThirdParty\JoltPhysics\lib\$(Configuration)\Jolt.lib.ready</DX12JoltLibReadyFile>
+    <DX12LinkJoltLib Condition="'$(DX12LinkJoltLib)'=='' And Exists('$(DX12JoltLibReadyFile)')">true</DX12LinkJoltLib>
+    <DX12LinkJoltLib Condition="'$(DX12LinkJoltLib)'==''">false</DX12LinkJoltLib>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <AdditionalIncludeDirectories Condition="Exists('$(ProjectDir)ThirdParty\JoltPhysics\Jolt\Jolt.h')">$(ProjectDir)ThirdParty\JoltPhysics;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>xinput.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <AdditionalIncludeDirectories Condition="Exists('$(ProjectDir)ThirdParty\JoltPhysics\Jolt\Jolt.h')">$(ProjectDir)ThirdParty\JoltPhysics;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>xinput.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <AdditionalIncludeDirectories Condition="Exists('$(ProjectDir)ThirdParty\JoltPhysics\Jolt\Jolt.h')">$(ProjectDir)ThirdParty\JoltPhysics;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>_DEBUG;_WINDOWS;_CRT_SECURE_NO_WARNINGS;NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions Condition="'$(DX12LinkJoltLib)'=='true' And Exists('$(DX12JoltLibReadyFile)') And Exists('$(ProjectDir)ThirdParty\JoltPhysics\lib\$(Configuration)\Jolt.lib')">DX12_ENABLE_JOLT_BACKEND;_DEBUG;_WINDOWS;_CRT_SECURE_NO_WARNINGS;NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>xinput.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies Condition="'$(DX12LinkJoltLib)'=='true' And Exists('$(DX12JoltLibReadyFile)') And Exists('$(ProjectDir)ThirdParty\JoltPhysics\lib\$(Configuration)\Jolt.lib')">Jolt.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories Condition="'$(DX12LinkJoltLib)'=='true' And Exists('$(DX12JoltLibReadyFile)') And Exists('$(ProjectDir)ThirdParty\JoltPhysics\lib\$(Configuration)\Jolt.lib')">$(ProjectDir)ThirdParty\JoltPhysics\lib\$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <PostBuildEvent>
+      <Command>editbin /subsystem:console "$(TargetPath)"</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <AdditionalIncludeDirectories Condition="Exists('$(ProjectDir)ThirdParty\JoltPhysics\Jolt\Jolt.h')">$(ProjectDir)ThirdParty\JoltPhysics;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>NDEBUG;_WINDOWS;_CRT_SECURE_NO_WARNINGS;NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions Condition="'$(DX12LinkJoltLib)'=='true' And Exists('$(DX12JoltLibReadyFile)') And Exists('$(ProjectDir)ThirdParty\JoltPhysics\lib\$(Configuration)\Jolt.lib')">DX12_ENABLE_JOLT_BACKEND;NDEBUG;_WINDOWS;_CRT_SECURE_NO_WARNINGS;NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>xinput.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalDependencies Condition="'$(DX12LinkJoltLib)'=='true' And Exists('$(DX12JoltLibReadyFile)') And Exists('$(ProjectDir)ThirdParty\JoltPhysics\lib\$(Configuration)\Jolt.lib')">Jolt.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories Condition="'$(DX12LinkJoltLib)'=='true' And Exists('$(DX12JoltLibReadyFile)') And Exists('$(ProjectDir)ThirdParty\JoltPhysics\lib\$(Configuration)\Jolt.lib')">$(ProjectDir)ThirdParty\JoltPhysics\lib\$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="AiBridgeSystem.h" />
+	<ClInclude Include="IsekaiAiNativeProjectAdapter.h" />
+	<ClInclude Include="AiFullFrameCaptureRenderer.h" />
+    <ClInclude Include="AiDomainMaturityRegistry.h" />
+    <ClInclude Include="AiRequestEvidenceRefs.h" />
+    <ClInclude Include="AiRequestLifecycleController.h" />
+    <ClInclude Include="AiRequestLifecycleRegistry.h" />
+    <ClInclude Include="AiRuntimeHost.h" />
+    <ClInclude Include="AiVfxContextBuilder.h" />
+    <ClInclude Include="AiVfxImageWriter.h" />
+    <ClInclude Include="AiVfxPixelCaptureExecution.h" />
+    <ClInclude Include="AiVfxPixelCapture.h" />
+    <ClInclude Include="AiVfxReadbackQueue.h" />
+    <ClInclude Include="BattlefieldComputeRuntime.h" />
+    <ClInclude Include="GpuProjectileHurtboxBatch.h" />
+    <ClInclude Include="LegionFieldCompute.h" />
+    <ClInclude Include="LegionDevice.h" />
+    <ClInclude Include="FractureVolume.h" />
+    <ClInclude Include="FractureTopology.h" />
+    <ClInclude Include="FractureDevice.h" />
+    <ClInclude Include="FractureSkin.h" />
+    <ClInclude Include="FractureSkin.inl" />
+    <ClInclude Include="FractureStone.inl" />
+    <ClInclude Include="CrownPlan.h" />
+    <ClInclude Include="CrownAvatar.h" />
+    <ClInclude Include="RigidSurfaceCut.h" />
+    <ClInclude Include="RigidSurfaceCutClip.h" />
+    <ClInclude Include="IsekaiCastleRiftWalls.h" />
+    <ClInclude Include="IsekaiCastleRiftProbe.h" />
+    <ClInclude Include="IsekaiCastleRiftRuntime.h" />
+    <ClInclude Include="IsekaiCastleRiftPassage.h" />
+    <ClInclude Include="IsekaiCastleRiftOrders.h" />
+    <ClInclude Include="LegionResidentMotion.h" />
+    <ClInclude Include="LegionResidentMotionCapture.h" />
+    <ClInclude Include="ProjectileHurtboxCellOrder.h" />
+    <ClInclude Include="BattlefieldTargetCandidateCache.h" />
+    <ClInclude Include="CharacterActionModule.h" />
+    <ClInclude Include="CharacterBase.h" />
+    <ClInclude Include="CharacterContactExecution.h" />
+    <ClInclude Include="CharacterDefinition.h" />
+    <ClInclude Include="BattlefieldComputeTypes.h" />
+    <ClInclude Include="D3D12ComputeBufferUtils.h" />
+    <ClInclude Include="D3D12PhaseTrace.h" />
+    <ClInclude Include="DebugDrawRenderer.h" />
+    <ClInclude Include="DebugDrawSystem.h" />
+    <ClInclude Include="DebugRuntimeSettings.h" />
+    <ClInclude Include="DebugUiSystem.h" />
+    <ClInclude Include="DebugUiTypes.h" />
+    <ClInclude Include="Direct3D12.h" />
+    <ClInclude Include="DlssRuntime.h" />
+    <ClInclude Include="DlssRasterPass.h" />
+    <ClInclude Include="DlssSettings.h" />
+    <ClInclude Include="EffectsRenderer.h" />
+    <ClInclude Include="EffectsSystem.h" />
+    <ClInclude Include="SurfaceMarkRenderer.h" />
+    <ClInclude Include="SurfaceMarkSystem.h" />
+    <ClInclude Include="FoliageRenderer.h" />
+    <ClInclude Include="BoxCapture.h" />
+    <ClInclude Include="Camera.h" />
+    <ClInclude Include="BloomRenderer.h" />
+    <ClInclude Include="Captures.h" />
+    <ClInclude Include="DescriptorAllocator.h" />
+    <ClInclude Include="EcsSystems.h" />
+    <ClInclude Include="EcsWorld.h" />
+    <ClInclude Include="FrameBuffer.h" />
+    <ClInclude Include="FrameResources.h" />
+    <ClInclude Include="GBufferRenderer.h" />
+	<ClInclude Include="GameUiLocalization.h" />
+    <ClInclude Include="GameUiSystem.h" />
+    <ClInclude Include="GameplaySceneProfileConfig.h" />
+    <ClInclude Include="IsekaiRegionalSettlementContent.h" />
+    <ClInclude Include="GreenfallTerrain.h" />
+    <ClInclude Include="IsekaiRegionalSettlement.h" />
+    <ClInclude Include="IsekaiRegionalSettlementPortals.h" />
+    <ClInclude Include="GameplayTestLevel.h" />
+    <ClInclude Include="GameplayCloth.h" />
+    <ClInclude Include="LightweightClothSimulation.h" />
+    <ClInclude Include="GltfPreviewMaterialFactory.h" />
+    <ClInclude Include="GltfPreviewRenderer.h" />
+    <ClInclude Include="GpuResourceManager.h" />
+    <ClInclude Include="GpuResourceWrappers.h" />
+    <ClInclude Include="IsekaiVirtualGeometryClusterBuilder.h" />
+    <ClInclude Include="IsekaiVirtualGeometryCook.h" />
+    <ClInclude Include="IsekaiVirtualGeometryFile.h" />
+    <ClInclude Include="IsekaiVirtualGeometryGpuPool.h" />
+    <ClInclude Include="IsekaiVirtualGeometryGpuVisibility.h" />
+    <ClInclude Include="IsekaiVirtualGeometryGpuDraw.h" />
+    <ClInclude Include="StaticWorldGpuBatchLayout.h" />
+    <ClInclude Include="StaticWorldGpuBatch.h" />
+    <ClInclude Include="IsekaiVirtualGeometryIndirectLayout.h" />
+    <ClInclude Include="IsekaiVirtualGeometryRaster.h" />
+    <ClInclude Include="IsekaiVirtualGeometryHierarchy.h" />
+    <ClInclude Include="IsekaiVirtualGeometryPages.h" />
+    <ClInclude Include="IsekaiVirtualGeometryResidency.h" />
+    <ClInclude Include="IsekaiVirtualGeometryResidentCut.h" />
+    <ClInclude Include="IsekaiVirtualGeometryStream.h" />
+    <ClInclude Include="IsekaiVirtualGeometryVisibility.h" />
+    <ClInclude Include="IsekaiVirtualGeometryVisibilityTypes.h" />
+    <ClInclude Include="InputActionLayer.h" />
+    <ClInclude Include="LivingWorldRuntime.h" />
+    <ClInclude Include="LivingWorldTypes.h" />
+    <ClInclude Include="IsekaiSandboxRuntime.h" />
+	<ClInclude Include="IsekaiItemVisuals.h" />
+    <ClInclude Include="JoltPhysicsBackend.h" />
+    <ClInclude Include="KinematicFallbackPhysicsBackend.h" />
+    <ClInclude Include="Material.h" />
+    <ClInclude Include="Mesh.h" />
+    <ClInclude Include="Node.h" />
+    <ClInclude Include="ObjMeshLoader.h" />
+    <ClInclude Include="PhysicsWorld.h" />
+    <ClInclude Include="PostProcessRenderer.h" />
+    <ClInclude Include="PrimitiveMeshFactory.h" />
+    <ClInclude Include="PrimitiveRenderer.h" />
+    <ClInclude Include="SnowTessellationRenderer.h" />
+    <ClInclude Include="RenderFrameContext.h" />
+    <ClInclude Include="RendererCleanup.h" />
+    <ClInclude Include="RenderGraph.h" />
+    <ClInclude Include="RenderScene.h" />
+    <ClInclude Include="RuntimeEnvironment.h" />
+    <ClInclude Include="Scene.h" />
+    <ClInclude Include="ShadowDebugRenderer.h" />
+    <ClInclude Include="ShadowRenderer.h" />
+    <ClInclude Include="SkyboxRenderer.h" />
+    <ClInclude Include="stbi\stb_image.h" />
+    <ClInclude Include="StaticPbrRenderer.h" />
+    <ClInclude Include="TerrainAsset.h" />
+    <ClInclude Include="TerrainRenderer.h" />
+    <ClInclude Include="UploadManager.h" />
+    <ClInclude Include="Utils.h" />
+    <ClInclude Include="VfxGraphAsset.h" />
+    <ClInclude Include="CgltfLoader.h" />
+    <ClInclude Include="ThirdParty\imgui\imconfig.h" />
+    <ClInclude Include="ThirdParty\imgui\imgui.h" />
+    <ClInclude Include="ThirdParty\imgui\imgui_impl_dx12.h" />
+    <ClInclude Include="ThirdParty\imgui\imgui_impl_win32.h" />
+    <ClInclude Include="ThirdParty\imgui\imgui_internal.h" />
+    <ClInclude Include="ThirdParty\imgui\imstb_rectpack.h" />
+    <ClInclude Include="ThirdParty\imgui\imstb_textedit.h" />
+    <ClInclude Include="ThirdParty\imgui\imstb_truetype.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="AiBridgeSystem.cpp" />
+	<ClCompile Include="IsekaiAiNativeProjectAdapter.cpp" />
+	<ClCompile Include="AiFullFrameCaptureRenderer.cpp" />
+    <ClCompile Include="AiDomainMaturityRegistry.cpp" />
+    <ClCompile Include="AiRequestEvidenceRefs.cpp" />
+    <ClCompile Include="AiRequestLifecycleController.cpp" />
+    <ClCompile Include="AiRequestLifecycleRegistry.cpp" />
+    <ClCompile Include="AiRuntimeHost.cpp" />
+    <ClCompile Include="AiVfxContextBuilder.cpp" />
+    <ClCompile Include="AiVfxImageWriter.cpp" />
+    <ClCompile Include="AiVfxPixelCaptureExecution.cpp" />
+    <ClCompile Include="AiVfxPixelCapture.cpp" />
+    <ClCompile Include="AiVfxReadbackQueue.cpp" />
+    <ClCompile Include="BattlefieldComputeRuntime.cpp" />
+    <ClCompile Include="GpuProjectileHurtboxBatch.cpp" />
+    <ClCompile Include="LegionFieldCompute.cpp" />
+    <ClCompile Include="LegionDevice.cpp" />
+    <ClCompile Include="FractureDevice.cpp" />
+    <ClCompile Include="FractureDynamics.cpp" />
+    <ClCompile Include="FracturePhysics.cpp" />
+    <ClCompile Include="Physics\PhysicsGpuRigid.cpp" />
+    <ClCompile Include="Physics\PhysicsGpuDynamics.cpp" />
+    <ClCompile Include="Physics\PhysicsGpuWater.cpp" />
+    <ClCompile Include="Physics\PhysicsGpuFlip.cpp" />
+    <ClCompile Include="Physics\PhysicsGpuAir.cpp" />
+    <ClCompile Include="Physics\PhysicsGpuMix.cpp" />
+    <ClInclude Include="Physics\PhysicsGpuAir.h" />
+    <ClInclude Include="Physics\PhysicsGpuMix.h" />
+    <ClInclude Include="Physics\PhysicsForceField.h" />
+    <ClInclude Include="Physics\PhysicsElements.h" />
+    <ClCompile Include="LocalMind.cpp" />
+    <ClCompile Include="WorldWill.cpp" />
+    <ClInclude Include="LocalMind.h" />
+    <ClInclude Include="WorldWill.h" />
+    <ClInclude Include="CrownDays.h" />
+    <ClCompile Include="CrownElements.cpp" />
+    <ClCompile Include="CrownElementView.cpp" />
+    <ClInclude Include="CrownElements.h" />
+    <ClInclude Include="CrownElementView.h" />
+    <ClInclude Include="FractureDynamics.h" />
+    <ClInclude Include="FracturePhysics.h" />
+    <ClInclude Include="FracturePhysicsReport.h" />
+    <ClInclude Include="Physics\PhysicsGpuRigid.h" />
+    <ClInclude Include="Physics\PhysicsGpuDynamics.h" />
+    <ClInclude Include="Physics\PhysicsGpuWater.h" />
+    <ClInclude Include="Physics\PhysicsWater.h" />
+    <ClInclude Include="FracturePairs.inl" />
+    <ClCompile Include="FractureAssembly.cpp" />
+    <ClInclude Include="FractureAssembly.h" />
+    <ClInclude Include="FractureForesee.h" />
+    <ClInclude Include="FractureForeseeWeights.h" />
+    <ClInclude Include="FractureContact.inl" />
+    <ClInclude Include="FractureJoints.inl" />
+    <ClCompile Include="CrownAudio.cpp" />
+    <ClInclude Include="CrownAudio.h" />
+    <ClCompile Include="CrownAvatar.cpp" />
+    <ClCompile Include="CrownDwelling.cpp" />
+    <ClCompile Include="CrownPlan.cpp" />
+    <ClCompile Include="CrownMatter.cpp" />
+    <ClInclude Include="CrownMatter.h" />
+    <ClCompile Include="CrownHud.cpp" />
+    <ClInclude Include="CrownHud.h" />
+    <ClCompile Include="CrownPlay.cpp" />
+    <ClInclude Include="CrownPlay.h" />
+    <ClInclude Include="CrownBattle.h" />
+    <ClInclude Include="CrownBattle.inl" />
+    <ClInclude Include="CrownLegionView.h" />
+    <ClInclude Include="CrownLegionView.inl" />
+    <ClInclude Include="CrownPerches.h" />
+    <ClInclude Include="CrownPerches.inl" />
+    <ClInclude Include="CrownVolleyView.h" />
+    <ClInclude Include="CrownVolleyView.inl" />
+    <ClInclude Include="CrownGame.h" />
+    <ClCompile Include="CrownGame.cpp" />
+    <ClInclude Include="CrownCanvas.h" />
+    <ClCompile Include="CrownCanvas.cpp" />
+    <ClCompile Include="CrownHorizon.cpp" />
+    <ClInclude Include="CrownHorizon.h" />
+    <ClInclude Include="CrownShader.h" />
+    <ClInclude Include="CrownWaterPrograms.h" />
+    <ClCompile Include="IsekaiCastleRiftWalls.cpp" />
+    <ClCompile Include="IsekaiCastleRiftProbe.cpp" />
+    <ClCompile Include="IsekaiCastleRiftRuntime.cpp" />
+    <ClCompile Include="LegionResidentMotion.cpp" />
+    <ClCompile Include="BattlefieldTargetCandidateCache.cpp" />
+    <ClCompile Include="CharacterBase.cpp" />
+    <ClCompile Include="BloomRenderer.cpp" />
+    <ClCompile Include="DebugDrawRenderer.cpp" />
+    <ClCompile Include="DebugDrawSystem.cpp" />
+    <ClCompile Include="DebugRuntimeSettings.cpp" />
+    <ClCompile Include="DebugUiSystem.cpp" />
+    <ClCompile Include="Direct3D12.cpp" />
+    <ClCompile Include="DlssRuntime.cpp" />
+    <ClCompile Include="DlssRasterPass.cpp" />
+    <ClCompile Include="EffectsRenderer.cpp" />
+    <ClCompile Include="EffectsSystem.cpp" />
+    <ClCompile Include="SurfaceMarkRenderer.cpp" />
+    <ClCompile Include="SurfaceMarkSystem.cpp" />
+    <ClCompile Include="FoliageRenderer.cpp" />
+    <ClCompile Include="BoxCapture.cpp" />
+    <ClCompile Include="Camera.cpp" />
+    <ClCompile Include="Captures.cpp" />
+    <ClCompile Include="D3D12ComputeBufferUtils.cpp" />
+    <ClCompile Include="DescriptorAllocator.cpp" />
+    <ClCompile Include="EcsSystems.cpp" />
+    <ClCompile Include="EcsWorld.cpp" />
+    <ClCompile Include="FrameBuffer.cpp" />
+    <ClCompile Include="FrameResources.cpp" />
+    <ClCompile Include="GBufferRenderer.cpp" />
+	<ClCompile Include="GameUiLocalization.cpp" />
+    <ClCompile Include="GameUiSystem.cpp" />
+    <ClCompile Include="SSAORenderer.cpp" />
+    <ClCompile Include="GameplaySceneProfileConfig.cpp" />
+    <ClCompile Include="IsekaiRegionalSettlementContent.cpp">
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <ClCompile Include="GreenfallTerrain.cpp">
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <ClCompile Include="GameplayTestLevel.cpp" />
+    <ClCompile Include="GameplayCloth.cpp" />
+    <ClCompile Include="StaticWorldLayer.cpp" />
+    <ClCompile Include="StaticWorldGpuBatch.cpp" />
+    <ClCompile Include="GltfPreviewMaterialFactory.cpp" />
+    <ClCompile Include="GltfPreviewRenderer.cpp" />
+    <ClCompile Include="GpuResourceManager.cpp" />
+    <ClCompile Include="GpuResourceWrappers.cpp" />
+    <ClCompile Include="IsekaiVirtualGeometryGpuPool.cpp">
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <ClCompile Include="IsekaiVirtualGeometryGpuVisibility.cpp" />
+    <ClCompile Include="IsekaiVirtualGeometryGpuDraw.cpp" />
+    <ClCompile Include="IsekaiVirtualGeometryRaster.cpp" />
+    <ClCompile Include="IsekaiVirtualGeometryStream.cpp">
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <ClCompile Include="InputActionLayer.cpp" />
+    <ClCompile Include="LivingWorldRuntime.cpp" />
+    <ClCompile Include="IsekaiSandboxRuntime.cpp" />
+	<ClCompile Include="IsekaiItemVisuals.cpp" />
+    <ClCompile Include="JoltPhysicsBackend.cpp" />
+    <ClCompile Include="GY31\Opening.cpp" Condition="'$(Configuration)|$(Platform)'=='Release|x64'" />
+    <ClCompile Include="KinematicFallbackPhysicsBackend.cpp" />
+    <ClCompile Include="main.cpp">
+      <PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='Release|x64' And '$(IsekaiGreenfallReviewBuild)'=='true'">ISEKAI_GREENFALL_REVIEW_BUILD;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="Material.cpp" />
+    <ClCompile Include="Mesh.cpp" />
+    <ClCompile Include="Node.cpp" />
+    <ClCompile Include="ObjMeshLoader.cpp" />
+    <ClCompile Include="PhysicsWorld.cpp" />
+    <ClCompile Include="PostProcessRenderer.cpp" />
+    <ClCompile Include="PrimitiveMeshFactory.cpp" />
+    <ClCompile Include="PrimitiveRenderer.cpp" />
+    <ClCompile Include="SnowTessellationRenderer.cpp" />
+    <ClCompile Include="RendererCleanup.cpp" />
+    <ClCompile Include="RenderGraph.cpp" />
+    <ClCompile Include="RenderScene.cpp" />
+    <ClCompile Include="RuntimeEnvironment.cpp" />
+    <ClCompile Include="Scene.cpp">
+      <PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='Release|x64' And '$(IsekaiDawnAuthoring)'=='true'">ISEKAI_DAWN_AUTHORING;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='Release|x64' And '$(IsekaiGreenfallReviewBuild)'=='true'">ISEKAI_GREENFALL_REVIEW_BUILD;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='Release|x64' And '$(IsekaiSnowfallValleyReviewBuild)'=='true'">ISEKAI_SNOWFALL_VALLEY_REVIEW_BUILD;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='Release|x64' And '$(IsekaiWildForestReviewBuild)'=='true'">ISEKAI_WILD_FOREST_REVIEW_BUILD;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="ShadowDebugRenderer.cpp" />
+    <ClCompile Include="ShadowRenderer.cpp" />
+    <ClCompile Include="SkyboxRenderer.cpp" />
+    <ClCompile Include="stbi\stb_image.cpp" />
+    <ClCompile Include="StaticPbrRenderer.cpp" />
+    <ClCompile Include="TerrainAsset.cpp" />
+    <ClCompile Include="TerrainRenderer.cpp" />
+    <ClCompile Include="UploadManager.cpp" />
+    <ClCompile Include="Utils.cpp" />
+    <ClCompile Include="VfxGraphAsset.cpp" />
+    <ClCompile Include="CgltfLoader.cpp" />
+    <ClCompile Include="TextureUpload.cpp" />
+    <ClCompile Include="ThirdParty\imgui\imgui.cpp" />
+    <ClCompile Include="ThirdParty\imgui\imgui_draw.cpp" />
+    <ClCompile Include="ThirdParty\imgui\imgui_impl_dx12.cpp" />
+    <ClCompile Include="ThirdParty\imgui\imgui_impl_win32.cpp" />
+    <ClCompile Include="ThirdParty\imgui\imgui_tables.cpp" />
+    <ClCompile Include="ThirdParty\imgui\imgui_widgets.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Res\pbr_1_instanced_vs.hlsl" />
+    <None Include="Res\shadow_depth_ps.hlsl" />
+    <None Include="Res\shadow_depth_static_vs.hlsl" />
+    <None Include="Res\shadow_depth_vs.hlsl" />
+    <None Include="Res\shadow_viewer_ps.hlsl" />
+    <None Include="Res\shadow_viewer_vs.hlsl" />
+    <None Include="Res\skinned_shadow_depth_vs.hlsl" />
+    <None Include="Res\gltf_surface_vertex.hlsli" />
+    <None Include="Res\isekai_virtual_geometry_page.hlsli" />
+    <None Include="Res\skinned_ps.hlsl" />
+    <None Include="Res\gbuffer_debug_ps.hlsl" />
+    <None Include="Res\tnt_heartfire_vs.hlsl" />
+    <None Include="Res\tnt_heartfire_ps.hlsl" />
+    <None Include="Res\gbuffer_from_forward_ps.hlsl" />
+    <None Include="Res\battle_test_cs.hlsl" />
+	<None Include="Res\effects_particle_pool_cs.hlsl" />
+    <None Include="Res\ssao_prepare_cs.hlsl" />
+    <None Include="Res\ssao_gtao_cs.hlsl" />
+    <None Include="Res\ssao_blur_cs.hlsl" />
+    <None Include="Res\gbuffer_fullscreen_vs.hlsl" />
+    <None Include="AiNative\Docs\10_specs\rendering\COMPUTE_SHADER_OPTIMIZATION_ROADMAP_CN.md" />
+    <None Include="AiNative\Docs\00_governance\DEPENDENCY_HYGIENE_CN.md" />
+    <None Include="AiNative\Docs\30_memory\PROJECT_LATEST_MEMORY_CN.md" />
+    <None Include="AiNative\Docs\10_specs\vfx\ACTION_VFX_PACK_V2_CN.md" />
+    <None Include="AiNative\Docs\10_specs\vfx\VFX_THIRD_PARTY_ASSETS_CN.md" />
+    <None Include="AiNative\Docs\10_specs\rendering\STATIC_LIGHTING_BAKE_PLAN_CN.md" />
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="Res\debug_draw_vs.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\debug_draw_ps.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\effects_sprite_vs.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\effects_sprite_ps.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\surface_mark_vs.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\surface_mark_ps.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\primitive_vs.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\primitive_instanced_vs.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\shadow_depth_instanced_vs.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\primitive_ps.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <DisableOptimizations Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</DisableOptimizations>
+      <EnableDebuggingInformation Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</EnableDebuggingInformation>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\primitive_fur_gs.hlsl">
+      <ShaderModel>5.0</ShaderModel>
+      <ShaderType>Geometry</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\primitive_fur_ps.hlsl">
+      <ShaderModel>5.0</ShaderModel>
+      <ShaderType>Pixel</ShaderType>
+    </FxCompile>
+    <None Include="Res\primitive_fur_common.hlsli" />
+    <FxCompile Include="Res\snow_tessellation_vs.hlsl">
+      <ShaderModel>5.0</ShaderModel>
+      <ShaderType>Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\snow_tessellation_hs.hlsl">
+      <ShaderModel>5.0</ShaderModel>
+      <ShaderType>Hull</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\snow_tessellation_ds.hlsl">
+      <ShaderModel>5.0</ShaderModel>
+      <ShaderType>Domain</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\snow_tessellation_ps.hlsl">
+      <ShaderModel>5.0</ShaderModel>
+      <ShaderType>Pixel</ShaderType>
+    </FxCompile>
+    <None Include="Res\snow_tessellation_shared.hlsli" />
+    <FxCompile Include="Res\isekai_virtual_geometry_visibility_cs.hlsl">
+      <ShaderModel>5.0</ShaderModel>
+      <ShaderType>Compute</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\isekai_virtual_geometry_commands_cs.hlsl">
+      <ShaderModel>5.0</ShaderModel>
+      <ShaderType>Compute</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\isekai_virtual_geometry_pbr_vs.hlsl">
+      <ShaderModel>5.0</ShaderModel>
+      <ShaderType>Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\isekai_virtual_geometry_shadow_vs.hlsl">
+      <ShaderModel>5.0</ShaderModel>
+      <ShaderType>Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\skinned_pbr_vs.hlsl">
+      <ShaderModel>5.0</ShaderModel>
+      <ShaderType>Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\terrain_vs.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\terrain_vertex_layers_ps.hlsl">
+      <ShaderModel>5.0</ShaderModel>
+      <ShaderType>Pixel</ShaderType>
+      <DisableOptimizations Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</DisableOptimizations>
+      <EnableDebuggingInformation Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</EnableDebuggingInformation>
+    </FxCompile>
+    <FxCompile Include="Res\terrain_ps.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <DisableOptimizations Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</DisableOptimizations>
+      <EnableDebuggingInformation Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</EnableDebuggingInformation>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\generate_mips_cs.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\gltf_morph_cs.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\box_capture_ps.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\CapturePrefilteredColor_ps.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\fsq_ps.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\bloom_prefilter_ps.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\bloom_downsample_ps.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\fsq_vs.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\GenerateBRDF_ps.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\GenerateDiffuseIrradiance_ps.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\gltf_pbr_ps.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <!-- Match the raster material's existing D3DCompileFromFile flags and ABI. -->
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <DisableOptimizations Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</DisableOptimizations>
+      <EnableDebuggingInformation Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</EnableDebuggingInformation>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\pbr_1_ps.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\pbr_1_vs.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\pbr_ps.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\pbr_vs.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\standard_mesh_blinn_phong_ps.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\standard_mesh_pbr_ibl_ps.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\standard_mesh_unlit_ps.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\standard_skinned_vs.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\skinned_pbr_instanced_vs.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\skinned_pbr_palette_indexed_vs.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\standard_static_vs.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\standard_static_pnt_vs.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\standard_ui_unlit_ps.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\standard_ui_vs.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\game_ui_ps.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\game_ui_vs.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\skybox_ps.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\skybox_vs.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\foliage_vs.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\foliage_ps.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="Res\foliage_shadow_ps.hlsl">
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.1</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.1</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+  </ItemGroup>
+  <Import Project="ThirdParty\AiNativeSdk\AiNativeSdk.props" Condition="Exists('ThirdParty\AiNativeSdk\AiNativeSdk.props')" />
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <Import Project="Tools\LegionDeviceShaders.targets" />
+  <!-- Validate expanded HLSL, compile changed programs only, and stage with
+       the other *.cso files next to this particular executable. -->
+  <Target Name="BakeCrownWaterPrograms" BeforeTargets="ClCompile;Link" DependsOnTargets="PrepareForBuild"
+          Condition="'$(Platform)|$(Configuration)' == 'x64|Release' And '$(DesignTimeBuild)' != 'true'">
+    <Exec WorkingDirectory="$(ProjectDir)" Command="powershell.exe -NoLogo -NoProfile -NonInteractive -ExecutionPolicy RemoteSigned -File &quot;$(ProjectDir)Tools\Build-CrownWaterShaders.ps1&quot; -OutputDirectory &quot;$(OutDir).&quot;" />
+    <ItemGroup>
+      <FileWrites Include="$(OutDir)crown_*.cso" />
+    </ItemGroup>
+  </Target>
+  <Target Name="StageNvidiaStreamlineRuntime" AfterTargets="Build"
+          Condition="'$(Platform)' == 'x64' And Exists('$(ProjectDir)ThirdParty\Streamline\bin\x64\2.9.0\sl.interposer.dll')">
+    <ItemGroup>
+      <NvidiaStreamlineRuntime Include="$(ProjectDir)ThirdParty\Streamline\bin\x64\2.9.0\*.dll;$(ProjectDir)ThirdParty\Streamline\bin\x64\2.9.0\*.license.txt" />
+    </ItemGroup>
+    <Copy SourceFiles="@(NvidiaStreamlineRuntime)"
+          DestinationFolder="$(OutDir)Streamline\2.9.0"
+          SkipUnchangedFiles="true" />
+  </Target>
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

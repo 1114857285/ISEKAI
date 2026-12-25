@@ -1,0 +1,127 @@
+{
+  "id": "isekai-duskwood-study-v1",
+  "name": "暮林荆棘领主庄",
+  "startRoomId": "r-lantern",
+  "goalRoomId": "r-pantry",
+  "groundLevel": {
+    "id": "l-ground",
+    "name": "草案相对地面",
+    "elevation": 0.3
+  },
+  "terrain": {
+    "name": "火塘集会地",
+    "prompt": "由门识火，由火辨庄。火塘是约人出林的地方；林务与菌香生产各有专处，不复制人类城镇的石铺市场。"
+  },
+  "zones": [
+    {
+      "id": "r-lantern",
+      "name": "灯根门庭",
+      "purpose": "一道门廊指回林路；不把每一根灯柱都变成交互。",
+      "environment": "outdoor",
+      "sizes": [
+        [
+          10,
+          12
+        ]
+      ]
+    },
+    {
+      "id": "r-hearth",
+      "name": "火塘空地",
+      "purpose": "以火塘为会合地，选择处理巡守事务或查看菌料。",
+      "environment": "outdoor",
+      "sizes": [
+        [
+          14,
+          14
+        ]
+      ]
+    },
+    {
+      "id": "r-pantry",
+      "name": "菌香酵房",
+      "purpose": "月冠孢子在这里转成护林香，陈列已存料与成品。",
+      "environment": "indoor",
+      "sizes": [
+        [
+          10,
+          8
+        ]
+      ]
+    },
+    {
+      "id": "r-hall",
+      "name": "庄园议事间",
+      "purpose": "接洽林务巡守，庄台与火塘分开。",
+      "environment": "indoor",
+      "sizes": [
+        [
+          12,
+          10
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "d-lantern-hearth",
+      "from": "r-lantern",
+      "to": "r-hearth",
+      "sides": [
+        "north"
+      ],
+      "width": 3
+    },
+    {
+      "id": "d-hearth-pantry",
+      "from": "r-hearth",
+      "to": "r-pantry",
+      "sides": [
+        "west"
+      ],
+      "width": 2.2
+    },
+    {
+      "id": "d-hearth-hall",
+      "from": "r-hearth",
+      "to": "r-hall",
+      "sides": [
+        "north"
+      ],
+      "width": 2.8
+    }
+  ],
+  "portals": [
+    {
+      "id": "outer-approach",
+      "roadId": "arrival-road",
+      "room": "r-lantern",
+      "side": "south",
+      "role": "primary",
+      "width": 3.6,
+      "roadWidth": 3
+    }
+  ],
+  "variants": [
+    {
+      "id": "hearth-watch",
+      "name": "暮林荆棘领主庄 · 林火会合"
+    }
+  ],
+  "projectBrief": {
+    "registeredNode": "DuskwoodThornLordManor",
+    "playerIntent": "火塘是约人出林的地方；林务与菌香生产各有专处，不复制人类城镇的石铺市场。",
+    "keep": "保留旧计划的灯门、火塘、菌市与庄台；林外兽民驿馆和古护石是独立节点，不把镇内分支宣称成其跨图服务。",
+    "sourceReferences": [
+      "gate-lintel",
+      "hearth-square",
+      "mushroom-market",
+      "manor-terrace",
+      "duskwood_mooncap_fermentary"
+    ],
+    "question": "离开酵房还能否用同一个火塘认出归路？",
+    "rejected": "否决把独立护石与兽民驿馆的世界事件复制到庄内。",
+    "geometryAuthority": "independent_relative_layout_only; not production coordinates, aliases, facilities or portals",
+    "scope": "bounded functional districts; not the full existing settlement"
+  }
+}

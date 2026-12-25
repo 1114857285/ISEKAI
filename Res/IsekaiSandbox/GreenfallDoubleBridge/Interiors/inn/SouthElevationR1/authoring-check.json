@@ -1,0 +1,55 @@
+{
+  "status": "offline_candidate_not_runtime_verified",
+  "asset": {
+    "id": "inn-batch-architecture",
+    "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/inn/SouthElevationR1/inn-architecture-south-r1.glb",
+    "sha256": "95ed656766cd30cad21b348778ab8ec1d3cf842274b00afbf3c05ac858c3195c",
+    "localBounds": {
+      "min": [
+        -0.20000000298023224,
+        -4.999999969612645e-9,
+        -7.190000057220459
+      ],
+      "max": [
+        27.200000762939453,
+        6.349999904632568,
+        13.348999977111816
+      ]
+    },
+    "worldPosition": [
+      518,
+      1.1,
+      -1
+    ],
+    "yawRadians": 0
+  },
+  "bindingSha256": "6cc7376255145983b21c327439c87935fa25faddd8ac0c5091c602cbb12b7ea6",
+  "architectureBytes": 812176,
+  "previousBytes": 496892,
+  "previousTriangles": 6592,
+  "retainedTriangles": 6588,
+  "removedLower": 4,
+  "createdTriangles": 2996,
+  "totalTriangles": 9584,
+  "materials": 19,
+  "uriOrTextureCount": 0,
+  "nonIndexed": true,
+  "exteriorOnly": true,
+  "retainedOriginalGableBacking": true,
+  "blindRevealsMeters": 0.12199999999999989,
+  "shutterRecessMeters": 0.09600000000000009,
+  "frontEdges": {
+    "oldWall": 13.1,
+    "oldOuterTimber": 13.1275,
+    "accessibleNew": 13.15,
+    "upperCandidateZ": 13.349
+  },
+  "preserved": [
+    "door",
+    "colliders",
+    "service anchors",
+    "all untargeted triangles & attributes",
+    "floor batch",
+    "equipment batch"
+  ]
+}

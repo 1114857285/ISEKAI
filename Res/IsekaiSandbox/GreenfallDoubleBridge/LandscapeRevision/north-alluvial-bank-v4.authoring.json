@@ -1,0 +1,15 @@
+{
+  "schema": "isekai.greenfall.northbank_visual_parameters.v1",
+  "sourceDesignSha256": "d97f07bd7aa6710efb9ca0a07e4f74d3cfd0654ff3dac6b835c81b45946a9268",
+  "northWallCenterRangeMeters": [390, 583],
+  "rootsAtTerrainMeters": 0.12,
+  "mouthJointHeightWorldY": 1.40,
+  "unsafeSlopeThresholdDegrees": 52,
+  "wallTaperFraction": 0.90,
+  "farTieWorldZRange": [-131.4, -126.6],
+  "farTieTerrainInsetMeters": 0.006,
+  "grassColorsSrgb": [[116,149,81],[139,164,102]],
+  "soilSrgb": [153,135,99],
+  "wetFootSrgb": [104,122,83],
+  "note": "This brief intentionally models no uphill player-facing visual vertices outside the original blocker footprint. Behind the blocker, broad visually shaped backslope rejoins the unchanged terrain; nowhere is walkability, a replacement heightfield, or a water change granted."
+}

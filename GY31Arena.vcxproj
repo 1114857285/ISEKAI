@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!-- Same game, guard, resource compiler and physics implementation.  The
+       normal build uses /MD, so never link its cached Jolt.lib in the /MT demo. -->
+  <PropertyGroup>
+    <DX12LinkJoltLib>false</DX12LinkJoltLib>
+    <OutDir>$(MSBuildProjectDirectory)\x64\GY31Arena\</OutDir>
+    <IntDir>$(MSBuildProjectDirectory)\.codex-work\gy31-arena\obj\</IntDir>
+    <TargetName>ISEKAI_Title</TargetName>
+  </PropertyGroup>
+  <Import Project="Codes.vcxproj"/>
+  <PropertyGroup>
+    <ProjectGuid>{A54DE248-742D-47E8-89BF-DA65C76FE037}</ProjectGuid>
+    <ProjectName>GY31Arena</ProjectName>
+    <LinkIncremental>false</LinkIncremental>
+    <WholeProgramOptimization>false</WholeProgramOptimization>
+    <LocalDebuggerWorkingDirectory>$(OutDir)</LocalDebuggerWorkingDirectory>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <WholeProgramOptimization>false</WholeProgramOptimization>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <ProcessorNumber>5</ProcessorNumber>
+      <DebugInformationFormat>None</DebugInformationFormat>
+      <PreprocessorDefinitions>ISEKAI_GY31_ARENA;DX12_ENABLE_JOLT_BACKEND;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalOptions>/bigobj %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <EntryPointSymbol>wWinMainCRTStartup</EntryPointSymbol>
+      <LinkTimeCodeGeneration>Default</LinkTimeCodeGeneration>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="ThirdParty\JoltPhysics\Jolt\**\*.cpp" Exclude="ThirdParty\JoltPhysics\Jolt\Compute\**\*.cpp">
+      <ObjectFileName>$(IntDir)jolt\%(RecursiveDir)</ObjectFileName>
+    </ClCompile>
+    <ClCompile Include="GY31\Trial.cpp"/>
+    <ClCompile Include="GY31\TrialArt.cpp"/>
+    <ClInclude Include="GY31\Trial.h"/>
+  </ItemGroup>
+  <Target Name="RequireArenaRelease" BeforeTargets="PrepareForBuild">
+    <Error Condition="'$(Configuration)|$(Platform)'!='Release|x64'" Text="Select Release / x64 for the GY31 arena."/>
+    <Error Condition="!Exists('ThirdParty\AiNativeSdk\AiNativeSdk.props') Or !Exists('ThirdParty\JoltPhysics\Jolt\Jolt.h')" Text="The complete GY31 project must be extracted before building."/>
+  </Target>
+  <!-- In a submitted project the sibling Game directory is the single copy
+       of the binary assets. Source shaders always win over that distribution. -->
+  <Target Name="StageArenaContent" AfterTargets="Build"
+          Condition="Exists('$(MSBuildProjectDirectory)\..\Game\GY31\Tabi.png')">
+    <ItemGroup>
+      <ArenaArt Include="$(MSBuildProjectDirectory)\..\Game\GY31\*.ibf;$(MSBuildProjectDirectory)\..\Game\GY31\*.wav;$(MSBuildProjectDirectory)\..\Game\GY31\Tabi.png"/>
+      <ArenaData Include="$(MSBuildProjectDirectory)\..\Game\Res\**\*"
+                 Exclude="$(MSBuildProjectDirectory)\..\Game\Res\*.*"/>
+      <ArenaPrograms Include="$(MSBuildProjectDirectory)\GY31\*.hlsl;$(MSBuildProjectDirectory)\GY31\*.hlsli"/>
+      <ArenaShaders Include="$(MSBuildProjectDirectory)\Res\*.*"/>
+    </ItemGroup>
+    <Copy SourceFiles="@(ArenaArt);@(ArenaPrograms)" DestinationFolder="$(OutDir)GY31\" SkipUnchangedFiles="true"/>
+    <Copy SourceFiles="@(ArenaData)" DestinationFiles="@(ArenaData->'$(OutDir)Res\%(RecursiveDir)%(Filename)%(Extension)')" SkipUnchangedFiles="true"/>
+    <Copy SourceFiles="@(ArenaShaders)" DestinationFolder="$(OutDir)Res\" SkipUnchangedFiles="true"/>
+  </Target>
+</Project>

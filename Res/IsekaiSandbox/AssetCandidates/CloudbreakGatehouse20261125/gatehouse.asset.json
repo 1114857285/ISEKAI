@@ -1,0 +1,82 @@
+{
+  "state": "ordinary_battle_candidate_pending_visible_runtime",
+  "asset": "cloudbreak_gatehouse_frontage.glb",
+  "reference_standing_actor_m": 1.8,
+  "source": "Tools/SettlementDesign/Build-CloudbreakGatehouse.py",
+  "parts": {
+    "south_march_plinth": "门两侧的压脚砌石把门楼重量收回地面，门路中间不加石阶。",
+    "south_march_jambs": "八层深浅不一的门框条石。所有条石留在真实门洞轮廓之外。",
+    "south_march_relieving_arch": "压在实门梁上方的弧形券石与拱心。弧纹不是缩小通道的第二个门洞。",
+    "south_march_weather_course": "细横压线显出城门上缘和石料层次，不改墙头走面或箭路。",
+    "south_march_gate_marks": "成对的深蓝短旗与铜制断云纹，从两边走近都看得出是同一个入口。",
+    "inner_court_plinth": "门两侧的压脚砌石把门楼重量收回地面，门路中间不加石阶。",
+    "inner_court_jambs": "八层深浅不一的门框条石。所有条石留在真实门洞轮廓之外。",
+    "inner_court_relieving_arch": "压在实门梁上方的弧形券石与拱心。弧纹不是缩小通道的第二个门洞。",
+    "inner_court_weather_course": "细横压线显出城门上缘和石料层次，不改墙头走面或箭路。",
+    "inner_court_gate_marks": "成对的深蓝短旗与铜制断云纹，从两边走近都看得出是同一个入口。"
+  },
+  "anchors": {
+    "gate_floor_axis": {
+      "position_m": [
+        0,
+        0,
+        0
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "role": "门楼中轴在院坪；由当前本作场景锚定"
+    },
+    "south_face": {
+      "position_m": [
+        0,
+        0,
+        -1.85
+      ],
+      "direction": [
+        0,
+        0,
+        -1
+      ],
+      "role": "不可作为附加地板或碰撞体"
+    },
+    "court_face": {
+      "position_m": [
+        0,
+        0,
+        1.85
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "role": "不遮挡内院通路"
+    }
+  },
+  "mesh": {
+    "bounds_m": [
+      [
+        -4.98,
+        0.0,
+        -1.939
+      ],
+      [
+        4.98,
+        6.0,
+        1.939
+      ]
+    ],
+    "triangles": 1928,
+    "render_primitives": 4,
+    "aperture_w_h_d_m": [
+      5.6,
+      4.8,
+      3.7
+    ],
+    "sha256": "d7a4245bd6100d8d87256441f6d477c9c537cf3b6b63a8a2c5b7a7b43f8861bb",
+    "bytes": 639588
+  }
+}

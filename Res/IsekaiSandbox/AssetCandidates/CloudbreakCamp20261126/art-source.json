@@ -1,0 +1,39 @@
+{
+  "units": "m",
+  "triangles": 896,
+  "sha256": "548333850deb9aebe49e40aed292ddf6f79a9e8abe5d8091e4e73e397fda6318",
+  "parts": {
+    "stowage_canvas": "阔楔形顶、拉紧的多幅布和扎住的前帘，外观明示储物围合。",
+    "stowage_base": "低木压条与绷紧的锚脚；接地，不增加行走底板。",
+    "field_repair_roof": "双面帆布浅坡顶，泥红包边。见得到梁架，也能从南北进入。",
+    "repair_bench": "木工作面与整理好的木料；让开棚中央，避免把棚看成纯装饰。"
+  },
+  "sockets": {
+    "walk_through": {
+      "position_m": [
+        11.64,
+        0,
+        0
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "role": "天然地面上的穿棚基准，不是传送或交互。"
+    },
+    "storage_front": {
+      "position_m": [
+        -11.5,
+        0,
+        1.68
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "role": "封闭储物帐前脸。"
+    }
+  }
+}

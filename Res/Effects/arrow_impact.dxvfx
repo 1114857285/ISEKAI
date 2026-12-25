@@ -1,0 +1,110 @@
+system isekai_particle_arrow_impact
+duration 0.68
+
+emitter readable_base_arrow_contact_needles
+renderer Spark
+blend Alpha
+texture Res/Effects/slash/texture/T_Spark_M.PNG
+atlas 1 1 0
+burst 15
+duration 0.08
+lifetime 0.07 0.22
+velocity 2.2 7.4
+velocityCone 82
+gravity -3.4
+drag 4.2
+size 0.012 0.0
+aspect 11.2
+emissive 4.8
+bloom 1.30
+jitter 0.04 0.04 0.04
+colorOverLife 0.0 1.0 0.82 0.32 0.92 0.28 1.0 0.44 0.07 0.72 1.0 0.08 0.01 0.0 0.0
+sizeOverLife 0.0 0.009 0.18 0.015 1.0 0.0
+end
+
+emitter arrow_earth_shards
+renderer Spark
+blend Alpha
+texture Res/Effects/slash/texture/T_Spark_M.PNG
+atlas 1 1 0
+burst 10
+duration 0.12
+lifetime 0.20 0.48
+velocity 1.0 5.8
+velocityCone 76
+gravity -8.8
+drag 1.8
+size 0.009 0.0
+aspect 5.8
+emissive 0.0
+bloom 0.0
+curlNoise 0.18 4.0
+jitter 0.09 0.05 0.09
+colorOverLife 0.0 0.38 0.27 0.15 0.72 0.42 0.31 0.20 0.10 0.52 1.0 0.18 0.10 0.05 0.0
+sizeOverLife 0.0 0.007 0.25 0.011 1.0 0.0
+end
+
+emitter arrow_dust_puffs
+renderer Smoke
+blend Alpha
+texture Res/Effects/slash/texture/T_SmokeCircle_00_512pix.PNG
+noiseTexture Res/Effects/slash/texture/T_Sand_M_00.PNG
+atlas 1 1 0
+burst 6
+duration 0.16
+lifetime 0.28 0.60
+velocity 0.30 2.0
+velocityCone 78
+gravity -0.18
+drag 1.8
+size 0.045 0.24
+aspect 1.15
+emissive 0.0
+bloom 0.02
+curlNoise 0.68 2.8
+jitter 0.12 0.055 0.12
+colorOverLife 0.0 0.48 0.39 0.27 0.34 0.44 0.36 0.28 0.18 0.22 1.0 0.20 0.15 0.10 0.0
+sizeOverLife 0.0 0.036 0.42 0.13 1.0 0.26
+end
+
+emitter arrow_soil_burstlets
+renderer TextureAtlas
+blend Alpha
+texture Res/Effects/vfx_atlas_kenney_4x4.png
+atlas 4 4 15
+burst 3
+duration 0.10
+lifetime 0.16 0.38
+velocity 0.8 3.8
+velocityCone 70
+gravity -5.8
+drag 2.2
+size 0.010 0.0
+aspect 0.76
+angularVelocity 0.72
+emissive 0.0
+bloom 0.0
+jitter 0.08 0.035 0.08
+colorOverLife 0.0 0.52 0.38 0.20 0.72 0.34 0.38 0.28 0.16 0.52 1.0 0.16 0.08 0.035 0.0
+sizeOverLife 0.0 0.006 0.22 0.016 1.0 0.0
+end
+
+emitter arrow_voxel_soil_chips
+renderer MeshProxy
+blend Alpha
+mesh CubeDebris
+burst 4
+duration 0.12
+lifetime 0.24 0.50
+velocity 0.8 2.6
+velocityCone 72
+gravity -13.0
+drag 0.92
+size 0.012 0.003
+meshScale 0.68
+meshSpin 7.0
+meshRandomYaw true
+jitter 0.12 0.025 0.12
+colorOverLife 0.0 0.42 0.30 0.17 1.0 0.44 0.31 0.18 0.10 0.82 1.0 0.13 0.075 0.035 0.0
+sizeOverLife 0.0 0.012 0.62 0.008 1.0 0.003
+end

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "townEconomy": [
+    {
+      "townId": "town_greenfall",
+      "inventory": {
+        "grain": 120,
+        "herb": 40,
+        "iron": 8
+      },
+      "priceIndex": {
+        "grain": 0.85,
+        "herb": 1.0,
+        "iron": 1.4
+      },
+      "questPressure": {
+        "gathering": 0.4,
+        "escort": 0.2,
+        "monster_hunt": 0.15
+      }
+    },
+    {
+      "townId": "town_ironford",
+      "inventory": {
+        "grain": 35,
+        "herb": 12,
+        "iron": 90
+      },
+      "priceIndex": {
+        "grain": 1.45,
+        "herb": 1.2,
+        "iron": 0.75
+      },
+      "questPressure": {
+        "gathering": 0.2,
+        "escort": 0.45,
+        "monster_hunt": 0.35
+      }
+    }
+  ]
+}

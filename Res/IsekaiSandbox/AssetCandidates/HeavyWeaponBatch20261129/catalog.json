@@ -1,0 +1,309 @@
+{
+  "schema": "isekai.culture_asset_catalog.v1",
+  "status": "asset_candidate_offline",
+  "coordinate_frame": {
+    "unit": "metre",
+    "up": "+Y",
+    "character_front": "+Z",
+    "human_reference_m": 1.8
+  },
+  "scope": "standalone_assets_no_faction_or_map_binding",
+  "counts": {
+    "equipment": 1
+  },
+  "triangle_budget": {
+    "equipment": 2100,
+    "prop": 2300,
+    "town_module": 5700,
+    "character": 3700,
+    "garment": 2000,
+    "assembly": 9000
+  },
+  "assets": [
+    {
+      "id": "furnace-vow-war-maul",
+      "label": "炉誓战槌",
+      "kind": "equipment",
+      "style_line": "高寒",
+      "purpose": "灰炉护道者双手槌，+Y 沿柄，+X 为唯一主要接触面",
+      "file": "furnace-vow-war-maul.glb",
+      "sha256": "5e3cc9b40381e1b6981d708bc595994c29d0fe46b20e475d99e73952014b3d65",
+      "triangle_count": 1680,
+      "primitive_count": 7,
+      "bounds_m": [
+        [
+          -0.134,
+          -0.378,
+          -0.057
+        ],
+        [
+          0.154,
+          0.657,
+          0.057
+        ]
+      ],
+      "author_scale": {
+        "reference_character_m": 1.8,
+        "unit": "metre"
+      },
+      "sockets": {
+        "main_grip": {
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "主手握把"
+        },
+        "off_grip": {
+          "position_m": [
+            0,
+            -0.215,
+            0
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "副手握把"
+        },
+        "head_contact": {
+          "position_m": [
+            0.154,
+            0.598,
+            0
+          ],
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "role": "实画槌面的可校验中心"
+        }
+      },
+      "parts": [
+        {
+          "id": "ash_staff",
+          "purpose": "两只手间存在真实竹灰木承载杆，木纹沿长度而非横切",
+          "joint": null,
+          "materials": [
+            "ash_wood"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "paired_grips",
+          "purpose": "前手和后手皮缠分开；短敲与重砸都不会握到金属头",
+          "joint": null,
+          "materials": [
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "collars",
+          "purpose": "两处紧箍包住轴与木杆接口，尾箍提供远距方向辨识",
+          "joint": null,
+          "materials": [
+            "black_iron",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "forged_core",
+          "purpose": "短而实的削棱锤体把重量靠近轴；背端是厚配重，不是矛尖",
+          "joint": null,
+          "materials": [
+            "black_iron",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "striking_plate",
+          "purpose": "唯一出伤的实画工作面；由亮边和深色铁芯区分",
+          "joint": null,
+          "materials": [
+            "forged_steel"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    }
+  ],
+  "pbr_sets": [
+    {
+      "material": "ash_wood",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/ash_wood/basecolor.png",
+          "sha256": "d54ace84a8c9b91d715d43b50451f47b5e34dfd5f3cc3eeb1970b1bf2a05cc8f"
+        },
+        "normal": {
+          "file": "Textures/ash_wood/normal.png",
+          "sha256": "480a8d3d364131c2f8f9db60a7abe909c4ca49eca2f08250ba37868e0484bf7a"
+        },
+        "orm": {
+          "file": "Textures/ash_wood/orm.png",
+          "sha256": "04764e1c08b3561a06fa3b3a28883ac9e29decbff283fc0025b3c5bb6e321681"
+        },
+        "height-source": {
+          "file": "Textures/ash_wood/height-source.png",
+          "sha256": "ffc48ed67f8609e9773ebb0cd438defa77677f77658b7a171ddd545f0e62d15e"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "black_iron",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/black_iron/basecolor.png",
+          "sha256": "52700a2104123e616853b0c37a781982adfd99ab6ac1e691e0790dd98516718a"
+        },
+        "normal": {
+          "file": "Textures/black_iron/normal.png",
+          "sha256": "0acd3cf7c13e36499b0c4188e1370d6bec565d6f8035090b3ba957f293f9f932"
+        },
+        "orm": {
+          "file": "Textures/black_iron/orm.png",
+          "sha256": "dd371963262b460bd2dbe4244dad1ac07d6425c8297026e16f35601e1cb9b0dd"
+        },
+        "height-source": {
+          "file": "Textures/black_iron/height-source.png",
+          "sha256": "29336e29a7c8e0afc8db533d0dffc014c71f081b0b4bede4939e327a92c05478"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "bronze",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/bronze/basecolor.png",
+          "sha256": "25a35204ffcb2d7bf8ad2c3374aa9d484808dfe3e783f6aee6ce20528c191ffe"
+        },
+        "normal": {
+          "file": "Textures/bronze/normal.png",
+          "sha256": "0acd3cf7c13e36499b0c4188e1370d6bec565d6f8035090b3ba957f293f9f932"
+        },
+        "orm": {
+          "file": "Textures/bronze/orm.png",
+          "sha256": "2e4fb4c68986a71bc4cde10ca7b5bb7c4ddd244b234b9dd93728c0b7193fdd46"
+        },
+        "height-source": {
+          "file": "Textures/bronze/height-source.png",
+          "sha256": "29336e29a7c8e0afc8db533d0dffc014c71f081b0b4bede4939e327a92c05478"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "forged_steel",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/forged_steel/basecolor.png",
+          "sha256": "45fe100acf49d47994d6ad3b421f5be398a10a46462d91927e118fed3919a976"
+        },
+        "normal": {
+          "file": "Textures/forged_steel/normal.png",
+          "sha256": "0acd3cf7c13e36499b0c4188e1370d6bec565d6f8035090b3ba957f293f9f932"
+        },
+        "orm": {
+          "file": "Textures/forged_steel/orm.png",
+          "sha256": "4e3dbffd54155a580c608be27927808bb190a8048ee91429d0ee928b56b2798c"
+        },
+        "height-source": {
+          "file": "Textures/forged_steel/height-source.png",
+          "sha256": "29336e29a7c8e0afc8db533d0dffc014c71f081b0b4bede4939e327a92c05478"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "hide",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/hide/basecolor.png",
+          "sha256": "9deda71803a4e32946076275c30a8cb5410aaa210dd55243570441d02d85266a"
+        },
+        "normal": {
+          "file": "Textures/hide/normal.png",
+          "sha256": "b6beb548b9bd2f67c84f281bb95145435aa312b1c38f70cdf8c3dbb9970d095d"
+        },
+        "orm": {
+          "file": "Textures/hide/orm.png",
+          "sha256": "1774b56ada5f40c736dde5921f2fa1b41f665f16d40723c7385b0e40284774a8"
+        },
+        "height-source": {
+          "file": "Textures/hide/height-source.png",
+          "sha256": "255cee408f7cdc43009bf36a360b59ff8276ae31c1c507a313136bcaac821938"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    }
+  ]
+}

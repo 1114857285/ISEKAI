@@ -1,0 +1,2 @@
+# The deterministic kit verifier compares the UTF-8 manifest byte for byte.
+catalog.json text eol=lf

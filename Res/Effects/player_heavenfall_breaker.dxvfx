@@ -1,0 +1,117 @@
+system player_heavenfall_breaker
+duration 1.14
+
+# Broken flame cells provide a dense red-gold impact base across the hit field.
+emitter readable_base_heavenfall_flame_cells
+renderer TextureAtlas
+blend Alpha
+texture Res/Effects/slash/texture/T_Fire_M_BW.PNG
+atlas 1 1 0
+burst 20
+duration 0.16
+lifetime 0.20 0.58
+velocity 2.0 8.2
+velocityCone 88
+gravity -4.0
+drag 1.8
+size 0.024 0.006
+aspect 0.88
+angularVelocity 0.42
+emissive 4.8
+bloom 1.48
+curlNoise 0.72 4.8
+jitter 0.92 0.12 0.92
+colorOverLife 0.0 1.0 0.86 0.38 1.0 0.44 1.0 0.24 0.025 0.92 1.0 0.18 0.025 0.0 0.0
+sizeOverLife 0.0 0.014 0.20 0.034 1.0 0.006
+emissiveOverLife 0.0 6.2 0.28 4.0 1.0 0.0
+end
+
+emitter heavenfall_compression_needles
+renderer Spark
+blend Additive
+texture Res/Effects/slash/texture/T_Spark_M.PNG
+atlas 1 1 0
+burst 44
+duration 0.14
+lifetime 0.10 0.42
+velocity 3.6 12.8
+velocityCone 86
+gravity -7.2
+drag 2.2
+size 0.011 0.0
+aspect 13.2
+emissive 7.4
+bloom 1.88
+curlNoise 0.28 6.8
+jitter 0.84 0.10 0.84
+colorOverLife 0.0 1.0 1.0 0.92 1.0 0.24 1.0 0.35 0.025 0.90 1.0 0.16 0.02 0.0 0.0
+sizeOverLife 0.0 0.008 0.18 0.016 1.0 0.0
+end
+
+emitter heavenfall_cracked_arc_threads
+renderer Ribbon
+blend Additive
+burst 4
+duration 0.10
+lifetime 0.16 0.34
+velocity 0.8 2.6
+velocityCone 86
+gravity -0.7
+drag 4.2
+size 0.0045 0.0
+emissive 7.6
+bloom 1.92
+ribbonSegments 14
+ribbonLength 2.35
+ribbonTaper 0.996
+ribbonArc 0.88
+ribbonNoise 0.34
+ribbonUvScale 2.8
+offset 0.0 0.06 0.10
+jitter 0.36 0.10 0.36
+colorOverLife 0.0 1.0 1.0 0.90 1.0 0.28 1.0 0.38 0.035 0.88 1.0 0.12 0.02 0.0 0.0
+sizeOverLife 0.0 0.003 0.22 0.008 1.0 0.0
+end
+
+emitter heavenfall_crater_voxels
+renderer MeshProxy
+blend Alpha
+mesh CubeDebris
+burst 16
+duration 0.20
+lifetime 0.42 0.92
+velocity 1.6 6.2
+velocityCone 88
+gravity -16.5
+drag 0.72
+size 0.024 0.005
+meshScale 1.05
+meshSpin 10.5
+meshRandomYaw true
+jitter 0.94 0.04 0.94
+colorOverLife 0.0 0.66 0.36 0.14 1.0 0.56 0.44 0.18 0.06 0.90 1.0 0.14 0.06 0.02 0.0
+sizeOverLife 0.0 0.024 0.62 0.016 1.0 0.005
+end
+
+emitter heavenfall_dust_columns
+renderer Smoke
+blend Alpha
+texture Res/Effects/slash/texture/T_SmokeCircle_00_512pix.PNG
+noiseTexture Res/Effects/slash/texture/T_Sand_M_00.PNG
+atlas 1 1 0
+burst 8
+duration 0.24
+lifetime 0.46 1.02
+velocity 1.0 4.8
+velocityCone 82
+gravity -0.22
+drag 1.24
+size 0.052 0.24
+aspect 0.90
+emissive 0.0
+bloom 0.02
+curlNoise 1.12 2.5
+jitter 0.82 0.05 0.82
+colorOverLife 0.0 0.54 0.40 0.25 0.54 0.40 0.36 0.28 0.18 0.34 1.0 0.14 0.09 0.055 0.0
+sizeOverLife 0.0 0.038 0.38 0.14 1.0 0.24
+end

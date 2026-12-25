@@ -1,0 +1,1780 @@
+{
+  "state": "host_bound_pending_runtime",
+  "unit": "m",
+  "playerHeightM": 1.8,
+  "source": "Tools/SettlementDesign/Export-MistbankStreetFrontages.cpp",
+  "sha256": "e9ae2419f0c49e8d68ba70e5e8c159714c8824f46f5be0560c85124520fbe7a3",
+  "bytes": 5785776,
+  "triangles": 48838,
+  "embeddedMaps": 21,
+  "rows": 30,
+  "families": {
+    "gate-stone": 12,
+    "warehouses": 16,
+    "workshops": 16,
+    "shops": 19,
+    "dwellings": 17
+  },
+  "buildings": {
+    "SiegeTest.south-west.0": {
+      "family": "gate-stone",
+      "boxM": [
+        -126.625,
+        0.85813,
+        30.5,
+        -115.375,
+        8.43188,
+        48.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        3.3187,
+        6.25,
+        10.0
+      ],
+      "closedDoorWidthHeightM": [
+        1.55,
+        2.37
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.south-west.1": {
+      "family": "gate-stone",
+      "boxM": [
+        -112.625,
+        0.61047,
+        31.9,
+        -101.375,
+        11.11922,
+        48.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.9493,
+        6.25,
+        9.2222
+      ],
+      "closedDoorWidthHeightM": [
+        1.55,
+        2.37
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.south-west.2": {
+      "family": "gate-stone",
+      "boxM": [
+        -98.625,
+        0.43776,
+        30.5,
+        -87.375,
+        9.85651,
+        48.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.3438,
+        6.25,
+        10.0
+      ],
+      "closedDoorWidthHeightM": [
+        1.55,
+        2.37
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.south-west.3": {
+      "family": "gate-stone",
+      "boxM": [
+        -84.625,
+        0.33994,
+        31.2,
+        -73.375,
+        8.52869,
+        48.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        3.6604,
+        6.25,
+        9.6111
+      ],
+      "closedDoorWidthHeightM": [
+        1.55,
+        2.37
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.south-west.4": {
+      "family": "gate-stone",
+      "boxM": [
+        -70.625,
+        2.22271,
+        30.5,
+        -59.375,
+        13.34646,
+        48.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        5.291,
+        6.25,
+        10.0
+      ],
+      "closedDoorWidthHeightM": [
+        1.55,
+        2.37
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.south-west.5": {
+      "family": "gate-stone",
+      "boxM": [
+        -56.625,
+        1.88669,
+        31.2,
+        -45.375,
+        11.78044,
+        48.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.6076,
+        6.25,
+        9.6111
+      ],
+      "closedDoorWidthHeightM": [
+        1.55,
+        2.37
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.south-east.0": {
+      "family": "gate-stone",
+      "boxM": [
+        44.375,
+        -1.48085,
+        36.5,
+        56.125,
+        9.6748,
+        53.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        5.3087,
+        6.5278,
+        9.4444
+      ],
+      "closedDoorWidthHeightM": [
+        1.55,
+        2.37
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.south-east.1": {
+      "family": "gate-stone",
+      "boxM": [
+        58.875,
+        -1.77393,
+        37.2,
+        70.625,
+        8.15172,
+        53.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.6254,
+        6.5278,
+        9.0556
+      ],
+      "closedDoorWidthHeightM": [
+        1.55,
+        2.37
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.south-east.2": {
+      "family": "gate-stone",
+      "boxM": [
+        73.375,
+        1.16406,
+        37.9,
+        85.125,
+        9.99971,
+        53.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.0198,
+        6.5278,
+        8.6667
+      ],
+      "closedDoorWidthHeightM": [
+        1.55,
+        2.37
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.south-east.3": {
+      "family": "gate-stone",
+      "boxM": [
+        87.875,
+        0.77074,
+        36.5,
+        99.625,
+        8.37639,
+        53.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        3.3365,
+        6.5278,
+        9.4444
+      ],
+      "closedDoorWidthHeightM": [
+        1.55,
+        2.37
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.south-east.4": {
+      "family": "gate-stone",
+      "boxM": [
+        102.375,
+        0.40753,
+        37.9,
+        114.125,
+        10.94818,
+        53.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.967,
+        6.5278,
+        8.6667
+      ],
+      "closedDoorWidthHeightM": [
+        1.55,
+        2.37
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.south-east.5": {
+      "family": "gate-stone",
+      "boxM": [
+        116.875,
+        0.12578,
+        36.5,
+        128.625,
+        9.57643,
+        53.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.3615,
+        6.5278,
+        9.4444
+      ],
+      "closedDoorWidthHeightM": [
+        1.55,
+        2.37
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.grain-south.0": {
+      "family": "warehouses",
+      "boxM": [
+        -153.62483,
+        0.81097,
+        86.89999,
+        -142.70818,
+        11.51453,
+        103.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        5.0575,
+        6.0648,
+        9.2222
+      ],
+      "closedDoorWidthHeightM": [
+        2.8,
+        2.58
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.grain-south.1": {
+      "family": "warehouses",
+      "boxM": [
+        -139.95833,
+        0.42674,
+        85.5,
+        -129.04167,
+        10.0403,
+        103.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.452,
+        6.0648,
+        10.0
+      ],
+      "closedDoorWidthHeightM": [
+        2.8,
+        2.58
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.grain-south.2": {
+      "family": "warehouses",
+      "boxM": [
+        -126.29183,
+        0.07316,
+        86.2,
+        -115.37516,
+        8.45672,
+        103.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        3.7686,
+        6.0648,
+        9.6111
+      ],
+      "closedDoorWidthHeightM": [
+        2.8,
+        2.58
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.grain-north.0": {
+      "family": "warehouses",
+      "boxM": [
+        -153.62483,
+        1.08115,
+        121.2,
+        -142.70818,
+        11.16971,
+        133.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.7159,
+        6.0648,
+        6.8333
+      ],
+      "closedDoorWidthHeightM": [
+        2.8,
+        2.58
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.grain-north.1": {
+      "family": "warehouses",
+      "boxM": [
+        -139.95833,
+        0.71916,
+        121.89999,
+        -129.04167,
+        9.71772,
+        133.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.1103,
+        6.0648,
+        6.4444
+      ],
+      "closedDoorWidthHeightM": [
+        2.8,
+        2.58
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.grain-north.2": {
+      "family": "warehouses",
+      "boxM": [
+        -126.29183,
+        0.39755,
+        120.5,
+        -115.37516,
+        8.16611,
+        133.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        3.427,
+        6.0648,
+        7.2222
+      ],
+      "closedDoorWidthHeightM": [
+        2.8,
+        2.58
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.craft-south.0": {
+      "family": "workshops",
+      "boxM": [
+        -92.62484,
+        -0.38139,
+        85.5,
+        -83.70817,
+        9.23743,
+        102.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.4549,
+        4.9537,
+        9.4444
+      ],
+      "closedDoorWidthHeightM": [
+        2.28,
+        2.43
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.craft-south.1": {
+      "family": "workshops",
+      "boxM": [
+        -80.95834,
+        -0.34933,
+        86.2,
+        -72.04166,
+        8.0395,
+        102.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        3.7716,
+        4.9537,
+        9.0556
+      ],
+      "closedDoorWidthHeightM": [
+        2.28,
+        2.43
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.craft-south.2": {
+      "family": "workshops",
+      "boxM": [
+        -69.29183,
+        -0.21668,
+        85.5,
+        -60.37516,
+        11.10714,
+        102.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        5.4021,
+        4.9537,
+        9.4444
+      ],
+      "closedDoorWidthHeightM": [
+        2.28,
+        2.43
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.craft-north.0": {
+      "family": "workshops",
+      "boxM": [
+        -92.62484,
+        0.09685,
+        120.89999,
+        -83.70817,
+        9.10067,
+        133.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.1132,
+        4.9537,
+        7.0
+      ],
+      "closedDoorWidthHeightM": [
+        2.28,
+        2.43
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.craft-north.1": {
+      "family": "workshops",
+      "boxM": [
+        -80.95834,
+        0.14343,
+        119.5,
+        -72.04166,
+        7.91725,
+        133.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        3.4299,
+        4.9537,
+        7.7778
+      ],
+      "closedDoorWidthHeightM": [
+        2.28,
+        2.43
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.craft-north.2": {
+      "family": "workshops",
+      "boxM": [
+        -69.29183,
+        0.3026,
+        120.89999,
+        -60.37516,
+        11.01142,
+        133.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        5.0605,
+        4.9537,
+        7.0
+      ],
+      "closedDoorWidthHeightM": [
+        2.28,
+        2.43
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.market-west.0": {
+      "family": "shops",
+      "boxM": [
+        -34.625,
+        0.59374,
+        85.2,
+        -24.875,
+        9.59579,
+        97.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.1123,
+        5.4167,
+        6.8333
+      ],
+      "closedDoorWidthHeightM": [
+        1.42,
+        2.31
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.market-west.1": {
+      "family": "shops",
+      "boxM": [
+        -22.125,
+        0.91936,
+        84.5,
+        -12.375,
+        12.85641,
+        97.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        5.7428,
+        5.4167,
+        7.2222
+      ],
+      "closedDoorWidthHeightM": [
+        1.42,
+        2.31
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.market-west-end.0": {
+      "family": "shops",
+      "boxM": [
+        -34.625,
+        0.88575,
+        120.5,
+        -25.375,
+        9.2189,
+        133.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        3.7406,
+        5.1389,
+        7.2222
+      ],
+      "closedDoorWidthHeightM": [
+        1.42,
+        2.31
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.market-west-end.1": {
+      "family": "shops",
+      "boxM": [
+        -22.625,
+        1.05192,
+        121.89999,
+        -13.375,
+        12.32007,
+        133.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        5.3712,
+        5.1389,
+        6.4444
+      ],
+      "closedDoorWidthHeightM": [
+        1.42,
+        2.31
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.dye-south.0": {
+      "family": "workshops",
+      "boxM": [
+        78.375,
+        0.64021,
+        84.5,
+        92.625,
+        12.39816,
+        103.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        5.6433,
+        7.9167,
+        10.5556
+      ],
+      "closedDoorWidthHeightM": [
+        2.28,
+        2.43
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.dye-north.0": {
+      "family": "workshops",
+      "boxM": [
+        78.375,
+        -0.07085,
+        120.89999,
+        92.625,
+        11.0721,
+        133.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        5.3016,
+        7.9167,
+        7.0
+      ],
+      "closedDoorWidthHeightM": [
+        2.28,
+        2.43
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.east-makers-south.0": {
+      "family": "workshops",
+      "boxM": [
+        118.375,
+        0.49678,
+        85.2,
+        127.625,
+        10.61773,
+        103.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.7339,
+        5.1389,
+        10.1667
+      ],
+      "closedDoorWidthHeightM": [
+        2.28,
+        2.43
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.east-makers-south.1": {
+      "family": "workshops",
+      "boxM": [
+        130.375,
+        0.63088,
+        85.89999,
+        139.625,
+        9.66183,
+        103.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.1283,
+        5.1389,
+        9.7778
+      ],
+      "closedDoorWidthHeightM": [
+        2.28,
+        2.43
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.east-makers-south.2": {
+      "family": "workshops",
+      "boxM": [
+        142.375,
+        0.833,
+        84.5,
+        151.625,
+        8.63395,
+        103.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        3.445,
+        5.1389,
+        10.5556
+      ],
+      "closedDoorWidthHeightM": [
+        2.28,
+        2.43
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.east-makers-south.3": {
+      "family": "workshops",
+      "boxM": [
+        154.375,
+        1.0877,
+        85.89999,
+        163.625,
+        11.82365,
+        103.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        5.0755,
+        5.1389,
+        9.7778
+      ],
+      "closedDoorWidthHeightM": [
+        2.28,
+        2.43
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.east-makers-north.0": {
+      "family": "workshops",
+      "boxM": [
+        118.375,
+        0.19068,
+        119.5,
+        127.625,
+        9.83663,
+        133.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.47,
+        5.1389,
+        7.7778
+      ],
+      "closedDoorWidthHeightM": [
+        2.28,
+        2.43
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.east-makers-north.1": {
+      "family": "workshops",
+      "boxM": [
+        130.375,
+        0.46121,
+        120.2,
+        139.625,
+        8.87716,
+        133.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        3.7866,
+        5.1389,
+        7.3889
+      ],
+      "closedDoorWidthHeightM": [
+        2.28,
+        2.43
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.east-makers-north.2": {
+      "family": "workshops",
+      "boxM": [
+        142.375,
+        0.79023,
+        119.5,
+        151.625,
+        12.14118,
+        133.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        5.4172,
+        5.1389,
+        7.7778
+      ],
+      "closedDoorWidthHeightM": [
+        2.28,
+        2.43
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.east-makers-north.3": {
+      "family": "workshops",
+      "boxM": [
+        154.375,
+        1.13368,
+        120.2,
+        163.625,
+        11.25463,
+        133.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.7339,
+        5.1389,
+        7.3889
+      ],
+      "closedDoorWidthHeightM": [
+        2.28,
+        2.43
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.west-residential-a.0": {
+      "family": "dwellings",
+      "boxM": [
+        -155.62483,
+        1.19808,
+        160.89999,
+        -144.70818,
+        10.62879,
+        174.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.3504,
+        6.0648,
+        7.5556
+      ],
+      "closedDoorWidthHeightM": [
+        1.3,
+        2.25
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.west-residential-a.1": {
+      "family": "dwellings",
+      "boxM": [
+        -141.95833,
+        1.01768,
+        159.5,
+        -131.04167,
+        9.21839,
+        174.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        3.6671,
+        6.0648,
+        8.3333
+      ],
+      "closedDoorWidthHeightM": [
+        1.3,
+        2.25
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.west-residential-a.2": {
+      "family": "dwellings",
+      "boxM": [
+        -128.29182,
+        0.92695,
+        160.89999,
+        -117.37517,
+        12.06266,
+        174.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        5.2976,
+        6.0648,
+        7.5556
+      ],
+      "closedDoorWidthHeightM": [
+        1.3,
+        2.25
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.west-residential-b.0": {
+      "family": "dwellings",
+      "boxM": [
+        -155.62483,
+        1.00013,
+        188.20001,
+        -144.70818,
+        9.81584,
+        202.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.0087,
+        6.0648,
+        7.9444
+      ],
+      "closedDoorWidthHeightM": [
+        1.3,
+        2.25
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.west-residential-b.1": {
+      "family": "dwellings",
+      "boxM": [
+        -141.95833,
+        0.92864,
+        187.5,
+        -131.04167,
+        12.67935,
+        202.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        5.6393,
+        6.0648,
+        8.3333
+      ],
+      "closedDoorWidthHeightM": [
+        1.3,
+        2.25
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.west-residential-b.2": {
+      "family": "dwellings",
+      "boxM": [
+        -128.29182,
+        0.98093,
+        188.20001,
+        -117.37517,
+        11.50164,
+        202.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.9559,
+        6.0648,
+        7.9444
+      ],
+      "closedDoorWidthHeightM": [
+        1.3,
+        2.25
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.west-inns-a.0": {
+      "family": "shops",
+      "boxM": [
+        -91.62516,
+        1.19316,
+        160.5,
+        -83.04183,
+        9.45444,
+        173.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        3.7007,
+        4.7685,
+        7.2222
+      ],
+      "closedDoorWidthHeightM": [
+        1.42,
+        2.31
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.west-inns-a.1": {
+      "family": "shops",
+      "boxM": [
+        -80.29166,
+        1.42166,
+        161.89999,
+        -71.70834,
+        12.61794,
+        173.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        5.3313,
+        4.7685,
+        6.4444
+      ],
+      "closedDoorWidthHeightM": [
+        1.42,
+        2.31
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.west-inns-a.2": {
+      "family": "shops",
+      "boxM": [
+        -68.95817,
+        1.63227,
+        160.5,
+        -60.37484,
+        11.73855,
+        173.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.7257,
+        4.7685,
+        7.2222
+      ],
+      "closedDoorWidthHeightM": [
+        1.42,
+        2.31
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.west-inns-b.0": {
+      "family": "shops",
+      "boxM": [
+        -91.62516,
+        1.66438,
+        188.5,
+        -83.04183,
+        13.47566,
+        202.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        5.6729,
+        4.7685,
+        7.7778
+      ],
+      "closedDoorWidthHeightM": [
+        1.42,
+        2.31
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.west-inns-b.1": {
+      "family": "shops",
+      "boxM": [
+        -80.29166,
+        1.97952,
+        189.20001,
+        -71.70834,
+        12.5608,
+        202.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.9896,
+        4.7685,
+        7.3889
+      ],
+      "closedDoorWidthHeightM": [
+        1.42,
+        2.31
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.west-inns-b.2": {
+      "family": "shops",
+      "boxM": [
+        -68.95817,
+        2.2889,
+        189.89999,
+        -60.37484,
+        11.78018,
+        202.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.384,
+        4.7685,
+        7.0
+      ],
+      "closedDoorWidthHeightM": [
+        1.42,
+        2.31
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.west-guild.0": {
+      "family": "shops",
+      "boxM": [
+        -32.625,
+        2.22824,
+        159.89999,
+        -23.375,
+        13.49639,
+        178.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        5.3712,
+        5.1389,
+        10.3333
+      ],
+      "closedDoorWidthHeightM": [
+        1.42,
+        2.31
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.west-guild.1": {
+      "family": "shops",
+      "boxM": [
+        -20.625,
+        2.20618,
+        158.5,
+        -11.375,
+        12.38433,
+        178.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.7656,
+        5.1389,
+        11.1111
+      ],
+      "closedDoorWidthHeightM": [
+        1.42,
+        2.31
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.east-guild.0": {
+      "family": "shops",
+      "boxM": [
+        34.375,
+        1.66437,
+        185.20001,
+        43.125,
+        12.26362,
+        201.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.9996,
+        4.8611,
+        9.0556
+      ],
+      "closedDoorWidthHeightM": [
+        1.42,
+        2.31
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.east-guild.1": {
+      "family": "shops",
+      "boxM": [
+        45.875,
+        1.39236,
+        185.89999,
+        54.625,
+        10.90161,
+        201.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.394,
+        4.8611,
+        8.6667
+      ],
+      "closedDoorWidthHeightM": [
+        1.42,
+        2.31
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.east-residential-a.0": {
+      "family": "dwellings",
+      "boxM": [
+        78.375,
+        0.12541,
+        159.5,
+        93.625,
+        10.57629,
+        175.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.9172,
+        8.4722,
+        8.8889
+      ],
+      "closedDoorWidthHeightM": [
+        1.3,
+        2.25
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.east-residential-b.0": {
+      "family": "dwellings",
+      "boxM": [
+        78.375,
+        1.07942,
+        190.89999,
+        93.625,
+        10.9153,
+        202.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.5755,
+        8.4722,
+        6.4444
+      ],
+      "closedDoorWidthHeightM": [
+        1.3,
+        2.25
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.east-warehouses-a.0": {
+      "family": "warehouses",
+      "boxM": [
+        118.375,
+        0.48101,
+        159.20001,
+        131.625,
+        9.03654,
+        174.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        3.8642,
+        7.3611,
+        8.5
+      ],
+      "closedDoorWidthHeightM": [
+        2.8,
+        2.58
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.east-warehouses-a.1": {
+      "family": "warehouses",
+      "boxM": [
+        134.375,
+        0.83945,
+        158.5,
+        147.625,
+        12.32997,
+        174.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        5.4947,
+        7.3611,
+        8.8889
+      ],
+      "closedDoorWidthHeightM": [
+        2.8,
+        2.58
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.east-warehouses-a.2": {
+      "family": "warehouses",
+      "boxM": [
+        150.375,
+        1.218,
+        159.20001,
+        163.625,
+        11.47853,
+        174.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.8114,
+        7.3611,
+        8.5
+      ],
+      "closedDoorWidthHeightM": [
+        2.8,
+        2.58
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.east-warehouses-b.0": {
+      "family": "warehouses",
+      "boxM": [
+        118.375,
+        1.44692,
+        188.5,
+        130.625,
+        9.31375,
+        202.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        3.4816,
+        6.8056,
+        7.7778
+      ],
+      "closedDoorWidthHeightM": [
+        2.8,
+        2.58
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.east-warehouses-b.1": {
+      "family": "warehouses",
+      "boxM": [
+        133.375,
+        1.72923,
+        189.89999,
+        145.625,
+        12.53106,
+        202.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        5.1121,
+        6.8056,
+        7.0
+      ],
+      "closedDoorWidthHeightM": [
+        2.8,
+        2.58
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.east-warehouses-b.2": {
+      "family": "warehouses",
+      "boxM": [
+        148.375,
+        1.90775,
+        188.5,
+        160.625,
+        11.61958,
+        202.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.5066,
+        6.8056,
+        7.7778
+      ],
+      "closedDoorWidthHeightM": [
+        2.8,
+        2.58
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.garden-homes.0": {
+      "family": "dwellings",
+      "boxM": [
+        -90.62516,
+        2.12836,
+        230.5,
+        -82.04183,
+        13.6609,
+        247.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        5.5181,
+        4.7685,
+        9.4444
+      ],
+      "closedDoorWidthHeightM": [
+        1.3,
+        2.25
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.garden-homes.1": {
+      "family": "dwellings",
+      "boxM": [
+        -79.29166,
+        2.41075,
+        231.20001,
+        -70.70834,
+        12.71329,
+        247.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.8347,
+        4.7685,
+        9.0556
+      ],
+      "closedDoorWidthHeightM": [
+        1.3,
+        2.25
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.garden-homes.2": {
+      "family": "dwellings",
+      "boxM": [
+        -67.95818,
+        2.65269,
+        231.89999,
+        -59.37484,
+        11.86523,
+        247.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.2292,
+        4.7685,
+        8.6667
+      ],
+      "closedDoorWidthHeightM": [
+        1.3,
+        2.25
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.north-market-west.0": {
+      "family": "shops",
+      "boxM": [
+        -34.62484,
+        2.91749,
+        233.89999,
+        -24.70817,
+        14.25751,
+        251.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        5.4111,
+        5.5093,
+        9.7778
+      ],
+      "closedDoorWidthHeightM": [
+        1.42,
+        2.31
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.north-market-west.1": {
+      "family": "shops",
+      "boxM": [
+        -21.95833,
+        2.8315,
+        232.5,
+        -12.04167,
+        13.08152,
+        251.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.8056,
+        5.5093,
+        10.5556
+      ],
+      "closedDoorWidthHeightM": [
+        1.42,
+        2.31
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.north-market-west.2": {
+      "family": "shops",
+      "boxM": [
+        -9.29183,
+        2.66254,
+        233.20001,
+        0.62484,
+        11.68256,
+        251.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.1222,
+        5.5093,
+        10.1667
+      ],
+      "closedDoorWidthHeightM": [
+        1.42,
+        2.31
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.north-market-east.0": {
+      "family": "shops",
+      "boxM": [
+        33.375,
+        2.05618,
+        233.20001,
+        42.125,
+        12.65543,
+        251.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.9996,
+        4.8611,
+        10.1667
+      ],
+      "closedDoorWidthHeightM": [
+        1.42,
+        2.31
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.north-market-east.1": {
+      "family": "shops",
+      "boxM": [
+        44.875,
+        2.00017,
+        233.89999,
+        53.625,
+        11.50942,
+        251.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.394,
+        4.8611,
+        9.7778
+      ],
+      "closedDoorWidthHeightM": [
+        1.42,
+        2.31
+      ],
+      "frontToward": "north",
+      "enterable": false
+    },
+    "SiegeTest.canal-stores.0": {
+      "family": "warehouses",
+      "boxM": [
+        78.375,
+        2.35072,
+        232.5,
+        93.625,
+        12.28364,
+        249.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.6294,
+        8.4722,
+        9.4444
+      ],
+      "closedDoorWidthHeightM": [
+        2.8,
+        2.58
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.water-warehouses.0": {
+      "family": "warehouses",
+      "boxM": [
+        119.37533,
+        3.16224,
+        231.89999,
+        129.95865,
+        12.13623,
+        247.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.0967,
+        5.8796,
+        8.6667
+      ],
+      "closedDoorWidthHeightM": [
+        2.8,
+        2.58
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.water-warehouses.1": {
+      "family": "warehouses",
+      "boxM": [
+        132.70833,
+        3.35359,
+        230.5,
+        143.29167,
+        11.09758,
+        247.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        3.4133,
+        5.8796,
+        9.4444
+      ],
+      "closedDoorWidthHeightM": [
+        2.8,
+        2.58
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.water-warehouses.2": {
+      "family": "warehouses",
+      "boxM": [
+        146.04134,
+        3.47413,
+        231.89999,
+        156.62468,
+        14.15312,
+        247.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        5.0439,
+        5.8796,
+        8.6667
+      ],
+      "closedDoorWidthHeightM": [
+        2.8,
+        2.58
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.hall-close.0": {
+      "family": "dwellings",
+      "boxM": [
+        -91.625,
+        3.25763,
+        282.20001,
+        -81.375,
+        12.01101,
+        293.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        3.9741,
+        5.6944,
+        6.2778
+      ],
+      "closedDoorWidthHeightM": [
+        1.3,
+        2.25
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.hall-close.1": {
+      "family": "dwellings",
+      "boxM": [
+        -78.625,
+        3.33674,
+        281.5,
+        -68.375,
+        15.0251,
+        293.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        5.6046,
+        5.6944,
+        6.6667
+      ],
+      "closedDoorWidthHeightM": [
+        1.3,
+        2.25
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.hall-close.2": {
+      "family": "dwellings",
+      "boxM": [
+        -65.625,
+        3.32592,
+        282.20001,
+        -55.375,
+        13.7843,
+        293.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        4.9213,
+        5.6944,
+        6.2778
+      ],
+      "closedDoorWidthHeightM": [
+        1.3,
+        2.25
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.north-terrace-west.0": {
+      "family": "dwellings",
+      "boxM": [
+        34.375,
+        1.62586,
+        282.5,
+        45.625,
+        9.85773,
+        296.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        3.6844,
+        6.25,
+        7.7778
+      ],
+      "closedDoorWidthHeightM": [
+        1.3,
+        2.25
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.north-terrace-west.1": {
+      "family": "dwellings",
+      "boxM": [
+        48.375,
+        1.72344,
+        283.90002,
+        59.625,
+        12.89032,
+        296.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        5.3149,
+        6.25,
+        7.0
+      ],
+      "closedDoorWidthHeightM": [
+        1.3,
+        2.25
+      ],
+      "frontToward": "south",
+      "enterable": false
+    },
+    "SiegeTest.north-terrace-east.0": {
+      "family": "dwellings",
+      "boxM": [
+        73.375,
+        2.25543,
+        282.5,
+        86.625,
+        14.22431,
+        296.5
+      ],
+      "aboveGradeHwdInPlayerHeights": [
+        5.7605,
+        7.3611,
+        7.7778
+      ],
+      "closedDoorWidthHeightM": [
+        1.3,
+        2.25
+      ],
+      "frontToward": "south",
+      "enterable": false
+    }
+  }
+}

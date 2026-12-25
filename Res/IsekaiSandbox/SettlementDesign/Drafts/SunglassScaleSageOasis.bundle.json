@@ -1,0 +1,595 @@
+{
+  "schema": "ai.native.room_sketch_bundle.v0.1",
+  "sketch": {
+    "schema": "ai.native.room_sketch.v0.6",
+    "id": "isekai-sunglass-study-v1-water-and-sand",
+    "title": "日璃鳞贤绿洲 · 饮水与制灯",
+    "revision": 0,
+    "units": "meters",
+    "history": [],
+    "levels": [
+      {
+        "id": "l-ground",
+        "name": "草案相对地面",
+        "elevationMeters": 0.3
+      }
+    ],
+    "rooms": [
+      {
+        "id": "r-watergate",
+        "name": "驼队水门",
+        "purpose": "热地行旅看到水柱，短暂停留或直接返程。",
+        "x": -17,
+        "y": 1,
+        "w": 12,
+        "h": 12,
+        "levelId": "l-ground",
+        "environment": "outdoor"
+      },
+      {
+        "id": "r-pool",
+        "name": "环池水庭",
+        "purpose": "区分取水侧和通行侧，避免在水池上铺行走路径。",
+        "x": -20,
+        "y": -13,
+        "w": 16,
+        "h": 14,
+        "levelId": "l-ground",
+        "environment": "outdoor"
+      },
+      {
+        "id": "r-shade",
+        "name": "遮荫货街",
+        "purpose": "沿荫棚抵达制灯工坊，无需进入议会。",
+        "x": -4,
+        "y": -5,
+        "w": 12,
+        "h": 10,
+        "levelId": "l-ground",
+        "environment": "outdoor"
+      },
+      {
+        "id": "r-glass",
+        "name": "蜃灯玻璃坊",
+        "purpose": "从日砂到蜃灯是专门的生产活动。",
+        "x": 8,
+        "y": -6,
+        "w": 12,
+        "h": 9,
+        "levelId": "l-ground",
+        "environment": "indoor"
+      }
+    ],
+    "doors": [
+      {
+        "id": "d-watergate-pool",
+        "roomId": "r-watergate",
+        "otherRoomId": "r-pool",
+        "side": "north",
+        "at": 0.5,
+        "width": 4
+      },
+      {
+        "id": "d-pool-shade",
+        "roomId": "r-pool",
+        "otherRoomId": "r-shade",
+        "side": "east",
+        "at": 0.7857142857142857,
+        "width": 3.2
+      },
+      {
+        "id": "d-shade-glass",
+        "roomId": "r-shade",
+        "otherRoomId": "r-glass",
+        "side": "east",
+        "at": 0.4,
+        "width": 2.4
+      }
+    ],
+    "startRoomId": "r-watergate",
+    "goalRoomId": "r-glass",
+    "verticalConnections": [],
+    "floorVoids": [],
+    "outdoorRegion": {
+      "schema": "ai.native.outdoor_region.v1",
+      "id": "isekai-sunglass-study-v1-water-and-sand-exterior",
+      "revision": 0,
+      "name": "水柱荫市",
+      "prompt": "补给与制灯短巷。先找到水和遮荫，再选择补给商路还是追踪砂料制灯；议会不在普通补给的必经路上。",
+      "strokes": [
+        {
+          "radiusMeters": 24,
+          "points": [
+            [
+              -6,
+              -12
+            ],
+            [
+              6,
+              -12
+            ]
+          ]
+        },
+        {
+          "radiusMeters": 24,
+          "points": [
+            [
+              -6,
+              -1
+            ],
+            [
+              6,
+              -1
+            ]
+          ]
+        }
+      ]
+    },
+    "outdoorConnections": {
+      "schema": "ai.native.outdoor_connections.v1",
+      "authoringId": "fc4aa910-6984-b88d-a43a-0f87d770b7c6",
+      "terrainPortals": [
+        {
+          "id": "outer-approach",
+          "kind": "terrain_threshold",
+          "roomId": "r-watergate",
+          "edgeIndex": 2,
+          "at": 0.5,
+          "width": 3.6,
+          "roadId": "arrival-road",
+          "padId": "outer-approach-pad"
+        }
+      ],
+      "terrainRoads": [
+        {
+          "id": "arrival-road",
+          "terrainPortalId": "outer-approach",
+          "widthMeters": 3,
+          "polyline": [
+            [
+              -17,
+              -26
+            ],
+            [
+              -17,
+              -21
+            ],
+            [
+              -11,
+              -17.5
+            ],
+            [
+              -11,
+              -13
+            ]
+          ]
+        }
+      ],
+      "terrainJunctions": [],
+      "primaryTerrainPortalId": "outer-approach",
+      "targetRoomId": "r-glass"
+    }
+  },
+  "graph": {
+    "schema": "ai.native.room_sketch_design_graph.v0.1",
+    "source": {
+      "schema": "ai.native.room_sketch.v0.6",
+      "documentId": "isekai-sunglass-study-v1-water-and-sand",
+      "revision": 0,
+      "kind": "structured_room_canvas"
+    },
+    "spaces": [
+      {
+        "id": "r-watergate",
+        "name": "驼队水门",
+        "purpose": "热地行旅看到水柱，短暂停留或直接返程。",
+        "environment": "outdoor",
+        "sketchBounds": {
+          "x": -17,
+          "y": 1,
+          "width": 12,
+          "depth": 12
+        },
+        "intentOwner": "developer"
+      },
+      {
+        "id": "r-pool",
+        "name": "环池水庭",
+        "purpose": "区分取水侧和通行侧，避免在水池上铺行走路径。",
+        "environment": "outdoor",
+        "sketchBounds": {
+          "x": -20,
+          "y": -13,
+          "width": 16,
+          "depth": 14
+        },
+        "intentOwner": "developer"
+      },
+      {
+        "id": "r-shade",
+        "name": "遮荫货街",
+        "purpose": "沿荫棚抵达制灯工坊，无需进入议会。",
+        "environment": "outdoor",
+        "sketchBounds": {
+          "x": -4,
+          "y": -5,
+          "width": 12,
+          "depth": 10
+        },
+        "intentOwner": "developer"
+      },
+      {
+        "id": "r-glass",
+        "name": "蜃灯玻璃坊",
+        "purpose": "从日砂到蜃灯是专门的生产活动。",
+        "environment": "indoor",
+        "sketchBounds": {
+          "x": 8,
+          "y": -6,
+          "width": 12,
+          "depth": 9
+        },
+        "intentOwner": "developer"
+      }
+    ],
+    "portals": [
+      {
+        "id": "d-watergate-pool",
+        "roomId": "r-watergate",
+        "otherRoomId": "r-pool",
+        "side": "north",
+        "at": 0.5,
+        "width": 4
+      },
+      {
+        "id": "d-pool-shade",
+        "roomId": "r-pool",
+        "otherRoomId": "r-shade",
+        "side": "east",
+        "at": 0.7857142857142857,
+        "width": 3.2
+      },
+      {
+        "id": "d-shade-glass",
+        "roomId": "r-shade",
+        "otherRoomId": "r-glass",
+        "side": "east",
+        "at": 0.4,
+        "width": 2.4
+      }
+    ],
+    "levels": [
+      {
+        "id": "l-ground",
+        "name": "草案相对地面",
+        "elevationMeters": 0.3
+      }
+    ],
+    "verticalConnections": [],
+    "floorVoids": [],
+    "spaceLevels": [
+      {
+        "roomId": "r-watergate",
+        "levelId": "l-ground"
+      },
+      {
+        "roomId": "r-pool",
+        "levelId": "l-ground"
+      },
+      {
+        "roomId": "r-shade",
+        "levelId": "l-ground"
+      },
+      {
+        "roomId": "r-glass",
+        "levelId": "l-ground"
+      }
+    ],
+    "nativeCompilationStatus": "vertical_runtime_lowering_pending",
+    "startRoomId": "r-watergate",
+    "goalRoomId": "r-glass",
+    "findings": [],
+    "routeTestGoalStatus": "specified_not_runtime_verified",
+    "interpretation": {
+      "policyId": "same_level_only_v0.5",
+      "sourceRevision": 0,
+      "requiresAcceptance": false,
+      "canApply": false,
+      "changes": [],
+      "proposedSpaces": [
+        {
+          "id": "r-watergate",
+          "name": "驼队水门",
+          "purpose": "热地行旅看到水柱，短暂停留或直接返程。",
+          "x": -17,
+          "y": 1,
+          "w": 12,
+          "h": 12,
+          "levelId": "l-ground",
+          "environment": "outdoor"
+        },
+        {
+          "id": "r-pool",
+          "name": "环池水庭",
+          "purpose": "区分取水侧和通行侧，避免在水池上铺行走路径。",
+          "x": -20,
+          "y": -13,
+          "w": 16,
+          "h": 14,
+          "levelId": "l-ground",
+          "environment": "outdoor"
+        },
+        {
+          "id": "r-shade",
+          "name": "遮荫货街",
+          "purpose": "沿荫棚抵达制灯工坊，无需进入议会。",
+          "x": -4,
+          "y": -5,
+          "w": 12,
+          "h": 10,
+          "levelId": "l-ground",
+          "environment": "outdoor"
+        },
+        {
+          "id": "r-glass",
+          "name": "蜃灯玻璃坊",
+          "purpose": "从日砂到蜃灯是专门的生产活动。",
+          "x": 8,
+          "y": -6,
+          "w": 12,
+          "h": 9,
+          "levelId": "l-ground",
+          "environment": "indoor"
+        }
+      ],
+      "proposedPortals": [
+        {
+          "id": "d-watergate-pool",
+          "roomId": "r-watergate",
+          "otherRoomId": "r-pool",
+          "side": "north",
+          "at": 0.5,
+          "width": 4
+        },
+        {
+          "id": "d-pool-shade",
+          "roomId": "r-pool",
+          "otherRoomId": "r-shade",
+          "side": "east",
+          "at": 0.7857142857142857,
+          "width": 3.2
+        },
+        {
+          "id": "d-shade-glass",
+          "roomId": "r-shade",
+          "otherRoomId": "r-glass",
+          "side": "east",
+          "at": 0.4,
+          "width": 2.4
+        }
+      ]
+    },
+    "doorMergeProposal": {
+      "requiresAcceptance": false,
+      "groups": []
+    },
+    "status": "authoring_ready_pending_native",
+    "runtimeVerified": false,
+    "actorPlaytestAuthorized": false
+  },
+  "constructionPlan": null,
+  "roomThemeRequest": {
+    "schema": "ai.native.room_theme_request.v0.2",
+    "status": "authoring_input_only",
+    "source": {
+      "mapId": "isekai-sunglass-study-v1-water-and-sand",
+      "units": "meters",
+      "coordinateConvention": "sketch_x_right_y_down_to_world_x_right_z_negative",
+      "rooms": [
+        {
+          "roomId": "r-watergate",
+          "name": "驼队水门",
+          "levelId": "l-ground",
+          "environment": "outdoor",
+          "promptUnits": [
+            {
+              "id": "r-watergate/purpose",
+              "text": "热地行旅看到水柱，短暂停留或直接返程。"
+            }
+          ],
+          "outline": [
+            [
+              -17,
+              1
+            ],
+            [
+              -5,
+              1
+            ],
+            [
+              -5,
+              13
+            ],
+            [
+              -17,
+              13
+            ]
+          ],
+          "grossAreaM2": 144,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-watergate-pool"
+          ]
+        },
+        {
+          "roomId": "r-pool",
+          "name": "环池水庭",
+          "levelId": "l-ground",
+          "environment": "outdoor",
+          "promptUnits": [
+            {
+              "id": "r-pool/purpose",
+              "text": "区分取水侧和通行侧，避免在水池上铺行走路径。"
+            }
+          ],
+          "outline": [
+            [
+              -20,
+              -13
+            ],
+            [
+              -4,
+              -13
+            ],
+            [
+              -4,
+              1
+            ],
+            [
+              -20,
+              1
+            ]
+          ],
+          "grossAreaM2": 224,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-watergate-pool",
+            "d-pool-shade"
+          ]
+        },
+        {
+          "roomId": "r-shade",
+          "name": "遮荫货街",
+          "levelId": "l-ground",
+          "environment": "outdoor",
+          "promptUnits": [
+            {
+              "id": "r-shade/purpose",
+              "text": "沿荫棚抵达制灯工坊，无需进入议会。"
+            }
+          ],
+          "outline": [
+            [
+              -4,
+              -5
+            ],
+            [
+              8,
+              -5
+            ],
+            [
+              8,
+              5
+            ],
+            [
+              -4,
+              5
+            ]
+          ],
+          "grossAreaM2": 120,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-pool-shade",
+            "d-shade-glass"
+          ]
+        },
+        {
+          "roomId": "r-glass",
+          "name": "蜃灯玻璃坊",
+          "levelId": "l-ground",
+          "environment": "indoor",
+          "promptUnits": [
+            {
+              "id": "r-glass/purpose",
+              "text": "从日砂到蜃灯是专门的生产活动。"
+            }
+          ],
+          "outline": [
+            [
+              8,
+              -6
+            ],
+            [
+              20,
+              -6
+            ],
+            [
+              20,
+              3
+            ],
+            [
+              8,
+              3
+            ]
+          ],
+          "grossAreaM2": 108,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-shade-glass"
+          ]
+        }
+      ],
+      "doors": [
+        {
+          "id": "d-watergate-pool",
+          "roomId": "r-watergate",
+          "otherRoomId": "r-pool",
+          "side": "north",
+          "at": 0.5,
+          "width": 4
+        },
+        {
+          "id": "d-pool-shade",
+          "roomId": "r-pool",
+          "otherRoomId": "r-shade",
+          "side": "east",
+          "at": 0.7857142857142857,
+          "width": 3.2
+        },
+        {
+          "id": "d-shade-glass",
+          "roomId": "r-shade",
+          "otherRoomId": "r-glass",
+          "side": "east",
+          "at": 0.4,
+          "width": 2.4
+        }
+      ],
+      "levels": [
+        {
+          "id": "l-ground",
+          "name": "草案相对地面",
+          "elevationMeters": 0.3
+        }
+      ],
+      "verticalConnections": [],
+      "floorVoids": [],
+      "startRoomId": "r-watergate",
+      "goalRoomId": "r-glass"
+    },
+    "roomsWithPrompt": 4,
+    "missingPromptRoomIds": [],
+    "activityIntent": {
+      "schema": "ai.native.purpose_outcome_intent.v1",
+      "status": "not_requested",
+      "mapId": "isekai-sunglass-study-v1-water-and-sand",
+      "sourceRevision": 0,
+      "intent": null,
+      "findings": [],
+      "runtimeVerified": false,
+      "actorPlaytestAuthorized": false
+    },
+    "areaMeaning": "gross_outline_not_usable_area",
+    "derivedDataPolicy": "recompute_from_sketch_on_import",
+    "designGenerated": false,
+    "runtimeVerified": false,
+    "actorPlaytestAuthorized": false
+  },
+  "derivedDataPolicy": "recompute_from_sketch_on_import",
+  "runtimeVerified": false,
+  "actorPlaytestAuthorized": false
+}

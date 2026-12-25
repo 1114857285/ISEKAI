@@ -1,0 +1,170 @@
+DX12_ANIMATION_CLIP_BINDINGS 1
+
+# Explicit runtime clip binding table.
+# Mature engines bind state/action nodes to authored clips; this file keeps us
+# from guessing imported animation.name values such as Armature|mixamo.com|Layer0.
+#
+# Format:
+# bind <Key> clip "<runtime clip/file stem>" blend <seconds> speed <playback> loop <0/1>
+#
+# External GLB clips use the source file stem as the primary runtime key.
+
+bind Player.Idle clip "AS_UE5_MF_Idle" blend 0.16 speed 1.0 loop 1
+bind Player.Walk clip "AS_UE5_MM_Walk_Fwd" blend 0.16 speed 1.0 loop 1
+bind Player.Run clip "AS_UE5_MM_Run_Fwd" blend 0.14 speed 1.0 loop 1
+bind Player.Jump clip "AS_UE5_MM_Jump" blend 0.10 speed 1.0 loop 0
+bind Player.Fall clip "AS_UE5_MM_Fall_Loop" blend 0.10 speed 1.0 loop 1
+bind Player.Land clip "AS_UE5_MM_Land" blend 0.08 speed 1.0 loop 0
+
+bind Player.Light1 clip "Anim_KA_Combat_OHSword01_Combo1" blend 0.07 speed 1.0 loop 0
+bind Player.Light2 clip "Anim_KA_Combat_OHSword01_Combo2" blend 0.07 speed 1.0 loop 0
+bind Player.Light3 clip "Anim_KA_Combat_OHSword01_Combo3" blend 0.08 speed 1.0 loop 0
+bind Player.Light4 clip "Anim_KA_Combat_OHSword01_Combo4" blend 0.08 speed 1.0 loop 0
+bind Player.Heavy clip "Anim_KA_Combat_OHSword01_ComboAll" blend 0.10 speed 1.0 loop 0
+bind Player.EnemyDashSlash clip "great sword slide attack" blend 0.05 speed 1.12 loop 0
+bind Player.EnemySweep clip "great sword slash 4" blend 0.07 speed 1.08 loop 0
+bind Player.EnemyGroundSlam clip "great sword jump attack" blend 0.08 speed 1.0 loop 0
+bind Player.EnemyWhirlwind clip "great sword high spin attack" blend 0.06 speed 1.0 loop 0
+bind Player.EnemyRetreatSlash clip "great sword slash 5" blend 0.05 speed 1.10 loop 0
+
+bind Player.Dodge.Forward clip "Dodge_F_Anim" blend 0.04 speed 1.0 loop 0
+bind Player.Dodge.ForwardLeft clip "Dodge_F_Anim" blend 0.04 speed 1.0 loop 0
+bind Player.Dodge.ForwardRight clip "Dodge_F_Anim" blend 0.04 speed 1.0 loop 0
+bind Player.Dodge.Back clip "Dodge_B_Anim" blend 0.04 speed 1.0 loop 0
+bind Player.Dodge.BackLeft clip "Dodge_B_Anim" blend 0.04 speed 1.0 loop 0
+bind Player.Dodge.BackRight clip "Dodge_B_Anim" blend 0.04 speed 1.0 loop 0
+bind Player.Dodge.Left clip "Dodge_R_Anim" blend 0.04 speed 1.0 loop 0
+bind Player.Dodge.Right clip "Dodge_L_Anim" blend 0.04 speed 1.0 loop 0
+
+bind Player.LockOn.Forward clip "Run_F_Anim" blend 0.18 speed 1.0 loop 1
+bind Player.LockOn.ForwardLeft clip "Run_F_R_Anim" blend 0.18 speed 1.0 loop 1
+bind Player.LockOn.ForwardRight clip "Run_F_L_Anim" blend 0.18 speed 1.0 loop 1
+bind Player.LockOn.Left clip "Run_L_Anim" blend 0.18 speed 1.0 loop 1
+bind Player.LockOn.Right clip "Run_R_Anim" blend 0.18 speed 1.0 loop 1
+bind Player.LockOn.Back clip "Run_B_Anim" blend 0.18 speed 1.0 loop 1
+bind Player.LockOn.BackLeft clip "Run_B_R_Anim" blend 0.18 speed 1.0 loop 1
+bind Player.LockOn.BackRight clip "Run_B_L_Anim" blend 0.18 speed 1.0 loop 1
+
+bind Enemy.Idle clip "mutant breathing idle" blend 0.16 speed 1.0 loop 1
+bind Enemy.Walk clip "mutant walking" blend 0.16 speed 1.0 loop 1
+bind Enemy.Run clip "mutant run" blend 0.14 speed 1.0 loop 1
+bind Enemy.EnemyAttack clip "mutant swiping" blend 0.10 speed 1.85 loop 0
+bind Enemy.EnemySweep clip "mutant swiping" blend 0.10 speed 1.32 loop 0
+bind Enemy.EnemyPunch clip "mutant punch" blend 0.08 speed 1.03 loop 0
+bind Enemy.EnemyJumpAttack clip "mutant jump attack" blend 0.12 speed 1.58 loop 0
+bind Enemy.HitReact clip "mutant flexing muscles" blend 0.06 speed 1.15 loop 0
+bind Enemy.Dead clip "mutant dying" blend 0.12 speed 1.0 loop 0
+
+bind Archer.Idle clip "standing idle 01" blend 0.16 speed 1.0 loop 1
+bind Archer.Walk clip "standing aim walk forward" blend 0.18 speed 1.0 loop 1
+bind Archer.Run clip "standing run forward" blend 0.16 speed 1.0 loop 1
+bind Archer.EnemyShoot clip "standing aim recoil" blend 0.08 speed 1.0 loop 0
+bind Archer.HitReact clip "standing react small from front" blend 0.06 speed 1.0 loop 0
+bind Archer.Dead clip "standing death backward 01" blend 0.12 speed 1.0 loop 0
+
+# CubeRig action identity and source-clip contact windows (seconds).
+# Both player and crowd CubeRig samplers consume these keys. comboIndex never
+# promotes a normal strike to a special move. Specials require their action ID.
+# Contact intervals are editable first-pass proxies around baked hand-speed
+# Impact markers, NOT artist-reviewed sword-contact annotations. Spin covers
+# its sustained sweep. Kick/punch retain linear timing pending pose review.
+# Validate contactBegin < contactEnd <= clip duration before accepting a row.
+
+# Generic combat-footwork takes, sampled in place by CubeRig. A role can
+# override any direction with its own CubeRig.<Role>.Dodge.<Direction> binding.
+bind CubeRig.Shared.Dodge.Forward clip "Res/Gameplay/CubeRig/Clips/archer/standing_dodge_forward.cuberigclip" blend 0.06 speed 1.0 loop 0
+bind CubeRig.Shared.Dodge.Back clip "Res/Gameplay/CubeRig/Library/Clips/pro_longbow_pack/standing_dodge_backward.cuberigclip" blend 0.06 speed 1.0 loop 0
+bind CubeRig.Shared.Dodge.Left clip "Res/Gameplay/CubeRig/Library/Clips/pro_longbow_pack/standing_dodge_left.cuberigclip" blend 0.06 speed 1.0 loop 0
+bind CubeRig.Shared.Dodge.Right clip "Res/Gameplay/CubeRig/Library/Clips/pro_longbow_pack/standing_dodge_right.cuberigclip" blend 0.06 speed 1.0 loop 0
+bind CubeRig.SwordShield.Light1 clip "Res/Gameplay/CubeRig/Clips/sword_shield/sword_and_shield_slash.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.5333333 contactEnd 0.6666667
+bind CubeRig.SwordShield.Light2 clip "Res/Gameplay/CubeRig/Clips/sword_shield/sword_and_shield_slash_3.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.7666667 contactEnd 0.9000000
+bind CubeRig.SwordShield.Light3 clip "Res/Gameplay/CubeRig/Clips/sword_shield/sword_and_shield_attack_4.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.3666667 contactEnd 0.5000000
+bind CubeRig.SwordShield.Light4 clip "Res/Gameplay/CubeRig/Clips/sword_shield/sword_and_shield_slash.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.5333333 contactEnd 0.6666667
+bind CubeRig.SwordShield.Heavy clip "Res/Gameplay/CubeRig/Clips/sword_shield/sword_and_shield_slash_3.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.7666667 contactEnd 0.9000000
+bind CubeRig.SwordShield.SwordThrust clip "Res/Gameplay/CubeRig/Clips/sword_shield/sword_and_shield_attack_4.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.44 contactEnd 0.50
+bind CubeRig.SwordShield.ShieldShove clip "Res/Gameplay/CubeRig/Clips/sword_shield/sword_and_shield_block.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.265 contactEnd 0.405
+bind CubeRig.SwordShield.EnemyAttack clip "Res/Gameplay/CubeRig/Clips/sword_shield/sword_and_shield_slash.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.5333333 contactEnd 0.6666667
+bind CubeRig.SwordShield.EnemySweep clip "Res/Gameplay/CubeRig/Clips/sword_shield/sword_and_shield_slash_4.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 1.2333333 contactEnd 1.3666667
+bind CubeRig.SwordShield.EnemyPunch clip "Res/Gameplay/CubeRig/Clips/sword_shield/sword_and_shield_kick.cuberigclip" blend 0.06 speed 1.0 loop 0
+bind CubeRig.SwordShield.EnemyJumpAttack clip "Res/Gameplay/CubeRig/Clips/great_sword/great_sword_jump_attack.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.9666667 contactEnd 1.1000000
+bind CubeRig.SwordShield.EnemyDashSlash clip "Res/Gameplay/CubeRig/Clips/great_sword/great_sword_slide_attack.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 1.4333333 contactEnd 1.5666667
+bind CubeRig.SwordShield.EnemyGroundSlam clip "Res/Gameplay/CubeRig/Clips/great_sword/great_sword_jump_attack.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.9666667 contactEnd 1.1000000
+bind CubeRig.SwordShield.EnemyWhirlwind clip "Res/Gameplay/CubeRig/Clips/great_sword/great_sword_high_spin_attack.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.6666667 contactEnd 1.3666667
+bind CubeRig.SwordShield.EnemyRetreatSlash clip "Res/Gameplay/CubeRig/Clips/great_sword/great_sword_slash_5.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.2000000 contactEnd 0.3333333
+bind CubeRig.SwordShield.EnemyShoot clip "Res/Gameplay/CubeRig/Clips/archer/standing_aim_recoil.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.1725491 contactEnd 0.2392157
+bind CubeRig.SwordShield.PlayerShoot clip "Res/Gameplay/CubeRig/Clips/archer/standing_aim_recoil.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.1725491 contactEnd 0.2392157
+bind CubeRig.SwordShield.Dodge clip "Res/Gameplay/CubeRig/Clips/archer/standing_dodge_forward.cuberigclip" blend 0.06 speed 1.0 loop 0
+bind CubeRig.SwordShield.HitReact clip "Res/Gameplay/CubeRig/Clips/archer/standing_react_small_from_front.cuberigclip" blend 0.06 speed 1.0 loop 0
+bind CubeRig.SwordShield.Dead clip "Res/Gameplay/CubeRig/Clips/sword_shield/sword_and_shield_death.cuberigclip" blend 0.06 speed 1.0 loop 0
+
+bind CubeRig.GreatSword.Light1 clip "Res/Gameplay/CubeRig/Clips/great_sword/great_sword_slash.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.5000000 contactEnd 0.6333333
+bind CubeRig.GreatSword.Light2 clip "Res/Gameplay/CubeRig/Clips/great_sword/great_sword_attack.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.4000000 contactEnd 0.5333333
+bind CubeRig.GreatSword.Light3 clip "Res/Gameplay/CubeRig/Clips/great_sword/great_sword_slash_3.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.7333333 contactEnd 0.8666667
+bind CubeRig.GreatSword.Light4 clip "Res/Gameplay/CubeRig/Clips/great_sword/great_sword_attack.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.4000000 contactEnd 0.5333333
+bind CubeRig.GreatSword.Heavy clip "Res/Gameplay/CubeRig/Clips/great_sword/great_sword_slash_3.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.7333333 contactEnd 0.8666667
+bind CubeRig.GreatSword.EnemyAttack clip "Res/Gameplay/CubeRig/Clips/great_sword/great_sword_attack.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.4000000 contactEnd 0.5333333
+bind CubeRig.GreatSword.EnemySweep clip "Res/Gameplay/CubeRig/Clips/great_sword/great_sword_slash_4.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.6666667 contactEnd 0.8000000
+bind CubeRig.GreatSword.EnemyPunch clip "Res/Gameplay/CubeRig/Clips/sword_shield/sword_and_shield_kick.cuberigclip" blend 0.06 speed 1.0 loop 0
+bind CubeRig.GreatSword.EnemyJumpAttack clip "Res/Gameplay/CubeRig/Clips/great_sword/great_sword_jump_attack.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.9666667 contactEnd 1.1000000
+bind CubeRig.GreatSword.EnemyDashSlash clip "Res/Gameplay/CubeRig/Clips/great_sword/great_sword_slide_attack.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 1.4333333 contactEnd 1.5666667
+bind CubeRig.GreatSword.EnemyGroundSlam clip "Res/Gameplay/CubeRig/Clips/great_sword/great_sword_jump_attack.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.9666667 contactEnd 1.1000000
+bind CubeRig.GreatSword.EnemyWhirlwind clip "Res/Gameplay/CubeRig/Clips/great_sword/great_sword_high_spin_attack.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.6666667 contactEnd 1.3666667
+bind CubeRig.GreatSword.EnemyRetreatSlash clip "Res/Gameplay/CubeRig/Clips/great_sword/great_sword_slash_5.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.2000000 contactEnd 0.3333333
+bind CubeRig.GreatSword.EnemyShoot clip "Res/Gameplay/CubeRig/Clips/archer/standing_aim_recoil.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.1725491 contactEnd 0.2392157
+bind CubeRig.GreatSword.PlayerShoot clip "Res/Gameplay/CubeRig/Clips/archer/standing_aim_recoil.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.1725491 contactEnd 0.2392157
+bind CubeRig.GreatSword.Dodge clip "Res/Gameplay/CubeRig/Clips/archer/standing_dodge_forward.cuberigclip" blend 0.06 speed 1.0 loop 0
+
+bind CubeRig.Archer.Light1 clip "Res/Gameplay/CubeRig/Clips/archer/standing_melee_punch.cuberigclip" blend 0.06 speed 1.0 loop 0
+bind CubeRig.Archer.Light2 clip "Res/Gameplay/CubeRig/Clips/archer/standing_melee_punch.cuberigclip" blend 0.06 speed 1.0 loop 0
+bind CubeRig.Archer.Light3 clip "Res/Gameplay/CubeRig/Clips/archer/standing_melee_kick.cuberigclip" blend 0.06 speed 1.0 loop 0
+bind CubeRig.Archer.Light4 clip "Res/Gameplay/CubeRig/Clips/archer/standing_melee_punch.cuberigclip" blend 0.06 speed 1.0 loop 0
+bind CubeRig.Archer.Heavy clip "Res/Gameplay/CubeRig/Clips/archer/standing_melee_kick.cuberigclip" blend 0.06 speed 1.0 loop 0
+bind CubeRig.Archer.EnemyAttack clip "Res/Gameplay/CubeRig/Clips/archer/standing_melee_kick.cuberigclip" blend 0.06 speed 1.0 loop 0
+bind CubeRig.Archer.EnemyPunch clip "Res/Gameplay/CubeRig/Clips/archer/standing_melee_punch.cuberigclip" blend 0.06 speed 1.0 loop 0
+bind CubeRig.Archer.EnemySweep clip "Res/Gameplay/CubeRig/Clips/archer/standing_melee_kick.cuberigclip" blend 0.06 speed 1.0 loop 0
+bind CubeRig.Archer.EnemyShoot clip "Res/Gameplay/CubeRig/Clips/archer/standing_aim_recoil.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.1725491 contactEnd 0.2392157
+bind CubeRig.Archer.PlayerShoot clip "Res/Gameplay/CubeRig/Clips/archer/standing_aim_recoil.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.1725491 contactEnd 0.2392157
+bind CubeRig.Archer.Dodge clip "Res/Gameplay/CubeRig/Clips/archer/standing_dodge_forward.cuberigclip" blend 0.06 speed 1.0 loop 0
+
+bind CubeRig.Mage.Light1 clip "Res/Gameplay/CubeRig/Clips/great_sword/spell_cast.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.2333333 contactEnd 0.3666667
+bind CubeRig.Mage.Light2 clip "Res/Gameplay/CubeRig/Clips/great_sword/spell_cast.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.2333333 contactEnd 0.3666667
+bind CubeRig.Mage.Light3 clip "Res/Gameplay/CubeRig/Clips/great_sword/great_sword_casting.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 2.1666667 contactEnd 2.3000000
+bind CubeRig.Mage.Light4 clip "Res/Gameplay/CubeRig/Clips/great_sword/spell_cast.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.2333333 contactEnd 0.3666667
+bind CubeRig.Mage.Heavy clip "Res/Gameplay/CubeRig/Clips/great_sword/great_sword_casting.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 2.1666667 contactEnd 2.3000000
+bind CubeRig.Mage.EnemyAttack clip "Res/Gameplay/CubeRig/Clips/great_sword/spell_cast.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.2333333 contactEnd 0.3666667
+bind CubeRig.Mage.EnemySweep clip "Res/Gameplay/CubeRig/Clips/great_sword/great_sword_casting.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 2.1666667 contactEnd 2.3000000
+bind CubeRig.Mage.EnemyPunch clip "Res/Gameplay/CubeRig/Clips/archer/standing_melee_punch.cuberigclip" blend 0.06 speed 1.0 loop 0
+bind CubeRig.Mage.EnemyShoot clip "Res/Gameplay/CubeRig/Clips/great_sword/spell_cast.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.2333333 contactEnd 0.3666667
+bind CubeRig.Mage.PlayerShoot clip "Res/Gameplay/CubeRig/Clips/great_sword/spell_cast.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.2333333 contactEnd 0.3666667
+bind CubeRig.Mage.EnemyGroundSlam clip "Res/Gameplay/CubeRig/Clips/great_sword/great_sword_casting.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 2.1666667 contactEnd 2.3000000
+bind CubeRig.Mage.Dodge clip "Res/Gameplay/CubeRig/Clips/archer/standing_dodge_forward.cuberigclip" blend 0.06 speed 1.0 loop 0
+
+# Support release is driven by the medical transaction, never by EnemyShoot.
+# Unported army medics retain their original pose; Priest has its own support slots.
+bind CubeRig.Mage.SupportHeal clip "Res/Gameplay/CubeRig/Clips/great_sword/spell_cast.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.2333333 contactEnd 0.3666667
+bind CubeRig.Mage.SupportRevive clip "Res/Gameplay/CubeRig/Clips/great_sword/spell_cast.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.2333333 contactEnd 0.3666667
+bind CubeRig.Priest.SupportHeal clip "Res/Gameplay/CubeRig/Clips/great_sword/great_sword_casting.cuberigclip" blend 0.08 speed 1.0 loop 0 contactBegin 2.1666667 contactEnd 2.3000000
+bind CubeRig.Priest.SupportRevive clip "Res/Gameplay/CubeRig/Clips/great_sword/great_sword_casting.cuberigclip" blend 0.10 speed 1.0 loop 0 contactBegin 2.1666667 contactEnd 2.3000000
+bind CubeRig.Priest.Dodge clip "Res/Gameplay/CubeRig/Clips/archer/standing_dodge_forward.cuberigclip" blend 0.06 speed 1.0 loop 0
+
+# Frontier loadouts: sample ordinary blows from individual strikes. A full rotation
+# is reserved for the deliberate sweep. Impact markers are the authority time warp's
+# source anchors, not a new damage event. Support releases use the marker midpoint.
+# The horizontal take's baked Impact is a late follow-through proxy. The fitted
+# axe crosses the facing lane at ~0.925s; end (not start) at the marker. This
+# changes the sampled start pose, not gameplay startup, Active time or range.
+bind CubeRig.HandAxe.Light1 clip "Res/Gameplay/CubeRig/Library/Clips/pro_melee_axe_pack/standing_melee_attack_horizontal.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.8666667 contactEnd 0.9666667
+bind CubeRig.HandAxe.Light2 clip "Res/Gameplay/CubeRig/Library/Clips/pro_melee_axe_pack/standing_melee_attack_backhand.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 1.0333330 contactEnd 1.1333330
+bind CubeRig.HandAxe.Light3 clip "Res/Gameplay/CubeRig/Library/Clips/pro_melee_axe_pack/standing_melee_attack_downward.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.8333330 contactEnd 0.9333330
+bind CubeRig.HandAxe.Light4 clip "Res/Gameplay/CubeRig/Library/Clips/pro_melee_axe_pack/standing_melee_attack_backhand.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 1.0333330 contactEnd 1.1333330
+bind CubeRig.HandAxe.Heavy clip "Res/Gameplay/CubeRig/Library/Clips/pro_melee_axe_pack/standing_melee_attack_downward.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.8333330 contactEnd 0.9333330
+bind CubeRig.HandAxe.EnemyAttack clip "Res/Gameplay/CubeRig/Library/Clips/pro_melee_axe_pack/standing_melee_attack_horizontal.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.8666667 contactEnd 0.9666667
+bind CubeRig.HandAxe.EnemySweep clip "Res/Gameplay/CubeRig/Library/Clips/pro_melee_axe_pack/standing_melee_attack_360_high.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 1.0666670 contactEnd 1.1666670
+bind CubeRig.Husk.EnemyAttack clip "Res/Gameplay/CubeRig/Library/Clips/not_so_scary_zombie_pack/zombie_punching.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.6135420 contactEnd 0.7135420
+bind CubeRig.Husk.EnemyPunch clip "Res/Gameplay/CubeRig/Library/Clips/not_so_scary_zombie_pack/zombie_punching.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.6135420 contactEnd 0.7135420
+bind CubeRig.Husk.Light1 clip "Res/Gameplay/CubeRig/Library/Clips/not_so_scary_zombie_pack/zombie_punching.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.6135420 contactEnd 0.7135420
+bind CubeRig.Husk.Light2 clip "Res/Gameplay/CubeRig/Library/Clips/not_so_scary_zombie_pack/zombie_punching_2.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 1.1666670 contactEnd 1.2666670
+bind CubeRig.FrostInvoker.EnemyShoot clip "Res/Gameplay/CubeRig/Library/Clips/pro_magic_pack/standing_1h_magic_attack_01.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.8000000 contactEnd 0.9000000
+bind CubeRig.ReedPriest.EnemyShoot clip "Res/Gameplay/CubeRig/Library/Clips/pro_magic_pack/standing_1h_magic_attack_01.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.8000000 contactEnd 0.9000000
+bind CubeRig.ReedPriest.SupportHeal clip "Res/Gameplay/CubeRig/Library/Clips/pro_magic_pack/standing_1h_cast_spell_01.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.5333330 contactEnd 0.6666670
+bind CubeRig.ReedPriest.SupportRevive clip "Res/Gameplay/CubeRig/Library/Clips/pro_magic_pack/standing_2h_cast_spell_01.cuberigclip" blend 0.06 speed 1.0 loop 0 contactBegin 0.5666660 contactEnd 0.7000000

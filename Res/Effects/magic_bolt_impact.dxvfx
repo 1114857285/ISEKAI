@@ -1,0 +1,209 @@
+system battlefield_magic_bolt_impact
+duration 0.64
+
+emitter readable_base_bolt_electric_graph_base
+renderer TextureAtlas
+blend Alpha
+texture Res/Effects/slash/texture/T_Electric_4x4_M.PNG
+atlas 2 2 0
+atlasFrameCount 4
+flipbookFps 22
+flipbookRandomStart true
+burst 3
+duration 0.10
+lifetime 0.18 0.36
+velocity 0.12 0.74
+velocityCone 84
+gravity -0.18
+drag 2.2
+size 0.040 0.010
+aspect 1.08
+angularVelocity 0.34
+emissive 8.2
+bloom 2.05
+curlNoise 1.08 4.8
+vortex 2.6 0.72
+jitter 0.08 0.07 0.08
+colorOverLife 0.0 1.0 1.0 1.0 1.0 0.18 0.34 0.86 1.0 0.88 1.0 0.08 0.18 0.66 0.0
+sizeOverLife 0.0 0.050 0.18 0.340 0.56 0.240 1.0 0.012
+emissiveOverLife 0.0 10.0 0.18 7.2 1.0 0.0
+end
+
+emitter bolt_compression_flash_grains
+renderer Spark
+blend Additive
+burst 12
+duration 0.035
+lifetime 0.045 0.13
+velocity 0.4 2.8
+velocityCone 90
+gravity -0.8
+drag 5.8
+size 0.010 0.0
+aspect 2.2
+emissive 10.0
+bloom 2.15
+jitter 0.04 0.03 0.04
+colorOverLife 0.0 1.0 1.0 1.0 1.0 0.16 0.46 0.92 1.0 0.86 1.0 0.08 0.24 0.72 0.0
+sizeOverLife 0.0 0.006 0.18 0.016 1.0 0.0
+emissiveOverLife 0.0 12.0 0.16 7.0 1.0 0.0
+end
+
+emitter bolt_white_hot_needles
+renderer Spark
+blend Additive
+burst 24
+duration 0.06
+lifetime 0.08 0.24
+velocity 2.8 9.8
+velocityCone 88
+gravity -1.4
+drag 3.0
+size 0.014 0.0
+aspect 10.5
+emissive 6.8
+bloom 1.72
+curlNoise 0.22 6.4
+jitter 0.05 0.05 0.05
+colorOverLife 0.0 1.0 1.0 1.0 1.0 0.18 0.48 0.96 1.0 0.86 1.0 0.12 0.18 0.62 0.0
+sizeOverLife 0.0 0.012 0.22 0.017 1.0 0.0
+emissiveOverLife 0.0 8.0 0.20 6.0 1.0 0.0
+end
+
+emitter bolt_arcane_shrapnel
+renderer Spark
+blend Additive
+burst 28
+duration 0.09
+lifetime 0.14 0.42
+velocity 0.9 4.6
+velocityCone 90
+gravity -2.1
+drag 2.1
+size 0.011 0.0
+aspect 5.8
+emissive 5.0
+bloom 1.42
+curlNoise 0.46 4.8
+vortex 1.2 0.58
+jitter 0.10 0.08 0.10
+colorOverLife 0.0 0.86 1.0 1.0 1.0 0.30 0.24 0.78 1.0 0.78 1.0 0.10 0.08 0.42 0.0
+sizeOverLife 0.0 0.012 0.30 0.010 1.0 0.0
+end
+
+emitter bolt_electric_cloudlets
+renderer TextureAtlas
+blend Additive
+texture Res/Effects/slash/texture/T_Electric_4x4_M.PNG
+atlas 2 2 0
+atlasFrameCount 4
+flipbookFps 18
+flipbookRandomStart true
+burst 8
+duration 0.10
+lifetime 0.12 0.32
+velocity 0.42 2.4
+velocityCone 90
+gravity -0.42
+drag 2.3
+size 0.012 0.0
+aspect 0.82
+angularVelocity -0.46
+emissive 6.0
+bloom 1.62
+curlNoise 0.94 5.2
+vortex 2.2 0.62
+jitter 0.11 0.09 0.11
+colorOverLife 0.0 0.88 0.98 1.0 0.96 0.22 0.22 0.74 1.0 0.76 1.0 0.07 0.12 0.44 0.0
+sizeOverLife 0.0 0.005 0.18 0.017 0.52 0.010 1.0 0.0
+emissiveOverLife 0.0 7.2 0.20 5.2 1.0 0.0
+end
+
+emitter bolt_residual_motes
+renderer Spark
+blend Additive
+burst 14
+duration 0.10
+lifetime 0.30 0.66
+velocity 0.20 1.4
+velocityCone 84
+gravity -0.46
+drag 1.8
+size 0.010 0.0
+aspect 2.4
+emissive 3.6
+bloom 1.08
+curlNoise 1.1 2.8
+vortex 2.2 0.72
+orbit 1.8
+jitter 0.16 0.12 0.16
+colorOverLife 0.0 0.48 0.92 1.0 0.92 0.42 0.22 0.56 1.0 0.66 1.0 0.08 0.08 0.24 0.0
+sizeOverLife 0.0 0.010 0.40 0.007 1.0 0.0
+end
+
+emitter bolt_lightning_filaments
+renderer Ribbon
+blend Additive
+burst 3
+duration 0.06
+lifetime 0.10 0.18
+velocity 0.30 1.2
+velocityCone 38
+gravity -0.20
+drag 4.6
+size 0.005 0.0
+emissive 6.0
+bloom 1.55
+ribbonSegments 7
+ribbonLength 0.72
+ribbonTaper 0.98
+ribbonArc 0.22
+ribbonNoise 0.44
+ribbonUvScale 2.4
+jitter 0.08 0.08 0.08
+colorOverLife 0.0 1.0 1.0 1.0 1.0 0.24 0.36 0.86 1.0 0.72 1.0 0.10 0.12 0.46 0.0
+sizeOverLife 0.0 0.004 0.30 0.008 1.0 0.0
+end
+
+emitter bolt_fragmented_ground_dust
+renderer Smoke
+blend Alpha
+texture Res/Effects/slash/texture/T_SmokeCircle_00_512pix.PNG
+noiseTexture Res/Effects/slash/texture/T_Sand_M_00.PNG
+atlas 1 1 0
+burst 4
+duration 0.14
+lifetime 0.26 0.58
+velocity 0.35 2.0
+velocityCone 80
+gravity -0.18
+drag 1.7
+size 0.040 0.22
+aspect 1.16
+emissive 0.0
+bloom 0.02
+curlNoise 0.72 2.8
+jitter 0.11 0.045 0.11
+colorOverLife 0.0 0.40 0.36 0.31 0.30 0.42 0.31 0.27 0.23 0.18 1.0 0.15 0.13 0.11 0.0
+sizeOverLife 0.0 0.034 0.40 0.12 1.0 0.24
+end
+
+emitter bolt_voxel_ground_debris
+renderer MeshProxy
+blend Alpha
+mesh CubeDebris
+burst 5
+duration 0.12
+lifetime 0.28 0.58
+velocity 0.55 1.65
+velocityCone 78
+gravity -11.5
+drag 0.95
+size 0.050 0.006
+meshScale 0.82
+meshSpin 6.5
+meshRandomYaw true
+jitter 0.22 0.03 0.22
+colorOverLife 0.0 0.43 0.36 0.29 1.0 0.44 0.33 0.27 0.21 0.84 1.0 0.14 0.11 0.085 0.0
+sizeOverLife 0.0 0.050 0.60 0.030 1.0 0.006
+end

@@ -1,0 +1,19 @@
+{
+  "buildingId": "merchant",
+  "status": "static_interior_projection_only",
+  "gridMeters": 0.12,
+  "clearanceRadius": 0.375,
+  "notes": "Orthogonal box projection and 0.12m sample grid. Door approach origin already inside. No native contacts, real door motion, terrain, Controller, scene, graphics or gameplay asserted.",
+  "interiorDoorSeedWorldXZ": [
+    520.72,
+    -22
+  ],
+  "samples": 7946,
+  "results": [
+    {
+      "id": "Isekai.Greenfall.Shop.Interact.MerchantCounter",
+      "nearestSupportedWalkCostMeters": 5.76,
+      "status": "candidate_reachable"
+    }
+  ]
+}

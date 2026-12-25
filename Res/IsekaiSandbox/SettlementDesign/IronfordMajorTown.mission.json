@@ -1,0 +1,125 @@
+{
+  "id": "isekai-ironford-study-v1",
+  "name": "铁渡城",
+  "startRoomId": "r-weigh",
+  "goalRoomId": "r-forge",
+  "groundLevel": {
+    "id": "l-ground",
+    "name": "草案相对地面",
+    "elevation": 0.3
+  },
+  "terrain": {
+    "name": "炉前装卸院",
+    "prompt": "检斤坡口与公会快线。区域生产和契约中心：从运料到锻造，看清货物在哪里加工，也能直接交差离开。"
+  },
+  "zones": [
+    {
+      "id": "r-weigh",
+      "name": "货车检斤场",
+      "purpose": "从铁渡门进入，留出车道与徒步入口。",
+      "environment": "outdoor",
+      "sizes": [
+        [
+          14,
+          12
+        ]
+      ]
+    },
+    {
+      "id": "r-forge",
+      "name": "天铁锻造间",
+      "purpose": "可看见炉口与修整台的不同用途；原料来自风隘。",
+      "environment": "indoor",
+      "sizes": [
+        [
+          12,
+          12
+        ]
+      ]
+    },
+    {
+      "id": "r-dispatch",
+      "name": "公会交接前院",
+      "purpose": "只需交差的玩家能绕过炉间。",
+      "environment": "outdoor",
+      "sizes": [
+        [
+          12,
+          10
+        ]
+      ]
+    },
+    {
+      "id": "r-office",
+      "name": "区域行会堂",
+      "purpose": "接取或回报区域委托，不重复锻造付款。",
+      "environment": "indoor",
+      "sizes": [
+        [
+          10,
+          8
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "d-weigh-forge",
+      "from": "r-weigh",
+      "to": "r-forge",
+      "sides": [
+        "east"
+      ],
+      "width": 3
+    },
+    {
+      "id": "d-weigh-dispatch",
+      "from": "r-weigh",
+      "to": "r-dispatch",
+      "sides": [
+        "north"
+      ],
+      "width": 3.5
+    },
+    {
+      "id": "d-dispatch-office",
+      "from": "r-dispatch",
+      "to": "r-office",
+      "sides": [
+        "north"
+      ],
+      "width": 2.4
+    }
+  ],
+  "portals": [
+    {
+      "id": "outer-approach",
+      "roadId": "arrival-road",
+      "room": "r-weigh",
+      "side": "south",
+      "role": "primary",
+      "width": 3.6,
+      "roadWidth": 3
+    }
+  ],
+  "variants": [
+    {
+      "id": "iron-receiving",
+      "name": "铁渡城 · 铁料入城"
+    }
+  ],
+  "projectBrief": {
+    "registeredNode": "IronfordMajorTown",
+    "playerIntent": "区域生产和契约中心：从运料到锻造，看清货物在哪里加工，也能直接交差离开。",
+    "keep": "公会布告和天铁工坊有既有玩法数据；作坊和收货庭院的新室内布局只是提案。",
+    "sourceReferences": [
+      "Isekai.Overworld.Facility.IronfordGuild.Interact",
+      "ironford_skyforge",
+      "windbreak_sky_iron"
+    ],
+    "question": "第一次来能否找到锻造间，第二次交差是否不必绕过炉火？",
+    "rejected": "否决把铁渡改成只有买卖菜单的第二座绿落镇。",
+    "geometryAuthority": "independent_relative_layout_only; not production coordinates, aliases, facilities or portals",
+    "scope": "bounded functional districts; not the full existing settlement"
+  }
+}

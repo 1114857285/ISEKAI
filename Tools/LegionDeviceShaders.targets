@@ -1,0 +1,79 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!-- Each named entry has its own output next to the host executable.
+       Changing a shared ABI or query invalidates every dependent kernel. -->
+  <ItemGroup>
+    <LegionInclude Include="Res\legion_*.hlsli" />
+    <LegionInclude Include="Res\fracture_stone.hlsli" />
+    <LegionInclude Include="Res\fracture_units.hlsli" />
+    <LegionInclude Include="Res\fracture_material.hlsli" />
+    <LegionKernel Include="fracture_skin_ClearSection" SourceFile="Res/fracture_skin.hlsl" Entry="ClearSection" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_skin_Impedance" SourceFile="Res/fracture_skin.hlsl" Entry="Impedance" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_skin_Rubble" SourceFile="Res/fracture_skin.hlsl" Entry="Rubble" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_skin_Exposure" SourceFile="Res/fracture_skin.hlsl" Entry="Exposure" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_skin_Measure" SourceFile="Res/fracture_skin.hlsl" Entry="Measure" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_skin_Stress" SourceFile="Res/fracture_skin.hlsl" Entry="Stress" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_skin_Seam" SourceFile="Res/fracture_skin.hlsl" Entry="Seam" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_skin_Weld" SourceFile="Res/fracture_skin.hlsl" Entry="Weld" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_skin_Joint" SourceFile="Res/fracture_skin.hlsl" Entry="Joint" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_skin_Bearing" SourceFile="Res/fracture_skin.hlsl" Entry="Bearing" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_skin_Publish" SourceFile="Res/fracture_skin.hlsl" Entry="Publish" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_skin_ClearBins" SourceFile="Res/fracture_skin.hlsl" Entry="ClearBins" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_skin_Scatter" SourceFile="Res/fracture_skin.hlsl" Entry="Scatter" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_skin_Integrate" SourceFile="Res/fracture_skin.hlsl" Entry="Integrate" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_skin_Clear" SourceFile="Res/fracture_skin.hlsl" Entry="Clear" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_skin_Uncut" SourceFile="Res/fracture_skin.hlsl" Entry="Uncut" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_skin_Facades" SourceFile="Res/fracture_skin.hlsl" Entry="Facades" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_skin_Fragments" SourceFile="Res/fracture_skin.hlsl" Entry="Fragments" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_pose_Scatter" SourceFile="Res/fracture_pose.hlsl" Entry="Scatter" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_pose_Gather" SourceFile="Res/fracture_pose.hlsl" Entry="Gather" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_pose_CheckClear" SourceFile="Res/fracture_pose.hlsl" Entry="CheckClear" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_pose_Check" SourceFile="Res/fracture_pose.hlsl" Entry="Check" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_Reset" SourceFile="Res/fracture_volume.hlsl" Entry="Reset" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_Carve" SourceFile="Res/fracture_volume.hlsl" Entry="Carve" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_Columns" SourceFile="Res/fracture_volume.hlsl" Entry="Columns" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_Gravity" SourceFile="Res/fracture_volume.hlsl" Entry="Gravity" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_YieldSpan" SourceFile="Res/fracture_volume.hlsl" Entry="YieldSpan" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_Link" SourceFile="Res/fracture_volume.hlsl" Entry="Link" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_Stitch" SourceFile="Res/fracture_volume.hlsl" Entry="Stitch" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_Root" SourceFile="Res/fracture_volume.hlsl" Entry="Root" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_Propagate" SourceFile="Res/fracture_volume.hlsl" Entry="Propagate" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_Remove" SourceFile="Res/fracture_volume.hlsl" Entry="Remove" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_Birth" SourceFile="Res/fracture_volume.hlsl" Entry="Birth" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_Simulate" SourceFile="Res/fracture_volume.hlsl" Entry="Simulate" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_ClearDraw" SourceFile="Res/fracture_volume.hlsl" Entry="ClearDraw" Profile="cs_5_1" />
+    <LegionKernel Include="fracture_Emit" SourceFile="Res/fracture_volume.hlsl" Entry="Emit" Profile="cs_5_1" />
+    <LegionKernel Include="legion_device_step_Initialize" SourceFile="Res/legion_device_step.hlsl" Entry="Initialize" Profile="cs_5_1" />
+    <LegionKernel Include="legion_device_step_ResetStep" SourceFile="Res/legion_device_step.hlsl" Entry="ResetStep" Profile="cs_5_1" />
+    <LegionKernel Include="legion_device_ai_Squads" SourceFile="Res/legion_device_ai.hlsl" Entry="Squads" Profile="cs_5_1" />
+    <LegionKernel Include="legion_device_ai_MakeSnapshot" SourceFile="Res/legion_device_ai.hlsl" Entry="MakeSnapshot" Profile="cs_5_1" />
+    <LegionKernel Include="legion_device_ai_Bounds" SourceFile="Res/legion_device_ai.hlsl" Entry="Bounds" Profile="cs_5_1" />
+    <LegionKernel Include="legion_field" SourceFile="Res/legion_field_cs.hlsl" Entry="main" Profile="cs_5_1" />
+    <LegionKernel Include="legion_device_ai_Intent" SourceFile="Res/legion_device_ai.hlsl" Entry="Intent" Profile="cs_5_1" />
+    <LegionKernel Include="legion_device_combat_prepare" SourceFile="Res/legion_device_combat_prepare_cs.hlsl" Entry="main" Profile="cs_5_1" />
+    <LegionKernel Include="legion_device_combat_actions" SourceFile="Res/legion_device_combat_actions_cs.hlsl" Entry="main" Profile="cs_5_1" />
+    <LegionKernel Include="legion_device_combat_medical" SourceFile="Res/legion_device_combat_medical_cs.hlsl" Entry="main" Profile="cs_5_1" />
+    <LegionKernel Include="legion_device_motion" SourceFile="Res/legion_device_motion.hlsl" Entry="main" Profile="cs_5_1" />
+    <LegionKernel Include="legion_device_motion_hard" SourceFile="Res/legion_device_motion_hard.hlsl" Entry="main" Profile="cs_5_1" />
+    <LegionKernel Include="legion_device_motion_seed" SourceFile="Res/legion_device_motion_parallel.hlsl" Entry="Seed" Profile="cs_5_1" />
+    <LegionKernel Include="legion_device_motion_solve" SourceFile="Res/legion_device_motion_parallel.hlsl" Entry="Solve" Profile="cs_5_1" />
+    <LegionKernel Include="legion_device_combat_grid" SourceFile="Res/legion_device_combat_grid_cs.hlsl" Entry="main" Profile="cs_5_1" />
+    <LegionKernel Include="legion_device_combat_release" SourceFile="Res/legion_device_combat_release_cs.hlsl" Entry="main" Profile="cs_5_1" />
+    <LegionKernel Include="legion_device_combat_contacts" SourceFile="Res/legion_device_combat_contacts_cs.hlsl" Entry="main" Profile="cs_5_1" />
+    <LegionKernel Include="legion_device_combat_melee" SourceFile="Res/legion_device_combat_melee_cs.hlsl" Entry="main" Profile="cs_5_1" />
+    <LegionKernel Include="legion_device_combat_flight" SourceFile="Res/legion_device_combat_flight_cs.hlsl" Entry="main" Profile="cs_5_1" />
+    <LegionKernel Include="legion_device_combat_impact" SourceFile="Res/legion_device_combat_impact_cs.hlsl" Entry="main" Profile="cs_5_1" />
+    <LegionKernel Include="legion_device_step_Recycle" SourceFile="Res/legion_device_step.hlsl" Entry="Recycle" Profile="cs_5_1" />
+    <LegionKernel Include="legion_device_step_Publish" SourceFile="Res/legion_device_step.hlsl" Entry="Publish" Profile="cs_5_1" />
+    <LegionKernel Include="legion_device_step_QueryFocus" SourceFile="Res/legion_device_step.hlsl" Entry="QueryFocus" Profile="cs_5_1" />
+    <LegionKernel Include="legion_device_view_SelectPoses" SourceFile="Res/legion_device_view_cs.hlsl" Entry="SelectPoses" Profile="cs_5_0" />
+    <LegionKernel Include="legion_device_view_Expand" SourceFile="Res/legion_device_view_cs.hlsl" Entry="Expand" Profile="cs_5_0" />
+  </ItemGroup>
+  <Target Name="IsekaiCompileLegionKernels" BeforeTargets="ClCompile;Link" DependsOnTargets="PrepareForBuild"
+          Inputs="%(LegionKernel.SourceFile);@(LegionInclude);$(MSBuildThisFileFullPath)"
+          Outputs="$(OutDir)%(LegionKernel.Identity).cso">
+    <Exec Command="&quot;$(WindowsSDK_ExecutablePath_x64.Split(';')[0])\fxc.exe&quot; /nologo /Ges /O3 /T %(LegionKernel.Profile) /E %(LegionKernel.Entry) /Fo &quot;$(OutDir)%(LegionKernel.Identity).cso&quot; &quot;%(LegionKernel.SourceFile)&quot;" />
+    <ItemGroup>
+      <FileWrites Include="$(OutDir)%(LegionKernel.Identity).cso" />
+    </ItemGroup>
+  </Target>
+</Project>

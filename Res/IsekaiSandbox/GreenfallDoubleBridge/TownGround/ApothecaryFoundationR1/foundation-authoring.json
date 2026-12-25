@@ -1,0 +1,36 @@
+{
+  "status": "author_candidate_not_runtime",
+  "baseSha256": "55b8e1ba2cb94aefed5c992fb3de8b91bf4bc37ef3cc973e6bbb0f0379b50655",
+  "sha256": "8b6024a5924e0b6af615131fd4a8f3940c0715f70005983206a417271123cb37",
+  "grid": {
+    "n": 257,
+    "step": 1.125,
+    "origin": [
+      349.5,
+      -136.5
+    ]
+  },
+  "authorFootprint": [
+    468,
+    -56,
+    479,
+    -45
+  ],
+  "door": [
+    479,
+    -53
+  ],
+  "porch": [
+    481,
+    -53
+  ],
+  "slabTop": 0.65,
+  "maxUnderSlab": 0.6184832000002999,
+  "clearance": 0.03151679999970014,
+  "maxSillDelta": 0.019571111111111095,
+  "slopeDegrees": 4.674865307944395,
+  "maxTimberApproachChange": 0,
+  "alteredHeightSamples": 31,
+  "materialChanges": 0,
+  "promoted": false
+}

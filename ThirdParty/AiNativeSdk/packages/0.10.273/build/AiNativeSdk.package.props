@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <AiNativeSdkPackageRoot>$(MSBuildThisFileDirectory)..\</AiNativeSdkPackageRoot>
+    <AiNativeSdkResolvedVersion>0.10.273</AiNativeSdkResolvedVersion>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <AdditionalIncludeDirectories>$(AiNativeSdkPackageRoot)include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiAgentDataChangeAdapter.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiAgentToolRuntime.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiBoundDraftRuntimePreview.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiCompoundPrimitiveAssetCatalog.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiConstructionFinishBinding.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiConstructionPlanKernel.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiDataChangeJournal.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiDataChangeQueryParser.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiDataTextEvidence.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiLdi6ExecutionIdentityVerifier.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiLevelDesignTraversalHarness.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiLevelSpatialAuthoringKernel.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiLifecycleDataCapture.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiNativeAssetInteraction.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiNativeDecoratedDraft.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiNativeDiffuseBounce.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiNativeEditorProperty.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiNativeFixtureLighting.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiNativeHeightRoute.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiNativeLocalRoutePlanner.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiNativeMaterialTransaction.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiNativeOutdoorWorldTerrain.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiNativeProjectAdapterContract.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiNativeRoomAppearance.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiNativeRoomBounceBinding.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiNativeSessionIdentity.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiNativeStableProfile.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiNativeSurfaceObservation.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiNativeTerrainDraft.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiNativeTestWorldPolicy.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)include\AiPrefabRuntimeResolver.h" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)shaders\diffuse_bounce.hlsli" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)shaders\fixture_lighting.hlsli" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)shaders\gltf_pbr_ps.hlsl" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)shaders\pbr_1_ps.hlsl" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)shaders\primitive_ps.hlsl" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)shaders\primitive_vs.hlsl" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)shaders\terrain_ps.hlsl" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)shaders\terrain_vs.hlsl" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)src\AiBuildingAssembly.inl" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)src\AiComposedStructure.inl" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)src\AiModelAssetInstances.inl" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)src\AiModelingToolkit.inl" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)src\AiNativeStableProfiles.generated.inc" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)src\AiPartitionedWorld.inl" />
+    <ClInclude Include="$(AiNativeSdkPackageRoot)src\AiVerticalStructure.inl" />
+    <ClCompile Include="$(AiNativeSdkPackageRoot)src\AiAgentToolRuntime.cpp" />
+    <ClCompile Include="$(AiNativeSdkPackageRoot)src\AiBoundDraftRuntimePreview.cpp" />
+    <ClCompile Include="$(AiNativeSdkPackageRoot)src\AiCompoundPrimitiveAssetCatalog.cpp" />
+    <ClCompile Include="$(AiNativeSdkPackageRoot)src\AiConstructionPlanKernel.cpp" />
+    <ClCompile Include="$(AiNativeSdkPackageRoot)src\AiLdi6ExecutionIdentityVerifier.cpp" />
+    <ClCompile Include="$(AiNativeSdkPackageRoot)src\AiLevelDesignTraversalHarness.cpp" />
+    <ClCompile Include="$(AiNativeSdkPackageRoot)src\AiLevelSpatialAuthoringKernel.cpp" />
+    <ClCompile Include="$(AiNativeSdkPackageRoot)src\AiNativeProjectAdapterContract.cpp" />
+    <ClCompile Include="$(AiNativeSdkPackageRoot)src\AiNativeStableProfile.cpp" />
+    <ClCompile Include="$(AiNativeSdkPackageRoot)src\AiPrefabRuntimeResolver.cpp" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,236 @@
+{
+  "schema": "isekai.greenfall.landscape.v1",
+  "stage": "authored_offline_candidate_not_bound",
+  "pinnedSource": {
+    "unifiedTownTerrain": "31a47c894b1ee11904e2e9971240170a546f8ec277fb1680bbb868cadf358fa0",
+    "town": "d97f07bd7aa6710efb9ca0a07e4f74d3cfd0654ff3dac6b835c81b45946a9268"
+  },
+  "map": {
+    "outline": [
+      [
+        365,
+        78
+      ],
+      [
+        352.4,
+        67
+      ],
+      [
+        352.4,
+        23
+      ],
+      [
+        357,
+        9
+      ],
+      [
+        357,
+        -41
+      ],
+      [
+        367,
+        -93
+      ],
+      [
+        379,
+        -124
+      ],
+      [
+        418,
+        -131.8
+      ],
+      [
+        461,
+        -132.8
+      ],
+      [
+        502,
+        -131
+      ],
+      [
+        544,
+        -132.4
+      ],
+      [
+        586,
+        -126.2
+      ],
+      [
+        591,
+        -98
+      ],
+      [
+        587,
+        -75
+      ],
+      [
+        589,
+        -45
+      ],
+      [
+        589,
+        -5
+      ],
+      [
+        588,
+        35
+      ],
+      [
+        588,
+        63
+      ],
+      [
+        566,
+        83
+      ],
+      [
+        539,
+        91
+      ],
+      [
+        485,
+        92
+      ],
+      [
+        431,
+        90
+      ],
+      [
+        391,
+        82
+      ]
+    ],
+    "protectedBoundsXZ": [
+      [
+        392,
+        -117
+      ],
+      [
+        582,
+        -117
+      ],
+      [
+        582,
+        57
+      ],
+      [
+        392,
+        57
+      ]
+    ],
+    "preservedHistoricLakeBoundsXZ": [
+      [
+        355.5,
+        31.5
+      ],
+      [
+        388.5,
+        31.5
+      ],
+      [
+        388.5,
+        55.5
+      ],
+      [
+        355.5,
+        55.5
+      ]
+    ],
+    "supportBoundsXZ": [
+      349.5,
+      -136.5,
+      637.5,
+      151.5
+    ],
+    "spacing": 1.125,
+    "count": 257
+  },
+  "mesh": {
+    "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Landscape/NorthValleyR1/greenfall-rim.glb",
+    "sha256": "245ca89291455d01ef6a9c1dd044b3669879b35af67f5ba61e226e8e92fecb91",
+    "at": [
+      493.5,
+      0,
+      7.5
+    ],
+    "bounds": {
+      "min": [
+        -604,
+        -2.164036989212036,
+        -604
+      ],
+      "max": [
+        604,
+        55.224952697753906,
+        604
+      ]
+    },
+    "bytes": 1109748,
+    "sections": {
+      "FarRidgesAndMeadows": {
+        "vertices": 8192,
+        "triangles": 14336
+      },
+      "PhysicalStoneAndRockRim": {
+        "vertices": 1738,
+        "triangles": 790
+      },
+      "WoodlandDark": {
+        "vertices": 504,
+        "triangles": 168
+      },
+      "WoodlandLight": {
+        "vertices": 3384,
+        "triangles": 1128
+      },
+      "Trunks": {
+        "vertices": 864,
+        "triangles": 432
+      }
+    },
+    "trees": 54
+  },
+  "support": {
+    "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownGround/NorthValleyR1/greenfall-double-bridge-town.dxterrain",
+    "sha256": "31a47c894b1ee11904e2e9971240170a546f8ec277fb1680bbb868cadf358fa0",
+    "sourceSamples": 66049,
+    "unchanged": true
+  },
+  "integrity": {
+    "walls": 117,
+    "closedRimSamples": 4249,
+    "continuousBoxCover": true,
+    "protectedTownClearance": 3.015809506467489,
+    "protectedLakeClearance": 1.8700000000000228,
+    "nearestPlotMargin": 22.522878558925672,
+    "routeMargins": {
+      "arrival": 50.32035424838346,
+      "north-link": 68.92710742484908,
+      "market-crossing": 56.67180129615621,
+      "mill-access": 72.14500000000001,
+      "yard-access": 96.89231546361466,
+      "notice-start": 68.67832261962327,
+      "inn": 67.82854222447452,
+      "chemist": 75.71272238359425,
+      "market-shop": 66.14500000000001,
+      "smith-access": 72.95135290816164,
+      "homestead-lane": 45.85278203083174,
+      "east-row": 42.245,
+      "quay-return": 64.69892567695489
+    },
+    "minRimRise": 3.750022110441506,
+    "writtenPhysicsPolicy": "real ground shares cooked heightfield; revised north fail-safe bodies have no wall shell; all retained east/south/west rim faces remain as authored",
+    "northFailSafeWithoutShell": 38,
+    "savedReadback": {
+      "farMeshVertices": 8192,
+      "matchedPerimeterNodes": 1024,
+      "serializedHeightMaxError": 0
+    }
+  },
+  "needsRuntime": [
+    "scene identity beyond X560",
+    "ordinary entry, unchanged camera, eight radial push/sprint/jump tests, named source wall hits and redraw",
+    "native old/new scene ownership and no debug camera gating"
+  ],
+  "runtimeVerified": false
+}

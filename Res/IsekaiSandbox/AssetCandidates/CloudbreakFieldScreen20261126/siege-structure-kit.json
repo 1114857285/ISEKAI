@@ -1,0 +1,64 @@
+{
+  "schema": "isekai.local-art-catalog.v1",
+  "state": "asset_candidate_not_in_game",
+  "units": "m",
+  "source": "Tools/SettlementDesign/Build-SiegeStructureKit.py",
+  "material_source": "Res/IsekaiSandbox/AssetCandidates/CultureKit20261124/Textures",
+  "assets": [
+    {
+      "id": "cloudbreak_field_screen",
+      "asset": "cloudbreak_field_screen.glb",
+      "sha256": "8fd974464d972569c038a7804d1a0c1d66bc4c81ef2a9f5558c2c7278bb51029",
+      "triangles": 1012,
+      "purpose": "近看能读出接地、正面木板和后撑；仅替换实装外观。",
+      "sockets": {
+        "ground_datum": {
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "原生地面平面锚；不定义碰撞"
+        },
+        "front_wood_face": {
+          "position_m": [
+            0,
+            1.43,
+            0.07
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "城墙来向，原生首碰深度"
+        },
+        "rear_foot_limit": {
+          "position_m": [
+            0,
+            0.0,
+            -0.93
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "原有背脚的纵深极限"
+        }
+      },
+      "parts": {
+        "continuous_oak_backing": "和三段真实挡面等宽等高；板缝背后没有漏光孔。",
+        "wedged_oak_planks": "竖纹木板、细接缝和硬边仍清晰，宽高不越原实体。",
+        "ground_sleds_and_struts": "两只滑脚落在局部地线上；斜撑走向明确，不伸入绕行带。",
+        "rear_crossbars": "横向木纹明确区分背面，斜撑末端接到第二道梁。",
+        "recessed_straps_and_rivets": "铁箍嵌进木面，压住边材；不给箭碰撞另加范围。"
+      }
+    }
+  ]
+}

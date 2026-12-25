@@ -1,0 +1,543 @@
+{
+  "valid": true,
+  "error": "",
+  "topologyPreflightSatisfied": false,
+  "runtimeVerified": false,
+  "actorPlaytestAuthorized": false,
+  "parts": [
+    {
+      "partId": "vertical-part-0",
+      "levelId": "l-ground",
+      "roomId": "r-watergate",
+      "sourceId": "r-watergate",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "floor_slab",
+      "position": [
+        -11,
+        0.100000009,
+        -7
+      ],
+      "size": [
+        12,
+        0.400000006,
+        12
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-1",
+      "levelId": "l-ground",
+      "roomId": "r-pool",
+      "sourceId": "r-pool",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "floor_slab",
+      "position": [
+        -12,
+        0.100000009,
+        6
+      ],
+      "size": [
+        16,
+        0.400000006,
+        14
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-2",
+      "levelId": "l-ground",
+      "roomId": "r-shade",
+      "sourceId": "r-shade",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "floor_slab",
+      "position": [
+        2,
+        0.100000009,
+        0
+      ],
+      "size": [
+        12,
+        0.400000006,
+        10
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-3",
+      "levelId": "l-ground",
+      "roomId": "r-glass",
+      "sourceId": "r-glass",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "floor_slab",
+      "position": [
+        14,
+        0.100000009,
+        1.5
+      ],
+      "size": [
+        12,
+        0.400000006,
+        9
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-4",
+      "levelId": "l-ground",
+      "roomId": "r-glass",
+      "sourceId": "r-glass",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "roof_slab",
+      "position": [
+        14,
+        3.70000005,
+        1.5
+      ],
+      "size": [
+        12,
+        0.400000095,
+        9
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-5",
+      "levelId": "l-ground",
+      "roomId": "r-pool",
+      "sourceId": "r-pool",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "site_guard",
+      "position": [
+        -12,
+        0.899999976,
+        13
+      ],
+      "size": [
+        16,
+        1.20000005,
+        0.200000763
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-6",
+      "levelId": "l-ground",
+      "roomId": "r-glass",
+      "sourceId": "r-glass",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "room_wall",
+      "position": [
+        14,
+        1.89999998,
+        6
+      ],
+      "size": [
+        12,
+        3.20000005,
+        0.199999809
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-7",
+      "levelId": "l-ground",
+      "roomId": "r-shade",
+      "sourceId": "r-shade",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "site_guard",
+      "position": [
+        2,
+        0.899999976,
+        5
+      ],
+      "size": [
+        12,
+        1.20000005,
+        0.199999809
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-8",
+      "levelId": "l-ground",
+      "roomId": "r-watergate",
+      "sourceId": "r-watergate",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "site_guard",
+      "position": [
+        -15,
+        0.899999976,
+        -1
+      ],
+      "size": [
+        4,
+        1.20000005,
+        0.200000048
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-9",
+      "levelId": "l-ground",
+      "roomId": "r-watergate",
+      "sourceId": "r-watergate",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "site_guard",
+      "position": [
+        -7,
+        0.899999976,
+        -1
+      ],
+      "size": [
+        4,
+        1.20000005,
+        0.200000048
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-10",
+      "levelId": "l-ground",
+      "roomId": "r-pool",
+      "sourceId": "r-pool",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "site_guard",
+      "position": [
+        -18.5,
+        0.899999976,
+        -1
+      ],
+      "size": [
+        3,
+        1.20000005,
+        0.200000048
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-11",
+      "levelId": "l-ground",
+      "roomId": "r-pool",
+      "sourceId": "r-pool",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "site_guard",
+      "position": [
+        -4.5,
+        0.899999976,
+        -1
+      ],
+      "size": [
+        1,
+        1.20000005,
+        0.200000048
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-12",
+      "levelId": "l-ground",
+      "roomId": "r-glass",
+      "sourceId": "r-glass",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "room_wall",
+      "position": [
+        14,
+        1.89999998,
+        -3
+      ],
+      "size": [
+        12,
+        3.20000005,
+        0.199999809
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-13",
+      "levelId": "l-ground",
+      "roomId": "r-shade",
+      "sourceId": "r-shade",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "site_guard",
+      "position": [
+        2,
+        0.899999976,
+        -5
+      ],
+      "size": [
+        12,
+        1.20000005,
+        0.199999809
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-14",
+      "levelId": "l-ground",
+      "roomId": "r-watergate",
+      "sourceId": "r-watergate",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "site_guard",
+      "position": [
+        -11,
+        0.899999976,
+        -13
+      ],
+      "size": [
+        12,
+        1.20000005,
+        0.200000763
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-15",
+      "levelId": "l-ground",
+      "roomId": "r-pool",
+      "sourceId": "r-pool",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "site_guard",
+      "position": [
+        -20,
+        0.899999976,
+        6
+      ],
+      "size": [
+        0.200000763,
+        1.20000005,
+        14
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-16",
+      "levelId": "l-ground",
+      "roomId": "r-watergate",
+      "sourceId": "r-watergate",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "site_guard",
+      "position": [
+        -17,
+        0.899999976,
+        -7
+      ],
+      "size": [
+        0.200000763,
+        1.20000005,
+        12
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-17",
+      "levelId": "l-ground",
+      "roomId": "r-watergate",
+      "sourceId": "r-watergate",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "site_guard",
+      "position": [
+        -5,
+        0.899999976,
+        -7
+      ],
+      "size": [
+        0.199999809,
+        1.20000005,
+        12
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-18",
+      "levelId": "l-ground",
+      "roomId": "r-pool",
+      "sourceId": "r-pool",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "site_guard",
+      "position": [
+        -4,
+        0.899999976,
+        9
+      ],
+      "size": [
+        0.199999809,
+        1.20000005,
+        8
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-19",
+      "levelId": "l-ground",
+      "roomId": "r-pool",
+      "sourceId": "r-pool",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "site_guard",
+      "position": [
+        -4,
+        0.899999976,
+        4.30000019
+      ],
+      "size": [
+        0.199999809,
+        1.20000005,
+        1.4000001
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-20",
+      "levelId": "l-ground",
+      "roomId": "r-pool",
+      "sourceId": "r-pool",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "site_guard",
+      "position": [
+        -4,
+        0.899999976,
+        -0.300000012
+      ],
+      "size": [
+        0.199999809,
+        1.20000005,
+        1.39999998
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-21",
+      "levelId": "l-ground",
+      "roomId": "r-shade",
+      "sourceId": "r-shade",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "site_guard",
+      "position": [
+        -4,
+        0.899999976,
+        -3
+      ],
+      "size": [
+        0.199999809,
+        1.20000005,
+        4
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-22",
+      "levelId": "l-ground",
+      "roomId": "r-shade",
+      "sourceId": "r-shade",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "site_guard",
+      "position": [
+        8,
+        0.899999976,
+        -4
+      ],
+      "size": [
+        0.200000286,
+        1.20000005,
+        2
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-23",
+      "levelId": "l-ground",
+      "roomId": "r-shade",
+      "sourceId": "r-shade",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "room_wall",
+      "position": [
+        8,
+        1.89999998,
+        3.5999999
+      ],
+      "size": [
+        0.200000286,
+        3.20000005,
+        2.79999995
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-24",
+      "levelId": "l-ground",
+      "roomId": "r-shade",
+      "sourceId": "r-shade",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "door_lintel",
+      "position": [
+        8,
+        2.90999985,
+        1
+      ],
+      "size": [
+        0.200000286,
+        1.18000007,
+        2.4000001
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-25",
+      "levelId": "l-ground",
+      "roomId": "r-shade",
+      "sourceId": "r-shade",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "room_wall",
+      "position": [
+        8,
+        1.89999998,
+        -1.60000002
+      ],
+      "size": [
+        0.200000286,
+        3.20000005,
+        2.79999995
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-26",
+      "levelId": "l-ground",
+      "roomId": "r-glass",
+      "sourceId": "r-glass",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "room_wall",
+      "position": [
+        8,
+        1.89999998,
+        5.5
+      ],
+      "size": [
+        0.200000286,
+        3.20000005,
+        1
+      ],
+      "colliderRequested": true
+    },
+    {
+      "partId": "vertical-part-27",
+      "levelId": "l-ground",
+      "roomId": "r-glass",
+      "sourceId": "r-glass",
+      "relation": "derive_from_vertical_structure",
+      "semanticRole": "room_wall",
+      "position": [
+        20,
+        1.89999998,
+        1.5
+      ],
+      "size": [
+        0.200000763,
+        3.20000005,
+        9
+      ],
+      "colliderRequested": true
+    }
+  ],
+  "openings": [],
+  "terrainPortals": []
+}

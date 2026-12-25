@@ -1,0 +1,12 @@
+DX12_PREFAB 1
+prefabId physics.dynamic_box
+actorType 7
+kind 0
+scale 1 1 1
+color 0.95 0.62 0.32 1
+collider 1
+role 5
+material 7
+trigger 0
+dynamic 1
+end

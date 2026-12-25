@@ -1,0 +1,595 @@
+{
+  "schema": "ai.native.room_sketch_bundle.v0.1",
+  "sketch": {
+    "schema": "ai.native.room_sketch.v0.6",
+    "id": "isekai-sunmarket-study-v1-pack-train",
+    "title": "日市商埠 · 驮队街",
+    "revision": 0,
+    "units": "meters",
+    "history": [],
+    "levels": [
+      {
+        "id": "l-ground",
+        "name": "草案相对地面",
+        "elevationMeters": 0.3
+      }
+    ],
+    "rooms": [
+      {
+        "id": "r-unload",
+        "name": "驮队卸货庭",
+        "purpose": "驮队卸货，中央保持通行，能立刻掉头。",
+        "x": -16,
+        "y": -2,
+        "w": 16,
+        "h": 12,
+        "levelId": "l-ground",
+        "environment": "outdoor"
+      },
+      {
+        "id": "r-samples",
+        "name": "布样棚街",
+        "purpose": "布料、盐与运单分别可辨；摊位不堵行。",
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 10,
+        "levelId": "l-ground",
+        "environment": "outdoor"
+      },
+      {
+        "id": "r-office",
+        "name": "商队办公室",
+        "purpose": "查道路或接合约，沿主路可直接离开。",
+        "x": -10,
+        "y": -10,
+        "w": 10,
+        "h": 8,
+        "levelId": "l-ground",
+        "environment": "indoor"
+      },
+      {
+        "id": "r-loom",
+        "name": "鳞织作坊",
+        "purpose": "来料是翼龙蜕，产品是旅行披风，不把每种货都放在本地生产。",
+        "x": 1,
+        "y": -9,
+        "w": 12,
+        "h": 9,
+        "levelId": "l-ground",
+        "environment": "indoor"
+      }
+    ],
+    "doors": [
+      {
+        "id": "d-unload-samples",
+        "roomId": "r-unload",
+        "otherRoomId": "r-samples",
+        "side": "east",
+        "at": 0.5833333333333334,
+        "width": 4
+      },
+      {
+        "id": "d-unload-office",
+        "roomId": "r-unload",
+        "otherRoomId": "r-office",
+        "side": "north",
+        "at": 0.6875,
+        "width": 2.8
+      },
+      {
+        "id": "d-samples-loom",
+        "roomId": "r-samples",
+        "otherRoomId": "r-loom",
+        "side": "north",
+        "at": 0.4375,
+        "width": 2.4
+      }
+    ],
+    "startRoomId": "r-unload",
+    "goalRoomId": "r-loom",
+    "verticalConnections": [],
+    "floorVoids": [],
+    "outdoorRegion": {
+      "schema": "ai.native.outdoor_region.v1",
+      "id": "isekai-sunmarket-study-v1-pack-train-exterior",
+      "revision": 0,
+      "name": "装卸中街",
+      "prompt": "看货与办运单分流。让赶路的人先看货、看路线，再决定是否旁听商队或把蜕皮交给织匠。",
+      "strokes": [
+        {
+          "radiusMeters": 24,
+          "points": [
+            [
+              -2,
+              -9
+            ],
+            [
+              2,
+              -9
+            ]
+          ]
+        },
+        {
+          "radiusMeters": 24,
+          "points": [
+            [
+              -2,
+              -4
+            ],
+            [
+              2,
+              -4
+            ]
+          ]
+        }
+      ]
+    },
+    "outdoorConnections": {
+      "schema": "ai.native.outdoor_connections.v1",
+      "authoringId": "d4740248-6ea8-f5b4-ff4f-153a3f6f9ba7",
+      "terrainPortals": [
+        {
+          "id": "outer-approach",
+          "kind": "terrain_threshold",
+          "roomId": "r-unload",
+          "edgeIndex": 2,
+          "at": 0.5,
+          "width": 3.6,
+          "roadId": "arrival-road",
+          "padId": "outer-approach-pad"
+        }
+      ],
+      "terrainRoads": [
+        {
+          "id": "arrival-road",
+          "terrainPortalId": "outer-approach",
+          "widthMeters": 3,
+          "polyline": [
+            [
+              -14,
+              -23
+            ],
+            [
+              -14,
+              -18
+            ],
+            [
+              -8,
+              -14.5
+            ],
+            [
+              -8,
+              -10
+            ]
+          ]
+        }
+      ],
+      "terrainJunctions": [],
+      "primaryTerrainPortalId": "outer-approach",
+      "targetRoomId": "r-loom"
+    }
+  },
+  "graph": {
+    "schema": "ai.native.room_sketch_design_graph.v0.1",
+    "source": {
+      "schema": "ai.native.room_sketch.v0.6",
+      "documentId": "isekai-sunmarket-study-v1-pack-train",
+      "revision": 0,
+      "kind": "structured_room_canvas"
+    },
+    "spaces": [
+      {
+        "id": "r-unload",
+        "name": "驮队卸货庭",
+        "purpose": "驮队卸货，中央保持通行，能立刻掉头。",
+        "environment": "outdoor",
+        "sketchBounds": {
+          "x": -16,
+          "y": -2,
+          "width": 16,
+          "depth": 12
+        },
+        "intentOwner": "developer"
+      },
+      {
+        "id": "r-samples",
+        "name": "布样棚街",
+        "purpose": "布料、盐与运单分别可辨；摊位不堵行。",
+        "environment": "outdoor",
+        "sketchBounds": {
+          "x": 0,
+          "y": 0,
+          "width": 16,
+          "depth": 10
+        },
+        "intentOwner": "developer"
+      },
+      {
+        "id": "r-office",
+        "name": "商队办公室",
+        "purpose": "查道路或接合约，沿主路可直接离开。",
+        "environment": "indoor",
+        "sketchBounds": {
+          "x": -10,
+          "y": -10,
+          "width": 10,
+          "depth": 8
+        },
+        "intentOwner": "developer"
+      },
+      {
+        "id": "r-loom",
+        "name": "鳞织作坊",
+        "purpose": "来料是翼龙蜕，产品是旅行披风，不把每种货都放在本地生产。",
+        "environment": "indoor",
+        "sketchBounds": {
+          "x": 1,
+          "y": -9,
+          "width": 12,
+          "depth": 9
+        },
+        "intentOwner": "developer"
+      }
+    ],
+    "portals": [
+      {
+        "id": "d-unload-samples",
+        "roomId": "r-unload",
+        "otherRoomId": "r-samples",
+        "side": "east",
+        "at": 0.5833333333333334,
+        "width": 4
+      },
+      {
+        "id": "d-unload-office",
+        "roomId": "r-unload",
+        "otherRoomId": "r-office",
+        "side": "north",
+        "at": 0.6875,
+        "width": 2.8
+      },
+      {
+        "id": "d-samples-loom",
+        "roomId": "r-samples",
+        "otherRoomId": "r-loom",
+        "side": "north",
+        "at": 0.4375,
+        "width": 2.4
+      }
+    ],
+    "levels": [
+      {
+        "id": "l-ground",
+        "name": "草案相对地面",
+        "elevationMeters": 0.3
+      }
+    ],
+    "verticalConnections": [],
+    "floorVoids": [],
+    "spaceLevels": [
+      {
+        "roomId": "r-unload",
+        "levelId": "l-ground"
+      },
+      {
+        "roomId": "r-samples",
+        "levelId": "l-ground"
+      },
+      {
+        "roomId": "r-office",
+        "levelId": "l-ground"
+      },
+      {
+        "roomId": "r-loom",
+        "levelId": "l-ground"
+      }
+    ],
+    "nativeCompilationStatus": "vertical_runtime_lowering_pending",
+    "startRoomId": "r-unload",
+    "goalRoomId": "r-loom",
+    "findings": [],
+    "routeTestGoalStatus": "specified_not_runtime_verified",
+    "interpretation": {
+      "policyId": "same_level_only_v0.5",
+      "sourceRevision": 0,
+      "requiresAcceptance": false,
+      "canApply": false,
+      "changes": [],
+      "proposedSpaces": [
+        {
+          "id": "r-unload",
+          "name": "驮队卸货庭",
+          "purpose": "驮队卸货，中央保持通行，能立刻掉头。",
+          "x": -16,
+          "y": -2,
+          "w": 16,
+          "h": 12,
+          "levelId": "l-ground",
+          "environment": "outdoor"
+        },
+        {
+          "id": "r-samples",
+          "name": "布样棚街",
+          "purpose": "布料、盐与运单分别可辨；摊位不堵行。",
+          "x": 0,
+          "y": 0,
+          "w": 16,
+          "h": 10,
+          "levelId": "l-ground",
+          "environment": "outdoor"
+        },
+        {
+          "id": "r-office",
+          "name": "商队办公室",
+          "purpose": "查道路或接合约，沿主路可直接离开。",
+          "x": -10,
+          "y": -10,
+          "w": 10,
+          "h": 8,
+          "levelId": "l-ground",
+          "environment": "indoor"
+        },
+        {
+          "id": "r-loom",
+          "name": "鳞织作坊",
+          "purpose": "来料是翼龙蜕，产品是旅行披风，不把每种货都放在本地生产。",
+          "x": 1,
+          "y": -9,
+          "w": 12,
+          "h": 9,
+          "levelId": "l-ground",
+          "environment": "indoor"
+        }
+      ],
+      "proposedPortals": [
+        {
+          "id": "d-unload-samples",
+          "roomId": "r-unload",
+          "otherRoomId": "r-samples",
+          "side": "east",
+          "at": 0.5833333333333334,
+          "width": 4
+        },
+        {
+          "id": "d-unload-office",
+          "roomId": "r-unload",
+          "otherRoomId": "r-office",
+          "side": "north",
+          "at": 0.6875,
+          "width": 2.8
+        },
+        {
+          "id": "d-samples-loom",
+          "roomId": "r-samples",
+          "otherRoomId": "r-loom",
+          "side": "north",
+          "at": 0.4375,
+          "width": 2.4
+        }
+      ]
+    },
+    "doorMergeProposal": {
+      "requiresAcceptance": false,
+      "groups": []
+    },
+    "status": "authoring_ready_pending_native",
+    "runtimeVerified": false,
+    "actorPlaytestAuthorized": false
+  },
+  "constructionPlan": null,
+  "roomThemeRequest": {
+    "schema": "ai.native.room_theme_request.v0.2",
+    "status": "authoring_input_only",
+    "source": {
+      "mapId": "isekai-sunmarket-study-v1-pack-train",
+      "units": "meters",
+      "coordinateConvention": "sketch_x_right_y_down_to_world_x_right_z_negative",
+      "rooms": [
+        {
+          "roomId": "r-unload",
+          "name": "驮队卸货庭",
+          "levelId": "l-ground",
+          "environment": "outdoor",
+          "promptUnits": [
+            {
+              "id": "r-unload/purpose",
+              "text": "驮队卸货，中央保持通行，能立刻掉头。"
+            }
+          ],
+          "outline": [
+            [
+              -16,
+              -2
+            ],
+            [
+              0,
+              -2
+            ],
+            [
+              0,
+              10
+            ],
+            [
+              -16,
+              10
+            ]
+          ],
+          "grossAreaM2": 192,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-unload-samples",
+            "d-unload-office"
+          ]
+        },
+        {
+          "roomId": "r-samples",
+          "name": "布样棚街",
+          "levelId": "l-ground",
+          "environment": "outdoor",
+          "promptUnits": [
+            {
+              "id": "r-samples/purpose",
+              "text": "布料、盐与运单分别可辨；摊位不堵行。"
+            }
+          ],
+          "outline": [
+            [
+              0,
+              0
+            ],
+            [
+              16,
+              0
+            ],
+            [
+              16,
+              10
+            ],
+            [
+              0,
+              10
+            ]
+          ],
+          "grossAreaM2": 160,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-unload-samples",
+            "d-samples-loom"
+          ]
+        },
+        {
+          "roomId": "r-office",
+          "name": "商队办公室",
+          "levelId": "l-ground",
+          "environment": "indoor",
+          "promptUnits": [
+            {
+              "id": "r-office/purpose",
+              "text": "查道路或接合约，沿主路可直接离开。"
+            }
+          ],
+          "outline": [
+            [
+              -10,
+              -10
+            ],
+            [
+              0,
+              -10
+            ],
+            [
+              0,
+              -2
+            ],
+            [
+              -10,
+              -2
+            ]
+          ],
+          "grossAreaM2": 80,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-unload-office"
+          ]
+        },
+        {
+          "roomId": "r-loom",
+          "name": "鳞织作坊",
+          "levelId": "l-ground",
+          "environment": "indoor",
+          "promptUnits": [
+            {
+              "id": "r-loom/purpose",
+              "text": "来料是翼龙蜕，产品是旅行披风，不把每种货都放在本地生产。"
+            }
+          ],
+          "outline": [
+            [
+              1,
+              -9
+            ],
+            [
+              13,
+              -9
+            ],
+            [
+              13,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "grossAreaM2": 108,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-samples-loom"
+          ]
+        }
+      ],
+      "doors": [
+        {
+          "id": "d-unload-samples",
+          "roomId": "r-unload",
+          "otherRoomId": "r-samples",
+          "side": "east",
+          "at": 0.5833333333333334,
+          "width": 4
+        },
+        {
+          "id": "d-unload-office",
+          "roomId": "r-unload",
+          "otherRoomId": "r-office",
+          "side": "north",
+          "at": 0.6875,
+          "width": 2.8
+        },
+        {
+          "id": "d-samples-loom",
+          "roomId": "r-samples",
+          "otherRoomId": "r-loom",
+          "side": "north",
+          "at": 0.4375,
+          "width": 2.4
+        }
+      ],
+      "levels": [
+        {
+          "id": "l-ground",
+          "name": "草案相对地面",
+          "elevationMeters": 0.3
+        }
+      ],
+      "verticalConnections": [],
+      "floorVoids": [],
+      "startRoomId": "r-unload",
+      "goalRoomId": "r-loom"
+    },
+    "roomsWithPrompt": 4,
+    "missingPromptRoomIds": [],
+    "activityIntent": {
+      "schema": "ai.native.purpose_outcome_intent.v1",
+      "status": "not_requested",
+      "mapId": "isekai-sunmarket-study-v1-pack-train",
+      "sourceRevision": 0,
+      "intent": null,
+      "findings": [],
+      "runtimeVerified": false,
+      "actorPlaytestAuthorized": false
+    },
+    "areaMeaning": "gross_outline_not_usable_area",
+    "derivedDataPolicy": "recompute_from_sketch_on_import",
+    "designGenerated": false,
+    "runtimeVerified": false,
+    "actorPlaytestAuthorized": false
+  },
+  "derivedDataPolicy": "recompute_from_sketch_on_import",
+  "runtimeVerified": false,
+  "actorPlaytestAuthorized": false
+}

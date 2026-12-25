@@ -1,0 +1,94 @@
+{
+  "schema": "ai.native.consumer_policy.v1",
+  "policyId": "ai-native-full-capability-consumer",
+  "policyVersion": "1.4.0",
+  "owner": "AI Native authoritative foundation",
+  "intent": "A consumer may configure project bindings but may not reinterpret, omit, mock, or silently downgrade publisher-owned capability semantics.",
+  "publisherOwnedImmutable": [
+    "package files and hashes",
+    "public adapter contract and access classes",
+    "official Stable Profile capability and method requirements",
+    "spatial operator and construction-plan semantics",
+    "knowledge and workflow identities",
+    "evidence layer and evidence purpose semantics",
+    "production-write safety defaults",
+    "installation, governance, CI and product-activation gates",
+    "claim boundaries and conformance status meanings"
+    ,"whole-map walkable topology and boundary synthesis semantics"
+    ,"pre-play topology authorization state"
+    ,"independent Construction Host identity and handshake semantics"
+    ,"construction-before-gameplay execution ordering"
+    ,"separate Gameplay Worker handoff and construction delegation evidence"
+    ,"developer-visible execution and pre-authorized bounded headless exceptions"
+  ],
+  "consumerConfigurable": [
+    "projectId and adapterId",
+    "project build file and project-owned adapter source paths",
+    "engine callback and handler implementations",
+    "world scale, coordinate system, player capsule and camera calibration",
+    "Release build and Runtime canary script paths",
+    "Runtime descriptor, attestation and report paths",
+    "selection of one published official Profile",
+    "game content, visual style, briefs and production assets outside the SDK package"
+  ],
+  "consumerForbidden": [
+    "editing an immutable installed package",
+    "removing or renaming required capabilities or methods",
+    "marking a mock, placeholder or unbound handler ready",
+    "redefining evidence or spatial semantics in a project-local protocol",
+    "bypassing the publisher-owned governance, static, Release, Runtime or activation gate",
+    "pre-authorizing production writes",
+    "claiming a larger Profile than the activated Profile",
+    "treating scaffold generation or compilation as live Runtime conformance",
+    "using project-local MCP or CLI behavior to override the Adapter contract"
+    ,"running player or Actor evaluation before publisher-owned Runtime topology preflight"
+    ,"using hand-authored world perimeter endpoints as Stable boundary evidence"
+    ,"constructing level_blockout content inside an authored gameplay runtime"
+    ,"starting Player Move or Actor evaluation before the independent Construction Host handshake"
+    ,"silent runtime or native diagnostic tests without a pre-authorized bounded exception"
+    ,"using an unrelated window, stale frame or numeric console as live spatial-test visualization"
+  ],
+  "allowedChangeProcedure": "Edit only consumer-owned manifests, calibration and project adapter implementations, then run the publisher-owned CI entry. Changes remain inactive until a fresh lock and live product activation pass.",
+  "publisherChangeProcedure": "Change publisher-owned semantics only in the authoritative foundation, bump an immutable SDK version and any affected Contract or Profile version, export a new package, then reactivate consumers.",
+  "enforcement": {
+    "humanExplorationWithoutFormalEvidenceAllowed": true,
+    "humanExplorationAutomaticMovementForbidden": true,
+    "humanExplorationAcceptanceClaimsForbidden": true,
+    "managedRepositoryRuleBlockRequired": true,
+    "buildGuardRequired": true,
+    "thinConsumerEntryRequired": true,
+    "hashLockedGovernanceRequired": true,
+    "exactProfileMethodSetRequired": true,
+    "releaseBuildRequired": true,
+    "liveRuntimeCanaryRequired": true,
+    "runtimeAttestationRequired": true,
+    "runtimeConstructionTopologyRequiredBeforePlaytest": true,
+    "independentConstructionHostRequired": true,
+    "constructionHostHandshakeRequired": true,
+    "authoredGameplayConstructionForbidden": true,
+    "gameplayWorkerHandoffRequired": true,
+    "developerVisibleRuntimeRequired": true,
+    "developerVisibleNativeDiagnosticsRequired": true,
+    "headlessExceptionPreauthorizedAndBoundedRequired": true,
+    "unrelatedWindowEvidenceForbidden": true,
+    "nonzeroExitOnFailure": true,
+    "silentDowngradeForbidden": true
+  },
+  "blankProjectBoundary": {
+    "automatic": [
+      "immutable package installation",
+      "repository rule installation",
+      "consumer manifest and adapter-binding scaffold",
+      "build guard and thin entry installation",
+      "structured missing-capability diagnosis"
+    ],
+    "requiresRealProjectBinding": [
+      "world snapshot",
+      "physics raycast and capsule sweep",
+      "Game UI and Debug UI capture passes",
+      "Runtime Editor draft placement and rollback",
+      "continuous player control"
+    ],
+    "claimRule": "A blank scaffold is ready_for_binding, never product_activated. Full capability begins only after all selected Profile methods execute in the real Release Runtime."
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "schema": "isekai.greenfall.service_interior.binding.v1",
+  "status": "offline_candidate_not_runtime_verified",
+  "buildingId": "repair-home",
+  "authoredVisuals": {
+    "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/service-authoring.v1.json",
+    "sha256": "59afcb137120ff801393d11155b1856e24267a7eeaad04bfe713076cab6be1df"
+  },
+  "town": {
+    "path": "Docs/MapBriefs20261122/GreenfallMarketTown/town-design.v1.json",
+    "sha256": "d97f07bd7aa6710efb9ca0a07e4f74d3cfd0654ff3dac6b835c81b45946a9268"
+  },
+  "source": {
+    "path": "Docs/MapBriefs20261122/GreenfallMarketTown/RepairHomeInterior/half-house.repaired.room-sketch.json",
+    "sha256": "3b5afdd0fd719087a271dee983633991a77b229db43389289898a268537d7d7c"
+  },
+  "geometry": {
+    "path": "Docs/MapBriefs20261122/GreenfallMarketTown/RepairHomeInterior/offline-273-b/compiled/native.geometry.json",
+    "sha256": "8ef4920a06572fcad4917556e9ee8f5a15073e30cbfec0f2c9d8e6e29c4333d1"
+  },
+  "runtimeVerified": false,
+  "actorPlaytestAuthorized": false,
+  "door": {
+    "at": [
+      538,
+      0.52,
+      37
+    ],
+    "outward": [
+      -1,
+      0,
+      0
+    ],
+    "width": 2.5,
+    "height": 2.020000095
+  },
+  "floorFoundation": null,
+  "assets": [
+    {
+      "id": "repair-home-shell",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/repair-home/shell.glb",
+      "sha256": "d3a02d72ef3b7d4fb294fd71b06a79f180b6d6c8e66e02e0d42d47a9d7a0ce2b",
+      "localBounds": {
+        "min": [
+          -0.20000000298023224,
+          -0.4000000059604645,
+          -4.190000057220459
+        ],
+        "max": [
+          10.199999809265137,
+          5.099999904632568,
+          7.190000057220459
+        ]
+      },
+      "worldPosition": [
+        538,
+        0.52,
+        37
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "repair-home-equipment",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/repair-home/equipment.glb",
+      "sha256": "2492c4e9e800077052dc2bc961cf519f882caa47a649df037bec0f09eb87e8a9",
+      "localBounds": {
+        "min": [
+          4.159999847412109,
+          0,
+          -3.7420198917388916
+        ],
+        "max": [
+          8.715999603271484,
+          2.6600000858306885,
+          5.178400039672852
+        ]
+      },
+      "worldPosition": [
+        538,
+        0.52,
+        37
+      ],
+      "yawRadians": 0
+    }
+  ],
+  "colliders": [
+    {
+      "id": "repair-home-vertical-part-1",
+      "role": "Ground",
+      "worldCenter": [
+        543,
+        0.31999999700000004,
+        38.5
+      ],
+      "sizeMeters": [
+        10,
+        0.400000006,
+        11
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "repair-home-vertical-part-3",
+      "role": "Wall",
+      "worldCenter": [
+        543,
+        2.12000002,
+        44
+      ],
+      "sizeMeters": [
+        10,
+        3.20000005,
+        0.199999809
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "repair-home-vertical-part-6",
+      "role": "Wall",
+      "worldCenter": [
+        543,
+        2.12000002,
+        33
+      ],
+      "sizeMeters": [
+        10,
+        3.20000005,
+        0.199999809
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "repair-home-vertical-part-8",
+      "role": "Wall",
+      "worldCenter": [
+        538,
+        2.12000002,
+        38.92499995
+      ],
+      "sizeMeters": [
+        0.200000003,
+        3.20000005,
+        1.3499999
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "repair-home-vertical-part-9",
+      "role": "Wall",
+      "worldCenter": [
+        538,
+        3.13000013,
+        37
+      ],
+      "sizeMeters": [
+        0.200000003,
+        1.18000007,
+        2.5
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "repair-home-vertical-part-10",
+      "role": "Wall",
+      "worldCenter": [
+        538,
+        2.12000002,
+        35.07500005
+      ],
+      "sizeMeters": [
+        0.200000003,
+        3.20000005,
+        1.3499999
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "repair-home-vertical-part-11",
+      "role": "Wall",
+      "worldCenter": [
+        538,
+        2.12000002,
+        41.80000019
+      ],
+      "sizeMeters": [
+        0.200000003,
+        3.20000005,
+        4.4000001
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "repair-home-vertical-part-12",
+      "role": "Wall",
+      "worldCenter": [
+        538,
+        2.12000002,
+        33.70000005
+      ],
+      "sizeMeters": [
+        0.200000003,
+        3.20000005,
+        1.4000001
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "repair-home-vertical-part-13",
+      "role": "Wall",
+      "worldCenter": [
+        548,
+        2.12000002,
+        38.5
+      ],
+      "sizeMeters": [
+        0.200000763,
+        3.20000005,
+        11
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "repair-home-work-repair-materialtable",
+      "role": "Wall",
+      "worldCenter": [
+        543.1499998569489,
+        0.9175000083446503,
+        41.799999952316284
+      ],
+      "sizeMeters": [
+        1.9800000190734863,
+        0.7950000166893005,
+        0.7568001747131348
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "repair-home-work-repair-hearth",
+      "role": "Wall",
+      "worldCenter": [
+        543.2000000476837,
+        1.8500000429153443,
+        33.88036000728607
+      ],
+      "sizeMeters": [
+        2.0328001976013184,
+        2.6600000858306885,
+        1.2447597980499268
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "repair-home-work-repair-travel-chest",
+      "role": "Wall",
+      "worldCenter": [
+        546.0999999046326,
+        0.8409999920800328,
+        41.5
+      ],
+      "sizeMeters": [
+        1.231999397277832,
+        0.5919999834150076,
+        0.9239997863769531
+      ],
+      "yawRadians": 0
+    }
+  ],
+  "services": [
+    {
+      "id": "Isekai.Greenfall.HalfHouse.Interact.Roof",
+      "kind": "staticProp",
+      "purpose": "inspect and brace visibly broken roof",
+      "at": [
+        537.1,
+        0.52,
+        39.1
+      ],
+      "yaw": 1.5707963268
+    },
+    {
+      "id": "Isekai.Greenfall.HalfHouse.Interact.Hearth",
+      "kind": "staticProp",
+      "purpose": "restore the cold hearth",
+      "at": [
+        543.2,
+        0.52,
+        35.3
+      ],
+      "yaw": 0
+    },
+    {
+      "id": "Isekai.Greenfall.HalfHouse.Interact.Lock",
+      "kind": "staticProp",
+      "purpose": "repair the jamb latch without blocking the door",
+      "at": [
+        537.2,
+        0.52,
+        36.5
+      ],
+      "yaw": 1.5707963268
+    }
+  ],
+  "variantAssets": [
+    {
+      "repairBit": 1,
+      "asset": {
+        "id": "repair-home-roof-repair",
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/repair-home/roof-repair.glb",
+        "sha256": "e49025a9eca442d77e3a5923c937c82783bbb3ae62ba36b95d763b5445ff0e25",
+        "localBounds": {
+          "min": [
+            -0.20000000298023224,
+            2.799999952316284,
+            1.1699999570846558
+          ],
+          "max": [
+            10.199999809265137,
+            5.099999904632568,
+            7.190000057220459
+          ]
+        },
+        "worldPosition": [
+          538,
+          0.52,
+          37
+        ],
+        "yawRadians": 0
+      }
+    },
+    {
+      "repairBit": 2,
+      "asset": {
+        "id": "repair-home-hearth-repair",
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/repair-home/hearth-repair.glb",
+        "sha256": "e1d2ee8c064e308155e3531937fed2f2fd8395d09986fdebbf77cdd6c14d1a47",
+        "localBounds": {
+          "min": [
+            4.809999942779541,
+            0.2150000035762787,
+            -3.325316905975342
+          ],
+          "max": [
+            5.5,
+            0.8600000143051147,
+            -2.754683017730713
+          ]
+        },
+        "worldPosition": [
+          538,
+          0.52,
+          37
+        ],
+        "yawRadians": 0
+      }
+    },
+    {
+      "repairBit": 4,
+      "asset": {
+        "id": "repair-home-latch-repair",
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/repair-home/latch-repair.glb",
+        "sha256": "69a9e41d38cca05570e6b59b18b5ee409515c73ba905a9ceb83834cd9b663ce0",
+        "localBounds": {
+          "min": [
+            0.07500000298023224,
+            0.8199999928474426,
+            -1.6150000095367432
+          ],
+          "max": [
+            0.22499999403953552,
+            1.0299999713897705,
+            -1.2450000047683716
+          ]
+        },
+        "worldPosition": [
+          538,
+          0.52,
+          37
+        ],
+        "yawRadians": 0
+      }
+    }
+  ],
+  "retirePrefixes": [
+    "Isekai.Greenfall.Asset.HalfHouse.",
+    "Isekai.Greenfall.Lakeside.half-house."
+  ],
+  "retireStaticVisualIds": [],
+  "staticAuthorSanity": {
+    "anchorChecks": [
+      {
+        "id": "Isekai.Greenfall.HalfHouse.Interact.Roof",
+        "minimumObstacleClearanceMeters": 0.7999999984999773,
+        "closest": "repair-home-vertical-part-8",
+        "aboveStandingRadius": true
+      },
+      {
+        "id": "Isekai.Greenfall.HalfHouse.Interact.Hearth",
+        "minimumObstacleClearanceMeters": 0.797260093688962,
+        "closest": "repair-home-work-repair-hearth",
+        "aboveStandingRadius": true
+      },
+      {
+        "id": "Isekai.Greenfall.HalfHouse.Interact.Lock",
+        "minimumObstacleClearanceMeters": 1.0259142254106512,
+        "closest": "repair-home-vertical-part-10",
+        "aboveStandingRadius": true
+      }
+    ]
+  },
+  "unresolved": [
+    "The host must project original repairMask on the three variant assets and must not spawn the old-position prefab."
+  ]
+}

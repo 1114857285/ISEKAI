@@ -1,0 +1,44 @@
+{
+  "buildingId": "inn",
+  "status": "static_interior_projection_only",
+  "gridMeters": 0.12,
+  "clearanceRadius": 0.375,
+  "notes": "Orthogonal box projection and 0.12m sample grid. Door approach origin already inside. No native contacts, real door motion, terrain, Controller, scene, graphics or gameplay asserted.",
+  "interiorDoorSeedWorldXZ": [
+    518.72,
+    -1
+  ],
+  "samples": 25291,
+  "results": [
+    {
+      "id": "Isekai.Greenfall.Tavern.Interact.Counter",
+      "nearestSupportedWalkCostMeters": 15,
+      "status": "candidate_reachable"
+    },
+    {
+      "id": "Isekai.Greenfall.Tavern.Interact.Sign",
+      "nearestSupportedWalkCostMeters": 2.16,
+      "status": "candidate_reachable"
+    },
+    {
+      "id": "Isekai.Greenfall.Tavern.Npc.TavernKeeper",
+      "nearestSupportedWalkCostMeters": 18.36,
+      "status": "candidate_reachable"
+    },
+    {
+      "id": "Isekai.Greenfall.Tavern.Npc.Traveler",
+      "nearestSupportedWalkCostMeters": 12.6,
+      "status": "candidate_reachable"
+    },
+    {
+      "id": "Isekai.Greenfall.Tavern.Npc.Merchant",
+      "nearestSupportedWalkCostMeters": 24.48,
+      "status": "candidate_reachable"
+    },
+    {
+      "id": "Isekai.Greenfall.Tavern.Npc.Adventurer",
+      "nearestSupportedWalkCostMeters": 27.72,
+      "status": "candidate_reachable"
+    }
+  ]
+}

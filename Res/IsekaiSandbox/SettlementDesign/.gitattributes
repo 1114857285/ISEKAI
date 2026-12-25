@@ -1,0 +1,4 @@
+# Project/content hashes refer to bytes. A Windows checkout must keep the
+# author's and native compiler's UTF-8 LF sources unchanged.
+*.json text eol=lf
+*.dxterrain -text

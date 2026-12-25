@@ -1,0 +1,67 @@
+{
+  "source": "Tools/SettlementDesign/Export-MistbankNorthWard.cpp",
+  "state": "host_bound_pending_visual_review",
+  "unit": "m",
+  "playerHeightM": 1.8,
+  "sha256": "cdd39ab014632f4045a25692c88fbfdbbf73c082518f5e50a0dde0a498d993e8",
+  "bytes": 1727916,
+  "embeddedMaps": 30,
+  "buildings": [
+    {
+      "id": "Mistbank.NorthGranary",
+      "modelBoundsM": [
+        -135.8202,
+        3.19,
+        273.245,
+        -114.1798,
+        13.48,
+        292.755
+      ],
+      "triangles": 4012,
+      "nativeFootprintM": [
+        -135.0,
+        -115.0,
+        274.0,
+        292.0
+      ],
+      "doorClearanceM": [
+        [
+          4.0,
+          2.68
+        ],
+        [
+          3.4,
+          2.68
+        ]
+      ]
+    },
+    {
+      "id": "Mistbank.NorthWatch",
+      "modelBoundsM": [
+        111.585,
+        4.08,
+        274.565,
+        132.415,
+        11.56,
+        291.435
+      ],
+      "triangles": 2796,
+      "nativeFootprintM": [
+        112.0,
+        132.0,
+        275.0,
+        291.0
+      ],
+      "doorClearanceM": [
+        [
+          3.25,
+          2.68
+        ],
+        [
+          2.8,
+          2.68
+        ]
+      ]
+    }
+  ]
+}

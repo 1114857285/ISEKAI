@@ -1,0 +1,587 @@
+{
+  "schema": "ai.native.room_sketch_bundle.v0.1",
+  "sketch": {
+    "schema": "ai.native.room_sketch.v0.6",
+    "id": "isekai-snowfall-study-v1-snow-tracks",
+    "title": "雪落镇 · 踏雪归途",
+    "revision": 0,
+    "units": "meters",
+    "history": [],
+    "levels": [
+      {
+        "id": "l-ground",
+        "name": "草案相对地面",
+        "elevationMeters": 0.3
+      }
+    ],
+    "rooms": [
+      {
+        "id": "r-gate",
+        "name": "雪门",
+        "purpose": "先辨别城门横梁，允许立刻返程。",
+        "x": -4,
+        "y": 6,
+        "w": 12,
+        "h": 10,
+        "levelId": "l-ground",
+        "environment": "outdoor"
+      },
+      {
+        "id": "r-snow",
+        "name": "踏雪庭院",
+        "purpose": "浅处与未踏雪可见，角色与同伴都有通行余量。",
+        "x": -4,
+        "y": -8,
+        "w": 16,
+        "h": 14,
+        "levelId": "l-ground",
+        "environment": "outdoor"
+      },
+      {
+        "id": "r-lodge",
+        "name": "避风旅舍",
+        "purpose": "屋檐提供目的地，回望雪痕，取暖服务仅为设想。",
+        "x": -2,
+        "y": -16,
+        "w": 12,
+        "h": 8,
+        "levelId": "l-ground",
+        "environment": "indoor"
+      },
+      {
+        "id": "r-outfit",
+        "name": "装备小屋门前",
+        "purpose": "选择沿屋檐避风或径穿积雪；不制造第二种村庄货币。",
+        "x": -12,
+        "y": -8,
+        "w": 8,
+        "h": 10,
+        "levelId": "l-ground",
+        "environment": "outdoor"
+      }
+    ],
+    "doors": [
+      {
+        "id": "d-gate-snow",
+        "roomId": "r-gate",
+        "otherRoomId": "r-snow",
+        "side": "north",
+        "at": 0.5,
+        "width": 3.5
+      },
+      {
+        "id": "d-snow-lodge",
+        "roomId": "r-snow",
+        "otherRoomId": "r-lodge",
+        "side": "north",
+        "at": 0.5,
+        "width": 3
+      },
+      {
+        "id": "d-snow-outfit",
+        "roomId": "r-snow",
+        "otherRoomId": "r-outfit",
+        "side": "west",
+        "at": 0.35714285714285715,
+        "width": 2.6
+      }
+    ],
+    "startRoomId": "r-gate",
+    "goalRoomId": "r-lodge",
+    "verticalConnections": [],
+    "floorVoids": [],
+    "outdoorRegion": {
+      "schema": "ai.native.outdoor_region.v1",
+      "id": "isekai-snowfall-study-v1-snow-tracks-exterior",
+      "revision": 0,
+      "name": "避风雪线",
+      "prompt": "从雪门沿足迹返程。让雪本身成为路径反馈：从门口辨认屋檐、穿过积雪走到山间旅舍，回头看自己踩出的路。",
+      "strokes": [
+        {
+          "radiusMeters": 22,
+          "points": [
+            [
+              0,
+              -17
+            ]
+          ]
+        },
+        {
+          "radiusMeters": 22,
+          "points": [
+            [
+              0,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    "outdoorConnections": {
+      "schema": "ai.native.outdoor_connections.v1",
+      "authoringId": "459af3a2-3210-6af2-dc8a-3a848cf74be7",
+      "terrainPortals": [
+        {
+          "id": "outer-approach",
+          "kind": "terrain_threshold",
+          "roomId": "r-gate",
+          "edgeIndex": 2,
+          "at": 0.5,
+          "width": 3.6,
+          "roadId": "arrival-road",
+          "padId": "outer-approach-pad"
+        }
+      ],
+      "terrainRoads": [
+        {
+          "id": "arrival-road",
+          "terrainPortalId": "outer-approach",
+          "widthMeters": 3,
+          "polyline": [
+            [
+              8,
+              -29
+            ],
+            [
+              8,
+              -24
+            ],
+            [
+              2,
+              -20.5
+            ],
+            [
+              2,
+              -16
+            ]
+          ]
+        }
+      ],
+      "terrainJunctions": [],
+      "primaryTerrainPortalId": "outer-approach",
+      "targetRoomId": "r-lodge"
+    }
+  },
+  "graph": {
+    "schema": "ai.native.room_sketch_design_graph.v0.1",
+    "source": {
+      "schema": "ai.native.room_sketch.v0.6",
+      "documentId": "isekai-snowfall-study-v1-snow-tracks",
+      "revision": 0,
+      "kind": "structured_room_canvas"
+    },
+    "spaces": [
+      {
+        "id": "r-gate",
+        "name": "雪门",
+        "purpose": "先辨别城门横梁，允许立刻返程。",
+        "environment": "outdoor",
+        "sketchBounds": {
+          "x": -4,
+          "y": 6,
+          "width": 12,
+          "depth": 10
+        },
+        "intentOwner": "developer"
+      },
+      {
+        "id": "r-snow",
+        "name": "踏雪庭院",
+        "purpose": "浅处与未踏雪可见，角色与同伴都有通行余量。",
+        "environment": "outdoor",
+        "sketchBounds": {
+          "x": -4,
+          "y": -8,
+          "width": 16,
+          "depth": 14
+        },
+        "intentOwner": "developer"
+      },
+      {
+        "id": "r-lodge",
+        "name": "避风旅舍",
+        "purpose": "屋檐提供目的地，回望雪痕，取暖服务仅为设想。",
+        "environment": "indoor",
+        "sketchBounds": {
+          "x": -2,
+          "y": -16,
+          "width": 12,
+          "depth": 8
+        },
+        "intentOwner": "developer"
+      },
+      {
+        "id": "r-outfit",
+        "name": "装备小屋门前",
+        "purpose": "选择沿屋檐避风或径穿积雪；不制造第二种村庄货币。",
+        "environment": "outdoor",
+        "sketchBounds": {
+          "x": -12,
+          "y": -8,
+          "width": 8,
+          "depth": 10
+        },
+        "intentOwner": "developer"
+      }
+    ],
+    "portals": [
+      {
+        "id": "d-gate-snow",
+        "roomId": "r-gate",
+        "otherRoomId": "r-snow",
+        "side": "north",
+        "at": 0.5,
+        "width": 3.5
+      },
+      {
+        "id": "d-snow-lodge",
+        "roomId": "r-snow",
+        "otherRoomId": "r-lodge",
+        "side": "north",
+        "at": 0.5,
+        "width": 3
+      },
+      {
+        "id": "d-snow-outfit",
+        "roomId": "r-snow",
+        "otherRoomId": "r-outfit",
+        "side": "west",
+        "at": 0.35714285714285715,
+        "width": 2.6
+      }
+    ],
+    "levels": [
+      {
+        "id": "l-ground",
+        "name": "草案相对地面",
+        "elevationMeters": 0.3
+      }
+    ],
+    "verticalConnections": [],
+    "floorVoids": [],
+    "spaceLevels": [
+      {
+        "roomId": "r-gate",
+        "levelId": "l-ground"
+      },
+      {
+        "roomId": "r-snow",
+        "levelId": "l-ground"
+      },
+      {
+        "roomId": "r-lodge",
+        "levelId": "l-ground"
+      },
+      {
+        "roomId": "r-outfit",
+        "levelId": "l-ground"
+      }
+    ],
+    "nativeCompilationStatus": "vertical_runtime_lowering_pending",
+    "startRoomId": "r-gate",
+    "goalRoomId": "r-lodge",
+    "findings": [],
+    "routeTestGoalStatus": "specified_not_runtime_verified",
+    "interpretation": {
+      "policyId": "same_level_only_v0.5",
+      "sourceRevision": 0,
+      "requiresAcceptance": false,
+      "canApply": false,
+      "changes": [],
+      "proposedSpaces": [
+        {
+          "id": "r-gate",
+          "name": "雪门",
+          "purpose": "先辨别城门横梁，允许立刻返程。",
+          "x": -4,
+          "y": 6,
+          "w": 12,
+          "h": 10,
+          "levelId": "l-ground",
+          "environment": "outdoor"
+        },
+        {
+          "id": "r-snow",
+          "name": "踏雪庭院",
+          "purpose": "浅处与未踏雪可见，角色与同伴都有通行余量。",
+          "x": -4,
+          "y": -8,
+          "w": 16,
+          "h": 14,
+          "levelId": "l-ground",
+          "environment": "outdoor"
+        },
+        {
+          "id": "r-lodge",
+          "name": "避风旅舍",
+          "purpose": "屋檐提供目的地，回望雪痕，取暖服务仅为设想。",
+          "x": -2,
+          "y": -16,
+          "w": 12,
+          "h": 8,
+          "levelId": "l-ground",
+          "environment": "indoor"
+        },
+        {
+          "id": "r-outfit",
+          "name": "装备小屋门前",
+          "purpose": "选择沿屋檐避风或径穿积雪；不制造第二种村庄货币。",
+          "x": -12,
+          "y": -8,
+          "w": 8,
+          "h": 10,
+          "levelId": "l-ground",
+          "environment": "outdoor"
+        }
+      ],
+      "proposedPortals": [
+        {
+          "id": "d-gate-snow",
+          "roomId": "r-gate",
+          "otherRoomId": "r-snow",
+          "side": "north",
+          "at": 0.5,
+          "width": 3.5
+        },
+        {
+          "id": "d-snow-lodge",
+          "roomId": "r-snow",
+          "otherRoomId": "r-lodge",
+          "side": "north",
+          "at": 0.5,
+          "width": 3
+        },
+        {
+          "id": "d-snow-outfit",
+          "roomId": "r-snow",
+          "otherRoomId": "r-outfit",
+          "side": "west",
+          "at": 0.35714285714285715,
+          "width": 2.6
+        }
+      ]
+    },
+    "doorMergeProposal": {
+      "requiresAcceptance": false,
+      "groups": []
+    },
+    "status": "authoring_ready_pending_native",
+    "runtimeVerified": false,
+    "actorPlaytestAuthorized": false
+  },
+  "constructionPlan": null,
+  "roomThemeRequest": {
+    "schema": "ai.native.room_theme_request.v0.2",
+    "status": "authoring_input_only",
+    "source": {
+      "mapId": "isekai-snowfall-study-v1-snow-tracks",
+      "units": "meters",
+      "coordinateConvention": "sketch_x_right_y_down_to_world_x_right_z_negative",
+      "rooms": [
+        {
+          "roomId": "r-gate",
+          "name": "雪门",
+          "levelId": "l-ground",
+          "environment": "outdoor",
+          "promptUnits": [
+            {
+              "id": "r-gate/purpose",
+              "text": "先辨别城门横梁，允许立刻返程。"
+            }
+          ],
+          "outline": [
+            [
+              -4,
+              6
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              8,
+              16
+            ],
+            [
+              -4,
+              16
+            ]
+          ],
+          "grossAreaM2": 120,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-gate-snow"
+          ]
+        },
+        {
+          "roomId": "r-snow",
+          "name": "踏雪庭院",
+          "levelId": "l-ground",
+          "environment": "outdoor",
+          "promptUnits": [
+            {
+              "id": "r-snow/purpose",
+              "text": "浅处与未踏雪可见，角色与同伴都有通行余量。"
+            }
+          ],
+          "outline": [
+            [
+              -4,
+              -8
+            ],
+            [
+              12,
+              -8
+            ],
+            [
+              12,
+              6
+            ],
+            [
+              -4,
+              6
+            ]
+          ],
+          "grossAreaM2": 224,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-gate-snow",
+            "d-snow-lodge",
+            "d-snow-outfit"
+          ]
+        },
+        {
+          "roomId": "r-lodge",
+          "name": "避风旅舍",
+          "levelId": "l-ground",
+          "environment": "indoor",
+          "promptUnits": [
+            {
+              "id": "r-lodge/purpose",
+              "text": "屋檐提供目的地，回望雪痕，取暖服务仅为设想。"
+            }
+          ],
+          "outline": [
+            [
+              -2,
+              -16
+            ],
+            [
+              10,
+              -16
+            ],
+            [
+              10,
+              -8
+            ],
+            [
+              -2,
+              -8
+            ]
+          ],
+          "grossAreaM2": 96,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-snow-lodge"
+          ]
+        },
+        {
+          "roomId": "r-outfit",
+          "name": "装备小屋门前",
+          "levelId": "l-ground",
+          "environment": "outdoor",
+          "promptUnits": [
+            {
+              "id": "r-outfit/purpose",
+              "text": "选择沿屋檐避风或径穿积雪；不制造第二种村庄货币。"
+            }
+          ],
+          "outline": [
+            [
+              -12,
+              -8
+            ],
+            [
+              -4,
+              -8
+            ],
+            [
+              -4,
+              2
+            ],
+            [
+              -12,
+              2
+            ]
+          ],
+          "grossAreaM2": 80,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-snow-outfit"
+          ]
+        }
+      ],
+      "doors": [
+        {
+          "id": "d-gate-snow",
+          "roomId": "r-gate",
+          "otherRoomId": "r-snow",
+          "side": "north",
+          "at": 0.5,
+          "width": 3.5
+        },
+        {
+          "id": "d-snow-lodge",
+          "roomId": "r-snow",
+          "otherRoomId": "r-lodge",
+          "side": "north",
+          "at": 0.5,
+          "width": 3
+        },
+        {
+          "id": "d-snow-outfit",
+          "roomId": "r-snow",
+          "otherRoomId": "r-outfit",
+          "side": "west",
+          "at": 0.35714285714285715,
+          "width": 2.6
+        }
+      ],
+      "levels": [
+        {
+          "id": "l-ground",
+          "name": "草案相对地面",
+          "elevationMeters": 0.3
+        }
+      ],
+      "verticalConnections": [],
+      "floorVoids": [],
+      "startRoomId": "r-gate",
+      "goalRoomId": "r-lodge"
+    },
+    "roomsWithPrompt": 4,
+    "missingPromptRoomIds": [],
+    "activityIntent": {
+      "schema": "ai.native.purpose_outcome_intent.v1",
+      "status": "not_requested",
+      "mapId": "isekai-snowfall-study-v1-snow-tracks",
+      "sourceRevision": 0,
+      "intent": null,
+      "findings": [],
+      "runtimeVerified": false,
+      "actorPlaytestAuthorized": false
+    },
+    "areaMeaning": "gross_outline_not_usable_area",
+    "derivedDataPolicy": "recompute_from_sketch_on_import",
+    "designGenerated": false,
+    "runtimeVerified": false,
+    "actorPlaytestAuthorized": false
+  },
+  "derivedDataPolicy": "recompute_from_sketch_on_import",
+  "runtimeVerified": false,
+  "actorPlaytestAuthorized": false
+}

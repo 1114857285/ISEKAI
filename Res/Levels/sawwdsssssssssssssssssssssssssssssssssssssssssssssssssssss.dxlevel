@@ -1,0 +1,38 @@
+DX12_LEVEL 8
+version 8
+name sawwdsssssssssssssssssssssssssssssssssssssssssssssssssssss
+terrainPath Res/Terrain/Default.dxterrain
+object_count 1
+object
+stableId 1
+parentStableId 0
+name Editor.Player
+prefabId display.mordred
+modelPath Res/Model/Gltf/Mordred.glb
+actorType 9
+kind 2
+position -0.0196619 -0.00899882 -0.000882149
+rotation 0 0 0
+scale 0.967044 0.967044 0.967044
+localPosition -0.0196619 -0.00899882 -0.000882149
+localRotation 0 0 0
+localScale 0.967044 0.967044 0.967044
+color 0.72 0.78 0.82 1
+roughness 0.75
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 0
+collider 0
+colliderShape 0
+role 1
+material 2
+trigger 0
+dynamic 0
+locked 0
+end

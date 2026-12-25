@@ -1,0 +1,12 @@
+DX12_PREFAB 1
+prefabId primitive.cube
+actorType 0
+kind 0
+scale 1 1 1
+color 0.72 0.78 0.82 1
+collider 1
+role 1
+material 2
+trigger 0
+dynamic 0
+end

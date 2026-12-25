@@ -1,0 +1,3350 @@
+{
+  "schema": "isekai.culture_asset_catalog.v1",
+  "status": "asset_candidate_offline",
+  "coordinate_frame": {
+    "unit": "metre",
+    "up": "+Y",
+    "character_front": "+Z",
+    "human_reference_m": 1.8
+  },
+  "scope": "standalone_assets_no_faction_or_map_binding",
+  "counts": {
+    "town_module": 5,
+    "prop": 9,
+    "equipment": 3,
+    "character": 2,
+    "garment": 2,
+    "assembly": 3
+  },
+  "triangle_budget": {
+    "equipment": 2100,
+    "prop": 2300,
+    "town_module": 5700,
+    "character": 3700,
+    "garment": 2000,
+    "assembly": 9000
+  },
+  "assets": [
+    {
+      "id": "civic-scribe-moot-hall",
+      "label": "木构公议厅",
+      "kind": "town_module",
+      "style_line": "市政",
+      "purpose": "横向高厅与门外并列等候廊；门口为正式房间委托预留",
+      "file": "civic-scribe-moot-hall.glb",
+      "sha256": "b554c6ed97e721e1335bb45c94370dc5b4a362f5993f76b7597e506830f6af4f",
+      "triangle_count": 1838,
+      "primitive_count": 20,
+      "bounds_m": [
+        [
+          -4.993193,
+          0,
+          -3.74812
+        ],
+        [
+          4.993193,
+          6.855,
+          4.48
+        ]
+      ],
+      "author_scale": {
+        "door": {
+          "axis": "z",
+          "center_xz": [
+            -0.294,
+            3.3
+          ],
+          "floor_y_m": 0.23,
+          "width_m": 2.032,
+          "height_m": 2.712,
+          "depth_probe_m": 0.42
+        }
+      },
+      "sockets": {
+        "bell_center": {
+          "position_m": [
+            -2.17,
+            5.72,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "可选声源/动画校准点；当前无声"
+        },
+        "entry": {
+          "position_m": [
+            -0.294,
+            0.23,
+            3.3
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "正向门槛，本地几何参考"
+        },
+        "room_center": {
+          "position_m": [
+            0,
+            0.23,
+            -0.44
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "未来室内设计锚点；未编入正式世界"
+        }
+      },
+      "parts": [
+        {
+          "id": "plinth_and_steps",
+          "purpose": "完整室内地面与前台阶，等候廊不是白盒遮盖",
+          "joint": null,
+          "materials": [
+            "civic_ashlar"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "timber_public_room",
+          "purpose": "高直立面和侧窗，中心入口实际贯通墙厚",
+          "joint": null,
+          "materials": [
+            "lime_plaster",
+            "smoked_pine",
+            "riverstone",
+            "jade_glaze",
+            "black_iron",
+            "oak"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "covered_gallery",
+          "purpose": "柱位避开正门，两跨檐下可停等而不堵门",
+          "joint": null,
+          "materials": [
+            "civic_ashlar",
+            "oak",
+            "blue_slate"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "civic_roof",
+          "purpose": "阔面四坡和小气窗，长厅而不是多个房屋拼装",
+          "joint": null,
+          "materials": [
+            "blue_slate",
+            "clerk_russet",
+            "bronze",
+            "hearth_brick",
+            "civic_ashlar"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "open_bell_cupola",
+          "purpose": "公共厅小钟架，四面有实体开口；钟挂进顶梁，不自带声效",
+          "joint": null,
+          "materials": [
+            "smoked_pine",
+            "oak",
+            "bronze",
+            "black_iron",
+            "blue_slate"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "civic-corner-apothecary",
+      "label": "街角釉窗药铺",
+      "kind": "town_module",
+      "style_line": "市政",
+      "purpose": "不对称小屋，正门和街侧高柜窗分工；内饰使用独立家具或房间设计",
+      "file": "civic-corner-apothecary.glb",
+      "sha256": "19c0b84796b44b1e9302ba2ebf95637b2f1ec3e08607b698e1706d0624285f05",
+      "triangle_count": 964,
+      "primitive_count": 18,
+      "bounds_m": [
+        [
+          -2.934,
+          0,
+          -2.8685
+        ],
+        [
+          2.934,
+          4.358,
+          3.0985
+        ]
+      ],
+      "author_scale": {
+        "door": {
+          "axis": "z",
+          "center_xz": [
+            -1.279,
+            2.43
+          ],
+          "floor_y_m": 0.175,
+          "width_m": 1.672,
+          "height_m": 2.296,
+          "depth_probe_m": 0.42
+        }
+      },
+      "sockets": {
+        "entry": {
+          "position_m": [
+            -1.279,
+            0.175,
+            2.43
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "正向门槛，本地几何参考"
+        },
+        "room_center": {
+          "position_m": [
+            0,
+            0.175,
+            -0.44
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "未来室内设计锚点；未编入正式世界"
+        }
+      },
+      "parts": [
+        {
+          "id": "base_and_window_bay",
+          "purpose": "药铺踏步安在偏置门前；街窗凸出而不挡门",
+          "joint": null,
+          "materials": [
+            "civic_ashlar",
+            "riverstone"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "real_front_opening",
+          "purpose": "左门敞开，右部厚墙承担栈窗和有深度的门套",
+          "joint": null,
+          "materials": [
+            "lime_plaster",
+            "oak",
+            "riverstone",
+            "jade_glaze",
+            "black_iron",
+            "river_teal_wood",
+            "ash_wood",
+            "civic_ashlar"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "sign_and_oversailing_roof",
+          "purpose": "独立招牌悬臂和错层檐，低柜窗不假装入口",
+          "joint": null,
+          "materials": [
+            "clay_tile",
+            "oak",
+            "lime_plaster",
+            "blue_slate",
+            "black_iron",
+            "bronze",
+            "river_teal_wood",
+            "ash_wood"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "civic-open-petition-loggia",
+      "label": "公议广场三跨廊",
+      "kind": "town_module",
+      "style_line": "市政",
+      "purpose": "开敞等候，不需要门扇进入；可比公议厅独立布置",
+      "file": "civic-open-petition-loggia.glb",
+      "sha256": "5b7a6c26cf69552162de74d52ef72c28a79143ac421ff2ad7075e098f6d8e27a",
+      "triangle_count": 940,
+      "primitive_count": 4,
+      "bounds_m": [
+        [
+          -3.833775,
+          0,
+          -2.207
+        ],
+        [
+          3.833775,
+          3.95916,
+          2.206
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "entry_center": {
+          "position_m": [
+            0,
+            0.17,
+            1.89
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "开廊正面"
+        },
+        "gather": {
+          "position_m": [
+            0,
+            0.17,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "候场坐席参考"
+        }
+      },
+      "parts": [
+        {
+          "id": "paved_raised_sill",
+          "purpose": "前后敞开，地坪的两条踏步用石面读出",
+          "joint": null,
+          "materials": [
+            "civic_ashlar"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "rhythmic_arcade",
+          "purpose": "八角柱首托起廊顶，梁枋侧面有真实进深",
+          "joint": null,
+          "materials": [
+            "civic_ashlar",
+            "oak"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "vented_hip",
+          "purpose": "屋面下留高通风，后层可另配隔屏",
+          "joint": null,
+          "materials": [
+            "blue_slate"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "civic-covered-public-draw-well",
+      "label": "方券公用井棚",
+      "kind": "town_module",
+      "style_line": "市政",
+      "purpose": "独立井圈与可拆桶位，井罩有清晰深度；不连取水或经济",
+      "file": "civic-covered-public-draw-well.glb",
+      "sha256": "f17ea46cd896396ca7c0869d0ba78c291ab1e6c78d5d6b86b6964ddd55a2fffa",
+      "triangle_count": 628,
+      "primitive_count": 10,
+      "bounds_m": [
+        [
+          -1.503932,
+          0.0,
+          -1.27365
+        ],
+        [
+          1.503932,
+          3.309671,
+          1.27365
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "well_head": {
+          "position_m": [
+            0,
+            0.786,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "井口沿口参考"
+        },
+        "bucket_tie": {
+          "position_m": [
+            0.047,
+            0.82,
+            -0.065
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "绳下端"
+        }
+      },
+      "parts": [
+        {
+          "id": "round_well_coping",
+          "purpose": "井沿回返内侧，留出真实井口；无蓝色平板假水",
+          "joint": null,
+          "materials": [
+            "civic_ashlar",
+            "riverstone"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "winding_crossbar",
+          "purpose": "两石台接木柱，横架不堵井嘴正面",
+          "joint": null,
+          "materials": [
+            "civic_ashlar",
+            "oak",
+            "smoked_pine",
+            "ash_wood",
+            "bronze",
+            "harbor_rope"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "canopy",
+          "purpose": "分体屋顶罩住井口，支撑梁确实落进两根立柱",
+          "joint": null,
+          "materials": [
+            "oak",
+            "clay_tile"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "civic-lane-stone-bench-wall",
+      "label": "小广场坐墙",
+      "kind": "town_module",
+      "style_line": "市政",
+      "purpose": "低墙和两段木坐板，开口保留通行；不当作正门封闭",
+      "file": "civic-lane-stone-bench-wall.glb",
+      "sha256": "3c40779e8981cdf6fad75960d61b192549712dbad8b7b0e83b9134e9f96ac64f",
+      "triangle_count": 140,
+      "primitive_count": 3,
+      "bounds_m": [
+        [
+          -2.441,
+          0,
+          -0.780185
+        ],
+        [
+          2.451,
+          0.482,
+          0.33758
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "sit_left": {
+          "position_m": [
+            -1.13,
+            0.481,
+            0.021
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "坐板中心"
+        },
+        "sit_right": {
+          "position_m": [
+            1.07,
+            0.481,
+            0.01
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "坐板中心"
+        }
+      },
+      "parts": [
+        {
+          "id": "curved_sill",
+          "purpose": "三段错角坐墙，每段相接且有可调端点",
+          "joint": null,
+          "materials": [
+            "civic_ashlar",
+            "ash_wood",
+            "riverstone"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "civic-twelve-drawer-dispensary",
+      "label": "十二屉药料柜",
+      "kind": "prop",
+      "style_line": "市政",
+      "purpose": "上下分层，小抽屉保留部件和开关轴；未绑定真实药配方",
+      "file": "civic-twelve-drawer-dispensary.glb",
+      "sha256": "edec28870569310814c453a8e3bb0ded9f70d61d260e9b67ff41c4d6022a3bb4",
+      "triangle_count": 1340,
+      "primitive_count": 40,
+      "bounds_m": [
+        [
+          -1.05,
+          0.02,
+          -0.299
+        ],
+        [
+          1.049,
+          1.982,
+          0.444
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {},
+      "parts": [
+        {
+          "id": "walnut_case",
+          "purpose": "两侧框、后板、框架间隙及可见的踢脚",
+          "joint": null,
+          "materials": [
+            "smoked_pine",
+            "oak",
+            "ash_wood"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "drawer_r1_c1",
+          "purpose": "带厚面板和拉手，支持日后替换开屉状态",
+          "joint": null,
+          "materials": [
+            "oak",
+            "vellum",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "drawer_r1_c2",
+          "purpose": "带厚面板和拉手，支持日后替换开屉状态",
+          "joint": null,
+          "materials": [
+            "oak",
+            "vellum",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "drawer_r1_c3",
+          "purpose": "带厚面板和拉手，支持日后替换开屉状态",
+          "joint": null,
+          "materials": [
+            "oak",
+            "vellum",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "drawer_r2_c1",
+          "purpose": "带厚面板和拉手，支持日后替换开屉状态",
+          "joint": null,
+          "materials": [
+            "oak",
+            "vellum",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "drawer_r2_c2",
+          "purpose": "带厚面板和拉手，支持日后替换开屉状态",
+          "joint": null,
+          "materials": [
+            "oak",
+            "vellum",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "drawer_r2_c3",
+          "purpose": "带厚面板和拉手，支持日后替换开屉状态",
+          "joint": null,
+          "materials": [
+            "ash_wood",
+            "oak",
+            "vellum",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "drawer_r3_c1",
+          "purpose": "带厚面板和拉手，支持日后替换开屉状态",
+          "joint": null,
+          "materials": [
+            "oak",
+            "vellum",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "drawer_r3_c2",
+          "purpose": "带厚面板和拉手，支持日后替换开屉状态",
+          "joint": null,
+          "materials": [
+            "oak",
+            "vellum",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "drawer_r3_c3",
+          "purpose": "带厚面板和拉手，支持日后替换开屉状态",
+          "joint": null,
+          "materials": [
+            "oak",
+            "vellum",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "drawer_r4_c1",
+          "purpose": "带厚面板和拉手，支持日后替换开屉状态",
+          "joint": null,
+          "materials": [
+            "river_teal_wood",
+            "vellum",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "drawer_r4_c2",
+          "purpose": "带厚面板和拉手，支持日后替换开屉状态",
+          "joint": null,
+          "materials": [
+            "river_teal_wood",
+            "vellum",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "drawer_r4_c3",
+          "purpose": "带厚面板和拉手，支持日后替换开屉状态",
+          "joint": null,
+          "materials": [
+            "river_teal_wood",
+            "vellum",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "civic-mortar-and-pestle",
+      "label": "厚釉研钵与杵",
+      "kind": "prop",
+      "style_line": "市政",
+      "purpose": "研钵中部真实挖空、楔口与石杵独立，不提供配方",
+      "file": "civic-mortar-and-pestle.glb",
+      "sha256": "5880bddd83f097bc4c444ef95e91d975d8352cebe2d08dc0fc191e8c067997b1",
+      "triangle_count": 464,
+      "primitive_count": 3,
+      "bounds_m": [
+        [
+          -0.187113,
+          0.0,
+          -0.19
+        ],
+        [
+          0.223139,
+          0.341433,
+          0.19
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {},
+      "parts": [
+        {
+          "id": "hollow_stoneware",
+          "purpose": "厚圆口翻入凹腔，底部实圆台接桌",
+          "joint": null,
+          "materials": [
+            "celedon"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "pestle",
+          "purpose": "木芯与石头研磨端一体定位，保持可单独旋转",
+          "joint": null,
+          "materials": [
+            "ash_wood",
+            "riverstone"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "civic-glazed-gallipot-tray",
+      "label": "釉罐分装托盘",
+      "kind": "prop",
+      "style_line": "市政",
+      "purpose": "三种瓶身比例体现不同容积；小封签保留空白，不写真实药名",
+      "file": "civic-glazed-gallipot-tray.glb",
+      "sha256": "0f9f946dea9a52d468443e5856b8c6bcec3b17985863fe7f526e728c13da236f",
+      "triangle_count": 924,
+      "primitive_count": 8,
+      "bounds_m": [
+        [
+          -0.408,
+          0,
+          -0.184
+        ],
+        [
+          0.408,
+          0.429,
+          0.183
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {},
+      "parts": [
+        {
+          "id": "wooden_caddy",
+          "purpose": "托盘有低边并可替换其中器物",
+          "joint": null,
+          "materials": [
+            "dock_tarwood",
+            "ash_wood"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "gallipot_1",
+          "purpose": "按容积和釉圈区分，盖与罐口重叠吻合",
+          "joint": null,
+          "materials": [
+            "celedon",
+            "river_teal_wood"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "gallipot_2",
+          "purpose": "按容积和釉圈区分，盖与罐口重叠吻合",
+          "joint": null,
+          "materials": [
+            "lime_plaster",
+            "river_teal_wood"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "gallipot_3",
+          "purpose": "按容积和釉圈区分，盖与罐口重叠吻合",
+          "joint": null,
+          "materials": [
+            "terracotta",
+            "river_teal_wood"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "civic-left-hinged-field-kit",
+      "label": "皮衬塞瓶箱",
+      "kind": "prop",
+      "style_line": "市政",
+      "purpose": "开盖匣是可拆铰接姿势，供草药铺和旅行物件共用",
+      "file": "civic-left-hinged-field-kit.glb",
+      "sha256": "799cb9cd7cc61589fb927f4919ecdbdeaaa07c67dbe519308e869788a78cb3b5",
+      "triangle_count": 776,
+      "primitive_count": 9,
+      "bounds_m": [
+        [
+          -0.33,
+          0,
+          -0.297
+        ],
+        [
+          0.331,
+          0.563,
+          0.2635
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "hinge": {
+          "position_m": [
+            0,
+            0.148,
+            -0.19
+          ],
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "role": "盖轴参考"
+        }
+      },
+      "parts": [
+        {
+          "id": "open_case",
+          "purpose": "有内衬而不塞实整盒，两边肩帮和提手实几何",
+          "joint": null,
+          "materials": [
+            "oak",
+            "smoked_pine",
+            "clerk_russet",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "lid_raised",
+          "purpose": "盖面倾向后侧，铰链和箱沿相连",
+          "joint": null,
+          "materials": [
+            "oak",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "wrapped_vials",
+          "purpose": "放置两排立瓶，存储容积真实保留",
+          "joint": null,
+          "materials": [
+            "terracotta",
+            "ash_wood",
+            "celedon"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "civic-inclined-record-desk",
+      "label": "公议厅斜面录事桌",
+      "kind": "prop",
+      "style_line": "市政",
+      "purpose": "独立家具。桌下保留腿部空间，侧面抽屉不堵中央",
+      "file": "civic-inclined-record-desk.glb",
+      "sha256": "c4fc83840ce808a0d6837713b0d75a550d6a9e58d20c134eb21471d18aad3c48",
+      "triangle_count": 160,
+      "primitive_count": 4,
+      "bounds_m": [
+        [
+          -0.91,
+          -0.003962,
+          -0.396
+        ],
+        [
+          0.91,
+          1.084,
+          0.394
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "paper_support": {
+          "position_m": [
+            0,
+            1.016,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "稿面中央"
+        }
+      },
+      "parts": [
+        {
+          "id": "angled_desktop",
+          "purpose": "真斜台供账册摆放，两侧托架接桌面",
+          "joint": null,
+          "materials": [
+            "ash_wood",
+            "oak",
+            "smoked_pine",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "civic-level-dispensary-table",
+      "label": "药铺平案与隔边",
+      "kind": "prop",
+      "style_line": "市政",
+      "purpose": "站立分装台，真正水平承放托盘，与公议厅斜稿桌不同",
+      "file": "civic-level-dispensary-table.glb",
+      "sha256": "be7be36377a1d24d4a2714114c8120fdc52997ba60b5106d2fe2e22405011b7b",
+      "triangle_count": 196,
+      "primitive_count": 4,
+      "bounds_m": [
+        [
+          -0.762,
+          -0.003771,
+          -0.369
+        ],
+        [
+          0.762,
+          1.048,
+          0.354
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "tray_surface": {
+          "position_m": [
+            0,
+            0.996,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "平案有效工作面"
+        }
+      },
+      "parts": [
+        {
+          "id": "sturdy_base",
+          "purpose": "短案四腿与侧档相接；人面留空而不是整面板",
+          "joint": null,
+          "materials": [
+            "oak",
+            "smoked_pine"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "flat_sorting_top",
+          "purpose": "水平出药板和低边防滚，托盘不会插入斜面",
+          "joint": null,
+          "materials": [
+            "ash_wood",
+            "river_teal_wood"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "civic-civic-sealed-register",
+      "label": "铜角公牍册",
+      "kind": "prop",
+      "style_line": "市政",
+      "purpose": "装订书脊、页槽、压角和枚印是真几何，页面不写指令或文本",
+      "file": "civic-civic-sealed-register.glb",
+      "sha256": "9e9af604f30b39987b04b48cafbe37e7dbfd889e3c18de42a9c99242a8adbc2b",
+      "triangle_count": 292,
+      "primitive_count": 5,
+      "bounds_m": [
+        [
+          -0.298002,
+          0.010753,
+          -0.309
+        ],
+        [
+          0.24,
+          0.185,
+          0.305
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {},
+      "parts": [
+        {
+          "id": "closed_weighted_ledger",
+          "purpose": "书角打钝与横向包皮收边，可与同批文房件布置",
+          "joint": null,
+          "materials": [
+            "clerk_russet",
+            "vellum",
+            "hide",
+            "bronze",
+            "madder_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "civic-hooped-well-bucket",
+      "label": "井棚箍木桶",
+      "kind": "prop",
+      "style_line": "市政",
+      "purpose": "有内壁并保留生动提梁轮廓；用于井或水乡复用",
+      "file": "civic-hooped-well-bucket.glb",
+      "sha256": "b32d09239753cb7d74e6e2d4fd5b41a8d8b0b337daa8a0d4583e02314bf00d8a",
+      "triangle_count": 708,
+      "primitive_count": 4,
+      "bounds_m": [
+        [
+          -0.229553,
+          0.0,
+          -0.2178
+        ],
+        [
+          0.231,
+          0.603683,
+          0.2178
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "bail_top": {
+          "position_m": [
+            0,
+            0.593,
+            0
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "悬挂对位点"
+        }
+      },
+      "parts": [
+        {
+          "id": "stave_cavity",
+          "purpose": "桶身、箍圈和内底；顶部真空腔",
+          "joint": null,
+          "materials": [
+            "oak",
+            "black_iron"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "rounded_bail",
+          "purpose": "弧形把手首尾都接到桶边铜耳，悬挂不漂浮",
+          "joint": null,
+          "materials": [
+            "tempered_iron",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "civic-reclined-public-bench",
+      "label": "长背候事凳",
+      "kind": "prop",
+      "style_line": "市政",
+      "purpose": "面向开放公区，不需要挂墙；靠背和扶手可替换",
+      "file": "civic-reclined-public-bench.glb",
+      "sha256": "c9e63020350eff8f96f8da1864e7cbb9584c5905a7e991c4ba15376a14f03d6f",
+      "triangle_count": 176,
+      "primitive_count": 3,
+      "bounds_m": [
+        [
+          -1.047,
+          -0.004322,
+          -0.364512
+        ],
+        [
+          1.047,
+          1.016591,
+          0.220966
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "sit_a": {
+          "position_m": [
+            -0.55,
+            0.508,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "坐位"
+        },
+        "sit_b": {
+          "position_m": [
+            0.5,
+            0.508,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "坐位"
+        }
+      },
+      "parts": [
+        {
+          "id": "split_seat_and_back",
+          "purpose": "双板坐面和分层背靠，尺寸针对标准角色",
+          "joint": null,
+          "materials": [
+            "smoked_pine",
+            "oak",
+            "ash_wood"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "civic-leaf-seal-staff",
+      "label": "镇厅叶章短杖",
+      "kind": "equipment",
+      "style_line": "市政",
+      "purpose": "可持握装饰或装备候选，不绑定势力、身份机制或战斗",
+      "file": "civic-leaf-seal-staff.glb",
+      "sha256": "cb072c9fc2364bfbf96b0c9de253341492c8b63afd4b872987a26fa51976fcfc",
+      "triangle_count": 188,
+      "primitive_count": 4,
+      "bounds_m": [
+        [
+          -0.097559,
+          -0.305,
+          -0.097559
+        ],
+        [
+          0.097559,
+          0.677,
+          0.097559
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "main_grip": {
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "持握中心"
+        },
+        "visual_tip": {
+          "position_m": [
+            0,
+            0.676,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "顶端"
+        }
+      },
+      "parts": [
+        {
+          "id": "shaft",
+          "purpose": "短木杖和握把纹向相同",
+          "joint": null,
+          "materials": [
+            "oak",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "public_seal",
+          "purpose": "印章本体和象征护圈接到木杖上",
+          "joint": null,
+          "materials": [
+            "bronze",
+            "jade_glaze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "civic-curved-escort-sabre",
+      "label": "弧锋仪卫剑",
+      "kind": "equipment",
+      "style_line": "市政",
+      "purpose": "可持握装饰或装备候选，不绑定势力、身份机制或战斗",
+      "file": "civic-curved-escort-sabre.glb",
+      "sha256": "39095868ac7957349982f7c69e0edec505fe60b97aa7fdf895407823cd0c2fae",
+      "triangle_count": 270,
+      "primitive_count": 3,
+      "bounds_m": [
+        [
+          -0.116182,
+          -0.168813,
+          -0.031
+        ],
+        [
+          0.154,
+          0.916,
+          0.031
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "main_grip": {
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "主手握点"
+        },
+        "visual_tip": {
+          "position_m": [
+            0.154,
+            0.916,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "剑尖点"
+        }
+      },
+      "parts": [
+        {
+          "id": "swept_blade",
+          "purpose": "倒角棱面形成真实刃线，弧度不靠剪透明面",
+          "joint": null,
+          "materials": [
+            "forged_steel"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "swept_guard_and_grip",
+          "purpose": "手从有净空的扣中进入；柄心不被装饰遮挡",
+          "joint": null,
+          "materials": [
+            "hide",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "civic-arched-insignia-shield",
+      "label": "圆拱徽牌盾",
+      "kind": "equipment",
+      "style_line": "市政",
+      "purpose": "可持握装饰或装备候选，不绑定势力、身份机制或战斗",
+      "file": "civic-arched-insignia-shield.glb",
+      "sha256": "c7a0f547981c07e091d28adc44aab7c9dcd3f9a2306becba4ef4c71687e34184",
+      "triangle_count": 268,
+      "primitive_count": 6,
+      "bounds_m": [
+        [
+          -0.346497,
+          -0.3055,
+          -0.058
+        ],
+        [
+          0.346497,
+          0.399053,
+          0.123
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "off_grip": {
+          "position_m": [
+            0,
+            0,
+            -0.034
+          ],
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "role": "副手握持"
+        }
+      },
+      "parts": [
+        {
+          "id": "painted_board",
+          "purpose": "沉木板承托独立浅凸拱徽，不是制作筹牌",
+          "joint": null,
+          "materials": [
+            "clerk_russet",
+            "civic_ashlar",
+            "bronze",
+            "jade_glaze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "real_back_grip",
+          "purpose": "可从盾后识别握柄，装饰不遮手",
+          "joint": null,
+          "materials": [
+            "tempered_iron",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "civic-pinned-hair-adult",
+      "label": "镇居·盘发成年人",
+      "kind": "character",
+      "style_line": "市政",
+      "purpose": "中性成年基础体；服装不代表职业、阶级或角色属性",
+      "file": "civic-pinned-hair-adult.glb",
+      "sha256": "1a509aecf182d2526d3cd33cbc507402dba33089fa18ab1e002d43ad921fe056",
+      "triangle_count": 706,
+      "primitive_count": 34,
+      "bounds_m": [
+        [
+          -0.329355,
+          0,
+          -0.2475
+        ],
+        [
+          0.329355,
+          1.714267,
+          0.15724
+        ]
+      ],
+      "author_scale": {
+        "appearance_line": "human_adult",
+        "stature_to_hair_m": 1.72,
+        "reference_human_stature_m": 1.8,
+        "rig_status": "candidate_rigid_segments_no_animation_game_binding_pending"
+      },
+      "sockets": {
+        "left_hand": {
+          "position_m": [
+            0.28522000000000003,
+            0.7864222222222222,
+            0.047
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "仅供实际 Rig 握点对照，非游戏绑定"
+        },
+        "right_hand": {
+          "position_m": [
+            -0.28522000000000003,
+            0.7864222222222222,
+            0.047
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "仅供实际 Rig 握点对照，非游戏绑定"
+        }
+      },
+      "parts": [
+        {
+          "id": "waist_underlayer",
+          "purpose": "不挂腰包；基础层为装备覆盖保留干净边界",
+          "joint": "Hips",
+          "materials": [
+            "clerk_russet"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "tunic_core",
+          "purpose": "方体胸腹压小倒角；可整体换装",
+          "joint": "Spine",
+          "materials": [
+            "clerk_russet"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "shoulder_cloth",
+          "purpose": "肩部布衣盖住转轴，裁片可随换装移除",
+          "joint": "Chest",
+          "materials": [
+            "clerk_russet"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "collar_and_neck",
+          "purpose": "只做领边和短颈，不加挂饰；头颈分关节",
+          "joint": "Neck",
+          "materials": [
+            "skin_brown",
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_sleeve",
+          "purpose": "短袖止于肘；不与手套、职业物件焊死",
+          "joint": "LeftShoulder",
+          "materials": [
+            "clerk_russet"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_forearm",
+          "purpose": "肘下裸露，单独分段减小极端姿态拉伸",
+          "joint": "LeftElbow",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_closed_hand",
+          "purpose": "整体块面握拳，没有单独的手指棍或被焊住的工具",
+          "joint": "LeftWrist",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_trousers_upper",
+          "purpose": "裤管上段随髋；留足关节边界",
+          "joint": "LeftHip",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_trousers_lower",
+          "purpose": "膝下缩窄，跨步时鞋靴保持独立",
+          "joint": "LeftKnee",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_traveller_boot",
+          "purpose": "鞋底落地 Y=0，宽底不加无用金属尖",
+          "joint": "LeftFoot",
+          "materials": [
+            "smoked_pine",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_sleeve",
+          "purpose": "短袖止于肘；不与手套、职业物件焊死",
+          "joint": "RightShoulder",
+          "materials": [
+            "clerk_russet"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_forearm",
+          "purpose": "肘下裸露，单独分段减小极端姿态拉伸",
+          "joint": "RightElbow",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_closed_hand",
+          "purpose": "整体块面握拳，没有单独的手指棍或被焊住的工具",
+          "joint": "RightWrist",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_trousers_upper",
+          "purpose": "裤管上段随髋；留足关节边界",
+          "joint": "RightHip",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_trousers_lower",
+          "purpose": "膝下缩窄，跨步时鞋靴保持独立",
+          "joint": "RightKnee",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_traveller_boot",
+          "purpose": "鞋底落地 Y=0，宽底不加无用金属尖",
+          "joint": "RightFoot",
+          "materials": [
+            "smoked_pine",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "head_shell",
+          "purpose": "大头保留方块轮廓，脸部是真正平面，四角小倒角",
+          "joint": "Head",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "hair_mass",
+          "purpose": "发型只在头顶、后脑和两侧改轮廓，正前脸不做横凸面",
+          "joint": "Head",
+          "materials": [
+            "dark_hair"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_eye_paint",
+          "purpose": "眼白与虹膜是同平面色块，没有眼球或外框体积",
+          "joint": "Head",
+          "materials": [
+            "ink",
+            "sclera",
+            "iris_jade"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_brow_paint",
+          "purpose": "短眉只提示朝向，不横贯额头",
+          "joint": "Head",
+          "materials": [
+            "dark_hair"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_eye_paint",
+          "purpose": "眼白与虹膜是同平面色块，没有眼球或外框体积",
+          "joint": "Head",
+          "materials": [
+            "ink",
+            "sclera",
+            "iris_jade"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_brow_paint",
+          "purpose": "短眉只提示朝向，不横贯额头",
+          "joint": "Head",
+          "materials": [
+            "dark_hair"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "mouth_paint",
+          "purpose": "单片嘴角，没有侧壁、口鼻盒或凸缘",
+          "joint": "Head",
+          "materials": [
+            "ear_inner"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_human_ear",
+          "purpose": "微小耳廓靠近侧颊，不出现在正脸轮廓中间",
+          "joint": "Head",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_human_ear",
+          "purpose": "微小耳廓靠近侧颊，不出现在正脸轮廓中间",
+          "joint": "Head",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "low_hair_bun",
+          "purpose": "发团在后脑接真实头部，正面没有额外装饰",
+          "joint": "Head",
+          "materials": [
+            "dark_hair",
+            "clerk_russet"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "civic-silver-temple-adult",
+      "label": "镇居·银鬓成年人",
+      "kind": "character",
+      "style_line": "市政",
+      "purpose": "中性成年基础体；服装不代表职业、阶级或角色属性",
+      "file": "civic-silver-temple-adult.glb",
+      "sha256": "aa641908659b297dc91b09eaae8f2cf9e0ad681bb96cbfad058a6c26b45c3453",
+      "triangle_count": 614,
+      "primitive_count": 34,
+      "bounds_m": [
+        [
+          -0.37008,
+          0,
+          -0.165
+        ],
+        [
+          0.37008,
+          1.803967,
+          0.15724
+        ]
+      ],
+      "author_scale": {
+        "appearance_line": "human_adult",
+        "stature_to_hair_m": 1.81,
+        "reference_human_stature_m": 1.8,
+        "rig_status": "candidate_rigid_segments_no_animation_game_binding_pending"
+      },
+      "sockets": {
+        "left_hand": {
+          "position_m": [
+            0.31912,
+            0.8275722222222222,
+            0.047
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "仅供实际 Rig 握点对照，非游戏绑定"
+        },
+        "right_hand": {
+          "position_m": [
+            -0.31912,
+            0.8275722222222222,
+            0.047
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "仅供实际 Rig 握点对照，非游戏绑定"
+        }
+      },
+      "parts": [
+        {
+          "id": "waist_underlayer",
+          "purpose": "不挂腰包；基础层为装备覆盖保留干净边界",
+          "joint": "Hips",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "tunic_core",
+          "purpose": "方体胸腹压小倒角；可整体换装",
+          "joint": "Spine",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "shoulder_cloth",
+          "purpose": "肩部布衣盖住转轴，裁片可随换装移除",
+          "joint": "Chest",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "collar_and_neck",
+          "purpose": "只做领边和短颈，不加挂饰；头颈分关节",
+          "joint": "Neck",
+          "materials": [
+            "skin_warm",
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_sleeve",
+          "purpose": "短袖止于肘；不与手套、职业物件焊死",
+          "joint": "LeftShoulder",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_forearm",
+          "purpose": "肘下裸露，单独分段减小极端姿态拉伸",
+          "joint": "LeftElbow",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_closed_hand",
+          "purpose": "整体块面握拳，没有单独的手指棍或被焊住的工具",
+          "joint": "LeftWrist",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_trousers_upper",
+          "purpose": "裤管上段随髋；留足关节边界",
+          "joint": "LeftHip",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_trousers_lower",
+          "purpose": "膝下缩窄，跨步时鞋靴保持独立",
+          "joint": "LeftKnee",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_traveller_boot",
+          "purpose": "鞋底落地 Y=0，宽底不加无用金属尖",
+          "joint": "LeftFoot",
+          "materials": [
+            "smoked_pine",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_sleeve",
+          "purpose": "短袖止于肘；不与手套、职业物件焊死",
+          "joint": "RightShoulder",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_forearm",
+          "purpose": "肘下裸露，单独分段减小极端姿态拉伸",
+          "joint": "RightElbow",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_closed_hand",
+          "purpose": "整体块面握拳，没有单独的手指棍或被焊住的工具",
+          "joint": "RightWrist",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_trousers_upper",
+          "purpose": "裤管上段随髋；留足关节边界",
+          "joint": "RightHip",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_trousers_lower",
+          "purpose": "膝下缩窄，跨步时鞋靴保持独立",
+          "joint": "RightKnee",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_traveller_boot",
+          "purpose": "鞋底落地 Y=0，宽底不加无用金属尖",
+          "joint": "RightFoot",
+          "materials": [
+            "smoked_pine",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "head_shell",
+          "purpose": "大头保留方块轮廓，脸部是真正平面，四角小倒角",
+          "joint": "Head",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "hair_mass",
+          "purpose": "发型只在头顶、后脑和两侧改轮廓，正前脸不做横凸面",
+          "joint": "Head",
+          "materials": [
+            "ash_hair"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_eye_paint",
+          "purpose": "眼白与虹膜是同平面色块，没有眼球或外框体积",
+          "joint": "Head",
+          "materials": [
+            "ink",
+            "sclera",
+            "iris_jade"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_brow_paint",
+          "purpose": "短眉只提示朝向，不横贯额头",
+          "joint": "Head",
+          "materials": [
+            "ash_hair"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_eye_paint",
+          "purpose": "眼白与虹膜是同平面色块，没有眼球或外框体积",
+          "joint": "Head",
+          "materials": [
+            "ink",
+            "sclera",
+            "iris_jade"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_brow_paint",
+          "purpose": "短眉只提示朝向，不横贯额头",
+          "joint": "Head",
+          "materials": [
+            "ash_hair"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "mouth_paint",
+          "purpose": "单片嘴角，没有侧壁、口鼻盒或凸缘",
+          "joint": "Head",
+          "materials": [
+            "ear_inner"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_human_ear",
+          "purpose": "微小耳廓靠近侧颊，不出现在正脸轮廓中间",
+          "joint": "Head",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_human_ear",
+          "purpose": "微小耳廓靠近侧颊，不出现在正脸轮廓中间",
+          "joint": "Head",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_silver_temple",
+          "purpose": "在耳前真实短发区域分色，不给脸加厚横条",
+          "joint": "Head",
+          "materials": [
+            "cream"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_silver_temple",
+          "purpose": "在耳前真实短发区域分色，不给脸加厚横条",
+          "joint": "Head",
+          "materials": [
+            "cream"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "civic-petitioner-twilled-overlayer",
+      "label": "交领短公服",
+      "kind": "garment",
+      "style_line": "市政",
+      "purpose": "标准人形可换外层，衣领和腋下实体留空，仅为造型候选",
+      "file": "civic-petitioner-twilled-overlayer.glb",
+      "sha256": "cbf3b25a85321f8b3b82fe52a76a9f09d86168214ba62de0397f40554b89dacb",
+      "triangle_count": 244,
+      "primitive_count": 5,
+      "bounds_m": [
+        [
+          -0.231,
+          0.817,
+          -0.151
+        ],
+        [
+          0.232,
+          1.413789,
+          0.169798
+        ]
+      ],
+      "author_scale": {
+        "fit_reference": "river-human-bob",
+        "layer": "outer",
+        "runtime_registration": false
+      },
+      "sockets": {},
+      "parts": [
+        {
+          "id": "open_body_panels",
+          "purpose": "前后布片厚度与左右腋下开口分离",
+          "joint": "Spine",
+          "materials": [
+            "clerk_russet"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "shoulder_bridges",
+          "purpose": "中间实际留颈口，不会用叠方块堵住头部",
+          "joint": "Chest",
+          "materials": [
+            "clerk_russet",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "hip_layer",
+          "purpose": "非职业道具的布摆独立；不同长度不复制同一裁片",
+          "joint": "Hips",
+          "materials": [
+            "clerk_russet",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "civic-practitioner-sleeveless-smock",
+      "label": "草药工无袖罩衣",
+      "kind": "garment",
+      "style_line": "市政",
+      "purpose": "标准人形可换外层，衣领和腋下实体留空，仅为造型候选",
+      "file": "civic-practitioner-sleeveless-smock.glb",
+      "sha256": "6a27ccb981db2c8bc76ce50aca2847b34accde382142406fb8d91003af130241",
+      "triangle_count": 244,
+      "primitive_count": 5,
+      "bounds_m": [
+        [
+          -0.231,
+          0.908,
+          -0.151
+        ],
+        [
+          0.232,
+          1.413789,
+          0.169798
+        ]
+      ],
+      "author_scale": {
+        "fit_reference": "river-human-bob",
+        "layer": "outer",
+        "runtime_registration": false
+      },
+      "sockets": {},
+      "parts": [
+        {
+          "id": "open_body_panels",
+          "purpose": "前后布片厚度与左右腋下开口分离",
+          "joint": "Spine",
+          "materials": [
+            "sage_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "shoulder_bridges",
+          "purpose": "中间实际留颈口，不会用叠方块堵住头部",
+          "joint": "Chest",
+          "materials": [
+            "sage_cloth",
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "hip_layer",
+          "purpose": "非职业道具的布摆独立；不同长度不复制同一裁片",
+          "joint": "Hips",
+          "materials": [
+            "sage_cloth",
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "civic-petition-hall-assembly",
+      "label": "公议厅接待与等候",
+      "kind": "assembly",
+      "style_line": "市政",
+      "purpose": "录事桌靠后、座椅沿内侧墙；不挡大门",
+      "file": "civic-petition-hall-assembly.glb",
+      "sha256": "f549acca4fd3c09beee70ad34c8354f82ba56df617432be3e27fcb9284cd7370",
+      "triangle_count": 2838,
+      "bounds_m": [
+        [
+          -4.993193,
+          0,
+          -3.74812
+        ],
+        [
+          4.993193,
+          6.855,
+          4.48
+        ]
+      ],
+      "instances": [
+        {
+          "asset": "civic-scribe-moot-hall",
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "civic-inclined-record-desk",
+          "position_m": [
+            -0.38,
+            0.23,
+            -0.71
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "civic-reclined-public-bench",
+          "position_m": [
+            -3.31,
+            0.23,
+            0.56
+          ],
+          "yaw_deg": 90
+        },
+        {
+          "asset": "civic-reclined-public-bench",
+          "position_m": [
+            3.27,
+            0.23,
+            0.55
+          ],
+          "yaw_deg": -90
+        },
+        {
+          "asset": "civic-level-dispensary-table",
+          "position_m": [
+            -2.52,
+            0.23,
+            -2.18
+          ],
+          "yaw_deg": -6
+        },
+        {
+          "asset": "civic-civic-sealed-register",
+          "position_m": [
+            -2.49,
+            1.226,
+            -2.146
+          ],
+          "yaw_deg": 9
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified",
+      "author_scale": {
+        "door": {
+          "axis": "z",
+          "center_xz": [
+            -0.294,
+            3.3
+          ],
+          "floor_y_m": 0.23,
+          "width_m": 2.032,
+          "height_m": 2.712,
+          "depth_probe_m": 0.42
+        }
+      }
+    },
+    {
+      "id": "civic-dispensary-assembly",
+      "label": "街角药铺布置",
+      "kind": "assembly",
+      "style_line": "市政",
+      "purpose": "内柜、案台与柜外门口独立；门前不塞桌椅",
+      "file": "civic-dispensary-assembly.glb",
+      "sha256": "cb516de80515f02beb0f331cab046f1b787a11c6bf7d07b9888d5bc9d299caf0",
+      "triangle_count": 4064,
+      "bounds_m": [
+        [
+          -2.934,
+          -0.004322,
+          -2.8685
+        ],
+        [
+          2.934,
+          4.358,
+          3.974512
+        ]
+      ],
+      "instances": [
+        {
+          "asset": "civic-corner-apothecary",
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "civic-twelve-drawer-dispensary",
+          "position_m": [
+            0.64,
+            0.175,
+            -1.95
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "civic-level-dispensary-table",
+          "position_m": [
+            0.926,
+            0.175,
+            -0.26
+          ],
+          "yaw_deg": 170
+        },
+        {
+          "asset": "civic-glazed-gallipot-tray",
+          "position_m": [
+            1.039,
+            1.171,
+            -0.296
+          ],
+          "yaw_deg": -10
+        },
+        {
+          "asset": "civic-mortar-and-pestle",
+          "position_m": [
+            0.41,
+            1.171,
+            -0.202
+          ],
+          "yaw_deg": 23
+        },
+        {
+          "asset": "civic-reclined-public-bench",
+          "position_m": [
+            0.731,
+            0,
+            3.61
+          ],
+          "yaw_deg": 180
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified",
+      "author_scale": {
+        "door": {
+          "axis": "z",
+          "center_xz": [
+            -1.279,
+            2.43
+          ],
+          "floor_y_m": 0.175,
+          "width_m": 1.672,
+          "height_m": 2.296,
+          "depth_probe_m": 0.42
+        }
+      }
+    },
+    {
+      "id": "civic-well-waiting-corner",
+      "label": "井边候事角",
+      "kind": "assembly",
+      "style_line": "市政",
+      "purpose": "公井、井绳、桶与坐墙组成开放边缘，不设地面或路线",
+      "file": "civic-well-waiting-corner.glb",
+      "sha256": "1b775bfea31654141e40cd3a3b1ca24a10fa54810d3299bc8efe44ba04ce2e01",
+      "triangle_count": 1652,
+      "bounds_m": [
+        [
+          -2.451,
+          -0.004322,
+          -3.17758
+        ],
+        [
+          2.478159,
+          3.309671,
+          1.323133
+        ]
+      ],
+      "instances": [
+        {
+          "asset": "civic-covered-public-draw-well",
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "civic-hooped-well-bucket",
+          "position_m": [
+            0.047,
+            0.227,
+            -0.065
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "civic-lane-stone-bench-wall",
+          "position_m": [
+            0,
+            0,
+            -2.84
+          ],
+          "yaw_deg": 180
+        },
+        {
+          "asset": "civic-reclined-public-bench",
+          "position_m": [
+            2.08,
+            0,
+            0.27
+          ],
+          "yaw_deg": -88
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    }
+  ],
+  "pbr_sets": [
+    {
+      "material": "ash_wood",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/ash_wood/basecolor.png",
+          "sha256": "d54ace84a8c9b91d715d43b50451f47b5e34dfd5f3cc3eeb1970b1bf2a05cc8f"
+        },
+        "normal": {
+          "file": "Textures/ash_wood/normal.png",
+          "sha256": "480a8d3d364131c2f8f9db60a7abe909c4ca49eca2f08250ba37868e0484bf7a"
+        },
+        "orm": {
+          "file": "Textures/ash_wood/orm.png",
+          "sha256": "04764e1c08b3561a06fa3b3a28883ac9e29decbff283fc0025b3c5bb6e321681"
+        },
+        "height-source": {
+          "file": "Textures/ash_wood/height-source.png",
+          "sha256": "ffc48ed67f8609e9773ebb0cd438defa77677f77658b7a171ddd545f0e62d15e"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "black_iron",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/black_iron/basecolor.png",
+          "sha256": "52700a2104123e616853b0c37a781982adfd99ab6ac1e691e0790dd98516718a"
+        },
+        "normal": {
+          "file": "Textures/black_iron/normal.png",
+          "sha256": "0acd3cf7c13e36499b0c4188e1370d6bec565d6f8035090b3ba957f293f9f932"
+        },
+        "orm": {
+          "file": "Textures/black_iron/orm.png",
+          "sha256": "dd371963262b460bd2dbe4244dad1ac07d6425c8297026e16f35601e1cb9b0dd"
+        },
+        "height-source": {
+          "file": "Textures/black_iron/height-source.png",
+          "sha256": "29336e29a7c8e0afc8db533d0dffc014c71f081b0b4bede4939e327a92c05478"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "blue_slate",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/blue_slate/basecolor.png",
+          "sha256": "b156dda29c279ef19783fca874731ce68aeef6e43145e9f942dcef2d6e7894f1"
+        },
+        "normal": {
+          "file": "Textures/blue_slate/normal.png",
+          "sha256": "df7c515d971f8a70d257b6ce0416306ab3e27bf2e0d088238da5f45ad265320b"
+        },
+        "orm": {
+          "file": "Textures/blue_slate/orm.png",
+          "sha256": "d3f4063be32d245bdd5caf53ec6b37136cae2be5b1b05df27ea5f11c052fc7db"
+        },
+        "height-source": {
+          "file": "Textures/blue_slate/height-source.png",
+          "sha256": "deaca15f9b963a6c78aa88e87f4c3dd8152e20b6024a351a82a993e923569f7e"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "bronze",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/bronze/basecolor.png",
+          "sha256": "25a35204ffcb2d7bf8ad2c3374aa9d484808dfe3e783f6aee6ce20528c191ffe"
+        },
+        "normal": {
+          "file": "Textures/bronze/normal.png",
+          "sha256": "0acd3cf7c13e36499b0c4188e1370d6bec565d6f8035090b3ba957f293f9f932"
+        },
+        "orm": {
+          "file": "Textures/bronze/orm.png",
+          "sha256": "2e4fb4c68986a71bc4cde10ca7b5bb7c4ddd244b234b9dd93728c0b7193fdd46"
+        },
+        "height-source": {
+          "file": "Textures/bronze/height-source.png",
+          "sha256": "29336e29a7c8e0afc8db533d0dffc014c71f081b0b4bede4939e327a92c05478"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "celedon",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/celedon/basecolor.png",
+          "sha256": "3333480c37a08227787d1730b3f36449d3e8e3dd49b1974d75ab3f9486828845"
+        },
+        "normal": {
+          "file": "Textures/celedon/normal.png",
+          "sha256": "6b825f961a51cd1d99f681a7333f9b998ed8b0889dbb8d2d7c58c4fe1bf1cb35"
+        },
+        "orm": {
+          "file": "Textures/celedon/orm.png",
+          "sha256": "905e61558571f1ae942dfbf0c41d405cbe7b8879e9c9430ba78996fede1b2f28"
+        },
+        "height-source": {
+          "file": "Textures/celedon/height-source.png",
+          "sha256": "27035d99f786b619f17eeff3310f9a5b7ad9e32fa64c86dd26cb6175b5368dbe"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "civic_ashlar",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/civic_ashlar/basecolor.png",
+          "sha256": "903d659b80f7e2bf1fefdff2cf2f96bdca28116b3ef7c391e0bb1de202d255ab"
+        },
+        "normal": {
+          "file": "Textures/civic_ashlar/normal.png",
+          "sha256": "64085e839c366c4a8dfb68aa5076719b9083aa248e0c76079aabf456351f4e11"
+        },
+        "orm": {
+          "file": "Textures/civic_ashlar/orm.png",
+          "sha256": "320f559c922697942c841f33aa6635a48d0cceca1d0f578f621e8a75a08bbacb"
+        },
+        "height-source": {
+          "file": "Textures/civic_ashlar/height-source.png",
+          "sha256": "5f34b5578ddac3e645174212a3870de9e05689ad6dfd95bca75c7059c4764037"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "clay_tile",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/clay_tile/basecolor.png",
+          "sha256": "8282fa38967b2780fe42388f6fc4fa0b02f0a616f6ec22a8013c94f1e6ce55d1"
+        },
+        "normal": {
+          "file": "Textures/clay_tile/normal.png",
+          "sha256": "df7c515d971f8a70d257b6ce0416306ab3e27bf2e0d088238da5f45ad265320b"
+        },
+        "orm": {
+          "file": "Textures/clay_tile/orm.png",
+          "sha256": "b6e1b87382e49f9445005d1683881ab2b55a1fef12df76225da371fc6d606ad1"
+        },
+        "height-source": {
+          "file": "Textures/clay_tile/height-source.png",
+          "sha256": "deaca15f9b963a6c78aa88e87f4c3dd8152e20b6024a351a82a993e923569f7e"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "clerk_russet",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/clerk_russet/basecolor.png",
+          "sha256": "732a296fb09d50185dae1e472b9c48a5f5405f69118c99706597805c36f5c8b9"
+        },
+        "normal": {
+          "file": "Textures/clerk_russet/normal.png",
+          "sha256": "a47115f300abcbafa121115b86504ecd292d2d2397a26adf25bf58bbfd542787"
+        },
+        "orm": {
+          "file": "Textures/clerk_russet/orm.png",
+          "sha256": "356e59fdc174963566257ae8059a7f063e1aced7f9ff3819e9841bb5bf52a3c1"
+        },
+        "height-source": {
+          "file": "Textures/clerk_russet/height-source.png",
+          "sha256": "8ff0f6312aba8114d53e1e30ab8f5179a8f87738e8f13bc0768fbe6cba544162"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "dock_tarwood",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/dock_tarwood/basecolor.png",
+          "sha256": "0d8ff89c42f6e5fa3a960ef18fe85993b16785f412d04c6a5a3f5d3493b4d759"
+        },
+        "normal": {
+          "file": "Textures/dock_tarwood/normal.png",
+          "sha256": "480a8d3d364131c2f8f9db60a7abe909c4ca49eca2f08250ba37868e0484bf7a"
+        },
+        "orm": {
+          "file": "Textures/dock_tarwood/orm.png",
+          "sha256": "02c808ffc57184e8b345aa68d266e9f28eb48d6e3d3076b266a244e9b9b6de17"
+        },
+        "height-source": {
+          "file": "Textures/dock_tarwood/height-source.png",
+          "sha256": "ffc48ed67f8609e9773ebb0cd438defa77677f77658b7a171ddd545f0e62d15e"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "forged_steel",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/forged_steel/basecolor.png",
+          "sha256": "45fe100acf49d47994d6ad3b421f5be398a10a46462d91927e118fed3919a976"
+        },
+        "normal": {
+          "file": "Textures/forged_steel/normal.png",
+          "sha256": "0acd3cf7c13e36499b0c4188e1370d6bec565d6f8035090b3ba957f293f9f932"
+        },
+        "orm": {
+          "file": "Textures/forged_steel/orm.png",
+          "sha256": "4e3dbffd54155a580c608be27927808bb190a8048ee91429d0ee928b56b2798c"
+        },
+        "height-source": {
+          "file": "Textures/forged_steel/height-source.png",
+          "sha256": "29336e29a7c8e0afc8db533d0dffc014c71f081b0b4bede4939e327a92c05478"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "harbor_rope",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/harbor_rope/basecolor.png",
+          "sha256": "f53cf7045bb11fe8f7a909d7b9d1dcc2eae589492ef31537565b8708cc8329d6"
+        },
+        "normal": {
+          "file": "Textures/harbor_rope/normal.png",
+          "sha256": "5e63d6b07a57fcccbd39b30d35fbc7ea00e5b947e30e8dfe5d18928ae0b625dd"
+        },
+        "orm": {
+          "file": "Textures/harbor_rope/orm.png",
+          "sha256": "45170a3b229440beb9763f43009d4cc442d06956998a13dc64f618cbdb68db4b"
+        },
+        "height-source": {
+          "file": "Textures/harbor_rope/height-source.png",
+          "sha256": "0bee76fc879104c2cc093469776a61cb14494c2c459cdb7ed3709eb08cd7e840"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "hearth_brick",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/hearth_brick/basecolor.png",
+          "sha256": "34c4ff5470d25c4911277249c7870a59385b4a11480f5ff352e2cd8d352d1b31"
+        },
+        "normal": {
+          "file": "Textures/hearth_brick/normal.png",
+          "sha256": "a2fc9f95d11de8204126dd8ac4a0fc7aa396aa5c2541e0eb701142494e64ae15"
+        },
+        "orm": {
+          "file": "Textures/hearth_brick/orm.png",
+          "sha256": "1ea68f2af1b617524a6cd275b4398f1c2f42c7f7c16adf24c388c08d4f091df8"
+        },
+        "height-source": {
+          "file": "Textures/hearth_brick/height-source.png",
+          "sha256": "0514be4d05a1c8e9ce759f37dbf2e4ba7cd2fa4a65e0c991f11d7f91050431dd"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "hide",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/hide/basecolor.png",
+          "sha256": "9deda71803a4e32946076275c30a8cb5410aaa210dd55243570441d02d85266a"
+        },
+        "normal": {
+          "file": "Textures/hide/normal.png",
+          "sha256": "b6beb548b9bd2f67c84f281bb95145435aa312b1c38f70cdf8c3dbb9970d095d"
+        },
+        "orm": {
+          "file": "Textures/hide/orm.png",
+          "sha256": "1774b56ada5f40c736dde5921f2fa1b41f665f16d40723c7385b0e40284774a8"
+        },
+        "height-source": {
+          "file": "Textures/hide/height-source.png",
+          "sha256": "255cee408f7cdc43009bf36a360b59ff8276ae31c1c507a313136bcaac821938"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "lime_plaster",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/lime_plaster/basecolor.png",
+          "sha256": "514070692d3faa4374f70aa6a43e740aa942d690aeb493662519159d4edf2487"
+        },
+        "normal": {
+          "file": "Textures/lime_plaster/normal.png",
+          "sha256": "8d932c1c74e80f3c9d54c69ef93804366c6c0d053a349ebbc05ff0e43fadacd0"
+        },
+        "orm": {
+          "file": "Textures/lime_plaster/orm.png",
+          "sha256": "1c4520c114b98ac9f629122632fab4cc1ec1dd1e71bf21e8ea76d5e387fa8ced"
+        },
+        "height-source": {
+          "file": "Textures/lime_plaster/height-source.png",
+          "sha256": "d9e0cb1d2bb40ff1d7214cfdd8c0b47b6118471396546794cb1f19c927899fd0"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "linen",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/linen/basecolor.png",
+          "sha256": "ce8660fc2744e6c5278385e4c9e84fad4a3b5fc236ef2e7c286edfd3a9cf0546"
+        },
+        "normal": {
+          "file": "Textures/linen/normal.png",
+          "sha256": "a47115f300abcbafa121115b86504ecd292d2d2397a26adf25bf58bbfd542787"
+        },
+        "orm": {
+          "file": "Textures/linen/orm.png",
+          "sha256": "da3d0ad782f5a878852c8601737af9027453661278c7713726f305d0de04b6f4"
+        },
+        "height-source": {
+          "file": "Textures/linen/height-source.png",
+          "sha256": "8ff0f6312aba8114d53e1e30ab8f5179a8f87738e8f13bc0768fbe6cba544162"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "madder_cloth",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/madder_cloth/basecolor.png",
+          "sha256": "44631d908c1f4e8a1e84c0cd2ec7e5a8519b3f025fecaa69c5623922439924b8"
+        },
+        "normal": {
+          "file": "Textures/madder_cloth/normal.png",
+          "sha256": "a47115f300abcbafa121115b86504ecd292d2d2397a26adf25bf58bbfd542787"
+        },
+        "orm": {
+          "file": "Textures/madder_cloth/orm.png",
+          "sha256": "7a17a03eac540d17768d35ae531c11975eab2dc6006e48ed45fd32040f7cd239"
+        },
+        "height-source": {
+          "file": "Textures/madder_cloth/height-source.png",
+          "sha256": "8ff0f6312aba8114d53e1e30ab8f5179a8f87738e8f13bc0768fbe6cba544162"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "midnight_wool",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/midnight_wool/basecolor.png",
+          "sha256": "8dee6d07b322f1e1920761e3bb8a501dbab84b20904fceee52691e81207e2da0"
+        },
+        "normal": {
+          "file": "Textures/midnight_wool/normal.png",
+          "sha256": "8b48522ca0cabc710be8dc8b82af084575e20c41d0d718fb589508c8eb866f29"
+        },
+        "orm": {
+          "file": "Textures/midnight_wool/orm.png",
+          "sha256": "db7c259c4ea3a4979ecc7c6f5a2d03f5cd50ef3228904fe6daed3cd4fc591c21"
+        },
+        "height-source": {
+          "file": "Textures/midnight_wool/height-source.png",
+          "sha256": "24520d5352c55e076ebadffb9da690b069a3905daf431757c61f5285bff9f3bf"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "oak",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/oak/basecolor.png",
+          "sha256": "7f95bba6049c05523b2f86adac6e59162c6019a684905a550d95d116011a688c"
+        },
+        "normal": {
+          "file": "Textures/oak/normal.png",
+          "sha256": "480a8d3d364131c2f8f9db60a7abe909c4ca49eca2f08250ba37868e0484bf7a"
+        },
+        "orm": {
+          "file": "Textures/oak/orm.png",
+          "sha256": "3ea0ad76f508521140cc352bb8cbe142300c423241709deeb358f6822abc9e15"
+        },
+        "height-source": {
+          "file": "Textures/oak/height-source.png",
+          "sha256": "ffc48ed67f8609e9773ebb0cd438defa77677f77658b7a171ddd545f0e62d15e"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "river_teal_wood",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/river_teal_wood/basecolor.png",
+          "sha256": "50d77bbde19dec6224e61a50c8e13f6bc06f8d44b15ba57e37133ab951eb050c"
+        },
+        "normal": {
+          "file": "Textures/river_teal_wood/normal.png",
+          "sha256": "480a8d3d364131c2f8f9db60a7abe909c4ca49eca2f08250ba37868e0484bf7a"
+        },
+        "orm": {
+          "file": "Textures/river_teal_wood/orm.png",
+          "sha256": "0f9a8594a0f84a693093efd2bbc74c1677dd23bf548052b36928f503c529de6d"
+        },
+        "height-source": {
+          "file": "Textures/river_teal_wood/height-source.png",
+          "sha256": "ffc48ed67f8609e9773ebb0cd438defa77677f77658b7a171ddd545f0e62d15e"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "riverstone",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/riverstone/basecolor.png",
+          "sha256": "e633781a4016d871ec8d7fe3490c46dbbe01d6266ba4391f390d7b0ba5061e11"
+        },
+        "normal": {
+          "file": "Textures/riverstone/normal.png",
+          "sha256": "64085e839c366c4a8dfb68aa5076719b9083aa248e0c76079aabf456351f4e11"
+        },
+        "orm": {
+          "file": "Textures/riverstone/orm.png",
+          "sha256": "9e0ad2d0cf53136844184f95ef1a790c01fee24620fe84a42a607fed8e07ef44"
+        },
+        "height-source": {
+          "file": "Textures/riverstone/height-source.png",
+          "sha256": "5f34b5578ddac3e645174212a3870de9e05689ad6dfd95bca75c7059c4764037"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "sage_cloth",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/sage_cloth/basecolor.png",
+          "sha256": "40ba229cc485ead2e75a473284d1b8f829869c985e47308fdc39d70366131685"
+        },
+        "normal": {
+          "file": "Textures/sage_cloth/normal.png",
+          "sha256": "52969b3839abac31193884cd0ed7ab6a670ef46f1880c193767f19680ed2b406"
+        },
+        "orm": {
+          "file": "Textures/sage_cloth/orm.png",
+          "sha256": "fc16c329b6c3a44031f42f07d66dd828100472fd64f1c79a381ed4dacc7a7464"
+        },
+        "height-source": {
+          "file": "Textures/sage_cloth/height-source.png",
+          "sha256": "f1b1eb8b82a0fd5feb5a42f74506ab6f3f8f4fe86df21dc8a53ccd7fc016e9fc"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "smoked_pine",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/smoked_pine/basecolor.png",
+          "sha256": "9fc55d5cd3a21a372552622c0d99cdce97bd1bec4bb3e792e81f23cf08ac7375"
+        },
+        "normal": {
+          "file": "Textures/smoked_pine/normal.png",
+          "sha256": "480a8d3d364131c2f8f9db60a7abe909c4ca49eca2f08250ba37868e0484bf7a"
+        },
+        "orm": {
+          "file": "Textures/smoked_pine/orm.png",
+          "sha256": "02c808ffc57184e8b345aa68d266e9f28eb48d6e3d3076b266a244e9b9b6de17"
+        },
+        "height-source": {
+          "file": "Textures/smoked_pine/height-source.png",
+          "sha256": "ffc48ed67f8609e9773ebb0cd438defa77677f77658b7a171ddd545f0e62d15e"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "tempered_iron",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/tempered_iron/basecolor.png",
+          "sha256": "eaa046d978a4f9d61a48107c6162dfa90f9580683cadec05c638f27c6c8dca99"
+        },
+        "normal": {
+          "file": "Textures/tempered_iron/normal.png",
+          "sha256": "0acd3cf7c13e36499b0c4188e1370d6bec565d6f8035090b3ba957f293f9f932"
+        },
+        "orm": {
+          "file": "Textures/tempered_iron/orm.png",
+          "sha256": "8d9ee995d7a0095b1bb764a5f77c83ecb18176c6b99f4f2882d07385d9f647d7"
+        },
+        "height-source": {
+          "file": "Textures/tempered_iron/height-source.png",
+          "sha256": "29336e29a7c8e0afc8db533d0dffc014c71f081b0b4bede4939e327a92c05478"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "terracotta",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/terracotta/basecolor.png",
+          "sha256": "3a9b59566deaa0e2c3e27d71a704d1660a244bc4756b42984b76fb56d8b40204"
+        },
+        "normal": {
+          "file": "Textures/terracotta/normal.png",
+          "sha256": "6b825f961a51cd1d99f681a7333f9b998ed8b0889dbb8d2d7c58c4fe1bf1cb35"
+        },
+        "orm": {
+          "file": "Textures/terracotta/orm.png",
+          "sha256": "f86756b8b5424302db1d3e63b3c999c53a7cbe2119e84afab82c63be734b1980"
+        },
+        "height-source": {
+          "file": "Textures/terracotta/height-source.png",
+          "sha256": "27035d99f786b619f17eeff3310f9a5b7ad9e32fa64c86dd26cb6175b5368dbe"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "vellum",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/vellum/basecolor.png",
+          "sha256": "acd8fb1768fd87fa6fe979ddaf95ad837b702fe9abf1c1e45cc04a6c78b949e0"
+        },
+        "normal": {
+          "file": "Textures/vellum/normal.png",
+          "sha256": "8d932c1c74e80f3c9d54c69ef93804366c6c0d053a349ebbc05ff0e43fadacd0"
+        },
+        "orm": {
+          "file": "Textures/vellum/orm.png",
+          "sha256": "5312856dc0ff2723f9a8a7ae1b05b4aafe67f162c772dd29f9f55e787aed6ac0"
+        },
+        "height-source": {
+          "file": "Textures/vellum/height-source.png",
+          "sha256": "d9e0cb1d2bb40ff1d7214cfdd8c0b47b6118471396546794cb1f19c927899fd0"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    }
+  ]
+}

@@ -1,0 +1,5830 @@
+{
+  "schema": "isekai.project_candidate_whole_town_binding.v1",
+  "owner": "GreenfallVillage",
+  "designSha256": "d97f07bd7aa6710efb9ca0a07e4f74d3cfd0654ff3dac6b835c81b45946a9268",
+  "terrainSha256": "a5c10173771df3bfcdb669ca97cacc064002dd8693225224948290b8d6692fa5",
+  "guildInteriorSha256": "11b82fcbdff2143766bd483e4db79529bfa76bee0aad7cc26fb22cee1f23312e",
+  "authorizedRuntime": false,
+  "assets": [
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Guild/CornerRevision/double-bridge-guild-near.glb",
+      "sha": "2883308970405d487850e6bb2db8048dc6387ac45c1f6fb8a0b46e5827eb3fa1",
+      "min": [
+        -10.5,
+        0,
+        -20.476999282836914
+      ],
+      "max": [
+        16.559999465942383,
+        10.288579940795898,
+        0.7425000071525574
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Guild/Threshold/double-bridge-guild-transom-lunette-v2-depth-fix.glb",
+      "sha": "898444d6d11fbda819cc216df15974d9b1af9b8479b2a06c3329561d8fad12fe",
+      "min": [
+        -1.5570000410079956,
+        0.012000000104308128,
+        -0.15800000727176666
+      ],
+      "max": [
+        1.5570000410079956,
+        4.61299991607666,
+        0.15800000727176666
+      ]
+    },
+    {
+      "path": "Res/AiNative/GDBi/noble.reception-desk-1.0.0.glb",
+      "sha": "611b955933289bdbb67ec95c7ba920405a893d4202398ad2b75b397c10194285",
+      "min": [
+        -1.35000002,
+        0,
+        -0.495000005
+      ],
+      "max": [
+        1.35000002,
+        1.13499999,
+        0.495000005
+      ]
+    },
+    {
+      "path": "Res/AiNative/GDBi/noble.bench-1.0.0.glb",
+      "sha": "35a13d91615fc162e5c9a4f70f7593e8890bc0e4e7b382de2963e58e8bca6fcd",
+      "min": [
+        -0.935000002,
+        0,
+        -0.330000013
+      ],
+      "max": [
+        0.935000002,
+        0.594999969,
+        0.330000013
+      ]
+    },
+    {
+      "path": "Res/AiNative/GDBi/noble.framed-landscape-1.0.0.glb",
+      "sha": "4127ea07453ba5147e0c8ed815585915524886e844e9cecae57cd4f91ce07021",
+      "min": [
+        -0.745000005,
+        0,
+        -0.0700000003
+      ],
+      "max": [
+        0.745000005,
+        1.11999989,
+        0.0700000003
+      ]
+    },
+    {
+      "path": "Res/AiNative/GDBi/noble.wall-clock-1.0.0.glb",
+      "sha": "1a93c9affa3f8cc0ac8155c2d90b5a4e308239f4cad7d0771d785eb848e9f2a1",
+      "min": [
+        -0.230000004,
+        0,
+        -0.1105
+      ],
+      "max": [
+        0.230000004,
+        1.05999994,
+        0.1105
+      ]
+    },
+    {
+      "path": "Res/AiNative/GDBi/noble.closed-shutter-1.0.0.glb",
+      "sha": "8bb134a2292a0107c18f019bf6d570bc24edd288e2e27036b3599b373c03ea39",
+      "min": [
+        -0.699999988,
+        0,
+        -0.125
+      ],
+      "max": [
+        0.699999988,
+        1.66999996,
+        0.125
+      ]
+    },
+    {
+      "path": "Res/AiNative/GDBi/noble.chandelier-1.0.0.glb",
+      "sha": "1622b7b3b1778158d2a100e34db815824fd0c3ea87453036e805cfde8181733f",
+      "min": [
+        -0.46608451,
+        0,
+        -0.417749882
+      ],
+      "max": [
+        0.46608451,
+        0.920000017,
+        0.417749882
+      ]
+    },
+    {
+      "path": "Res/AiNative/GDBi/architecture.wall.e84acc1d2a1fb2-1.0.0.glb",
+      "sha": "a8dc7ed44c7822c8d04d9a25f1167b2f35acf94d8f5f02659d0586a735f7cf5d",
+      "min": [
+        -11.4799995,
+        0,
+        -0.0600000024
+      ],
+      "max": [
+        11.4799995,
+        3.18000007,
+        0.0600000024
+      ]
+    },
+    {
+      "path": "Res/AiNative/GDBi/architecture.wall.6c835be2c5e2a7-1.0.0.glb",
+      "sha": "bb7b88d5a882790c01a287004fdaa2b95a685c560191443860ca57382db6c61e",
+      "min": [
+        -2.98000002,
+        0,
+        -0.0600000024
+      ],
+      "max": [
+        2.98000002,
+        3.18000007,
+        0.0600000024
+      ]
+    },
+    {
+      "path": "Res/AiNative/GDBi/architecture.wall.de0b175c4c2589-1.0.0.glb",
+      "sha": "a7b97a46d3812753e0c8ff5bdb780b224218d9564b38faa410b5e477b7b613d5",
+      "min": [
+        -1.48000002,
+        0,
+        -0.0600000024
+      ],
+      "max": [
+        1.48000002,
+        3.18000007,
+        0.0600000024
+      ]
+    },
+    {
+      "path": "Res/AiNative/GDBi/architecture.wall.ab8d5af31e070c-1.0.0.glb",
+      "sha": "4868ca7253405dc8392273e5472ce0b968ba860fa00298a19d4ab2034636f998",
+      "min": [
+        -6.98000002,
+        0,
+        -0.0600000024
+      ],
+      "max": [
+        6.98000002,
+        3.18000007,
+        0.0600000024
+      ]
+    },
+    {
+      "path": "Res/AiNative/GDBi/architecture.wall.f7b0130641c6ed-1.0.0.glb",
+      "sha": "2044ae531f0f6194e3965b8b34619337f25edaa17009c3bef4c022f8a0aa6c3b",
+      "min": [
+        -0.730000019,
+        0,
+        -0.0600000024
+      ],
+      "max": [
+        0.730000019,
+        3.18000007,
+        0.0600000024
+      ]
+    },
+    {
+      "path": "Res/AiNative/GDBi/architecture.wall.138ecd6ee7042b-1.0.0.glb",
+      "sha": "0577b763a8d01b29e95eb6e49f25d093135771471217c2a25e658b08edc00891",
+      "min": [
+        -3.48000002,
+        0,
+        -0.0600000024
+      ],
+      "max": [
+        3.48000002,
+        3.18000007,
+        0.0600000024
+      ]
+    },
+    {
+      "path": "Res/AiNative/GDBi/architecture.wall.1c01f7395ee5f5-1.0.0.glb",
+      "sha": "5b011ddbf13f33bef7cec8934a496963e8604ce14db5c25490e3205eb7194fb7",
+      "min": [
+        -6.48000002,
+        0,
+        -0.0600000024
+      ],
+      "max": [
+        6.48000002,
+        3.18000007,
+        0.0600000024
+      ]
+    },
+    {
+      "path": "Res/AiNative/GDBi/architecture.floor.3eda5c71b8153c-1.0.0.glb",
+      "sha": "2892bb26a44acf45169b91700ce86092846c7cfe52ce451a2313d07cfa414bbb",
+      "min": [
+        -12.9700003,
+        0,
+        -6.96999979
+      ],
+      "max": [
+        12.9700003,
+        0.0500000007,
+        6.96999979
+      ]
+    },
+    {
+      "path": "Res/AiNative/GDBi/architecture.ceiling.9c3c22015d82bb-1.0.0.glb",
+      "sha": "adfe310f5168b9faf5907890ea65a4b38c896a90920a3d225b11c695144a7c22",
+      "min": [
+        -12.8500004,
+        0,
+        -6.8499999
+      ],
+      "max": [
+        12.8500004,
+        0.129999995,
+        6.8499999
+      ]
+    },
+    {
+      "path": "Res/AiNative/GDBi/architecture.floor.fa1dee04184706-1.0.0.glb",
+      "sha": "4d815dad228697ef2722399a7b78e44beaa6d0488516f6b0258806f428e76d71",
+      "min": [
+        -11.4700003,
+        0,
+        -2.97000003
+      ],
+      "max": [
+        11.4700003,
+        0.0500000007,
+        2.97000003
+      ]
+    },
+    {
+      "path": "Res/AiNative/GDBi/architecture.ceiling.4545b98d33219f-1.0.0.glb",
+      "sha": "0c33ccd3edf9b501af8c10351db68703996ea632a6d38292ff97585fb1b6423b",
+      "min": [
+        -11.3500004,
+        0,
+        -2.8499999
+      ],
+      "max": [
+        11.3500004,
+        0.129999995,
+        2.8499999
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/OpenFront/greenfall-market-stall.glb",
+      "sha": "ddc313430be87d150c7c7d055d52eaa4405b0071f1abac0af571398067171599",
+      "min": [
+        -1.6399999856948853,
+        0,
+        -0.8579999804496765
+      ],
+      "max": [
+        1.6399999856948853,
+        2.623269557952881,
+        0.5364999771118164
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/MarketGoods/double-bridge-market-goods.glb",
+      "sha": "2545c818caea2e9a8f4e1a49c3379c57f5b9bf120cc12de89070b8d50ea36cb6",
+      "min": [
+        -0.8849999904632568,
+        0,
+        -0.25600001215934753
+      ],
+      "max": [
+        0.9190000295639038,
+        0.5669999718666077,
+        0.30895763635635376
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/SouthGateArt/double-bridge-south-gate.glb",
+      "sha": "46d2935d99ac2d506a1c04474cdfc9d90680e7f94a56468a857372a95ac12703",
+      "min": [
+        -4.425000190734863,
+        -0.25,
+        -0.7643375396728516
+      ],
+      "max": [
+        4.425000190734863,
+        3.6500000953674316,
+        0.7643375396728516
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/FrontageRevision/double-bridge-south-verge-v2.glb",
+      "sha": "1635d64bcdc3e621d3e5696e573e35f95ac486bee8dba92d7d7a6d95dcc70c48",
+      "min": [
+        -4.860000133514404,
+        0.6560003161430359,
+        -10.449999809265137
+      ],
+      "max": [
+        4.760000228881836,
+        0.7608520984649658,
+        5.349999904632568
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/yard-480x535.glb",
+      "sha": "40e6b04169b8f3f55e0e48aff8e0e3f67730f5d3d6f69caf6dff646e373d6292",
+      "min": [
+        -2.4000000953674316,
+        0,
+        -2.674999952316284
+      ],
+      "max": [
+        2.4000000953674316,
+        4,
+        2.674999952316284
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/workshop-760x615.glb",
+      "sha": "0852b09f4e7d9419c9130dfb72e6bc7dd3785fc1ca9222213faa9dfcf6b4d1b5",
+      "min": [
+        -3.799999952316284,
+        0,
+        -3.075000047683716
+      ],
+      "max": [
+        3.799999952316284,
+        4.599999904632568,
+        3.075000047683716
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/workshop-680x700.glb",
+      "sha": "d4cea4d8daa6bdf5b6dded4a035512342a004cf2bd2aa0b6a26a02dc81126ec8",
+      "min": [
+        -3.4000000953674316,
+        0,
+        -3.5
+      ],
+      "max": [
+        3.4000000953674316,
+        4.599999904632568,
+        3.5
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/worker-760x700.glb",
+      "sha": "87a884014d35f7760402522be8810e0f480463c41d0096b33a1a534b50bfc3bb",
+      "min": [
+        -3.799999952316284,
+        0,
+        -3.5
+      ],
+      "max": [
+        3.799999952316284,
+        4.610000133514404,
+        3.5
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/worker-680x700.glb",
+      "sha": "0c40ef63dca93554e3f9cee3fef28f78b5e160d20b4fc2572958eb49e4af0515",
+      "min": [
+        -3.4000000953674316,
+        0,
+        -3.5
+      ],
+      "max": [
+        3.4000000953674316,
+        4.610000133514404,
+        3.5
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/garden-760x700.glb",
+      "sha": "9c32d5bb02d4587ef4d5e2536e65dd5e704924f99a51d93e5720a44222f8f15e",
+      "min": [
+        -3.799999952316284,
+        0,
+        -3.5
+      ],
+      "max": [
+        3.799999952316284,
+        4.989999771118164,
+        3.5
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/garden-680x535.glb",
+      "sha": "f4c7761c79a6e4d2117ee9d285206bcbc8706332c61593f9c4c9a8214e74d8f8",
+      "min": [
+        -3.4000000953674316,
+        0,
+        -2.674999952316284
+      ],
+      "max": [
+        3.4000000953674316,
+        4.989999771118164,
+        2.674999952316284
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Street/UV128/row_gable_86.glb",
+      "sha": "66e031c0a0a363aaeee88a1f1869a7f726b6bccc551e8c0449e5f1b684392aa4",
+      "min": [
+        -4.275988578796387,
+        0,
+        -2.747999906539917
+      ],
+      "max": [
+        4.271059513092041,
+        6.96999979019165,
+        2.7850000858306885
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/yard-760x700.glb",
+      "sha": "0704807b0cd34cf352835d8273d7c88d8badb77221eeb103cab637cfc937981d",
+      "min": [
+        -3.799999952316284,
+        0,
+        -3.5
+      ],
+      "max": [
+        3.799999952316284,
+        4,
+        3.5
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Street/UV128/shop_48.glb",
+      "sha": "138f5ed2b6d8f8e7853e5155b96ba0616225ef1352bb847e2bc512fb6e388f8d",
+      "min": [
+        -2.3664047718048096,
+        0,
+        -3.0799999237060547
+      ],
+      "max": [
+        2.3664047718048096,
+        4.730000019073486,
+        3.1619999408721924
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Street/UV128/shop_73.glb",
+      "sha": "80a07722062a7f96d38dc7806f0240c74c594d52ec093c54ba3bc533379bb105",
+      "min": [
+        -3.6162736415863037,
+        0,
+        -3.2300000190734863
+      ],
+      "max": [
+        3.6162736415863037,
+        5.190000057220459,
+        3.312000036239624
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/garden-760x615.glb",
+      "sha": "9da2a093a64b1e07986880336a87a1df2d8a3e9ce8f8b44877febc65cfb3b708",
+      "min": [
+        -3.799999952316284,
+        0,
+        -3.075000047683716
+      ],
+      "max": [
+        3.799999952316284,
+        4.989999771118164,
+        3.075000047683716
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Foundations/arrival.glb",
+      "sha": "44c32c0109965085e2e97735d78085466369a2eed2ea546b9bdd567315270927",
+      "min": [
+        -3.446000000000012,
+        0.3587341615358989,
+        -23.475
+      ],
+      "max": [
+        64.79000000000008,
+        1.3270789657168918,
+        17.724999999999994
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Foundations/east.glb",
+      "sha": "eb8e987f35f9230cdc041f9a46ad3461ca0cd74ee85f5df4230f6a1633620990",
+      "min": [
+        -3.9459999999999695,
+        1.0859579928716003,
+        -2.2849999999999966
+      ],
+      "max": [
+        9.290000000000077,
+        1.7103700062433869,
+        43.605999999999995
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Foundations/market.glb",
+      "sha": "68f7278e5b7411d9c3c104005ed54a8b5bf662b461b0d79bb411fff1d0d78009",
+      "min": [
+        -10.725000000000001,
+        0.7346449576483828,
+        -3.4669999999999987
+      ],
+      "max": [
+        4.069999999999993,
+        1.2649921023050947,
+        2.5799999999999983
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Foundations/north.glb",
+      "sha": "14f868b541b48e946bad08f08bff68e2ea0fb2c0ee6e750aca3562cdfb9633bf",
+      "min": [
+        -3.0259999999999962,
+        0.17595818177858885,
+        -5.1059999999999945
+      ],
+      "max": [
+        55.52600000000001,
+        0.8878942314783732,
+        9.103999999999996
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Foundations/quay.glb",
+      "sha": "de7634c7a062196f1dfbbc0bcd98aa2fc4ec516050f94bb82ed132e86a0614b0",
+      "min": [
+        -3.5460000000000207,
+        0.23075034909778175,
+        -3.210000000000001
+      ],
+      "max": [
+        2.705999999999989,
+        0.5330475033124298,
+        3.1839999999999904
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Foundations/works.glb",
+      "sha": "e216369a438d8c3b172ca44cdccae5ba1bbe107ef035f85a5d32c33a6bc5e8bd",
+      "min": [
+        -30.20999999999998,
+        0.06355058994558126,
+        -15.605999999999995
+      ],
+      "max": [
+        2.3849999999999767,
+        0.8460841673745034,
+        39.289999999999985
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/RiverCrossings/south-stone.glb",
+      "sha": "39d734d3a36ed3b3893d7a0231d9249348f46f880bdfca89cf6837601db724bb",
+      "min": [
+        -13,
+        -1.6299999952316284,
+        -3.509999990463257
+      ],
+      "max": [
+        13,
+        0.8399999737739563,
+        3.509999990463257
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/RiverCrossings/NorthValleyR1/north-timber.glb",
+      "sha": "1ec7689fbd64e3c0b41e202141480c3b624102e9108558577cffbc7ccb6786d4",
+      "min": [
+        -13,
+        -1.649999976158142,
+        -1.850000023841858
+      ],
+      "max": [
+        13,
+        1.0714999437332153,
+        1.850000023841858
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/RiverCrossings/NorthValleyR1/mill-river.glb",
+      "sha": "b72188dc88b518794931e9806ba8f559d5a67beb53492eeab0444d2f6dcfd6f2",
+      "min": [
+        30.864105224609375,
+        -0.10000000149011612,
+        -22.07370948791504
+      ],
+      "max": [
+        70.35047912597656,
+        -0.10000000149011612,
+        180.97642517089844
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Mill/PlayableR1/mill-shell.glb",
+      "sha": "3281aeae13c0cbd196ecb27fde3d4405d92ff9b154dd5822ddbe7feb92af4342",
+      "min": [
+        -7.940000057220459,
+        -1.0149999856948853,
+        -8.024999618530273
+      ],
+      "max": [
+        10.954999923706055,
+        7.517000198364258,
+        8.095000267028809
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Mill/PlayableR1/mill-fitted-interior.glb",
+      "sha": "1207c0315658b1f2ba4886185f541b40937b956a76adb1cb0d60d7182a3c5438",
+      "min": [
+        -7,
+        -0.10999999940395355,
+        -15
+      ],
+      "max": [
+        8,
+        3.569999933242798,
+        0
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Mill/PlayableR1/mill-door-leaf.glb",
+      "sha": "f5974a56ceaa7e2e03280bbd6ee573bbe6cefd105187d0b432f3a242fe6742a4",
+      "min": [
+        -1.1480000019073486,
+        0.012000000104308128,
+        -0.13500000536441803
+      ],
+      "max": [
+        1.1480000019073486,
+        2.359999895095825,
+        0.13500000536441803
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Mill/mill-wheel.glb",
+      "sha": "1c173fe3ad16cdffcb37fdbcc665f6f0371ece1734fb57fc4d6b030d2827af5a",
+      "min": [
+        -1.2523179054260254,
+        -1.5499999523162842,
+        -1.5499999523162842
+      ],
+      "max": [
+        0.8211920261383057,
+        1.5499999523162842,
+        1.5499999523162842
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Mill/PlayableR1/mill-drive-axle.glb",
+      "sha": "2227f354cb896d997bc579bf33da0c890a5704104ba2b794778db5baf2a4f6ea",
+      "min": [
+        -4.380000114440918,
+        -0.30250000953674316,
+        -0.30250000953674316
+      ],
+      "max": [
+        -1.1100000143051147,
+        0.30250000953674316,
+        0.30250000953674316
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Mill/PlayableR1/mill-runner-stone.glb",
+      "sha": "fad67ec6b1f8503db5b643ba9e98c7e3fcee6adae05c4c2e3a13df8071848507",
+      "min": [
+        -0.5540000200271606,
+        -0.4300000071525574,
+        -0.5540000200271606
+      ],
+      "max": [
+        0.5540000200271606,
+        0.16300000250339508,
+        0.5540000200271606
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Mill/PlayableR1/mill-finished-sack.glb",
+      "sha": "bc4552c41277d83a787b21b5ced102c0647037b350631f5474af3e8f1c62f46b",
+      "min": [
+        -0.22817133367061615,
+        -0.017999999225139618,
+        -0.23328658938407898
+      ],
+      "max": [
+        0.23499999940395355,
+        0.4880000054836273,
+        0.23328658938407898
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/render-batches/floor.glb",
+      "sha": "fcfb14f76a6334e5f86453d53a0f987d0453d610d9f65e1d1c4ae63e05bfe8e1",
+      "min": [
+        -10.970000267028809,
+        -0.037999995052814484,
+        -2.9699997901916504
+      ],
+      "max": [
+        -0.02999996952712536,
+        0.012000003829598427,
+        7.96999979019165
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/render-batches/architecture.glb",
+      "sha": "0a28926c595da0263820f36719c65cfd3fc2c3e9fbd576fb64baf130d0748f88",
+      "min": [
+        -11.199999809265137,
+        -0.4000000059604645,
+        -3.190000057220459
+      ],
+      "max": [
+        0.20000000298023224,
+        5.650000095367432,
+        8.1899995803833
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/render-batches/equipment.glb",
+      "sha": "c247c7c86d9abdef87b602da4469ec8af9230f0f6572740fcc12fd6f9724c3a4",
+      "min": [
+        -10.760000228881836,
+        0,
+        -2.4800000190734863
+      ],
+      "max": [
+        -0.2699999213218689,
+        3.06000018119812,
+        7.760000228881836
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/inn/render-batches/floor.glb",
+      "sha": "f534fad3c1527b65f6dff8703d1bace303dad4cee6340a87a0d6b3a595034107",
+      "min": [
+        -0.1274999976158142,
+        -0.4000000059604645,
+        -7.127500057220459
+      ],
+      "max": [
+        27.127500534057617,
+        0.012000003829598427,
+        13.127500534057617
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/inn/render-batches/architecture.glb",
+      "sha": "287b0009505a27d8e9fdab993eb677e70887345c43669a536e827fc70a9983af",
+      "min": [
+        -0.20000000298023224,
+        -4.999999969612645e-9,
+        -7.190000057220459
+      ],
+      "max": [
+        27.200000762939453,
+        6.349999904632568,
+        13.1899995803833
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/inn/render-batches/equipment.glb",
+      "sha": "4eb838f81799a27e367485ecb209ee6ad7ea7e223f03d6ba7d6ec009ce9dd71b",
+      "min": [
+        0.27000004053115845,
+        0,
+        -6.177999973297119
+      ],
+      "max": [
+        25.166400909423828,
+        3.059999942779541,
+        12.578840255737305
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/warehouse/shell.glb",
+      "sha": "7f098a04cacd9b5ed651e168e5a30227d985841dea56cb282264246ddd70a34c",
+      "min": [
+        -7.199999809265137,
+        -0.4000000059604645,
+        -11.1899995803833
+      ],
+      "max": [
+        4.199999809265137,
+        5.800000190734863,
+        0.1899999976158142
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/warehouse/equipment.glb",
+      "sha": "18db41ac2c6ca9abb7a897143de32f1dcc55da46deddb2932b62938da1ba1bd9",
+      "min": [
+        -6.462800025939941,
+        0,
+        -9.805999755859375
+      ],
+      "max": [
+        3.677999973297119,
+        1.0800000429153442,
+        -5.760000228881836
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/merchant/shell.glb",
+      "sha": "be60fc9f5547a1ad1cc29ee8cc5515fd6a5a95c17ae79a5f2d84cd7483cb1d48",
+      "min": [
+        -0.20000000298023224,
+        -0.4000000059604645,
+        -7.190000057220459
+      ],
+      "max": [
+        13.199999809265137,
+        7.099999904632568,
+        5.190000057220459
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/merchant/equipment.glb",
+      "sha": "aef066d77024d620fd9f9ed652aea3067644749a36436021d0a66f8b07c906c5",
+      "min": [
+        1.2719999551773071,
+        0,
+        -3.0311999320983887
+      ],
+      "max": [
+        9.989999771118164,
+        2.0999999046325684,
+        4.561999797821045
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/repair-home/shell.glb",
+      "sha": "d3a02d72ef3b7d4fb294fd71b06a79f180b6d6c8e66e02e0d42d47a9d7a0ce2b",
+      "min": [
+        -0.20000000298023224,
+        -0.4000000059604645,
+        -4.190000057220459
+      ],
+      "max": [
+        10.199999809265137,
+        5.099999904632568,
+        7.190000057220459
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/repair-home/equipment.glb",
+      "sha": "2492c4e9e800077052dc2bc961cf519f882caa47a649df037bec0f09eb87e8a9",
+      "min": [
+        4.159999847412109,
+        0,
+        -3.7420198917388916
+      ],
+      "max": [
+        8.715999603271484,
+        2.6600000858306885,
+        5.178400039672852
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/repair-home/roof-repair.glb",
+      "sha": "e49025a9eca442d77e3a5923c937c82783bbb3ae62ba36b95d763b5445ff0e25",
+      "min": [
+        -0.20000000298023224,
+        2.799999952316284,
+        1.1699999570846558
+      ],
+      "max": [
+        10.199999809265137,
+        5.099999904632568,
+        7.190000057220459
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/repair-home/hearth-repair.glb",
+      "sha": "e1d2ee8c064e308155e3531937fed2f2fd8395d09986fdebbf77cdd6c14d1a47",
+      "min": [
+        4.809999942779541,
+        0.2150000035762787,
+        -3.325316905975342
+      ],
+      "max": [
+        5.5,
+        0.8600000143051147,
+        -2.754683017730713
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/repair-home/latch-repair.glb",
+      "sha": "69a9e41d38cca05570e6b59b18b5ee409515c73ba905a9ceb83834cd9b663ce0",
+      "min": [
+        0.07500000298023224,
+        0.8199999928474426,
+        -1.6150000095367432
+      ],
+      "max": [
+        0.22499999403953552,
+        1.0299999713897705,
+        -1.2450000047683716
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/smith/shell.glb",
+      "sha": "b9762222588239ca821dbc5c03053a9f6e0237f24dad96e4dd9bce825cce0257",
+      "min": [
+        -15.199999809265137,
+        -0.4000000059604645,
+        -4.190000057220459
+      ],
+      "max": [
+        0.20000000298023224,
+        5.699999809265137,
+        4.190000057220459
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/smith/equipment.glb",
+      "sha": "ea9fa07d7647670a635eb36ec08cebddec38a1790e94bc66623f880059072501",
+      "min": [
+        -14.428319931030273,
+        0,
+        -3.7636799812316895
+      ],
+      "max": [
+        -0.9819999933242798,
+        2.6600000858306885,
+        3.5768001079559326
+      ]
+    }
+  ],
+  "instances": [
+    {
+      "id": "GuildExterior",
+      "asset": 0,
+      "at": [
+        501,
+        1.48,
+        -40
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    {
+      "id": "GuildThreshold",
+      "asset": 1,
+      "at": [
+        501,
+        1.48,
+        -40
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    {
+      "id": "auto-26e6647461-reception-1",
+      "asset": 2,
+      "at": [
+        502.5,
+        1.48,
+        -57.854999500000005
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    {
+      "id": "auto-26e6647461-waiting-1",
+      "asset": 3,
+      "at": [
+        516.2700005,
+        1.4800000295,
+        -47
+      ],
+      "yaw": 4.71238899,
+      "repairBit": 0
+    },
+    {
+      "id": "decor-03d435c992ffdd",
+      "asset": 4,
+      "at": [
+        491.31000042,
+        2.870000105,
+        -57.9925003
+      ],
+      "yaw": 1.57079637,
+      "repairBit": 0
+    },
+    {
+      "id": "decor-bb3c27ad46f9b7",
+      "asset": 5,
+      "at": [
+        513.6494999,
+        3.09999989,
+        -58.25
+      ],
+      "yaw": -1.57079637,
+      "repairBit": 0
+    },
+    {
+      "id": "decor-88b5b6b7ee6546",
+      "asset": 6,
+      "at": [
+        513.6349993,
+        2.69499997,
+        -57
+      ],
+      "yaw": -1.57079637,
+      "repairBit": 0
+    },
+    {
+      "id": "decor-5d013ce6d0cde8",
+      "asset": 7,
+      "at": [
+        502.5,
+        3.6199998914999996,
+        -57.854999500000005
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    {
+      "id": "decor-zone-5bbbc761f6b40b",
+      "asset": 7,
+      "at": [
+        516.2700005,
+        3.6199998914999996,
+        -47
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    {
+      "id": "finish-53e232947cb899",
+      "asset": 8,
+      "at": [
+        502.5,
+        1.4899999849999999,
+        -59.8379993
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    {
+      "id": "finish-2fe4709345e96f",
+      "asset": 9,
+      "at": [
+        513.8379993,
+        1.4899999849999999,
+        -57
+      ],
+      "yaw": -1.57079637,
+      "repairBit": 0
+    },
+    {
+      "id": "finish-95a4809bfa9bc9",
+      "asset": 10,
+      "at": [
+        515.5,
+        1.4899999849999999,
+        -53.8379993
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    {
+      "id": "finish-5ecde4a5f52fc0",
+      "asset": 11,
+      "at": [
+        516.8379993,
+        1.4899999849999999,
+        -47
+      ],
+      "yaw": -1.57079637,
+      "repairBit": 0
+    },
+    {
+      "id": "finish-93108d9250f1e0",
+      "asset": 12,
+      "at": [
+        498.75,
+        1.4899999849999999,
+        -40.162000179
+      ],
+      "yaw": 3.14159274,
+      "repairBit": 0
+    },
+    {
+      "id": "finish-d89e27bec9d2a9",
+      "asset": 12,
+      "at": [
+        503.25,
+        1.4899999849999999,
+        -40.162000179
+      ],
+      "yaw": 3.14159274,
+      "repairBit": 0
+    },
+    {
+      "id": "finish-0a9b770a6f2642",
+      "asset": 13,
+      "at": [
+        494.5,
+        1.4899999849999999,
+        -40.162000179
+      ],
+      "yaw": 3.14159274,
+      "repairBit": 0
+    },
+    {
+      "id": "finish-c2bfccbebf0c67",
+      "asset": 14,
+      "at": [
+        510.5,
+        1.4899999849999999,
+        -40.162000179
+      ],
+      "yaw": 3.14159274,
+      "repairBit": 0
+    },
+    {
+      "id": "finish-6c50bbd5b76dff",
+      "asset": 11,
+      "at": [
+        491.16200066,
+        1.4899999849999999,
+        -47
+      ],
+      "yaw": 1.57079637,
+      "repairBit": 0
+    },
+    {
+      "id": "finish-22b7bd15f2270a",
+      "asset": 9,
+      "at": [
+        491.16200066,
+        1.4899999849999999,
+        -57
+      ],
+      "yaw": 1.57079637,
+      "repairBit": 0
+    },
+    {
+      "id": "finish-7d3b9217bbf0f3",
+      "asset": 15,
+      "at": [
+        504,
+        1.44200000315,
+        -47
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    {
+      "id": "finish-5b8f6054b0bb19",
+      "asset": 16,
+      "at": [
+        504,
+        4.5479999025,
+        -47
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    {
+      "id": "finish-3b61fa02313662",
+      "asset": 17,
+      "at": [
+        502.5,
+        1.44200000315,
+        -57
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    {
+      "id": "finish-c24e21b0629d7d",
+      "asset": 18,
+      "at": [
+        502.5,
+        4.5479999025,
+        -57
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    {
+      "id": "MarketWeigh",
+      "asset": 19,
+      "at": [
+        490,
+        1.375578888888889,
+        -23
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    {
+      "id": "MarketIntakeAndDispatch",
+      "asset": 20,
+      "at": [
+        491.55,
+        1.390166151934717,
+        -22.439999999999998
+      ],
+      "yaw": 3.141592653589793,
+      "repairBit": 0
+    },
+    {
+      "id": "SouthGateLandmark",
+      "asset": 21,
+      "at": [
+        517,
+        0.64,
+        39.86
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    {
+      "id": "SouthGateFrontage",
+      "asset": 22,
+      "at": [
+        517,
+        0,
+        30
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    {
+      "id": "pumphouse",
+      "asset": 23,
+      "at": [
+        440,
+        0.7052737878693471,
+        -41
+      ],
+      "yaw": -1.5707963267948966,
+      "repairBit": 0
+    },
+    {
+      "id": "workshop-w1",
+      "asset": 24,
+      "at": [
+        413.5,
+        0.7765060238838196,
+        -33.5
+      ],
+      "yaw": 1.5707963267948966,
+      "repairBit": 0
+    },
+    {
+      "id": "workshop-w2",
+      "asset": 25,
+      "at": [
+        413,
+        0.5153200668493908,
+        -21.42
+      ],
+      "yaw": 1.5707963267948966,
+      "repairBit": 0
+    },
+    {
+      "id": "worker-w3",
+      "asset": 26,
+      "at": [
+        415,
+        0.29139374052153727,
+        -53.08
+      ],
+      "yaw": 1.5707963267948966,
+      "repairBit": 0
+    },
+    {
+      "id": "worker-w4",
+      "asset": 27,
+      "at": [
+        421,
+        0.6545988434155781,
+        -4.920000000000002
+      ],
+      "yaw": 3.141592653589793,
+      "repairBit": 0
+    },
+    {
+      "id": "worker-w5",
+      "asset": 27,
+      "at": [
+        430.42,
+        0.8460841673745034,
+        -5
+      ],
+      "yaw": 3.141592653589793,
+      "repairBit": 0
+    },
+    {
+      "id": "south-s1",
+      "asset": 28,
+      "at": [
+        491.08,
+        0.7007467800776154,
+        17
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    {
+      "id": "south-s2",
+      "asset": 29,
+      "at": [
+        502.42,
+        0.9536300679842629,
+        16
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    {
+      "id": "south-s3",
+      "asset": 30,
+      "at": [
+        526,
+        0.7956219839519926,
+        24.5
+      ],
+      "yaw": -1.5707963267948966,
+      "repairBit": 0
+    },
+    {
+      "id": "south-s4",
+      "asset": 30,
+      "at": [
+        535,
+        0.790085142188602,
+        25.5
+      ],
+      "yaw": -1.5707963267948966,
+      "repairBit": 0
+    },
+    {
+      "id": "south-s5",
+      "asset": 31,
+      "at": [
+        552.58,
+        1.095542426321241,
+        6.5
+      ],
+      "yaw": -1.5707963267948966,
+      "repairBit": 0
+    },
+    {
+      "id": "south-s6",
+      "asset": 30,
+      "at": [
+        508.8,
+        0.7568003325462341,
+        30
+      ],
+      "yaw": 1.5707963267948966,
+      "repairBit": 0
+    },
+    {
+      "id": "south-s7",
+      "asset": 32,
+      "at": [
+        525,
+        0.7278670125007629,
+        32.5
+      ],
+      "yaw": -1.5707963267948966,
+      "repairBit": 0
+    },
+    {
+      "id": "south-s8",
+      "asset": 33,
+      "at": [
+        500.1,
+        1.3270789657168918,
+        -3
+      ],
+      "yaw": 1.5707963267948966,
+      "repairBit": 0
+    },
+    {
+      "id": "market-s9",
+      "asset": 30,
+      "at": [
+        490,
+        1.2649921023050947,
+        -2
+      ],
+      "yaw": 3.141592653589793,
+      "repairBit": 0
+    },
+    {
+      "id": "market-s10",
+      "asset": 32,
+      "at": [
+        481.5,
+        1.1024104970296225,
+        -3
+      ],
+      "yaw": 3.141592653589793,
+      "repairBit": 0
+    },
+    {
+      "id": "north-n1",
+      "asset": 26,
+      "at": [
+        476.5,
+        0.7072560447057089,
+        -74.58
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    {
+      "id": "north-n2",
+      "asset": 28,
+      "at": [
+        488.5,
+        0.7259412860870355,
+        -76.58
+      ],
+      "yaw": 1.5707963267948966,
+      "repairBit": 0
+    },
+    {
+      "id": "north-n3",
+      "asset": 28,
+      "at": [
+        500,
+        0.8878942314783732,
+        -76.58
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    {
+      "id": "north-n4",
+      "asset": 26,
+      "at": [
+        511.5,
+        0.8823216763602362,
+        -76.58
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    {
+      "id": "north-n5",
+      "asset": 26,
+      "at": [
+        528,
+        0.514896982510886,
+        -69.08
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    {
+      "id": "east-e1",
+      "asset": 34,
+      "at": [
+        548.58,
+        1.6679122096167667,
+        -51.5
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    {
+      "id": "east-e2",
+      "asset": 28,
+      "at": [
+        551.08,
+        1.7103700062433869,
+        -39.5
+      ],
+      "yaw": -1.5707963267948966,
+      "repairBit": 0
+    },
+    {
+      "id": "east-e3",
+      "asset": 28,
+      "at": [
+        555.08,
+        1.4055250552495313,
+        -25
+      ],
+      "yaw": -1.5707963267948966,
+      "repairBit": 0
+    },
+    {
+      "id": "east-e4",
+      "asset": 34,
+      "at": [
+        554.5,
+        1.478546502537197,
+        -11.920000000000002
+      ],
+      "yaw": -1.5707963267948966,
+      "repairBit": 0
+    },
+    {
+      "id": "quay-q2",
+      "asset": 27,
+      "at": [
+        472.58,
+        0.5330475033124298,
+        13
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    {
+      "id": "TownFoundation-arrival",
+      "asset": 35,
+      "at": [
+        491,
+        0,
+        17
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    {
+      "id": "TownFoundation-east",
+      "asset": 36,
+      "at": [
+        549,
+        0,
+        -52
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    {
+      "id": "TownFoundation-market",
+      "asset": 37,
+      "at": [
+        490,
+        0,
+        -2
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    {
+      "id": "TownFoundation-north",
+      "asset": 38,
+      "at": [
+        476,
+        0,
+        -75
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    {
+      "id": "TownFoundation-quay",
+      "asset": 39,
+      "at": [
+        473,
+        0,
+        13
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    {
+      "id": "TownFoundation-works",
+      "asset": 40,
+      "at": [
+        440,
+        0,
+        -41
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    {
+      "id": "south-stone",
+      "at": [
+        449,
+        0.95,
+        -13
+      ],
+      "yaw": 0,
+      "asset": 41,
+      "repairBit": 0
+    },
+    {
+      "id": "north-timber",
+      "at": [
+        458,
+        0.81,
+        -59
+      ],
+      "yaw": 0,
+      "asset": 42,
+      "repairBit": 0
+    },
+    {
+      "id": "mill-river",
+      "at": [
+        394,
+        0,
+        -113
+      ],
+      "yaw": 0,
+      "asset": 43,
+      "repairBit": 0
+    },
+    {
+      "id": "shell",
+      "at": [
+        433.5,
+        0.52,
+        -28.5
+      ],
+      "yaw": 0,
+      "asset": 44,
+      "repairBit": 0
+    },
+    {
+      "id": "fitted-interior",
+      "at": [
+        433,
+        0.52,
+        -21
+      ],
+      "yaw": 0,
+      "asset": 45,
+      "repairBit": 0
+    },
+    {
+      "id": "apothecary-batch-floor",
+      "at": [
+        479,
+        0.65,
+        -53
+      ],
+      "yaw": 0,
+      "asset": 51,
+      "repairBit": 0
+    },
+    {
+      "id": "apothecary-batch-architecture",
+      "at": [
+        479,
+        0.65,
+        -53
+      ],
+      "yaw": 0,
+      "asset": 52,
+      "repairBit": 0
+    },
+    {
+      "id": "apothecary-batch-equipment",
+      "at": [
+        479,
+        0.65,
+        -53
+      ],
+      "yaw": 0,
+      "asset": 53,
+      "repairBit": 0
+    },
+    {
+      "id": "inn-batch-floor",
+      "at": [
+        518,
+        1.1,
+        -1
+      ],
+      "yaw": 0,
+      "asset": 54,
+      "repairBit": 0
+    },
+    {
+      "id": "inn-batch-architecture",
+      "at": [
+        518,
+        1.1,
+        -1
+      ],
+      "yaw": 0,
+      "asset": 55,
+      "repairBit": 0
+    },
+    {
+      "id": "inn-batch-equipment",
+      "at": [
+        518,
+        1.1,
+        -1
+      ],
+      "yaw": 0,
+      "asset": 56,
+      "repairBit": 0
+    },
+    {
+      "id": "warehouse-shell",
+      "at": [
+        472,
+        0.43,
+        -32
+      ],
+      "yaw": 0,
+      "asset": 57,
+      "repairBit": 0
+    },
+    {
+      "id": "warehouse-equipment",
+      "at": [
+        472,
+        0.43,
+        -32
+      ],
+      "yaw": 0,
+      "asset": 58,
+      "repairBit": 0
+    },
+    {
+      "id": "merchant-shell",
+      "at": [
+        520,
+        1.08,
+        -22
+      ],
+      "yaw": 0,
+      "asset": 59,
+      "repairBit": 0
+    },
+    {
+      "id": "merchant-equipment",
+      "at": [
+        520,
+        1.08,
+        -22
+      ],
+      "yaw": 0,
+      "asset": 60,
+      "repairBit": 0
+    },
+    {
+      "id": "repair-home-shell",
+      "at": [
+        538,
+        0.52,
+        37
+      ],
+      "yaw": 0,
+      "asset": 61,
+      "repairBit": 0
+    },
+    {
+      "id": "repair-home-equipment",
+      "at": [
+        538,
+        0.52,
+        37
+      ],
+      "yaw": 0,
+      "asset": 62,
+      "repairBit": 0
+    },
+    {
+      "id": "repair-home-roof-repair",
+      "at": [
+        538,
+        0.52,
+        37
+      ],
+      "yaw": 0,
+      "repairBit": 1,
+      "asset": 63
+    },
+    {
+      "id": "repair-home-hearth-repair",
+      "at": [
+        538,
+        0.52,
+        37
+      ],
+      "yaw": 0,
+      "repairBit": 2,
+      "asset": 64
+    },
+    {
+      "id": "repair-home-latch-repair",
+      "at": [
+        538,
+        0.52,
+        37
+      ],
+      "yaw": 0,
+      "repairBit": 4,
+      "asset": 65
+    },
+    {
+      "id": "smith-shell",
+      "at": [
+        505,
+        1.012,
+        8
+      ],
+      "yaw": 0,
+      "asset": 66,
+      "repairBit": 0
+    },
+    {
+      "id": "smith-equipment",
+      "at": [
+        505,
+        1.012,
+        8
+      ],
+      "yaw": 0,
+      "asset": 67,
+      "repairBit": 0
+    }
+  ],
+  "hulls": [
+    {
+      "id": "vertical-part-0",
+      "at": [
+        501,
+        1.279999997,
+        -38
+      ],
+      "size": [
+        6,
+        0.400000006,
+        4
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "vertical-part-1",
+      "at": [
+        504,
+        1.279999997,
+        -47
+      ],
+      "size": [
+        26,
+        0.400000006,
+        14
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "vertical-part-2",
+      "at": [
+        502.5,
+        1.279999997,
+        -57
+      ],
+      "size": [
+        23,
+        0.400000006,
+        6
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "vertical-part-3",
+      "at": [
+        504,
+        4.8800001,
+        -47
+      ],
+      "size": [
+        26,
+        0.400000095,
+        14
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "vertical-part-4",
+      "at": [
+        502.5,
+        4.8800001,
+        -57
+      ],
+      "size": [
+        23,
+        0.400000095,
+        6
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "vertical-part-6",
+      "at": [
+        498.75,
+        3.08000002,
+        -40
+      ],
+      "size": [
+        1.5,
+        3.20000005,
+        0.200000003
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "vertical-part-7",
+      "at": [
+        501,
+        4.09000013,
+        -40
+      ],
+      "size": [
+        3,
+        1.18000007,
+        0.200000003
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "vertical-part-8",
+      "at": [
+        503.25,
+        3.08000002,
+        -40
+      ],
+      "size": [
+        1.5,
+        3.20000005,
+        0.200000003
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "vertical-part-9",
+      "at": [
+        494.5,
+        3.08000002,
+        -40
+      ],
+      "size": [
+        7,
+        3.20000005,
+        0.200000003
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "vertical-part-10",
+      "at": [
+        510.5,
+        3.08000002,
+        -40
+      ],
+      "size": [
+        13,
+        3.20000005,
+        0.200000003
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "vertical-part-11",
+      "at": [
+        515.5,
+        3.08000002,
+        -54
+      ],
+      "size": [
+        3,
+        3.20000005,
+        0.200000763
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "vertical-part-12",
+      "at": [
+        502.5,
+        3.08000002,
+        -60
+      ],
+      "size": [
+        23,
+        3.20000005,
+        0.200000763
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "vertical-part-13",
+      "at": [
+        491,
+        3.08000002,
+        -50
+      ],
+      "size": [
+        0.200000763,
+        3.20000005,
+        20
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "vertical-part-16",
+      "at": [
+        514,
+        3.08000002,
+        -57
+      ],
+      "size": [
+        0.200000763,
+        3.20000005,
+        6
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "vertical-part-17",
+      "at": [
+        517,
+        3.08000002,
+        -47
+      ],
+      "size": [
+        0.200000763,
+        3.20000005,
+        14
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "auto-26e6647461-reception-1",
+      "at": [
+        502.5,
+        2.047499995,
+        -57.854999500000005
+      ],
+      "size": [
+        2.70000005,
+        1.13499999,
+        0.99000001
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "auto-26e6647461-waiting-1",
+      "at": [
+        516.2700005,
+        1.777500014,
+        -47
+      ],
+      "size": [
+        1.87,
+        0.594999969,
+        0.660000026
+      ],
+      "yaw": 4.71238899,
+      "ground": false
+    },
+    {
+      "id": "MarketWeighBench",
+      "at": [
+        489.5,
+        1.8805788888888888,
+        -23
+      ],
+      "size": [
+        1.9,
+        0.96,
+        1.28
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "MarketGoodsFootprint",
+      "at": [
+        491.5329999804497,
+        1.6766661378680208,
+        -22.4664788120985
+      ],
+      "size": [
+        1.8040000200271606,
+        0.5669999718666077,
+        0.5649576485157013
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "SouthGateWestPier",
+      "at": [
+        513.225,
+        1.842,
+        39.86
+      ],
+      "size": [
+        1.29,
+        2.94,
+        1.32
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "SouthGateEastPier",
+      "at": [
+        520.775,
+        1.842,
+        39.86
+      ],
+      "size": [
+        1.29,
+        2.94,
+        1.32
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "pumphouse",
+      "at": [
+        440.013,
+        2.0506372499598395,
+        -41
+      ],
+      "size": [
+        4.744,
+        3.809273075819015,
+        4.2520000000000095
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "workshop-w1",
+      "at": [
+        413.487,
+        2.15556277525425,
+        -33.5
+      ],
+      "size": [
+        5.5440000000000005,
+        3.74188649725914,
+        7.0519999999999925
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "workshop-w2",
+      "at": [
+        412.987,
+        1.9851083579195874,
+        -21.42
+      ],
+      "size": [
+        6.394000000000002,
+        3.560423417859607,
+        6.2520000000000095
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "worker-w3",
+      "at": [
+        414.987,
+        1.8024721652335591,
+        -53.08
+      ],
+      "size": [
+        6.394000000000002,
+        3.477843150575956,
+        7.0519999999999925
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "worker-w4",
+      "at": [
+        421,
+        2.141635505186187,
+        -4.907000000000011
+      ],
+      "size": [
+        6.2520000000000024,
+        3.5259266764587824,
+        6.393999999999991
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "worker-w5",
+      "at": [
+        430.42,
+        2.166412543853123,
+        -4.986999999999995
+      ],
+      "size": [
+        6.251999999999995,
+        3.8593432470427596,
+        6.393999999999991
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "south-s1",
+      "at": [
+        491.08,
+        2.154740470806757,
+        16.986999999999995
+      ],
+      "size": [
+        7.0519999999999925,
+        3.5920126185417165,
+        6.393999999999991
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "south-s2",
+      "at": [
+        502.42,
+        2.39175004225307,
+        15.986999999999995
+      ],
+      "size": [
+        6.2520000000000095,
+        3.6237600514623862,
+        4.744000000000014
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "south-s3",
+      "at": [
+        525.9935,
+        2.3118616223070356,
+        24.5
+      ],
+      "size": [
+        5.173000000000002,
+        3.4675207232899137,
+        8.139999999999986
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "south-s4",
+      "at": [
+        534.9935,
+        2.253543594413333,
+        25.5
+      ],
+      "size": [
+        5.173000000000002,
+        3.5730830955505377,
+        8.139999999999986
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "south-s5",
+      "at": [
+        552.5930000000001,
+        2.483949098375108,
+        6.5
+      ],
+      "size": [
+        6.3940000000000055,
+        3.723186655892267,
+        7.0519999999999925
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "south-s6",
+      "at": [
+        508.8065,
+        2.275296421289444,
+        30
+      ],
+      "size": [
+        5.173000000000002,
+        3.4630078225135805,
+        8.139999999999986
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "south-s7",
+      "at": [
+        525.3065,
+        2.2576835092968413,
+        32.4975
+      ],
+      "size": [
+        5.5470000000000255,
+        3.4403670064078438,
+        4.454999999999984
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "south-s8",
+      "at": [
+        499.7935,
+        2.79519180228975,
+        -2.9975000000000023
+      ],
+      "size": [
+        5.847000000000008,
+        3.5637743268542827,
+        6.954999999999998
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "market-s9",
+      "at": [
+        490,
+        2.676272845162286,
+        -2.0065000000000026
+      ],
+      "size": [
+        8.139999999999986,
+        3.677438514285617,
+        5.173000000000002
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "market-s10",
+      "at": [
+        481.5025,
+        2.543527727339003,
+        -2.6935000000000002
+      ],
+      "size": [
+        4.454999999999998,
+        3.61776553938124,
+        5.546999999999997
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "north-n1",
+      "at": [
+        476.5,
+        2.13465695713626,
+        -74.593
+      ],
+      "size": [
+        7.0519999999999925,
+        3.6451981751388978,
+        6.393999999999998
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "north-n2",
+      "at": [
+        488.48699999999997,
+        2.211939049720764,
+        -76.58
+      ],
+      "size": [
+        6.393999999999991,
+        3.528004472732543,
+        7.0519999999999925
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "north-n3",
+      "at": [
+        500,
+        2.365077781703737,
+        -76.593
+      ],
+      "size": [
+        7.0519999999999925,
+        3.5456328995492727,
+        6.393999999999998
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "north-n4",
+      "at": [
+        511.5,
+        2.3736684117847027,
+        -76.593
+      ],
+      "size": [
+        7.0519999999999925,
+        3.517306529151068,
+        6.393999999999998
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "north-n5",
+      "at": [
+        528,
+        1.9704275821447375,
+        -69.093
+      ],
+      "size": [
+        7.052000000000021,
+        3.5889388007322975,
+        6.393999999999998
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "east-e1",
+      "at": [
+        548.58,
+        3.0019351012441837,
+        -51.513
+      ],
+      "size": [
+        7.052000000000021,
+        3.8319542167451663,
+        5.543999999999997
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "east-e2",
+      "at": [
+        551.0930000000001,
+        3.0562247976197128,
+        -39.5
+      ],
+      "size": [
+        6.3940000000000055,
+        3.808290417247349,
+        7.0519999999999925
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "east-e3",
+      "at": [
+        555.0930000000001,
+        2.892352579169802,
+        -25
+      ],
+      "size": [
+        6.3940000000000055,
+        3.526344952159458,
+        7.0519999999999925
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "east-e4",
+      "at": [
+        554.5129999999999,
+        2.980337555726369,
+        -11.920000000000002
+      ],
+      "size": [
+        5.544000000000011,
+        3.496417893621657,
+        7.0519999999999925
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "quay-q2",
+      "at": [
+        472.58,
+        2.0068989262051056,
+        12.986999999999995
+      ],
+      "size": [
+        6.2520000000000095,
+        3.552297154214648,
+        6.393999999999991
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "south-stone-deck",
+      "at": [
+        449,
+        0.87,
+        -13
+      ],
+      "size": [
+        26,
+        0.16,
+        5.74
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "south-stone-guard-north",
+      "at": [
+        449,
+        1.3525,
+        -15.635
+      ],
+      "size": [
+        25.72,
+        0.805,
+        0.47
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "south-stone-guard-south",
+      "at": [
+        448.27,
+        1.3525,
+        -10.365
+      ],
+      "size": [
+        24.259999999999998,
+        0.805,
+        0.47
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "south-stone-pier-1",
+      "at": [
+        440.6166666666667,
+        0.05500000000000005,
+        -13
+      ],
+      "size": [
+        0.52,
+        1.47,
+        5.66
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "south-stone-pier-2",
+      "at": [
+        453.09166666666664,
+        0.05500000000000005,
+        -13
+      ],
+      "size": [
+        0.52,
+        1.47,
+        5.66
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "north-timber-deck",
+      "at": [
+        458,
+        0.74,
+        -59
+      ],
+      "size": [
+        26,
+        0.14,
+        3.7
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "north-timber-guard-north",
+      "at": [
+        458,
+        1.346,
+        -60.71
+      ],
+      "size": [
+        25.64,
+        1.072,
+        0.22
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "north-timber-guard-south",
+      "at": [
+        458.335,
+        1.346,
+        -57.29
+      ],
+      "size": [
+        24.97,
+        1.072,
+        0.22
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "north-timber-pier-1-north",
+      "at": [
+        452.53636363636366,
+        -0.1399999999999999,
+        -60.31
+      ],
+      "size": [
+        0.28,
+        1.2,
+        0.28
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "north-timber-pier-1-south",
+      "at": [
+        452.53636363636366,
+        -0.1399999999999999,
+        -57.69
+      ],
+      "size": [
+        0.28,
+        1.2,
+        0.28
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "north-timber-pier-1-header",
+      "at": [
+        452.53636363636366,
+        0.39000000000000007,
+        -59
+      ],
+      "size": [
+        0.27,
+        0.25,
+        3.47
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "north-timber-pier-2-north",
+      "at": [
+        460.73636363636365,
+        -0.1399999999999999,
+        -60.31
+      ],
+      "size": [
+        0.28,
+        1.2,
+        0.28
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "north-timber-pier-2-south",
+      "at": [
+        460.73636363636365,
+        -0.1399999999999999,
+        -57.69
+      ],
+      "size": [
+        0.28,
+        1.2,
+        0.28
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "north-timber-pier-2-header",
+      "at": [
+        460.73636363636365,
+        0.39000000000000007,
+        -59
+      ],
+      "size": [
+        0.27,
+        0.25,
+        3.47
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "mill-vertical-part-1",
+      "at": [
+        431.25,
+        0.31999999700000004,
+        -28.5
+      ],
+      "size": [
+        10.5,
+        0.400000006,
+        15
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "mill-vertical-part-3",
+      "at": [
+        438.75,
+        0.31999999700000004,
+        -28.5
+      ],
+      "size": [
+        4.5,
+        0.400000006,
+        15
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "mill-vertical-part-17",
+      "at": [
+        436.5,
+        2.12000002,
+        -22.82500005
+      ],
+      "size": [
+        0.199999809,
+        3.20000005,
+        3.6500001
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "mill-vertical-part-18",
+      "at": [
+        436.5,
+        3.13000013,
+        -26
+      ],
+      "size": [
+        0.199999809,
+        1.18000007,
+        2.69999981
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "mill-vertical-part-19",
+      "at": [
+        436.5,
+        2.12000002,
+        -31.6750002
+      ],
+      "size": [
+        0.199999809,
+        3.20000005,
+        8.64999962
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "mill-dry-grain-bin",
+      "at": [
+        431.33,
+        0.9,
+        -24.19
+      ],
+      "size": [
+        1.02,
+        0.76,
+        0.82
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "mill-workcell-body",
+      "at": [
+        439.37,
+        1.04,
+        -26
+      ],
+      "size": [
+        1.26,
+        1.04,
+        1.14
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "mill-sack-landing",
+      "at": [
+        437.79,
+        0.67,
+        -27.1
+      ],
+      "size": [
+        0.6,
+        0.3,
+        0.79
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "mill-west-drive-guard",
+      "at": [
+        438.01,
+        1.69,
+        -26.39
+      ],
+      "size": [
+        0.127,
+        2.34,
+        4.2
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "mill-drive-guard-end--7-45",
+      "at": [
+        439.48,
+        1.69,
+        -28.45
+      ],
+      "size": [
+        2.94,
+        2.34,
+        0.16
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "mill-drive-guard-end--3-32",
+      "at": [
+        439.48,
+        1.69,
+        -24.32
+      ],
+      "size": [
+        2.94,
+        2.34,
+        0.16
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "mill-threshold",
+      "at": [
+        433,
+        0.42500000000000004,
+        -20.965
+      ],
+      "size": [
+        2.76,
+        0.19,
+        0.94
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "mill-axle-bearing-0",
+      "at": [
+        444.21000000000004,
+        0.7,
+        -26.68
+      ],
+      "size": [
+        0.212,
+        1.21,
+        0.2
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "mill-axle-bearing-1",
+      "at": [
+        444.21000000000004,
+        0.7,
+        -25.32
+      ],
+      "size": [
+        0.212,
+        1.21,
+        0.2
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "mill-west-wall",
+      "at": [
+        426.225,
+        2.25,
+        -28.5
+      ],
+      "size": [
+        0.45,
+        3.46,
+        15
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "mill-back-wall",
+      "at": [
+        433.5,
+        2.25,
+        -35.75
+      ],
+      "size": [
+        15,
+        3.46,
+        0.5
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "mill-front-west",
+      "at": [
+        428.925,
+        2.25,
+        -21.23
+      ],
+      "size": [
+        5.85,
+        3.46,
+        0.46
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "mill-front-east",
+      "at": [
+        437.575,
+        2.25,
+        -21.23
+      ],
+      "size": [
+        6.85,
+        3.46,
+        0.46
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "mill-front-door-lintel",
+      "at": [
+        433,
+        3.13,
+        -21.235
+      ],
+      "size": [
+        2.3,
+        1.18,
+        0.47
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "mill-shaft-north-wall",
+      "at": [
+        440.775,
+        2.25,
+        -31.125
+      ],
+      "size": [
+        0.45,
+        3.46,
+        9.75
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "mill-shaft-south-wall",
+      "at": [
+        440.775,
+        2.25,
+        -23.375
+      ],
+      "size": [
+        0.45,
+        3.46,
+        4.75
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "mill-shaft-lower-border",
+      "at": [
+        440.775,
+        0.6425,
+        -26
+      ],
+      "size": [
+        0.45,
+        0.735,
+        0.5
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "mill-shaft-upper-border",
+      "at": [
+        440.775,
+        2.735,
+        -26
+      ],
+      "size": [
+        0.45,
+        2.45,
+        0.5
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "apothecary-vertical-part-1",
+      "at": [
+        476.70000004999997,
+        0.44999999700000004,
+        -50.5
+      ],
+      "size": [
+        4.5999999,
+        0.400000006,
+        11
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "apothecary-vertical-part-2",
+      "at": [
+        476.70000004999997,
+        4.0500001,
+        -50.5
+      ],
+      "size": [
+        4.5999999,
+        0.400000095,
+        11
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "apothecary-vertical-part-3",
+      "at": [
+        471.19999981,
+        0.44999999700000004,
+        -50.5
+      ],
+      "size": [
+        6.4000001,
+        0.400000006,
+        11
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "apothecary-vertical-part-4",
+      "at": [
+        471.19999981,
+        4.0500001,
+        -50.5
+      ],
+      "size": [
+        6.4000001,
+        0.400000095,
+        11
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "apothecary-vertical-part-5",
+      "at": [
+        476.70000004999997,
+        2.25000002,
+        -45
+      ],
+      "size": [
+        4.5999999,
+        3.20000005,
+        0.200000286
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "apothecary-vertical-part-6",
+      "at": [
+        471.19999981,
+        2.25000002,
+        -45
+      ],
+      "size": [
+        6.4000001,
+        3.20000005,
+        0.200000286
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "apothecary-vertical-part-9",
+      "at": [
+        476.70000004999997,
+        2.25000002,
+        -56
+      ],
+      "size": [
+        4.5999999,
+        3.20000005,
+        0.199999809
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "apothecary-vertical-part-10",
+      "at": [
+        471.19999981,
+        2.25000002,
+        -56
+      ],
+      "size": [
+        6.4000001,
+        3.20000005,
+        0.199999809
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "apothecary-vertical-part-11",
+      "at": [
+        468,
+        2.25000002,
+        -50.5
+      ],
+      "size": [
+        0.200000763,
+        3.20000005,
+        11
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "apothecary-vertical-part-12",
+      "at": [
+        474.4000001,
+        2.25000002,
+        -45.6875
+      ],
+      "size": [
+        0.199999809,
+        3.20000005,
+        1.375
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "apothecary-vertical-part-13",
+      "at": [
+        474.4000001,
+        3.26000013,
+        -47.19999981
+      ],
+      "size": [
+        0.199999809,
+        1.18000007,
+        1.64999962
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "apothecary-vertical-part-14",
+      "at": [
+        474.4000001,
+        2.25000002,
+        -52.012499809
+      ],
+      "size": [
+        0.199999809,
+        3.20000005,
+        7.97500038
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "apothecary-vertical-part-15",
+      "at": [
+        479,
+        2.25000002,
+        -51.60000002
+      ],
+      "size": [
+        0.200000003,
+        3.20000005,
+        0.799999952
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "apothecary-vertical-part-16",
+      "at": [
+        479,
+        3.26000013,
+        -53
+      ],
+      "size": [
+        0.200000003,
+        1.18000007,
+        2
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "apothecary-vertical-part-17",
+      "at": [
+        479,
+        2.25000002,
+        -54.39999998
+      ],
+      "size": [
+        0.200000003,
+        3.20000005,
+        0.799999952
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "apothecary-vertical-part-18",
+      "at": [
+        479,
+        2.25000002,
+        -48.0999999
+      ],
+      "size": [
+        0.200000003,
+        3.20000005,
+        6.19999981
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "apothecary-vertical-part-19",
+      "at": [
+        479,
+        2.25000002,
+        -55.4000001
+      ],
+      "size": [
+        0.200000003,
+        3.20000005,
+        1.20000005
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "apothecary-auto-235c0c0323-counter-1",
+      "at": [
+        476.1500001,
+        1.217499995,
+        -53.855000019
+      ],
+      "size": [
+        2.70000005,
+        1.13499999,
+        0.99000001
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "apothecary-auto-235c0c0323-waiting-1",
+      "at": [
+        476.70000004999997,
+        0.9475000140000001,
+        -45.73000002
+      ],
+      "size": [
+        1.87,
+        0.594999969,
+        0.660000026
+      ],
+      "yaw": 3.14159274,
+      "ground": false
+    },
+    {
+      "id": "apothecary-work-mortar",
+      "at": [
+        468.94999980926514,
+        1.2824999928474425,
+        -50.44499999284744
+      ],
+      "size": [
+        0.9680004119873047,
+        1.2649999856948853,
+        2.0679999589920044
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "apothecary-work-cauldron",
+      "at": [
+        468.9425001144409,
+        1.2349999785423278,
+        -52.60999999940395
+      ],
+      "size": [
+        0.9070606231689453,
+        1.1699999570846558,
+        1.5058560073375702
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "apothecary-work-clarifier",
+      "at": [
+        472.3250000476837,
+        1.4099999904632567,
+        -54.42500005662441
+      ],
+      "size": [
+        0.9679999351501465,
+        1.5199999809265137,
+        2.0680001080036163
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "apothecary-work-drying-cabinet",
+      "at": [
+        468.8250002861023,
+        1.699999952316284,
+        -54.60000002384186
+      ],
+      "size": [
+        0.7480001449584961,
+        2.0999999046325684,
+        1.7599999904632568
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "apothecary-work-botanical-sort",
+      "at": [
+        468.84009981155396,
+        1.174999976158142,
+        -48.25250005722046
+      ],
+      "size": [
+        0.7743997573852539,
+        1.0499999523162842,
+        1.6851997375488281
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-1",
+      "at": [
+        520.5,
+        0.8999999970000001,
+        -1
+      ],
+      "size": [
+        5,
+        0.400000006,
+        6
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "inn-vertical-part-2",
+      "at": [
+        520.5,
+        4.5000001,
+        -1
+      ],
+      "size": [
+        5,
+        0.400000095,
+        6
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-3",
+      "at": [
+        526,
+        0.8999999970000001,
+        7
+      ],
+      "size": [
+        16,
+        0.400000006,
+        10
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "inn-vertical-part-4",
+      "at": [
+        528.5,
+        0.8999999970000001,
+        -1
+      ],
+      "size": [
+        11,
+        0.400000006,
+        6
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "inn-vertical-part-5",
+      "at": [
+        526,
+        0.8999999970000001,
+        -6
+      ],
+      "size": [
+        16,
+        0.400000006,
+        4
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "inn-vertical-part-6",
+      "at": [
+        526,
+        4.5000001,
+        7
+      ],
+      "size": [
+        16,
+        0.400000095,
+        10
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-7",
+      "at": [
+        528.5,
+        4.5000001,
+        -1
+      ],
+      "size": [
+        11,
+        0.400000095,
+        6
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-8",
+      "at": [
+        526,
+        4.5000001,
+        -6
+      ],
+      "size": [
+        16,
+        0.400000095,
+        4
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-9",
+      "at": [
+        537,
+        0.8999999970000001,
+        -4.5
+      ],
+      "size": [
+        6,
+        0.400000006,
+        7
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "inn-vertical-part-10",
+      "at": [
+        537,
+        4.5000001,
+        -4.5
+      ],
+      "size": [
+        6,
+        0.400000095,
+        7
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-11",
+      "at": [
+        539.5,
+        0.8999999970000001,
+        5.5
+      ],
+      "size": [
+        11,
+        0.400000006,
+        13
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "inn-vertical-part-12",
+      "at": [
+        539.5,
+        4.5000001,
+        5.5
+      ],
+      "size": [
+        11,
+        0.400000095,
+        13
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-13",
+      "at": [
+        526,
+        2.70000002,
+        12
+      ],
+      "size": [
+        16,
+        3.20000005,
+        0.200000763
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-14",
+      "at": [
+        539.5,
+        2.70000002,
+        12
+      ],
+      "size": [
+        11,
+        3.20000005,
+        0.200000763
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-16",
+      "at": [
+        520.5,
+        2.70000002,
+        2
+      ],
+      "size": [
+        5,
+        3.20000005,
+        0.199999809
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-17",
+      "at": [
+        537,
+        2.70000002,
+        -1
+      ],
+      "size": [
+        6,
+        3.20000005,
+        0.200000003
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-18",
+      "at": [
+        542.5,
+        2.70000002,
+        -1
+      ],
+      "size": [
+        5,
+        3.20000005,
+        0.200000003
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-20",
+      "at": [
+        520.5,
+        2.70000002,
+        -4
+      ],
+      "size": [
+        5,
+        3.20000005,
+        0.199999809
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-21",
+      "at": [
+        526,
+        2.70000002,
+        -8
+      ],
+      "size": [
+        16,
+        3.20000005,
+        0.199999809
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-22",
+      "at": [
+        537,
+        2.70000002,
+        -8
+      ],
+      "size": [
+        6,
+        3.20000005,
+        0.199999809
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-24",
+      "at": [
+        518,
+        2.70000002,
+        1.1500001000000002
+      ],
+      "size": [
+        0.200000003,
+        3.20000005,
+        1.70000005
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-25",
+      "at": [
+        518,
+        3.71000013,
+        -1
+      ],
+      "size": [
+        0.200000003,
+        1.18000007,
+        2.5999999
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-26",
+      "at": [
+        518,
+        2.70000002,
+        -3.1500001
+      ],
+      "size": [
+        0.200000003,
+        3.20000005,
+        1.70000005
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-27",
+      "at": [
+        518,
+        2.70000002,
+        7
+      ],
+      "size": [
+        0.200000003,
+        3.20000005,
+        10
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-28",
+      "at": [
+        518,
+        2.70000002,
+        -6
+      ],
+      "size": [
+        0.200000003,
+        3.20000005,
+        4
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-29",
+      "at": [
+        523,
+        2.70000002,
+        1.25
+      ],
+      "size": [
+        0.199999809,
+        3.20000005,
+        1.5
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-30",
+      "at": [
+        523,
+        3.71000013,
+        -1
+      ],
+      "size": [
+        0.199999809,
+        1.18000007,
+        3
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-31",
+      "at": [
+        523,
+        2.70000002,
+        -3.25
+      ],
+      "size": [
+        0.199999809,
+        3.20000005,
+        1.5
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-32",
+      "at": [
+        534,
+        2.70000002,
+        -2.04999995
+      ],
+      "size": [
+        0.200000763,
+        3.20000005,
+        2.0999999
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-33",
+      "at": [
+        534,
+        3.71000013,
+        -4.5
+      ],
+      "size": [
+        0.200000763,
+        1.18000007,
+        2.80000019
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-34",
+      "at": [
+        534,
+        2.70000002,
+        -6.94999981
+      ],
+      "size": [
+        0.200000763,
+        3.20000005,
+        2.0999999
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-35",
+      "at": [
+        534,
+        2.70000002,
+        9.3500004
+      ],
+      "size": [
+        0.200000763,
+        3.20000005,
+        5.30000019
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-36",
+      "at": [
+        534,
+        3.71000013,
+        5.5
+      ],
+      "size": [
+        0.200000763,
+        1.18000007,
+        2.39999962
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-37",
+      "at": [
+        534,
+        2.70000002,
+        1.6500001000000002
+      ],
+      "size": [
+        0.200000763,
+        3.20000005,
+        5.30000019
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-38",
+      "at": [
+        540,
+        2.70000002,
+        -4.5
+      ],
+      "size": [
+        0.200000763,
+        3.20000005,
+        7
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-vertical-part-39",
+      "at": [
+        545,
+        2.70000002,
+        5.5
+      ],
+      "size": [
+        0.200000763,
+        3.20000005,
+        13
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-auto-4d6ff8d709-waiting-1",
+      "at": [
+        520.5,
+        1.397500014,
+        1.2699999800000001
+      ],
+      "size": [
+        1.87,
+        0.594999969,
+        0.660000026
+      ],
+      "yaw": 3.14159274,
+      "ground": false
+    },
+    {
+      "id": "inn-work-serving-bar",
+      "at": [
+        530.6500000953674,
+        1.8004999797791243,
+        -6.25
+      ],
+      "size": [
+        4.664000511169434,
+        1.2809999622404575,
+        0.880000114440918
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-work-bar-stores",
+      "at": [
+        538.6999998092651,
+        2.1499999523162843,
+        -6.099999904632568
+      ],
+      "size": [
+        1.1000003814697266,
+        2.0999999046325684,
+        2.1560001373291016
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-work-common-refectory",
+      "at": [
+        526.8999998569489,
+        1.650000011920929,
+        4.200000166893005
+      ],
+      "size": [
+        2.992000102996826,
+        1.100000023841858,
+        3.917760133743286
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-work-common-refectory-two",
+      "at": [
+        529.6000003814697,
+        1.650000011920929,
+        9.550000190734863
+      ],
+      "size": [
+        3.0799999237060547,
+        1.100000023841858,
+        4.057680130004883
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-work-quiet-refectory",
+      "at": [
+        541.6499996185303,
+        1.650000011920929,
+        6.900000095367432
+      ],
+      "size": [
+        2.3759994506835938,
+        1.100000023841858,
+        4.197600364685059
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "inn-work-quiet-fireplace",
+      "at": [
+        542.1500005722046,
+        2.4300000429153443,
+        10.782999992370605
+      ],
+      "size": [
+        2.0328006744384766,
+        2.6600000858306885,
+        1.3530006408691406
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "warehouse-vertical-part-1",
+      "at": [
+        470.5,
+        0.22999999699999998,
+        -34
+      ],
+      "size": [
+        11,
+        0.400000006,
+        4
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "warehouse-vertical-part-2",
+      "at": [
+        470.5,
+        3.8300001000000004,
+        -34
+      ],
+      "size": [
+        11,
+        0.400000095,
+        4
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "warehouse-vertical-part-3",
+      "at": [
+        468.0999999,
+        0.22999999699999998,
+        -39.5
+      ],
+      "size": [
+        6.19999981,
+        0.400000006,
+        7
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "warehouse-vertical-part-4",
+      "at": [
+        468.0999999,
+        3.8300001000000004,
+        -39.5
+      ],
+      "size": [
+        6.19999981,
+        0.400000095,
+        7
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "warehouse-vertical-part-5",
+      "at": [
+        473.60000002,
+        0.22999999699999998,
+        -39.5
+      ],
+      "size": [
+        4.80000019,
+        0.400000006,
+        7
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "warehouse-vertical-part-6",
+      "at": [
+        473.60000002,
+        3.8300001000000004,
+        -39.5
+      ],
+      "size": [
+        4.80000019,
+        0.400000095,
+        7
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "warehouse-vertical-part-8",
+      "at": [
+        469.79999995000003,
+        2.03000002,
+        -32
+      ],
+      "size": [
+        1.19999993,
+        3.20000005,
+        0.200000003
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "warehouse-vertical-part-9",
+      "at": [
+        472,
+        3.04000013,
+        -32
+      ],
+      "size": [
+        3.20000005,
+        1.18000007,
+        0.200000003
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "warehouse-vertical-part-10",
+      "at": [
+        474.20000004999997,
+        2.03000002,
+        -32
+      ],
+      "size": [
+        1.19999993,
+        3.20000005,
+        0.200000003
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "warehouse-vertical-part-11",
+      "at": [
+        467.0999999,
+        2.03000002,
+        -32
+      ],
+      "size": [
+        4.19999981,
+        3.20000005,
+        0.200000003
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "warehouse-vertical-part-12",
+      "at": [
+        475.4000001,
+        2.03000002,
+        -32
+      ],
+      "size": [
+        1.20000005,
+        3.20000005,
+        0.200000003
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "warehouse-vertical-part-13",
+      "at": [
+        465.94999981,
+        2.03000002,
+        -36
+      ],
+      "size": [
+        1.9000001,
+        3.20000005,
+        0.199999809
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "warehouse-vertical-part-14",
+      "at": [
+        468.30000019,
+        3.04000013,
+        -36
+      ],
+      "size": [
+        2.80000019,
+        1.18000007,
+        0.199999809
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "warehouse-vertical-part-15",
+      "at": [
+        470.45000017,
+        2.03000002,
+        -36
+      ],
+      "size": [
+        1.49999976,
+        3.20000005,
+        0.199999809
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "warehouse-vertical-part-16",
+      "at": [
+        471.9549998939,
+        2.03000002,
+        -36
+      ],
+      "size": [
+        1.50999975,
+        3.20000005,
+        0.199999809
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "warehouse-vertical-part-17",
+      "at": [
+        473.90999985,
+        3.04000013,
+        -36
+      ],
+      "size": [
+        2.4000001,
+        1.18000007,
+        0.199999809
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "warehouse-vertical-part-18",
+      "at": [
+        475.55499983,
+        2.03000002,
+        -36
+      ],
+      "size": [
+        0.890000105,
+        3.20000005,
+        0.199999809
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "warehouse-vertical-part-19",
+      "at": [
+        468.0999999,
+        2.03000002,
+        -43
+      ],
+      "size": [
+        6.19999981,
+        3.20000005,
+        0.200000763
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "warehouse-vertical-part-20",
+      "at": [
+        473.60000002,
+        2.03000002,
+        -43
+      ],
+      "size": [
+        4.80000019,
+        3.20000005,
+        0.200000763
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "warehouse-vertical-part-21",
+      "at": [
+        465,
+        2.03000002,
+        -34
+      ],
+      "size": [
+        0.199999809,
+        3.20000005,
+        4
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "warehouse-vertical-part-22",
+      "at": [
+        465,
+        2.03000002,
+        -39.5
+      ],
+      "size": [
+        0.199999809,
+        3.20000005,
+        7
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "warehouse-vertical-part-24",
+      "at": [
+        471.199999988,
+        2.03000002,
+        -39.5
+      ],
+      "size": [
+        0.200000048,
+        3.20000005,
+        7
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "warehouse-vertical-part-26",
+      "at": [
+        476,
+        2.03000002,
+        -34
+      ],
+      "size": [
+        0.199999809,
+        3.20000005,
+        4
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "warehouse-vertical-part-27",
+      "at": [
+        476,
+        2.03000002,
+        -39.5
+      ],
+      "size": [
+        0.199999809,
+        3.20000005,
+        7
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "warehouse-work-dry-grain-pallet",
+      "at": [
+        466.25,
+        0.8254999865964054,
+        -40.19999980926514
+      ],
+      "size": [
+        1.4256000518798828,
+        0.740999972447753,
+        3.2119998931884766
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "warehouse-work-sorting-table",
+      "at": [
+        468.5,
+        0.9700000214576721,
+        -41.299999713897705
+      ],
+      "size": [
+        1.935999870300293,
+        1.0800000429153442,
+        0.880000114440918
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "warehouse-work-relief-crate-desk",
+      "at": [
+        473.69999998807907,
+        0.9700000214576721,
+        -40.5
+      ],
+      "size": [
+        2.0679999589920044,
+        1.0800000429153442,
+        0.9680004119873047
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "warehouse-work-completed-issue-pallet",
+      "at": [
+        475.14999997615814,
+        0.7509999920800328,
+        -38.420000076293945
+      ],
+      "size": [
+        1.055999994277954,
+        0.5919999834150076,
+        1.3199996948242188
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "merchant-vertical-part-1",
+      "at": [
+        524.5,
+        0.8799999970000001,
+        -23
+      ],
+      "size": [
+        9,
+        0.400000006,
+        12
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "merchant-vertical-part-2",
+      "at": [
+        524.5,
+        3.62999995,
+        -17.125
+      ],
+      "size": [
+        9,
+        0.400000095,
+        0.25
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "merchant-vertical-part-3",
+      "at": [
+        523.5,
+        3.62999995,
+        -23
+      ],
+      "size": [
+        7,
+        0.400000095,
+        11.5
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "merchant-vertical-part-4",
+      "at": [
+        524.5,
+        3.62999995,
+        -28.875
+      ],
+      "size": [
+        9,
+        0.400000095,
+        0.25
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "merchant-vertical-part-5",
+      "at": [
+        531,
+        0.8799999970000001,
+        -23
+      ],
+      "size": [
+        4,
+        0.400000006,
+        12
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "merchant-vertical-part-6",
+      "at": [
+        531,
+        3.62999995,
+        -17.125
+      ],
+      "size": [
+        4,
+        0.400000095,
+        0.25
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "merchant-vertical-part-7",
+      "at": [
+        531,
+        3.62999995,
+        -28.875
+      ],
+      "size": [
+        4,
+        0.400000095,
+        0.25
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "merchant-vertical-part-8",
+      "at": [
+        524.5,
+        2.25499995,
+        -17
+      ],
+      "size": [
+        9,
+        2.3499999,
+        0.199999809
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "merchant-vertical-part-9",
+      "at": [
+        531,
+        2.25499995,
+        -17
+      ],
+      "size": [
+        4,
+        2.3499999,
+        0.199999809
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "merchant-vertical-part-12",
+      "at": [
+        524.5,
+        2.25499995,
+        -29
+      ],
+      "size": [
+        9,
+        2.3499999,
+        0.199999809
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "merchant-vertical-part-13",
+      "at": [
+        531,
+        2.25499995,
+        -29
+      ],
+      "size": [
+        4,
+        2.3499999,
+        0.199999809
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "merchant-vertical-part-15",
+      "at": [
+        520,
+        2.25499995,
+        -20
+      ],
+      "size": [
+        0.200000003,
+        2.3499999,
+        1.5999999
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "merchant-vertical-part-16",
+      "at": [
+        520,
+        3.26499994,
+        -22
+      ],
+      "size": [
+        0.200000003,
+        0.329999924,
+        2.4000001
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "merchant-vertical-part-17",
+      "at": [
+        520,
+        2.25499995,
+        -24
+      ],
+      "size": [
+        0.200000003,
+        2.3499999,
+        1.5999999
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "merchant-vertical-part-18",
+      "at": [
+        520,
+        2.25499995,
+        -18.0999999
+      ],
+      "size": [
+        0.200000003,
+        2.3499999,
+        2.20000005
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "merchant-vertical-part-19",
+      "at": [
+        520,
+        2.25499995,
+        -26.9000001
+      ],
+      "size": [
+        0.200000003,
+        2.3499999,
+        4.19999981
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "merchant-vertical-part-20",
+      "at": [
+        529,
+        2.25499995,
+        -20.3499999
+      ],
+      "size": [
+        0.200000763,
+        2.3499999,
+        6.69999981
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "merchant-vertical-part-21",
+      "at": [
+        529,
+        3.26499994,
+        -24.79999971
+      ],
+      "size": [
+        0.200000763,
+        0.329999924,
+        2.19999981
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "merchant-vertical-part-22",
+      "at": [
+        529,
+        2.25499995,
+        -27.44999981
+      ],
+      "size": [
+        0.200000763,
+        2.3499999,
+        3.10000038
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "merchant-vertical-part-23",
+      "at": [
+        533,
+        2.25499995,
+        -23
+      ],
+      "size": [
+        0.200000763,
+        2.3499999,
+        12
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "merchant-work-south-display",
+      "at": [
+        523.1199999451637,
+        2.1299999523162843,
+        -17.90000009536743
+      ],
+      "size": [
+        3.6959999799728394,
+        2.0999999046325684,
+        0.9239997863769531
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "merchant-work-north-cash-desk",
+      "at": [
+        525.5,
+        1.6200000214576722,
+        -24.600000023841858
+      ],
+      "size": [
+        2.3319997787475586,
+        1.0800000429153442,
+        0.8623998165130615
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "merchant-work-wrapping-bench",
+      "at": [
+        529.5499997138977,
+        1.6200000214576722,
+        -18.350000023841858
+      ],
+      "size": [
+        0.880000114440918,
+        1.0800000429153442,
+        1.4519999027252197
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "repair-home-vertical-part-1",
+      "at": [
+        543,
+        0.31999999700000004,
+        38.5
+      ],
+      "size": [
+        10,
+        0.400000006,
+        11
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "repair-home-vertical-part-3",
+      "at": [
+        543,
+        2.12000002,
+        44
+      ],
+      "size": [
+        10,
+        3.20000005,
+        0.199999809
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "repair-home-vertical-part-6",
+      "at": [
+        543,
+        2.12000002,
+        33
+      ],
+      "size": [
+        10,
+        3.20000005,
+        0.199999809
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "repair-home-vertical-part-8",
+      "at": [
+        538,
+        2.12000002,
+        38.92499995
+      ],
+      "size": [
+        0.200000003,
+        3.20000005,
+        1.3499999
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "repair-home-vertical-part-9",
+      "at": [
+        538,
+        3.13000013,
+        37
+      ],
+      "size": [
+        0.200000003,
+        1.18000007,
+        2.5
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "repair-home-vertical-part-10",
+      "at": [
+        538,
+        2.12000002,
+        35.07500005
+      ],
+      "size": [
+        0.200000003,
+        3.20000005,
+        1.3499999
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "repair-home-vertical-part-11",
+      "at": [
+        538,
+        2.12000002,
+        41.80000019
+      ],
+      "size": [
+        0.200000003,
+        3.20000005,
+        4.4000001
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "repair-home-vertical-part-12",
+      "at": [
+        538,
+        2.12000002,
+        33.70000005
+      ],
+      "size": [
+        0.200000003,
+        3.20000005,
+        1.4000001
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "repair-home-vertical-part-13",
+      "at": [
+        548,
+        2.12000002,
+        38.5
+      ],
+      "size": [
+        0.200000763,
+        3.20000005,
+        11
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "repair-home-work-repair-materialtable",
+      "at": [
+        543.1499998569489,
+        0.9175000083446503,
+        41.799999952316284
+      ],
+      "size": [
+        1.9800000190734863,
+        0.7950000166893005,
+        0.7568001747131348
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "repair-home-work-repair-hearth",
+      "at": [
+        543.2000000476837,
+        1.8500000429153443,
+        33.88036000728607
+      ],
+      "size": [
+        2.0328001976013184,
+        2.6600000858306885,
+        1.2447597980499268
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "repair-home-work-repair-travel-chest",
+      "at": [
+        546.0999999046326,
+        0.8409999920800328,
+        41.5
+      ],
+      "size": [
+        1.231999397277832,
+        0.5919999834150076,
+        0.9239997863769531
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "smith-vertical-part-1",
+      "at": [
+        503,
+        0.811999997,
+        8
+      ],
+      "size": [
+        4,
+        0.400000006,
+        8
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "smith-vertical-part-2",
+      "at": [
+        503,
+        4.4120001,
+        8
+      ],
+      "size": [
+        4,
+        0.400000095,
+        8
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "smith-vertical-part-3",
+      "at": [
+        497.5,
+        0.811999997,
+        11
+      ],
+      "size": [
+        7,
+        0.400000006,
+        2
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "smith-vertical-part-4",
+      "at": [
+        495.5,
+        0.811999997,
+        7
+      ],
+      "size": [
+        11,
+        0.400000006,
+        6
+      ],
+      "yaw": 0,
+      "ground": true
+    },
+    {
+      "id": "smith-vertical-part-5",
+      "at": [
+        497.5,
+        4.4120001,
+        11
+      ],
+      "size": [
+        7,
+        0.400000095,
+        2
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "smith-vertical-part-6",
+      "at": [
+        495.5,
+        4.4120001,
+        7
+      ],
+      "size": [
+        11,
+        0.400000095,
+        6
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "smith-vertical-part-7",
+      "at": [
+        503,
+        2.61200002,
+        12
+      ],
+      "size": [
+        4,
+        3.20000005,
+        0.199999809
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "smith-vertical-part-8",
+      "at": [
+        497.5,
+        2.61200002,
+        12
+      ],
+      "size": [
+        7,
+        3.20000005,
+        0.199999809
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "smith-vertical-part-9",
+      "at": [
+        492,
+        2.61200002,
+        10
+      ],
+      "size": [
+        4,
+        3.20000005,
+        0.199999928
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "smith-vertical-part-12",
+      "at": [
+        503,
+        2.61200002,
+        4
+      ],
+      "size": [
+        4,
+        3.20000005,
+        0.199999809
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "smith-vertical-part-13",
+      "at": [
+        495.5,
+        2.61200002,
+        4
+      ],
+      "size": [
+        11,
+        3.20000005,
+        0.199999809
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "smith-vertical-part-14",
+      "at": [
+        490,
+        2.61200002,
+        7
+      ],
+      "size": [
+        0.200000763,
+        3.20000005,
+        6
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "smith-vertical-part-15",
+      "at": [
+        494,
+        2.61200002,
+        11
+      ],
+      "size": [
+        0.200000763,
+        3.20000005,
+        2
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "smith-vertical-part-16",
+      "at": [
+        501,
+        2.61200002,
+        9.25
+      ],
+      "size": [
+        0.199999809,
+        3.20000005,
+        5.5
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "smith-vertical-part-17",
+      "at": [
+        501,
+        3.62200013,
+        5.5999999
+      ],
+      "size": [
+        0.199999809,
+        1.18000007,
+        1.80000007
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "smith-vertical-part-18",
+      "at": [
+        501,
+        2.61200002,
+        4.3499999
+      ],
+      "size": [
+        0.199999809,
+        3.20000005,
+        0.699999809
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "smith-vertical-part-19",
+      "at": [
+        505,
+        2.61200002,
+        9.14999998
+      ],
+      "size": [
+        0.200000003,
+        3.20000005,
+        0.299999952
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "smith-vertical-part-20",
+      "at": [
+        505,
+        3.62200013,
+        8
+      ],
+      "size": [
+        0.200000003,
+        1.18000007,
+        2
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "smith-vertical-part-21",
+      "at": [
+        505,
+        2.61200002,
+        6.8500000199999995
+      ],
+      "size": [
+        0.200000003,
+        3.20000005,
+        0.299999952
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "smith-vertical-part-22",
+      "at": [
+        505,
+        2.61200002,
+        10.6500001
+      ],
+      "size": [
+        0.200000003,
+        3.20000005,
+        2.70000005
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "smith-vertical-part-23",
+      "at": [
+        505,
+        2.61200002,
+        5.3499999
+      ],
+      "size": [
+        0.200000003,
+        3.20000005,
+        2.70000005
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "smith-work-cold-exchange-ledge",
+      "at": [
+        503.05000001192093,
+        1.4095000083446503,
+        10.850000023841858
+      ],
+      "size": [
+        1.9359999895095825,
+        0.7950000166893005,
+        0.545600175857544
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "smith-work-cold-vise-workbench",
+      "at": [
+        497.2999999523163,
+        1.5445000286102295,
+        11.260000109672546
+      ],
+      "size": [
+        2.1559996604919434,
+        1.065000057220459,
+        0.6335999965667725
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "smith-work-anvil-and-block",
+      "at": [
+        497.7000000476837,
+        1.524499988079071,
+        4.950000047683716
+      ],
+      "size": [
+        0.7216000556945801,
+        1.024999976158142,
+        0.5896549224853516
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "smith-work-masonry-hearth-and-bellows",
+      "at": [
+        491.7999997138977,
+        2.3420000429153442,
+        5.102239966392517
+      ],
+      "size": [
+        1.935999870300293,
+        2.6600000858306885,
+        1.731839895248413
+      ],
+      "yaw": 0,
+      "ground": false
+    },
+    {
+      "id": "smith-work-quench-and-tongs",
+      "at": [
+        491.19999980926514,
+        1.4345000143051148,
+        8.849999994039536
+      ],
+      "size": [
+        1.2566394805908203,
+        0.8450000286102295,
+        0.5983999371528625
+      ],
+      "yaw": 0,
+      "ground": false
+    }
+  ],
+  "gameplayPoints": {
+    "arrival": [
+      517,
+      0.6412965555555555,
+      37
+    ],
+    "return": [
+      517,
+      0.64,
+      41
+    ],
+    "clerk": [
+      509,
+      0.9199938888888889,
+      12
+    ],
+    "notice": [
+      505,
+      1.448594,
+      -37
+    ],
+    "merchant": [
+      489.6,
+      1.4045459999999999,
+      -24
+    ],
+    "reception": [
+      502.5,
+      1.48,
+      -56.760000000000005
+    ],
+    "staff": [
+      502.5,
+      1.48,
+      -58.975
+    ],
+    "report": [
+      511.7,
+      1.48,
+      -53.9
+    ]
+  },
+  "wholeGroundSha256": "31a47c894b1ee11904e2e9971240170a546f8ec277fb1680bbb868cadf358fa0",
+  "runtimeVerification": false,
+  "millMotionAssets": [
+    46,
+    47,
+    48,
+    49,
+    50
+  ],
+  "interiorReplacements": [
+    {
+      "buildingId": "apothecary",
+      "door": {
+        "at": [
+          479,
+          0.65,
+          -53
+        ],
+        "outward": [
+          1,
+          0,
+          0
+        ],
+        "width": 2,
+        "height": 2.020000095
+      },
+      "services": [
+        {
+          "id": "Isekai.Greenfall.Industry.MoonleafApothecary.Interact.Workbench",
+          "kind": "staticProp",
+          "purpose": "formulae, ingredient and lore counter",
+          "at": [
+            476.15,
+            0.65,
+            -52.55
+          ],
+          "yaw": 0
+        },
+        {
+          "id": "Isekai.Greenfall.Industry.MoonleafApothecary.Interact.ManualMortar",
+          "kind": "staticProp",
+          "purpose": "grind raw ingredients",
+          "at": [
+            470.35,
+            0.65,
+            -50.445
+          ],
+          "yaw": 1.5707963268
+        },
+        {
+          "id": "Isekai.Greenfall.Industry.MoonleafApothecary.Interact.ManualCauldron",
+          "kind": "staticProp",
+          "purpose": "control brew heat",
+          "at": [
+            470.35,
+            0.65,
+            -52.61
+          ],
+          "yaw": 1.5707963268
+        },
+        {
+          "id": "Isekai.Greenfall.Industry.MoonleafApothecary.Interact.ManualClarification",
+          "kind": "staticProp",
+          "purpose": "clarify and complete the batch",
+          "at": [
+            472.67,
+            0.65,
+            -52.55
+          ],
+          "yaw": 0
+        }
+      ],
+      "retirePrefixes": [
+        "Isekai.Greenfall.Asset.Industry.MoonleafApothecary."
+      ],
+      "retireStaticVisualIds": [
+        "Isekai.Greenfall.Path.EastLaneToMoonleaf"
+      ]
+    },
+    {
+      "buildingId": "inn",
+      "door": {
+        "at": [
+          518,
+          1.1,
+          -1
+        ],
+        "outward": [
+          -1,
+          0,
+          0
+        ],
+        "width": 2.5999999,
+        "height": 2.020000095
+      },
+      "services": [
+        {
+          "id": "Isekai.Greenfall.Tavern.Interact.Counter",
+          "kind": "staticProp",
+          "purpose": "ask for road rumours",
+          "at": [
+            530.6,
+            1.1,
+            -4.48
+          ],
+          "yaw": 0
+        },
+        {
+          "id": "Isekai.Greenfall.Tavern.Interact.Sign",
+          "kind": "staticProp",
+          "purpose": "identify the public house",
+          "at": [
+            519.1,
+            1.1,
+            -3.1
+          ],
+          "yaw": 0
+        },
+        {
+          "id": "Isekai.Greenfall.Tavern.Npc.TavernKeeper",
+          "kind": "voxelActor",
+          "purpose": "existing innkeeper",
+          "at": [
+            530.95,
+            1.1,
+            -7.47
+          ],
+          "yaw": 0
+        },
+        {
+          "id": "Isekai.Greenfall.Tavern.Npc.Traveler",
+          "kind": "voxelActor",
+          "purpose": "existing road-news traveller",
+          "at": [
+            525,
+            1.1,
+            5.7
+          ],
+          "yaw": 1.2
+        },
+        {
+          "id": "Isekai.Greenfall.Tavern.Npc.Merchant",
+          "kind": "voxelActor",
+          "purpose": "existing tavern merchant",
+          "at": [
+            535.4,
+            1.1,
+            7.199999999999999
+          ],
+          "yaw": -1.65
+        },
+        {
+          "id": "Isekai.Greenfall.Tavern.Npc.Adventurer",
+          "kind": "voxelActor",
+          "purpose": "existing tavern adventurer",
+          "at": [
+            539,
+            1.1,
+            6.8
+          ],
+          "yaw": -1.15
+        }
+      ],
+      "retirePrefixes": [
+        "Isekai.Greenfall.Lakeside.tavern.",
+        "Isekai.Greenfall.Asset.Tavern.WarmRumorRoom."
+      ],
+      "retireStaticVisualIds": []
+    },
+    {
+      "buildingId": "warehouse",
+      "door": {
+        "at": [
+          472,
+          0.43,
+          -32
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "width": 3.20000005,
+        "height": 2.020000095
+      },
+      "services": [
+        {
+          "id": "Isekai.Greenfall.Relief.Interact.Granary",
+          "kind": "staticProp",
+          "purpose": "verify and deliver the existing relief crate",
+          "at": [
+            473.78,
+            0.43,
+            -39.12
+          ],
+          "yaw": 0
+        }
+      ],
+      "retirePrefixes": [
+        "Isekai.Greenfall.Lakeside.granary.",
+        "Isekai.Greenfall.Asset.Granary.WestField."
+      ],
+      "retireStaticVisualIds": []
+    },
+    {
+      "buildingId": "merchant",
+      "door": {
+        "at": [
+          520,
+          1.08,
+          -22
+        ],
+        "outward": [
+          -1,
+          0,
+          0
+        ],
+        "width": 2.4000001,
+        "height": 2.019999978
+      },
+      "services": [
+        {
+          "id": "Isekai.Greenfall.Shop.Interact.MerchantCounter",
+          "kind": "newStaticProp",
+          "label": "Greenfall Merchant - Bridge shop counter",
+          "businessId": "greenfall",
+          "purpose": "same greenfall market stock and economy; original market merchant remains at the outdoor kiosk",
+          "at": [
+            525.58,
+            1.08,
+            -23.2
+          ],
+          "yaw": 0
+        }
+      ],
+      "retirePrefixes": [],
+      "retireStaticVisualIds": []
+    },
+    {
+      "buildingId": "repair-home",
+      "door": {
+        "at": [
+          538,
+          0.52,
+          37
+        ],
+        "outward": [
+          -1,
+          0,
+          0
+        ],
+        "width": 2.5,
+        "height": 2.020000095
+      },
+      "services": [
+        {
+          "id": "Isekai.Greenfall.HalfHouse.Interact.Roof",
+          "kind": "staticProp",
+          "purpose": "inspect and brace visibly broken roof",
+          "at": [
+            537.1,
+            0.52,
+            39.1
+          ],
+          "yaw": 1.5707963268
+        },
+        {
+          "id": "Isekai.Greenfall.HalfHouse.Interact.Hearth",
+          "kind": "staticProp",
+          "purpose": "restore the cold hearth",
+          "at": [
+            543.2,
+            0.52,
+            35.3
+          ],
+          "yaw": 0
+        },
+        {
+          "id": "Isekai.Greenfall.HalfHouse.Interact.Lock",
+          "kind": "staticProp",
+          "purpose": "repair the jamb latch without blocking the door",
+          "at": [
+            537.2,
+            0.52,
+            36.5
+          ],
+          "yaw": 1.5707963268
+        }
+      ],
+      "retirePrefixes": [
+        "Isekai.Greenfall.Asset.HalfHouse.",
+        "Isekai.Greenfall.Lakeside.half-house."
+      ],
+      "retireStaticVisualIds": []
+    },
+    {
+      "buildingId": "smith",
+      "door": {
+        "at": [
+          505,
+          1.012,
+          8
+        ],
+        "outward": [
+          1,
+          0,
+          0
+        ],
+        "width": 2,
+        "height": 2.020000095
+      },
+      "services": [
+        {
+          "id": "Isekai.Greenfall.Smith.Interact.ColdBench",
+          "kind": "newStaticProp",
+          "label": "Greenfall Merchant - smithy salvage counter",
+          "businessId": "greenfall",
+          "allowedOfferId": "sell_monster_material",
+          "purpose": "Buy scavenged Monster Materials using the existing Greenfall market transaction. No equipment repair or condition changes.",
+          "at": [
+            503.15,
+            1.012,
+            9.72
+          ],
+          "yaw": 0
+        }
+      ],
+      "retirePrefixes": [],
+      "retireStaticVisualIds": []
+    }
+  ]
+}

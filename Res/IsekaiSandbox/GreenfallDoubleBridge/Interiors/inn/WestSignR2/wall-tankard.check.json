@@ -1,0 +1,178 @@
+{
+  "schema": "isekai.greenfall.inn_west_wall_cue.v1",
+  "status": "offline_candidate_not_mounted",
+  "sourceBinding": {
+    "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/whole-town-north-valley-r4.binding.json",
+    "sha256": "62afbbd29ab9f802327d7f01074a38218160ad5dfc1fe7afa9e64feb0dce6c18"
+  },
+  "sourceCue": {
+    "id": "inn-west-tankard-r1",
+    "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/inn/WestApronR1/inn-west-tankard-r1.glb",
+    "sha256": "fcfd22ceb84cf6068339952f8481e70a6125b83ee5bb50157052476487370f38"
+  },
+  "sourceFacade": {
+    "id": "inn-batch-architecture",
+    "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/inn/SouthElevationR1/inn-architecture-south-r1.glb",
+    "sha256": "95ed656766cd30cad21b348778ab8ec1d3cf842274b00afbf3c05ac858c3195c"
+  },
+  "replacesExactlyInstanceId": "inn-west-tankard-r1",
+  "asset": {
+    "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/inn/WestSignR2/inn-wall-tankard-r2.glb",
+    "sha": "0887f6439ae2ff83e6a4abef2132357fbb367ad0373a36c14adf578046e82dae",
+    "min": [
+      -0.25908517837524414,
+      -0.1599999964237213,
+      -0.35599565505981445
+    ],
+    "max": [
+      0.5669999718666077,
+      0.3269999921321869,
+      0.1657487154006958
+    ]
+  },
+  "instance": {
+    "id": "inn-west-wall-tankard-r2",
+    "at": [
+      517.37,
+      3.47,
+      0.97
+    ],
+    "yaw": 0,
+    "repairBit": 0
+  },
+  "worldBounds": {
+    "min": [
+      517.1109148216248,
+      3.310000003576279,
+      0.6140043449401855
+    ],
+    "max": [
+      517.9369999718666,
+      3.796999992132187,
+      1.1357487154006958
+    ]
+  },
+  "plateAnchor": [
+    517.8999999985,
+    3.72,
+    0.6640043581955303
+  ],
+  "pier": {
+    "id": "inn-vertical-part-24",
+    "at": [
+      518,
+      2.70000002,
+      1.1500001000000002
+    ],
+    "size": [
+      0.200000003,
+      3.20000005,
+      1.70000005
+    ],
+    "yaw": 0,
+    "ground": false
+  },
+  "door": {
+    "at": [
+      518,
+      1.1,
+      -1
+    ],
+    "outward": [
+      -1,
+      0,
+      0
+    ],
+    "width": 2.5999999,
+    "height": 2.020000095
+  },
+  "doorOpening": {
+    "zMin": -2.29999995,
+    "zMax": 0.2999999499999999,
+    "yMin": 1.1,
+    "yMax": 3.120000095
+  },
+  "facadeContacts": [
+    [
+      3.6430000000000002,
+      0.6140043581955302,
+      517.8999999985099
+    ],
+    [
+      3.6430000000000002,
+      0.6640043581955303,
+      517.8999999985099
+    ],
+    [
+      3.6430000000000002,
+      0.7140043581955303,
+      517.8999999985099
+    ],
+    [
+      3.72,
+      0.6140043581955302,
+      517.8999999985099
+    ],
+    [
+      3.72,
+      0.6640043581955303,
+      517.8999999985099
+    ],
+    [
+      3.72,
+      0.7140043581955303,
+      517.8999999985099
+    ],
+    [
+      3.797,
+      0.6140043581955302,
+      517.8999999985099
+    ],
+    [
+      3.797,
+      0.6640043581955303,
+      517.8999999985099
+    ],
+    [
+      3.797,
+      0.7140043581955303,
+      517.8999999985099
+    ]
+  ],
+  "separationMeters": {
+    "openingAbove": 0.1899999085762789,
+    "openingNorthOf": 0.3140043949401856,
+    "wallWestProjection": 0.7890851768752327
+  },
+  "panel": {
+    "position": [
+      517.37,
+      3.47,
+      0.97
+    ],
+    "tangent": [
+      0.8660254037844386,
+      0,
+      -0.5
+    ],
+    "normal": [
+      0.5,
+      0,
+      0.8660254037844386
+    ],
+    "width": 0.52,
+    "height": 0.32,
+    "woodThickness": 0.058,
+    "retainedGlyphTrianglesByMaterial": {
+      "signField": 56,
+      "signCut": 112,
+      "signShade": 120
+    }
+  },
+  "bytes": 41812,
+  "triangles": 388,
+  "noGroundPost": true,
+  "collisionChange": false,
+  "existingR4Changed": false,
+  "independentCandidateRuntimeVerified": false
+}

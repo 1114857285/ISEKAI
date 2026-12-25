@@ -1,0 +1,63 @@
+{
+  "scope": "offline GLB geometry + original materials; no runtime evidence",
+  "coordinate": "1m/unit, Y up, +Z front, bottom-center pivot",
+  "assets": {
+    "row_gable_86.glb": {
+      "sha256": "66e031c0a0a363aaeee88a1f1869a7f726b6bccc551e8c0449e5f1b684392aa4",
+      "min": [
+        -4.275988578796387,
+        0.0,
+        -2.747999906539917
+      ],
+      "max": [
+        4.271059513092041,
+        6.96999979019165,
+        2.7850000858306885
+      ],
+      "triangles": 1934,
+      "primitives": 8,
+      "bytes": 363464,
+      "embeddedBaseColorTextures": 8,
+      "maxLotWidthMeters": 8.6,
+      "maxLotDepthMeters": 5.6
+    },
+    "shop_48.glb": {
+      "sha256": "138f5ed2b6d8f8e7853e5155b96ba0616225ef1352bb847e2bc512fb6e388f8d",
+      "min": [
+        -2.3664047718048096,
+        0.0,
+        -3.0799999237060547
+      ],
+      "max": [
+        2.3664047718048096,
+        4.730000019073486,
+        3.1619999408721924
+      ],
+      "triangles": 934,
+      "primitives": 7,
+      "bytes": 258536,
+      "embeddedBaseColorTextures": 7,
+      "maxLotWidthMeters": 4.8,
+      "maxLotDepthMeters": 6.4
+    },
+    "shop_73.glb": {
+      "sha256": "80a07722062a7f96d38dc7806f0240c74c594d52ec093c54ba3bc533379bb105",
+      "min": [
+        -3.6162736415863037,
+        0.0,
+        -3.2300000190734863
+      ],
+      "max": [
+        3.6162736415863037,
+        5.190000057220459,
+        3.312000036239624
+      ],
+      "triangles": 986,
+      "primitives": 7,
+      "bytes": 262900,
+      "embeddedBaseColorTextures": 7,
+      "maxLotWidthMeters": 7.3,
+      "maxLotDepthMeters": 6.7
+    }
+  }
+}

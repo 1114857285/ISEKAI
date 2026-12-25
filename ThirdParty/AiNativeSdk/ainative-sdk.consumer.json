@@ -1,0 +1,54 @@
+{
+    "schema":  "ai.native.sdk.consumer_profile.v1",
+    "projectId":  "isekai",
+    "acceptedPublicContract":  {
+                                   "contractId":  "ai-native-project-adapter",
+                                   "minimumVersion":  "1.14.0",
+                                   "maximumMajorExclusive":  2
+                               },
+    "selectedOfficialProfile":  {
+                                    "profileId":  "ai.native.map-design-react.stable",
+                                    "version":  "1.4.0",
+                                    "requirementsOwnedBy":  "AI Native authoritative foundation",
+                                    "consumerMayRedefineRequirements":  false
+                                },
+    "targetProductProfile":  {
+                                 "profileId":  "ai.native.map-design-react.stable",
+                                 "version":  "1.4.0",
+                                 "activationStatus":  "runtime_revalidation_required_after_publisher_upgrade"
+                             },
+    "projectRuntimeCalibration":  {
+                                      "path":  "ThirdParty/AiNativeSdk/ainative-project-calibration.v1.json",
+                                      "schema":  "ai.native.project_runtime_calibration.v1",
+                                      "requiredForActivation":  true,
+                                      "consumerMayOmit":  false
+                                  },
+    "projectIntegration":  {
+                               "path":  "ThirdParty/AiNativeSdk/ainative-project-integration.v1.json",
+                               "schema":  "ai.native.project_integration_manifest.v1",
+                               "requiredForActivation":  true,
+                               "consumerMayOmit":  false
+                           },
+    "runtimeAdapter":  {
+                           "status":  "publisher_upgrade_runtime_revalidation_required",
+                           "advertisedCapabilities":  [
+                                                          "world.query.readonly@1.0.0",
+                                                          "physics.probe.readonly@1.0.0",
+                                                          "frame.capture.readonly@1.1.0",
+                                                          "session.editor.draft@1.2.0",
+                                                          "player.control.session@1.0.0",
+                                                          "spatial.authoring.preview@1.0.0"
+                                                      ],
+                           "productionWriteAuthorized":  false
+                       },
+    "legacyRollbackPackages":  [
+
+                               ],
+    "activationPolicy":  {
+                             "dryRunFirst":  true,
+                             "hashValidationRequired":  true,
+                             "contractConformanceRequired":  true,
+                             "releaseBuildRequired":  true,
+                             "explicitActivationRequired":  true
+                         }
+}

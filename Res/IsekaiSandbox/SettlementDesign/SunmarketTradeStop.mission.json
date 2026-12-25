@@ -1,0 +1,125 @@
+{
+  "id": "isekai-sunmarket-study-v1",
+  "name": "日市商埠",
+  "startRoomId": "r-unload",
+  "goalRoomId": "r-loom",
+  "groundLevel": {
+    "id": "l-ground",
+    "name": "草案相对地面",
+    "elevation": 0.3
+  },
+  "terrain": {
+    "name": "装卸中街",
+    "prompt": "看货与办运单分流。让赶路的人先看货、看路线，再决定是否旁听商队或把蜕皮交给织匠。"
+  },
+  "zones": [
+    {
+      "id": "r-unload",
+      "name": "驮队卸货庭",
+      "purpose": "驮队卸货，中央保持通行，能立刻掉头。",
+      "environment": "outdoor",
+      "sizes": [
+        [
+          16,
+          12
+        ]
+      ]
+    },
+    {
+      "id": "r-samples",
+      "name": "布样棚街",
+      "purpose": "布料、盐与运单分别可辨；摊位不堵行。",
+      "environment": "outdoor",
+      "sizes": [
+        [
+          16,
+          10
+        ]
+      ]
+    },
+    {
+      "id": "r-office",
+      "name": "商队办公室",
+      "purpose": "查道路或接合约，沿主路可直接离开。",
+      "environment": "indoor",
+      "sizes": [
+        [
+          10,
+          8
+        ]
+      ]
+    },
+    {
+      "id": "r-loom",
+      "name": "鳞织作坊",
+      "purpose": "来料是翼龙蜕，产品是旅行披风，不把每种货都放在本地生产。",
+      "environment": "indoor",
+      "sizes": [
+        [
+          12,
+          9
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "d-unload-samples",
+      "from": "r-unload",
+      "to": "r-samples",
+      "sides": [
+        "east"
+      ],
+      "width": 4
+    },
+    {
+      "id": "d-unload-office",
+      "from": "r-unload",
+      "to": "r-office",
+      "sides": [
+        "north"
+      ],
+      "width": 2.8
+    },
+    {
+      "id": "d-samples-loom",
+      "from": "r-samples",
+      "to": "r-loom",
+      "sides": [
+        "north"
+      ],
+      "width": 2.4
+    }
+  ],
+  "portals": [
+    {
+      "id": "outer-approach",
+      "roadId": "arrival-road",
+      "room": "r-unload",
+      "side": "south",
+      "role": "primary",
+      "width": 3.6,
+      "roadWidth": 3
+    }
+  ],
+  "variants": [
+    {
+      "id": "pack-train",
+      "name": "日市商埠 · 驮队街"
+    }
+  ],
+  "projectBrief": {
+    "registeredNode": "SunmarketTradeStop",
+    "playerIntent": "让赶路的人先看货、看路线，再决定是否旁听商队或把蜕皮交给织匠。",
+    "keep": "保留商队办公室的世界地图操作和区域生产记录；不把办公室与织车写成现有本地建筑。",
+    "sourceReferences": [
+      "Isekai.Overworld.Facility.SunmarketBoard.Interact",
+      "sunmarket_scaleweaver",
+      "ashen_wyvern_molt"
+    ],
+    "question": "能否从广场区分办运单的路和进织坊的路？",
+    "rejected": "否决把交易、织坊、清关都塞进一个对话半径。",
+    "geometryAuthority": "independent_relative_layout_only; not production coordinates, aliases, facilities or portals",
+    "scope": "bounded functional districts; not the full existing settlement"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "schema": "isekai.greenfall.north_outfall.revision.v1",
+  "status": "offline_candidate_not_bound",
+  "originalPins": {
+    "rim": "3231e28c1952b3a670e11c3beae8d8a0f1fda8dad356a01ff1a59686321c128f",
+    "bodies": "4c676a5571d7a468e522a1b7d4c1e90c5616c5361d29260d4bfd522506f50add",
+    "terrain": "55b8e1ba2cb94aefed5c992fb3de8b91bf4bc37ef3cc973e6bbb0f0379b50655",
+    "water": "68a5b5c8f6d2897da798afe246947063b0caaa206b224cce955927053ca1f74f"
+  },
+  "replacementVisualOnly": {
+    "asset": "Res/IsekaiSandbox/GreenfallDoubleBridge/LandscapeRevision/greenfall-north-outfall-v2.glb",
+    "at": [
+      493.5,
+      0,
+      7.5
+    ],
+    "yaw": 0,
+    "bounds": {
+      "min": [
+        -604,
+        -2.164036989212036,
+        -604
+      ],
+      "max": [
+        604,
+        55.224952697753906,
+        604
+      ]
+    },
+    "sha256": "7b94c1ebd418591b806c5600c7aaafce91214e8dd155f2a14a0a2d6178cb086a",
+    "bytes": 1311644
+  },
+  "collisionChangeCount": 0,
+  "waterChangeCount": 0,
+  "terrainChangeCount": 0,
+  "distanceFogChangeCount": 0,
+  "stats": {
+    "changedWallCount": 9,
+    "removedOriginalTriangleCount": 36,
+    "newTriangleCount": 668,
+    "totalTriangleCount": 18188,
+    "oldOriginalBufferUnchanged": true,
+    "maximumCrestAboveOriginalCollidersMeters": 0.5439058758300774,
+    "northernmostNewZMeters": -122.9390869140625
+  },
+  "frontFaceWorldZ": -120.1813655,
+  "waterPlaneY": -0.1,
+  "grilles": [
+    {
+      "x": [
+        447.13,
+        448.78999999999996
+      ],
+      "maximumOpenHeightAboveWater": 1.2800000000000002,
+      "clearBetweenGrateBars": 0.158,
+      "waterSamples": 9,
+      "center": 447.96,
+      "backFromWallFace": 0.1,
+      "barFaceFromWall": 0.006,
+      "barWidth": 0.058,
+      "verticalBars": 7
+    },
+    {
+      "x": [
+        449.52000000000004,
+        451.18
+      ],
+      "maximumOpenHeightAboveWater": 1.2800000000000002,
+      "clearBetweenGrateBars": 0.158,
+      "waterSamples": 9,
+      "center": 450.35,
+      "backFromWallFace": 0.1,
+      "barFaceFromWall": 0.006,
+      "barWidth": 0.058,
+      "verticalBars": 7
+    },
+    {
+      "x": [
+        451.91,
+        453.57
+      ],
+      "maximumOpenHeightAboveWater": 1.2800000000000002,
+      "clearBetweenGrateBars": 0.158,
+      "waterSamples": 9,
+      "center": 452.74,
+      "backFromWallFace": 0.1,
+      "barFaceFromWall": 0.006,
+      "barWidth": 0.058,
+      "verticalBars": 7
+    }
+  ],
+  "viewComparison": {
+    "originalFrame": 7410,
+    "playerXYZ": [
+      442.086,
+      0.783036,
+      -58.7433
+    ],
+    "nominalViewDirectionXZ": [
+      0.124,
+      -0.992
+    ],
+    "followDistance": 6.4,
+    "followHeight": 1.05,
+    "purpose": "camera values are launch/observed intent, not source-frame camera transform"
+  },
+  "runtimeVerified": false
+}

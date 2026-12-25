@@ -1,0 +1,78 @@
+{
+  "schema": "isekai.local-art-catalog.v1",
+  "state": "asset_candidate_not_in_game",
+  "units": "m",
+  "source": "Tools/SettlementDesign/Build-SiegeStructureKit.py",
+  "material_source": "Res/IsekaiSandbox/AssetCandidates/CultureKit20261124/Textures",
+  "assets": [
+    {
+      "id": "cloudbreak_curtain_masonry",
+      "asset": "cloudbreak_curtain_masonry.glb",
+      "sha256": "b663eca903fc17ff111f1a16a2e5be06be4517bc837671387fc9c7729da7339d",
+      "triangles": 444,
+      "purpose": "原生墙身和步道分层，用原有石料连通门楼、垛口与两侧墙。",
+      "sockets": {
+        "layout_origin": {
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "原断云堡院坪与南墙面；安装使用米制平移。"
+        }
+      },
+      "parts": {
+        "curtain_0_body": "错缝河石主墙；墙基略厚，墙面轻微退台，仍处于实体内。",
+        "curtain_0_deck": "浅色石步道与低调蓝灰石边；上表面就是原生站立平面。",
+        "curtain_1_body": "错缝河石主墙；墙基略厚，墙面轻微退台，仍处于实体内。",
+        "curtain_1_deck": "浅色石步道与低调蓝灰石边；上表面就是原生站立平面。",
+        "curtain_2_body": "错缝河石主墙；墙基略厚，墙面轻微退台，仍处于实体内。",
+        "curtain_2_deck": "浅色石步道与低调蓝灰石边；上表面就是原生站立平面。",
+        "curtain_3_body": "错缝河石主墙；墙基略厚，墙面轻微退台，仍处于实体内。",
+        "curtain_3_deck": "浅色石步道与低调蓝灰石边；上表面就是原生站立平面。",
+        "curtain_4_body": "错缝河石主墙；墙基略厚，墙面轻微退台，仍处于实体内。",
+        "curtain_4_deck": "浅色石步道与低调蓝灰石边；上表面就是原生站立平面。",
+        "curtain_5_body": "错缝河石主墙；墙基略厚，墙面轻微退台，仍处于实体内。",
+        "curtain_5_deck": "浅色石步道与低调蓝灰石边；上表面就是原生站立平面。",
+        "curtain_6_body": "错缝河石主墙；墙基略厚，墙面轻微退台，仍处于实体内。",
+        "curtain_6_deck": "浅色石步道与低调蓝灰石边；上表面就是原生站立平面。",
+        "curtain_7_body": "错缝河石主墙；墙基略厚，墙面轻微退台，仍处于实体内。",
+        "curtain_7_deck": "浅色石步道与低调蓝灰石边；上表面就是原生站立平面。",
+        "curtain_8_body": "错缝河石主墙；墙基略厚，墙面轻微退台，仍处于实体内。",
+        "curtain_8_deck": "浅色石步道与低调蓝灰石边；上表面就是原生站立平面。"
+      }
+    },
+    {
+      "id": "cloudbreak_curtain_breach_intact",
+      "asset": "cloudbreak_curtain_breach_intact.glb",
+      "sha256": "fd1bb40bf146cbc8758ba4d5557f7b1827b511da1a78a516662202b3dd09411f",
+      "triangles": 60,
+      "purpose": "只在西侧缺口尚未原生开放时显示；破墙后由原碎石和路面接管。",
+      "sockets": {
+        "layout_origin": {
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "原断云堡院坪与南墙面；安装使用米制平移。"
+        }
+      },
+      "parts": {
+        "breakaway_panel_body": "错缝河石主墙；墙基略厚，墙面轻微退台，仍处于实体内。",
+        "breakaway_panel_deck": "浅色石步道与低调蓝灰石边；上表面就是原生站立平面。"
+      }
+    }
+  ],
+  "native_layout_sha256": "2b2cfcbd140783d15da794a0df62380e34508ec798c75af2eac60b66452ba485"
+}

@@ -1,0 +1,90 @@
+{
+  "schema": "isekai.nia-followup-motion-atlas.v1",
+  "model": "Res/Model/Character/AdventurerBefore/nia-rainpaw-packed-game.glb",
+  "modelSha256": "7f7d18b65ca6ce95709cfb3b868b6c0aec5378ca371e83a5152d47cff7d96ba5",
+  "motion": "Res/Model/Character/AdventurerBefore/nia-rainpaw-combat-motion.glb",
+  "motionSha256": "0b4ea79590965d7883d0bf9d395e822168f73424cfadf2f72f9bea2170be7ebc",
+  "asset": "Assets/UI/nia_followup_motion.png",
+  "atlasSha256": "a66612b65616229c57577349dcde485efe901849cc3a2b91e1a1c08c20dd1ab5",
+  "dimensions": [
+    768,
+    256
+  ],
+  "cellPixels": [
+    192,
+    128
+  ],
+  "alpha": "RGBA8 straight",
+  "blender": "5.1.1",
+  "prop": {
+    "source": "Scene.cpp practice bow parts 21\u201325, 68; CubeRigProfessionContact.h",
+    "binding": "LeftHandSocket position and bounded roll in fixed inset; string knot interpolates to RightHandSocket",
+    "scope": "resized and stylized portrait prop only; not native mesh, projectile, or evidence"
+  },
+  "samples": [
+    {
+      "cell": 0,
+      "clip": "BowDraw",
+      "seconds": 0.0,
+      "blenderFrame": 0.0,
+      "alphaPixels": 3488,
+      "stringRightHandWeight": 0.0
+    },
+    {
+      "cell": 1,
+      "clip": "BowDraw",
+      "seconds": 0.3444444444444445,
+      "blenderFrame": 8.266666412353517,
+      "alphaPixels": 3475,
+      "stringRightHandWeight": 0.18
+    },
+    {
+      "cell": 2,
+      "clip": "BowDraw",
+      "seconds": 0.688888888888889,
+      "blenderFrame": 16.533332824707035,
+      "alphaPixels": 4626,
+      "stringRightHandWeight": 0.76
+    },
+    {
+      "cell": 3,
+      "clip": "BowDraw",
+      "seconds": 1.0333333333333334,
+      "blenderFrame": 24.799999237060547,
+      "alphaPixels": 4911,
+      "stringRightHandWeight": 1.0
+    },
+    {
+      "cell": 4,
+      "clip": "BowRelease",
+      "seconds": 0.0,
+      "blenderFrame": 0.0,
+      "alphaPixels": 4914,
+      "stringRightHandWeight": 1.0
+    },
+    {
+      "cell": 5,
+      "clip": "BowRelease",
+      "seconds": 0.1,
+      "blenderFrame": 2.3999998910086497,
+      "alphaPixels": 4933,
+      "stringRightHandWeight": 0.67
+    },
+    {
+      "cell": 6,
+      "clip": "BowRelease",
+      "seconds": 0.2,
+      "blenderFrame": 4.7999997820172995,
+      "alphaPixels": 5121,
+      "stringRightHandWeight": 0.0
+    },
+    {
+      "cell": 7,
+      "clip": "BowRelease",
+      "seconds": 0.3,
+      "blenderFrame": 7.199999673025949,
+      "alphaPixels": 5329,
+      "stringRightHandWeight": 0.0
+    }
+  ]
+}

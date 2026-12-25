@@ -1,0 +1,1671 @@
+DX12_LEVEL 10
+version 10
+name Level_RuinTrial
+terrainPath Res/Terrain/Default.dxterrain
+object_count 52
+object
+stableId 1
+parentStableId 0
+name Editor.PlayerStart
+prefabId gameplay.player_start
+actorType 1
+kind 2
+position -5 0.35 -12
+rotation 0 0 0
+scale 0.45 1 0.45
+localPosition -5 0.35 -12
+localRotation 0 0 0
+localScale 0.45 1 0.45
+color 0.18 0.65 1 1
+roughness 0.75
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 0
+colliderShape 3
+role 2
+material 0
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 45
+parentStableId 0
+name Editor.EnemySpawn.RidgeWest
+prefabId gameplay.enemy_spawn
+actorType 15
+kind 2
+position -13.5 0.75 -2.5
+rotation 0 0.55 0
+scale 0.65 1.25 0.65
+localPosition -13.5 0.75 -2.5
+localRotation 0 0.55 0
+localScale 0.65 1.25 0.65
+color 0.95 0.18 0.16 1
+roughness 0.55
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 0
+colliderShape 3
+role 2
+material 0
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 46
+parentStableId 0
+name Editor.EnemySpawn.RidgeEast
+prefabId gameplay.enemy_spawn
+actorType 15
+kind 2
+position 12.8 0.85 4.8
+rotation 0 -2.45 0
+scale 0.65 1.25 0.65
+localPosition 12.8 0.85 4.8
+localRotation 0 -2.45 0
+localScale 0.65 1.25 0.65
+color 0.95 0.18 0.16 1
+roughness 0.55
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 0
+colliderShape 3
+role 2
+material 0
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 47
+parentStableId 0
+name Editor.EnemySpawn.OuterHollow
+prefabId gameplay.enemy_spawn
+actorType 15
+kind 2
+position -15 0.75 18
+rotation 0 1.25 0
+scale 0.65 1.25 0.65
+localPosition -15 0.75 18
+localRotation 0 1.25 0
+localScale 0.65 1.25 0.65
+color 0.95 0.18 0.16 1
+roughness 0.55
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 0
+colliderShape 3
+role 2
+material 0
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 48
+parentStableId 0
+name Editor.EnemySpawn.NorthCliff
+prefabId gameplay.enemy_spawn
+actorType 15
+kind 2
+position 9.5 1.1 20.5
+rotation 0 -2.7 0
+scale 0.65 1.25 0.65
+localPosition 9.5 1.1 20.5
+localRotation 0 -2.7 0
+localScale 0.65 1.25 0.65
+color 0.95 0.18 0.16 1
+roughness 0.55
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 0
+colliderShape 3
+role 2
+material 0
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 49
+parentStableId 0
+name TerrainScatter.CairnWest
+prefabId primitive.cone
+actorType 0
+kind 4
+position -12 0.55 -6
+rotation 0 0.25 0
+scale 0.75 1.10 0.75
+localPosition -12 0.55 -6
+localRotation 0 0.25 0
+localScale 0.75 1.10 0.75
+color 0.46 0.43 0.36 1
+roughness 0.9
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 0
+colliderShape 1
+role 1
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 50
+parentStableId 0
+name TerrainScatter.RockEast
+prefabId primitive.cube
+actorType 0
+kind 0
+position 14 0.6 7
+rotation 0 0.7 0
+scale 1.8 1.0 1.2
+localPosition 14 0.6 7
+localRotation 0 0.7 0
+localScale 1.8 1.0 1.2
+color 0.40 0.38 0.33 1
+roughness 0.92
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 0
+colliderShape 1
+role 1
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 51
+parentStableId 0
+name TerrainScatter.PillarNorthWest
+prefabId primitive.cylinder
+actorType 0
+kind 3
+position -10 1.4 22
+rotation 0 -0.35 0
+scale 0.8 2.8 0.8
+localPosition -10 1.4 22
+localRotation 0 -0.35 0
+localScale 0.8 2.8 0.8
+color 0.52 0.48 0.40 1
+roughness 0.86
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 0
+colliderShape 3
+role 1
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 52
+parentStableId 0
+name TerrainScatter.VistaStoneEast
+prefabId primitive.cylinder
+actorType 0
+kind 3
+position 15 1.2 25
+rotation 0 0.15 0
+scale 1.0 2.4 1.0
+localPosition 15 1.2 25
+localRotation 0 0.15 0
+localScale 1.0 2.4 1.0
+color 0.48 0.45 0.38 1
+roughness 0.88
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 0
+colliderShape 3
+role 1
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 2
+parentStableId 0
+name Editor.RestPoint
+prefabId hunt.rest_point
+actorType 17
+kind 2
+position -4.75 0.45 -8.6
+rotation 0 0 0
+scale 0.7 1.1 0.7
+localPosition -4.75 0.45 -8.6
+localRotation 0 0 0
+localScale 0.7 1.1 0.7
+color 0.15 0.95 0.55 1
+roughness 0.65
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 0
+colliderShape 3
+role 2
+material 0
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 3
+parentStableId 0
+name Editor.Echo
+prefabId route.echo
+actorType 27
+kind 1
+position -2.2 0.7 -3.9
+rotation 0 0 0
+scale 0.42 0.42 0.42
+localPosition -2.2 0.7 -3.9
+localRotation 0 0 0
+localScale 0.42 0.42 0.42
+color 0.52 0.72 1 1
+roughness 0.45
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 0
+colliderShape 2
+role 2
+material 0
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 4
+parentStableId 0
+name Editor.ShortcutGate
+prefabId route.shortcut_gate
+actorType 24
+kind 0
+position -8 0.9 1.8
+rotation 0 0 0
+scale 1.8 1.45 0.32
+localPosition -8 0.9 1.8
+localRotation 0 0 0
+localScale 1.8 1.45 0.32
+color 0.95 0.65 0.18 1
+roughness 0.78
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.65 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 1
+role 4
+material 3
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 5
+parentStableId 0
+name Editor.Relic
+prefabId route.relic
+actorType 26
+kind 1
+position 6.1 1.15 8.1
+rotation 0 0 0
+scale 0.5 0.5 0.5
+localPosition 6.1 1.15 8.1
+localRotation 0 0 0
+localScale 0.5 0.5 0.5
+color 0.95 0.78 0.22 1
+roughness 0.35
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 0
+colliderShape 2
+role 2
+material 0
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 6
+parentStableId 0
+name Editor.SealGate
+prefabId route.seal_gate
+actorType 25
+kind 0
+position 0 1.05 16
+rotation 0 0 0
+scale 2.4 1.9 0.36
+localPosition 0 1.05 16
+localRotation 0 0 0
+localScale 2.4 1.9 0.36
+color 0.42 0.5 0.62 1
+roughness 0.82
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 2.05 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 1
+role 4
+material 3
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 7
+parentStableId 0
+name Editor.EliteGuard
+prefabId route.elite_guard
+actorType 28
+kind 2
+position -2 0.9 13.2
+rotation 0 0 0
+scale 0.85 1.65 0.85
+localPosition -2 0.9 13.2
+localRotation 0 0 0
+localScale 0.85 1.65 0.85
+color 0.95 0.28 0.18 1
+roughness 0.55
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 0
+colliderShape 3
+role 2
+material 0
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 8
+parentStableId 0
+name Editor.RouteExit
+prefabId route.exit
+actorType 29
+kind 3
+position 0 0.25 24
+rotation 0 0 0
+scale 1.1 0.2 1.1
+localPosition 0 0.25 24
+localRotation 0 0 0
+localScale 1.1 0.2 1.1
+color 0.18 0.8 0.95 1
+roughness 0.5
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 1
+role 2
+material 0
+trigger 1
+dynamic 0
+locked 0
+end
+object
+stableId 9
+parentStableId 0
+name Editor.EnemySpawn.GruntA
+prefabId gameplay.enemy_spawn
+actorType 15
+kind 2
+position -1.2 0.55 -0.2
+rotation 0 0 0
+scale 0.65 1.25 0.65
+localPosition -1.2 0.55 -0.2
+localRotation 0 0 0
+localScale 0.65 1.25 0.65
+color 0.95 0.18 0.16 1
+roughness 0.55
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 0
+colliderShape 3
+role 2
+material 0
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 10
+parentStableId 0
+name Editor.EnemySpawn.GruntB
+prefabId gameplay.enemy_spawn
+actorType 15
+kind 2
+position 2.6 0.55 6.2
+rotation 0 0 0
+scale 0.65 1.25 0.65
+localPosition 2.6 0.55 6.2
+localRotation 0 0 0
+localScale 0.65 1.25 0.65
+color 0.95 0.18 0.16 1
+roughness 0.55
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 0
+colliderShape 3
+role 2
+material 0
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 11
+parentStableId 0
+name Editor.EnemySpawn.GruntC
+prefabId gameplay.enemy_spawn
+actorType 15
+kind 2
+position -4 0.55 11
+rotation 0 0 0
+scale 0.65 1.25 0.65
+localPosition -4 0.55 11
+localRotation 0 0 0
+localScale 0.65 1.25 0.65
+color 0.95 0.18 0.16 1
+roughness 0.55
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 0
+colliderShape 3
+role 2
+material 0
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 12
+parentStableId 0
+name Greybox.StartGround
+prefabId primitive.cube
+actorType 0
+kind 0
+position -4 0.12 -10.4
+rotation 0 0 0
+scale 6 0.24 4
+localPosition -4 0.12 -10.4
+localRotation 0 0 0
+localScale 6 0.24 4
+color 0.34 0.39 0.42 1
+roughness 0.86
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 1
+role 0
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 13
+parentStableId 0
+name Greybox.MainPathGround
+prefabId primitive.cube
+actorType 0
+kind 0
+position 0 0.12 -3.2
+rotation 0 0 0
+scale 6.4 0.24 8.2
+localPosition 0 0.12 -3.2
+localRotation 0 0 0
+localScale 6.4 0.24 8.2
+color 0.36 0.42 0.43 1
+roughness 0.86
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 1
+role 0
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 14
+parentStableId 0
+name Greybox.CourtyardGround
+prefabId primitive.cube
+actorType 0
+kind 0
+position -1 0.12 10
+rotation 0 0 0
+scale 8 0.24 5
+localPosition -1 0.12 10
+localRotation 0 0 0
+localScale 8 0.24 5
+color 0.38 0.43 0.40 1
+roughness 0.86
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 1
+role 0
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 15
+parentStableId 0
+name Greybox.RelicLedge
+prefabId primitive.cube
+actorType 0
+kind 0
+position 6.1 0.35 8.1
+rotation 0 0 0
+scale 4 0.36 4.8
+localPosition 6.1 0.35 8.1
+localRotation 0 0 0
+localScale 4 0.36 4.8
+color 0.45 0.42 0.34 1
+roughness 0.88
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 1
+role 0
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 16
+parentStableId 0
+name Greybox.RelicStairA
+prefabId primitive.cube
+actorType 0
+kind 0
+position 4 0.22 3.1
+rotation 0 0 0
+scale 2.4 0.28 2
+localPosition 4 0.22 3.1
+localRotation 0 0 0
+localScale 2.4 0.28 2
+color 0.43 0.40 0.34 1
+roughness 0.88
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 1
+role 0
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 17
+parentStableId 0
+name Greybox.RelicStairB
+prefabId primitive.cube
+actorType 0
+kind 0
+position 5 0.45 5
+rotation 0 0 0
+scale 2.4 0.36 2
+localPosition 5 0.45 5
+localRotation 0 0 0
+localScale 2.4 0.36 2
+color 0.43 0.40 0.34 1
+roughness 0.88
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 1
+role 0
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 18
+parentStableId 0
+name Greybox.SealPlatform
+prefabId primitive.cube
+actorType 0
+kind 0
+position 0 0.14 15.4
+rotation 0 0 0
+scale 5.8 0.28 4
+localPosition 0 0.14 15.4
+localRotation 0 0 0
+localScale 5.8 0.28 4
+color 0.35 0.39 0.45 1
+roughness 0.84
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 1
+role 0
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 19
+parentStableId 0
+name Greybox.ExitBridge
+prefabId primitive.cube
+actorType 0
+kind 0
+position 0 0.14 20.6
+rotation 0 0 0
+scale 3.2 0.28 8
+localPosition 0 0.14 20.6
+localRotation 0 0 0
+localScale 3.2 0.28 8
+color 0.32 0.38 0.43 1
+roughness 0.84
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 1
+role 0
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 20
+parentStableId 0
+name Greybox.ShortcutReturnGround
+prefabId primitive.cube
+actorType 0
+kind 0
+position -8 0.14 -3.1
+rotation 0 0 0
+scale 3.2 0.28 7.2
+localPosition -8 0.14 -3.1
+localRotation 0 0 0
+localScale 3.2 0.28 7.2
+color 0.34 0.40 0.39 1
+roughness 0.86
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 1
+role 0
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 21
+parentStableId 0
+name Greybox.ShortcutLedge
+prefabId primitive.cube
+actorType 0
+kind 0
+position -8 0.22 4.5
+rotation 0 0 0
+scale 3.2 0.36 5.2
+localPosition -8 0.22 4.5
+localRotation 0 0 0
+localScale 3.2 0.36 5.2
+color 0.36 0.42 0.38 1
+roughness 0.86
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 1
+role 0
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 22
+parentStableId 0
+name Greybox.LeftWallA
+prefabId primitive.cube
+actorType 0
+kind 0
+position -7 1 -2
+rotation 0 0 0
+scale 0.5 2 8
+localPosition -7 1 -2
+localRotation 0 0 0
+localScale 0.5 2 8
+color 0.46 0.43 0.38 1
+roughness 0.9
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 1
+role 1
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 23
+parentStableId 0
+name Greybox.RightWallA
+prefabId primitive.cube
+actorType 0
+kind 0
+position 5 1 -1
+rotation 0 0 0
+scale 0.5 2 6.5
+localPosition 5 1 -1
+localRotation 0 0 0
+localScale 0.5 2 6.5
+color 0.46 0.43 0.38 1
+roughness 0.9
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 1
+role 1
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 24
+parentStableId 0
+name Greybox.BrokenArchTop
+prefabId primitive.cube
+actorType 0
+kind 0
+position -1 2.4 -5.2
+rotation 0 0 0
+scale 5 0.5 0.5
+localPosition -1 2.4 -5.2
+localRotation 0 0 0
+localScale 5 0.5 0.5
+color 0.44 0.41 0.36 1
+roughness 0.9
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 1
+role 1
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 25
+parentStableId 0
+name Greybox.RelicWallA
+prefabId primitive.cube
+actorType 0
+kind 0
+position 8.6 1.05 8
+rotation 0 0 0
+scale 0.5 2.1 5
+localPosition 8.6 1.05 8
+localRotation 0 0 0
+localScale 0.5 2.1 5
+color 0.42 0.39 0.34 1
+roughness 0.9
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 1
+role 1
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 26
+parentStableId 0
+name Greybox.RelicWallB
+prefabId primitive.cube
+actorType 0
+kind 0
+position 3.5 1.05 10.4
+rotation 0 0 0
+scale 5.2 2.1 0.5
+localPosition 3.5 1.05 10.4
+localRotation 0 0 0
+localScale 5.2 2.1 0.5
+color 0.42 0.39 0.34 1
+roughness 0.9
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 1
+role 1
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 27
+parentStableId 0
+name Greybox.SealWallL
+prefabId primitive.cube
+actorType 0
+kind 0
+position -3.2 1 16
+rotation 0 0 0
+scale 0.5 2.2 4
+localPosition -3.2 1 16
+localRotation 0 0 0
+localScale 0.5 2.2 4
+color 0.38 0.40 0.44 1
+roughness 0.9
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 1
+role 1
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 28
+parentStableId 0
+name Greybox.SealWallR
+prefabId primitive.cube
+actorType 0
+kind 0
+position 3.2 1 16
+rotation 0 0 0
+scale 0.5 2.2 4
+localPosition 3.2 1 16
+localRotation 0 0 0
+localScale 0.5 2.2 4
+color 0.38 0.40 0.44 1
+roughness 0.9
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 1
+role 1
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 29
+parentStableId 0
+name Greybox.ArenaWallL
+prefabId primitive.cube
+actorType 0
+kind 0
+position -5 0.8 13
+rotation 0 0 0
+scale 0.4 1.6 5
+localPosition -5 0.8 13
+localRotation 0 0 0
+localScale 0.4 1.6 5
+color 0.42 0.40 0.36 1
+roughness 0.88
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 1
+role 1
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 30
+parentStableId 0
+name Greybox.ArenaWallR
+prefabId primitive.cube
+actorType 0
+kind 0
+position 5 0.8 13
+rotation 0 0 0
+scale 0.4 1.6 5
+localPosition 5 0.8 13
+localRotation 0 0 0
+localScale 0.4 1.6 5
+color 0.42 0.40 0.36 1
+roughness 0.88
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 1
+role 1
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 31
+parentStableId 0
+name Greybox.LandmarkBase
+prefabId primitive.cylinder
+actorType 0
+kind 3
+position -2 0.4 6
+rotation 0 0 0
+scale 1.5 0.8 1.5
+localPosition -2 0.4 6
+localRotation 0 0 0
+localScale 1.5 0.8 1.5
+color 0.52 0.49 0.42 1
+roughness 0.82
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 3
+role 1
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 32
+parentStableId 0
+name Greybox.LandmarkColumn
+prefabId primitive.cylinder
+actorType 0
+kind 3
+position -2 1.5 6
+rotation 0 0 0
+scale 0.7 2 0.7
+localPosition -2 1.5 6
+localRotation 0 0 0
+localScale 0.7 2 0.7
+color 0.50 0.47 0.42 1
+roughness 0.82
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 3
+role 1
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 33
+parentStableId 0
+name Greybox.LandmarkSpire
+prefabId primitive.cone
+actorType 0
+kind 4
+position -2 2.9 6
+rotation 0 0 0
+scale 0.9 1 0.9
+localPosition -2 2.9 6
+localRotation 0 0 0
+localScale 0.9 1 0.9
+color 0.56 0.50 0.38 1
+roughness 0.82
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 0
+colliderShape 1
+role 1
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 34
+parentStableId 0
+name Greybox.CoverBlockA
+prefabId primitive.cube
+actorType 0
+kind 0
+position -2 0.6 0.2
+rotation 0 0 0
+scale 1.2 1.2 1.2
+localPosition -2 0.6 0.2
+localRotation 0 0 0
+localScale 1.2 1.2 1.2
+color 0.48 0.43 0.36 1
+roughness 0.9
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 1
+role 1
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 35
+parentStableId 0
+name Greybox.CoverBlockB
+prefabId primitive.cube
+actorType 0
+kind 0
+position 1.4 0.6 5
+rotation 0 0 0
+scale 1.4 1.2 1
+localPosition 1.4 0.6 5
+localRotation 0 0 0
+localScale 1.4 1.2 1
+color 0.48 0.43 0.36 1
+roughness 0.9
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 1
+role 1
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 36
+parentStableId 0
+name Greybox.CoverPillar
+prefabId primitive.cylinder
+actorType 0
+kind 3
+position 3 0.9 10.5
+rotation 0 0 0
+scale 0.8 1.8 0.8
+localPosition 3 0.9 10.5
+localRotation 0 0 0
+localScale 0.8 1.8 0.8
+color 0.50 0.46 0.38 1
+roughness 0.86
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 3
+role 1
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 37
+parentStableId 0
+name Greybox.BrokenPillarA
+prefabId primitive.cylinder
+actorType 0
+kind 3
+position -5.4 0.65 -3.5
+rotation 0 0 1.5708
+scale 0.55 1.8 0.55
+localPosition -5.4 0.65 -3.5
+localRotation 0 0 1.5708
+localScale 0.55 1.8 0.55
+color 0.46 0.43 0.37 1
+roughness 0.9
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 3
+role 1
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 38
+parentStableId 0
+name Greybox.BrokenPillarB
+prefabId primitive.cylinder
+actorType 0
+kind 3
+position 4.2 0.65 13.5
+rotation 0 0.35 1.5708
+scale 0.55 2.1 0.55
+localPosition 4.2 0.65 13.5
+localRotation 0 0.35 1.5708
+localScale 0.55 2.1 0.55
+color 0.46 0.43 0.37 1
+roughness 0.9
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 3
+role 1
+material 2
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 39
+parentStableId 0
+name Gameplay.DynamicCrate
+prefabId physics.dynamic_box
+actorType 7
+kind 0
+position 1.2 0.55 2.2
+rotation 0 0 0
+scale 0.75 0.75 0.75
+localPosition 1.2 0.55 2.2
+localRotation 0 0 0
+localScale 0.75 0.75 0.75
+color 0.85 0.62 0.38 1
+roughness 0.7
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 1
+role 5
+material 6
+trigger 0
+dynamic 1
+locked 0
+end
+object
+stableId 40
+parentStableId 0
+name Gameplay.DynamicSphere
+prefabId physics.dynamic_sphere
+actorType 7
+kind 1
+position -2.6 0.55 8
+rotation 0 0 0
+scale 0.75 0.75 0.75
+localPosition -2.6 0.55 8
+localRotation 0 0 0
+localScale 0.75 0.75 0.75
+color 0.50 0.62 0.95 1
+roughness 0.62
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 2
+role 5
+material 6
+trigger 0
+dynamic 1
+locked 0
+end
+object
+stableId 41
+parentStableId 0
+name Display.Girl
+prefabId display.girl
+modelPath Res/Model/Gltf/sci-fi_girl_v.02_walkcycle_test.glb
+actorType 8
+kind 2
+position -9.2 0.05 -6.4
+rotation 0 0.65 0
+scale 0.09403 0.09403 0.09403
+localPosition -9.2 0.05 -6.4
+localRotation 0 0.65 0
+localScale 0.09403 0.09403 0.09403
+color 0.3 0.9 1 1
+roughness 0.75
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 0
+collider 0
+colliderShape 3
+role 2
+material 0
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 42
+parentStableId 0
+name Display.MordredStatue
+prefabId display.mordred
+modelPath Res/Model/Gltf/Mordred.glb
+actorType 9
+kind 2
+position 8.8 0.05 14.5
+rotation 0 -0.55 0
+scale 0.967044 0.967044 0.967044
+localPosition 8.8 0.05 14.5
+localRotation 0 -0.55 0
+localScale 0.967044 0.967044 0.967044
+color 0.55 0.85 1 1
+roughness 0.75
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 0
+collider 0
+colliderShape 3
+role 2
+material 0
+trigger 0
+dynamic 0
+locked 0
+end
+object
+stableId 43
+parentStableId 0
+name Editor.EncounterVolume.Courtyard
+prefabId gameplay.encounter_volume
+actorType 12
+kind 0
+position -1 0.85 9.8
+rotation 0 0 0
+scale 8.5 1.2 6.5
+localPosition -1 0.85 9.8
+localRotation 0 0 0
+localScale 8.5 1.2 6.5
+color 0.95 0.28 0.18 0.55
+roughness 0.75
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 1
+role 2
+material 0
+trigger 1
+dynamic 0
+locked 0
+end
+object
+stableId 44
+parentStableId 0
+name Greybox.ExitVistaPillar
+prefabId primitive.cylinder
+actorType 0
+kind 3
+position 0 1.8 26.5
+rotation 0 0 0
+scale 1.2 3.6 1.2
+localPosition 0 1.8 26.5
+localRotation 0 0 0
+localScale 1.2 3.6 1.2
+color 0.52 0.48 0.40 1
+roughness 0.86
+metallic 0
+lightingModel 2
+shaderVariant 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+colliderShape 3
+role 1
+material 2
+trigger 0
+dynamic 0
+locked 0
+end

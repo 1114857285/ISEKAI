@@ -1,0 +1,1968 @@
+{
+  "schema": "isekai.double_bridge_town_buildings_design.v1",
+  "status": "horizontal-author-candidate-no-support-proof",
+  "designSha256": "d97f07bd7aa6710efb9ca0a07e4f74d3cfd0654ff3dac6b835c81b45946a9268",
+  "streetBaselineSha256": "096e1bfa498a5e5420f94cd899a0d04231db5f4411943a5a41d285e804215ef5",
+  "townOffsetXZ": [
+    394.0,
+    -113.0
+  ],
+  "buildings": [
+    {
+      "id": "pumphouse",
+      "district": "works",
+      "profile": "yard",
+      "retainId": false,
+      "asset": {
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/yard-480x535.glb",
+        "sha": "40e6b04169b8f3f55e0e48aff8e0e3f67730f5d3d6f69caf6dff646e373d6292",
+        "min": [
+          -2.4000000953674316,
+          0.0,
+          -2.674999952316284
+        ],
+        "max": [
+          2.4000000953674316,
+          4.0,
+          2.674999952316284
+        ]
+      },
+      "townXZ": [
+        46.0,
+        72.0
+      ],
+      "yaw": -1.5707963267948966,
+      "front": [
+        -1.0,
+        0.0
+      ],
+      "townFacadeXZ": [
+        43.665,
+        71.9
+      ],
+      "facingRoute": "mill-drying-yard",
+      "approachKind": "service-yard",
+      "nearestApproach": [
+        41.25,
+        71.9
+      ],
+      "bodyLocal": [
+        -2.126,
+        -2.385,
+        2.126,
+        2.359
+      ],
+      "townBody": [
+        43.641,
+        69.874,
+        48.385,
+        74.126
+      ],
+      "townEaves": [
+        43.325000047683716,
+        69.59999990463257,
+        48.674999952316284,
+        74.40000009536743
+      ],
+      "routeBodyMarginM": 8.8297,
+      "serviceBodyMarginM": 49.5024
+    },
+    {
+      "id": "workshop-w1",
+      "district": "works",
+      "profile": "workshop",
+      "retainId": false,
+      "asset": {
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/workshop-760x615.glb",
+        "sha": "0852b09f4e7d9419c9130dfb72e6bc7dd3785fc1ca9222213faa9dfcf6b4d1b5",
+        "min": [
+          -3.799999952316284,
+          0.0,
+          -3.075000047683716
+        ],
+        "max": [
+          3.799999952316284,
+          4.599999904632568,
+          3.075000047683716
+        ]
+      },
+      "townXZ": [
+        19.5,
+        79.5
+      ],
+      "yaw": 1.5707963267948966,
+      "front": [
+        1.0,
+        0.0
+      ],
+      "townFacadeXZ": [
+        22.235,
+        79.6
+      ],
+      "facingRoute": "market-crossing",
+      "approachKind": "signed-road",
+      "nearestApproach": [
+        26.0,
+        79.6
+      ],
+      "bodyLocal": [
+        -3.526,
+        -2.785,
+        3.526,
+        2.7590000000000003
+      ],
+      "townBody": [
+        16.715,
+        75.974,
+        22.259,
+        83.026
+      ],
+      "townEaves": [
+        16.424999952316284,
+        75.70000004768372,
+        22.575000047683716,
+        83.29999995231628
+      ],
+      "routeBodyMarginM": 1.341,
+      "serviceBodyMarginM": 73.5839
+    },
+    {
+      "id": "workshop-w2",
+      "district": "works",
+      "profile": "workshop",
+      "retainId": false,
+      "asset": {
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/workshop-680x700.glb",
+        "sha": "d4cea4d8daa6bdf5b6dded4a035512342a004cf2bd2aa0b6a26a02dc81126ec8",
+        "min": [
+          -3.4000000953674316,
+          0.0,
+          -3.5
+        ],
+        "max": [
+          3.4000000953674316,
+          4.599999904632568,
+          3.5
+        ]
+      },
+      "townXZ": [
+        19.0,
+        91.58
+      ],
+      "yaw": 1.5707963267948966,
+      "front": [
+        1.0,
+        0.0
+      ],
+      "townFacadeXZ": [
+        22.16,
+        91.67999999999999
+      ],
+      "facingRoute": "market-crossing",
+      "approachKind": "signed-road",
+      "nearestApproach": [
+        27.103999999999996,
+        89.208
+      ],
+      "bodyLocal": [
+        -3.126,
+        -3.21,
+        3.126,
+        3.184
+      ],
+      "townBody": [
+        15.79,
+        88.454,
+        22.184,
+        94.706
+      ],
+      "townEaves": [
+        15.5,
+        88.17999990463257,
+        22.5,
+        94.98000009536743
+      ],
+      "routeBodyMarginM": 1.6836,
+      "serviceBodyMarginM": 73.416
+    },
+    {
+      "id": "worker-w3",
+      "district": "works",
+      "profile": "worker",
+      "retainId": false,
+      "asset": {
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/worker-760x700.glb",
+        "sha": "87a884014d35f7760402522be8810e0f480463c41d0096b33a1a534b50bfc3bb",
+        "min": [
+          -3.799999952316284,
+          0.0,
+          -3.5
+        ],
+        "max": [
+          3.799999952316284,
+          4.610000133514404,
+          3.5
+        ]
+      },
+      "townXZ": [
+        21.0,
+        59.92
+      ],
+      "yaw": 1.5707963267948966,
+      "front": [
+        1.0,
+        0.0
+      ],
+      "townFacadeXZ": [
+        24.16,
+        62.07
+      ],
+      "facingRoute": "market-crossing",
+      "approachKind": "signed-road",
+      "nearestApproach": [
+        30.125853658536585,
+        66.84268292682927
+      ],
+      "bodyLocal": [
+        -3.526,
+        -3.21,
+        3.526,
+        3.184
+      ],
+      "townBody": [
+        17.79,
+        56.394000000000005,
+        24.184,
+        63.446
+      ],
+      "townEaves": [
+        17.5,
+        56.12000004768372,
+        24.5,
+        63.719999952316286
+      ],
+      "routeBodyMarginM": 4.3617,
+      "serviceBodyMarginM": 75.8502
+    },
+    {
+      "id": "worker-w4",
+      "district": "works",
+      "profile": "worker",
+      "retainId": false,
+      "asset": {
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/worker-680x700.glb",
+        "sha": "0c40ef63dca93554e3f9cee3fef28f78b5e160d20b4fc2572958eb49e4af0515",
+        "min": [
+          -3.4000000953674316,
+          0.0,
+          -3.5
+        ],
+        "max": [
+          3.4000000953674316,
+          4.610000133514404,
+          3.5
+        ]
+      },
+      "townXZ": [
+        27.0,
+        108.08
+      ],
+      "yaw": 3.141592653589793,
+      "front": [
+        0.0,
+        -1.0
+      ],
+      "townFacadeXZ": [
+        28.75,
+        104.92
+      ],
+      "facingRoute": "market-crossing",
+      "approachKind": "signed-road",
+      "nearestApproach": [
+        33.55955056179776,
+        97.2247191011236
+      ],
+      "bodyLocal": [
+        -3.126,
+        -3.21,
+        3.126,
+        3.184
+      ],
+      "townBody": [
+        23.874,
+        104.896,
+        30.126,
+        111.28999999999999
+      ],
+      "townEaves": [
+        23.59999990463257,
+        104.58,
+        30.40000009536743,
+        111.58
+      ],
+      "routeBodyMarginM": 5.925,
+      "serviceBodyMarginM": 67.376
+    },
+    {
+      "id": "worker-w5",
+      "district": "works",
+      "profile": "worker",
+      "retainId": false,
+      "asset": {
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/worker-680x700.glb",
+        "sha": "0c40ef63dca93554e3f9cee3fef28f78b5e160d20b4fc2572958eb49e4af0515",
+        "min": [
+          -3.4000000953674316,
+          0.0,
+          -3.5
+        ],
+        "max": [
+          3.4000000953674316,
+          4.610000133514404,
+          3.5
+        ]
+      },
+      "townXZ": [
+        36.42,
+        108.0
+      ],
+      "yaw": 3.141592653589793,
+      "front": [
+        0.0,
+        -1.0
+      ],
+      "townFacadeXZ": [
+        38.17,
+        104.84
+      ],
+      "facingRoute": "market-crossing",
+      "approachKind": "signed-road",
+      "nearestApproach": [
+        38.17,
+        100.0
+      ],
+      "bodyLocal": [
+        -3.126,
+        -3.21,
+        3.126,
+        3.184
+      ],
+      "townBody": [
+        33.294000000000004,
+        104.816,
+        39.546,
+        111.21
+      ],
+      "townEaves": [
+        33.01999990463257,
+        104.5,
+        39.82000009536743,
+        111.5
+      ],
+      "routeBodyMarginM": 2.416,
+      "serviceBodyMarginM": 58.2426
+    },
+    {
+      "id": "south-s1",
+      "district": "arrival",
+      "profile": "garden",
+      "retainId": false,
+      "asset": {
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/garden-760x700.glb",
+        "sha": "9c32d5bb02d4587ef4d5e2536e65dd5e704924f99a51d93e5720a44222f8f15e",
+        "min": [
+          -3.799999952316284,
+          0.0,
+          -3.5
+        ],
+        "max": [
+          3.799999952316284,
+          4.989999771118164,
+          3.5
+        ]
+      },
+      "townXZ": [
+        97.08,
+        130.0
+      ],
+      "yaw": 0.0,
+      "front": [
+        0.0,
+        1.0
+      ],
+      "townFacadeXZ": [
+        94.92999999999999,
+        133.16
+      ],
+      "facingRoute": "quay-return",
+      "approachKind": "signed-road",
+      "nearestApproach": [
+        94.70199115044247,
+        136.58013274336284
+      ],
+      "bodyLocal": [
+        -3.526,
+        -3.21,
+        3.526,
+        3.184
+      ],
+      "townBody": [
+        93.554,
+        126.79,
+        100.606,
+        133.184
+      ],
+      "townEaves": [
+        93.28000004768371,
+        126.5,
+        100.87999995231628,
+        133.5
+      ],
+      "routeBodyMarginM": 1.5622,
+      "serviceBodyMarginM": 14.5049
+    },
+    {
+      "id": "south-s2",
+      "district": "arrival",
+      "profile": "garden",
+      "retainId": false,
+      "asset": {
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/garden-680x535.glb",
+        "sha": "f4c7761c79a6e4d2117ee9d285206bcbc8706332c61593f9c4c9a8214e74d8f8",
+        "min": [
+          -3.4000000953674316,
+          0.0,
+          -2.674999952316284
+        ],
+        "max": [
+          3.4000000953674316,
+          4.989999771118164,
+          2.674999952316284
+        ]
+      },
+      "townXZ": [
+        108.42,
+        129.0
+      ],
+      "yaw": 0.0,
+      "front": [
+        0.0,
+        1.0
+      ],
+      "townFacadeXZ": [
+        106.67,
+        131.335
+      ],
+      "facingRoute": "quay-return",
+      "approachKind": "signed-road",
+      "nearestApproach": [
+        107.4354054054054,
+        135.92743243243243
+      ],
+      "bodyLocal": [
+        -3.126,
+        -2.385,
+        3.126,
+        2.359
+      ],
+      "townBody": [
+        105.294,
+        126.615,
+        111.546,
+        131.359
+      ],
+      "townEaves": [
+        105.01999990463257,
+        126.32500004768372,
+        111.82000009536743,
+        131.67499995231628
+      ],
+      "routeBodyMarginM": 2.0805,
+      "serviceBodyMarginM": 3.8129
+    },
+    {
+      "id": "south-s3",
+      "district": "arrival",
+      "profile": "retained-street",
+      "retainId": true,
+      "asset": {
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Street/UV128/row_gable_86.glb",
+        "sha": "66e031c0a0a363aaeee88a1f1869a7f726b6bccc551e8c0449e5f1b684392aa4",
+        "min": [
+          -4.275988578796387,
+          0,
+          -2.747999906539917
+        ],
+        "max": [
+          4.271059513092041,
+          6.96999979019165,
+          2.7850000858306885
+        ]
+      },
+      "townXZ": [
+        132.0,
+        137.5
+      ],
+      "yaw": -1.5707963267948966,
+      "front": [
+        -1.0,
+        0.0
+      ],
+      "townFacadeXZ": [
+        129.487,
+        134.605
+      ],
+      "facingRoute": "arrival",
+      "approachKind": "signed-road",
+      "nearestApproach": [
+        123.0,
+        134.605
+      ],
+      "bodyLocal": [
+        -4.069999999999999,
+        -2.5799999999999996,
+        4.069999999999999,
+        2.593
+      ],
+      "townBody": [
+        129.407,
+        133.43,
+        134.58,
+        141.57
+      ],
+      "townEaves": [
+        129.2149999141693,
+        133.2240114212036,
+        134.74799990653992,
+        141.77105951309204
+      ],
+      "routeBodyMarginM": 3.707,
+      "serviceBodyMarginM": 10.5884
+    },
+    {
+      "id": "south-s4",
+      "district": "arrival",
+      "profile": "retained-street",
+      "retainId": true,
+      "asset": {
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Street/UV128/row_gable_86.glb",
+        "sha": "66e031c0a0a363aaeee88a1f1869a7f726b6bccc551e8c0449e5f1b684392aa4",
+        "min": [
+          -4.275988578796387,
+          0,
+          -2.747999906539917
+        ],
+        "max": [
+          4.271059513092041,
+          6.96999979019165,
+          2.7850000858306885
+        ]
+      },
+      "townXZ": [
+        141.0,
+        138.5
+      ],
+      "yaw": -1.5707963267948966,
+      "front": [
+        -1.0,
+        0.0
+      ],
+      "townFacadeXZ": [
+        138.487,
+        135.605
+      ],
+      "facingRoute": "arrival",
+      "approachKind": "signed-road",
+      "nearestApproach": [
+        123.0,
+        135.605
+      ],
+      "bodyLocal": [
+        -4.069999999999999,
+        -2.5799999999999996,
+        4.069999999999999,
+        2.593
+      ],
+      "townBody": [
+        138.407,
+        134.43,
+        143.58,
+        142.57
+      ],
+      "townEaves": [
+        138.2149999141693,
+        134.2240114212036,
+        143.74799990653992,
+        142.77105951309204
+      ],
+      "routeBodyMarginM": 5.93,
+      "serviceBodyMarginM": 17.105
+    },
+    {
+      "id": "south-s5",
+      "district": "arrival",
+      "profile": "yard",
+      "retainId": false,
+      "asset": {
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/yard-760x700.glb",
+        "sha": "0704807b0cd34cf352835d8273d7c88d8badb77221eeb103cab637cfc937981d",
+        "min": [
+          -3.799999952316284,
+          0.0,
+          -3.5
+        ],
+        "max": [
+          3.799999952316284,
+          4.0,
+          3.5
+        ]
+      },
+      "townXZ": [
+        158.58,
+        119.5
+      ],
+      "yaw": -1.5707963267948966,
+      "front": [
+        -1.0,
+        0.0
+      ],
+      "townFacadeXZ": [
+        155.42000000000002,
+        119.4
+      ],
+      "facingRoute": "inn-wagon-yard",
+      "approachKind": "service-yard",
+      "nearestApproach": [
+        152.25,
+        119.4
+      ],
+      "bodyLocal": [
+        -3.526,
+        -3.21,
+        3.526,
+        3.184
+      ],
+      "townBody": [
+        155.39600000000002,
+        115.974,
+        161.79000000000002,
+        123.026
+      ],
+      "townEaves": [
+        155.08,
+        115.70000004768372,
+        162.08,
+        123.29999995231628
+      ],
+      "routeBodyMarginM": 15.2009,
+      "serviceBodyMarginM": 40.4442
+    },
+    {
+      "id": "south-s6",
+      "district": "arrival",
+      "profile": "retained-street",
+      "retainId": true,
+      "asset": {
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Street/UV128/row_gable_86.glb",
+        "sha": "66e031c0a0a363aaeee88a1f1869a7f726b6bccc551e8c0449e5f1b684392aa4",
+        "min": [
+          -4.275988578796387,
+          0,
+          -2.747999906539917
+        ],
+        "max": [
+          4.271059513092041,
+          6.96999979019165,
+          2.7850000858306885
+        ]
+      },
+      "townXZ": [
+        114.80000000000001,
+        143.0
+      ],
+      "yaw": 1.5707963267948966,
+      "front": [
+        1.0,
+        0.0
+      ],
+      "townFacadeXZ": [
+        117.31300000000002,
+        145.895
+      ],
+      "facingRoute": "arrival",
+      "approachKind": "signed-road",
+      "nearestApproach": [
+        123.0,
+        145.895
+      ],
+      "bodyLocal": [
+        -4.069999999999999,
+        -2.5799999999999996,
+        4.069999999999999,
+        2.593
+      ],
+      "townBody": [
+        112.22000000000001,
+        138.93,
+        117.39300000000001,
+        147.07
+      ],
+      "townEaves": [
+        112.0520000934601,
+        138.72894048690796,
+        117.5850000858307,
+        147.2759885787964
+      ],
+      "routeBodyMarginM": 1.9983,
+      "serviceBodyMarginM": 6.3264
+    },
+    {
+      "id": "south-s7",
+      "district": "arrival",
+      "profile": "retained-street",
+      "retainId": true,
+      "asset": {
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Street/UV128/shop_48.glb",
+        "sha": "138f5ed2b6d8f8e7853e5155b96ba0616225ef1352bb847e2bc512fb6e388f8d",
+        "min": [
+          -2.3664047718048096,
+          0,
+          -3.0799999237060547
+        ],
+        "max": [
+          2.3664047718048096,
+          4.730000019073486,
+          3.1619999408721924
+        ]
+      },
+      "townXZ": [
+        131.0,
+        145.5
+      ],
+      "yaw": -1.5707963267948966,
+      "front": [
+        -1.0,
+        0.0
+      ],
+      "townFacadeXZ": [
+        128.58,
+        144.04
+      ],
+      "facingRoute": "arrival",
+      "approachKind": "signed-road",
+      "nearestApproach": [
+        123.0,
+        144.04
+      ],
+      "bodyLocal": [
+        -2.2299999999999995,
+        -3.08,
+        2.2249999999999996,
+        2.467
+      ],
+      "townBody": [
+        128.533,
+        143.27,
+        134.08,
+        147.725
+      ],
+      "townEaves": [
+        127.83800005912781,
+        143.1335952281952,
+        134.07999992370605,
+        147.8664047718048
+      ],
+      "routeBodyMarginM": 0.775,
+      "serviceBodyMarginM": 5.9825
+    },
+    {
+      "id": "south-s8",
+      "district": "arrival",
+      "profile": "retained-street",
+      "retainId": true,
+      "asset": {
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Street/UV128/shop_73.glb",
+        "sha": "80a07722062a7f96d38dc7806f0240c74c594d52ec093c54ba3bc533379bb105",
+        "min": [
+          -3.6162736415863037,
+          0,
+          -3.2300000190734863
+        ],
+        "max": [
+          3.6162736415863037,
+          5.190000057220459,
+          3.312000036239624
+        ]
+      },
+      "townXZ": [
+        106.10000000000002,
+        110.0
+      ],
+      "yaw": 1.5707963267948966,
+      "front": [
+        1.0,
+        0.0
+      ],
+      "townFacadeXZ": [
+        108.67000000000002,
+        112.71
+      ],
+      "facingRoute": "arrival",
+      "approachKind": "signed-road",
+      "nearestApproach": [
+        115.77343065693431,
+        110.12693430656934
+      ],
+      "bodyLocal": [
+        -3.4799999999999995,
+        -3.23,
+        3.4749999999999996,
+        2.617
+      ],
+      "townBody": [
+        102.87000000000002,
+        106.525,
+        108.71700000000003,
+        113.48
+      ],
+      "townEaves": [
+        102.86999998092654,
+        106.3837263584137,
+        109.41200003623965,
+        113.6162736415863
+      ],
+      "routeBodyMarginM": 1.9287,
+      "serviceBodyMarginM": 13.122
+    },
+    {
+      "id": "market-s9",
+      "district": "market",
+      "profile": "retained-street",
+      "retainId": true,
+      "asset": {
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Street/UV128/row_gable_86.glb",
+        "sha": "66e031c0a0a363aaeee88a1f1869a7f726b6bccc551e8c0449e5f1b684392aa4",
+        "min": [
+          -4.275988578796387,
+          0,
+          -2.747999906539917
+        ],
+        "max": [
+          4.271059513092041,
+          6.96999979019165,
+          2.7850000858306885
+        ]
+      },
+      "townXZ": [
+        96.0,
+        111.0
+      ],
+      "yaw": 3.141592653589793,
+      "front": [
+        0.0,
+        -1.0
+      ],
+      "townFacadeXZ": [
+        98.895,
+        108.487
+      ],
+      "facingRoute": "market-crossing",
+      "approachKind": "signed-road",
+      "nearestApproach": [
+        98.45896981132076,
+        98.45830566037736
+      ],
+      "bodyLocal": [
+        -4.069999999999999,
+        -2.5799999999999996,
+        4.069999999999999,
+        2.593
+      ],
+      "townBody": [
+        91.93,
+        108.407,
+        100.07,
+        113.58
+      ],
+      "townEaves": [
+        91.72894048690796,
+        108.21499991416931,
+        100.27598857879639,
+        113.74799990653992
+      ],
+      "routeBodyMarginM": 7.2557,
+      "serviceBodyMarginM": 18.7968
+    },
+    {
+      "id": "market-s10",
+      "district": "market",
+      "profile": "retained-street",
+      "retainId": true,
+      "asset": {
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Street/UV128/shop_48.glb",
+        "sha": "138f5ed2b6d8f8e7853e5155b96ba0616225ef1352bb847e2bc512fb6e388f8d",
+        "min": [
+          -2.3664047718048096,
+          0,
+          -3.0799999237060547
+        ],
+        "max": [
+          2.3664047718048096,
+          4.730000019073486,
+          3.1619999408721924
+        ]
+      },
+      "townXZ": [
+        87.5,
+        110.0
+      ],
+      "yaw": 3.141592653589793,
+      "front": [
+        0.0,
+        -1.0
+      ],
+      "townFacadeXZ": [
+        88.96,
+        107.58
+      ],
+      "facingRoute": "market-crossing",
+      "approachKind": "signed-road",
+      "nearestApproach": [
+        88.5820754716981,
+        98.88773584905661
+      ],
+      "bodyLocal": [
+        -2.2299999999999995,
+        -3.08,
+        2.2249999999999996,
+        2.467
+      ],
+      "townBody": [
+        85.275,
+        107.533,
+        89.73,
+        113.08
+      ],
+      "townEaves": [
+        85.13359522819519,
+        106.83800005912781,
+        89.86640477180481,
+        113.07999992370605
+      ],
+      "routeBodyMarginM": 6.0796,
+      "serviceBodyMarginM": 19.4404
+    },
+    {
+      "id": "north-n1",
+      "district": "north",
+      "profile": "worker",
+      "retainId": false,
+      "asset": {
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/worker-760x700.glb",
+        "sha": "87a884014d35f7760402522be8810e0f480463c41d0096b33a1a534b50bfc3bb",
+        "min": [
+          -3.799999952316284,
+          0.0,
+          -3.5
+        ],
+        "max": [
+          3.799999952316284,
+          4.610000133514404,
+          3.5
+        ]
+      },
+      "townXZ": [
+        82.5,
+        38.42
+      ],
+      "yaw": 0.0,
+      "front": [
+        0.0,
+        1.0
+      ],
+      "townFacadeXZ": [
+        80.35,
+        41.58
+      ],
+      "facingRoute": "north-link",
+      "approachKind": "signed-road",
+      "nearestApproach": [
+        80.35,
+        54.0
+      ],
+      "bodyLocal": [
+        -3.526,
+        -3.21,
+        3.526,
+        3.184
+      ],
+      "townBody": [
+        78.974,
+        35.21,
+        86.026,
+        41.604
+      ],
+      "townEaves": [
+        78.70000004768372,
+        34.92,
+        86.29999995231628,
+        41.92
+      ],
+      "routeBodyMarginM": 10.146,
+      "serviceBodyMarginM": 25.678
+    },
+    {
+      "id": "north-n2",
+      "district": "north",
+      "profile": "garden",
+      "retainId": false,
+      "asset": {
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/garden-760x700.glb",
+        "sha": "9c32d5bb02d4587ef4d5e2536e65dd5e704924f99a51d93e5720a44222f8f15e",
+        "min": [
+          -3.799999952316284,
+          0.0,
+          -3.5
+        ],
+        "max": [
+          3.799999952316284,
+          4.989999771118164,
+          3.5
+        ]
+      },
+      "townXZ": [
+        94.5,
+        36.42
+      ],
+      "yaw": 1.5707963267948966,
+      "front": [
+        1.0,
+        0.0
+      ],
+      "townFacadeXZ": [
+        97.66,
+        38.57
+      ],
+      "facingRoute": "east-row",
+      "approachKind": "signed-road",
+      "nearestApproach": [
+        105.0,
+        44.0
+      ],
+      "bodyLocal": [
+        -3.526,
+        -3.21,
+        3.526,
+        3.184
+      ],
+      "townBody": [
+        91.29,
+        32.894000000000005,
+        97.684,
+        39.946
+      ],
+      "townEaves": [
+        91.0,
+        32.62000004768372,
+        98.0,
+        40.219999952316286
+      ],
+      "routeBodyMarginM": 5.8153,
+      "serviceBodyMarginM": 17.754
+    },
+    {
+      "id": "north-n3",
+      "district": "north",
+      "profile": "garden",
+      "retainId": false,
+      "asset": {
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/garden-760x700.glb",
+        "sha": "9c32d5bb02d4587ef4d5e2536e65dd5e704924f99a51d93e5720a44222f8f15e",
+        "min": [
+          -3.799999952316284,
+          0.0,
+          -3.5
+        ],
+        "max": [
+          3.799999952316284,
+          4.989999771118164,
+          3.5
+        ]
+      },
+      "townXZ": [
+        106.0,
+        36.42
+      ],
+      "yaw": 0.0,
+      "front": [
+        0.0,
+        1.0
+      ],
+      "townFacadeXZ": [
+        103.85,
+        39.58
+      ],
+      "facingRoute": "east-row",
+      "approachKind": "signed-road",
+      "nearestApproach": [
+        105.0,
+        44.0
+      ],
+      "bodyLocal": [
+        -3.526,
+        -3.21,
+        3.526,
+        3.184
+      ],
+      "townBody": [
+        102.474,
+        33.21,
+        109.526,
+        39.604
+      ],
+      "townEaves": [
+        102.20000004768372,
+        32.92,
+        109.79999995231628,
+        39.92
+      ],
+      "routeBodyMarginM": 2.896,
+      "serviceBodyMarginM": 14.421
+    },
+    {
+      "id": "north-n4",
+      "district": "north",
+      "profile": "worker",
+      "retainId": false,
+      "asset": {
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/worker-760x700.glb",
+        "sha": "87a884014d35f7760402522be8810e0f480463c41d0096b33a1a534b50bfc3bb",
+        "min": [
+          -3.799999952316284,
+          0.0,
+          -3.5
+        ],
+        "max": [
+          3.799999952316284,
+          4.610000133514404,
+          3.5
+        ]
+      },
+      "townXZ": [
+        117.5,
+        36.42
+      ],
+      "yaw": 0.0,
+      "front": [
+        0.0,
+        1.0
+      ],
+      "townFacadeXZ": [
+        115.35,
+        39.58
+      ],
+      "facingRoute": "east-row",
+      "approachKind": "signed-road",
+      "nearestApproach": [
+        114.69580204778157,
+        45.14068259385665
+      ],
+      "bodyLocal": [
+        -3.526,
+        -3.21,
+        3.526,
+        3.184
+      ],
+      "townBody": [
+        113.974,
+        33.21,
+        121.026,
+        39.604
+      ],
+      "townEaves": [
+        113.70000004768372,
+        32.92,
+        121.29999995231628,
+        39.92
+      ],
+      "routeBodyMarginM": 3.9144,
+      "serviceBodyMarginM": 15.425
+    },
+    {
+      "id": "north-n5",
+      "district": "north",
+      "profile": "worker",
+      "retainId": false,
+      "asset": {
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/worker-760x700.glb",
+        "sha": "87a884014d35f7760402522be8810e0f480463c41d0096b33a1a534b50bfc3bb",
+        "min": [
+          -3.799999952316284,
+          0.0,
+          -3.5
+        ],
+        "max": [
+          3.799999952316284,
+          4.610000133514404,
+          3.5
+        ]
+      },
+      "townXZ": [
+        134.0,
+        43.92
+      ],
+      "yaw": 0.0,
+      "front": [
+        0.0,
+        1.0
+      ],
+      "townFacadeXZ": [
+        131.85,
+        47.08
+      ],
+      "facingRoute": "east-row",
+      "approachKind": "signed-road",
+      "nearestApproach": [
+        127.18292307692307,
+        55.24738461538461
+      ],
+      "bodyLocal": [
+        -3.526,
+        -3.21,
+        3.526,
+        3.184
+      ],
+      "townBody": [
+        130.474,
+        40.71,
+        137.526,
+        47.104
+      ],
+      "townEaves": [
+        130.20000004768372,
+        40.42,
+        137.79999995231628,
+        47.42
+      ],
+      "routeBodyMarginM": 6.0468,
+      "serviceBodyMarginM": 17.5237
+    },
+    {
+      "id": "east-e1",
+      "district": "east",
+      "profile": "garden",
+      "retainId": false,
+      "asset": {
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/garden-760x615.glb",
+        "sha": "9da2a093a64b1e07986880336a87a1df2d8a3e9ce8f8b44877febc65cfb3b708",
+        "min": [
+          -3.799999952316284,
+          0.0,
+          -3.075000047683716
+        ],
+        "max": [
+          3.799999952316284,
+          4.989999771118164,
+          3.075000047683716
+        ]
+      },
+      "townXZ": [
+        154.58,
+        61.5
+      ],
+      "yaw": 0.0,
+      "front": [
+        0.0,
+        1.0
+      ],
+      "townFacadeXZ": [
+        152.43,
+        64.235
+      ],
+      "facingRoute": "east-row",
+      "approachKind": "signed-road",
+      "nearestApproach": [
+        144.9076,
+        69.8768
+      ],
+      "bodyLocal": [
+        -3.526,
+        -2.785,
+        3.526,
+        2.7590000000000003
+      ],
+      "townBody": [
+        151.054,
+        58.715,
+        158.10600000000002,
+        64.259
+      ],
+      "townEaves": [
+        150.78000004768373,
+        58.424999952316284,
+        158.3799999523163,
+        64.57500004768372
+      ],
+      "routeBodyMarginM": 6.7878,
+      "serviceBodyMarginM": 33.354
+    },
+    {
+      "id": "east-e2",
+      "district": "east",
+      "profile": "garden",
+      "retainId": false,
+      "asset": {
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/garden-760x700.glb",
+        "sha": "9c32d5bb02d4587ef4d5e2536e65dd5e704924f99a51d93e5720a44222f8f15e",
+        "min": [
+          -3.799999952316284,
+          0.0,
+          -3.5
+        ],
+        "max": [
+          3.799999952316284,
+          4.989999771118164,
+          3.5
+        ]
+      },
+      "townXZ": [
+        157.08,
+        73.5
+      ],
+      "yaw": -1.5707963267948966,
+      "front": [
+        -1.0,
+        0.0
+      ],
+      "townFacadeXZ": [
+        153.92000000000002,
+        71.35
+      ],
+      "facingRoute": "east-row",
+      "approachKind": "signed-road",
+      "nearestApproach": [
+        148.0,
+        74.0
+      ],
+      "bodyLocal": [
+        -3.526,
+        -3.21,
+        3.526,
+        3.184
+      ],
+      "townBody": [
+        153.89600000000002,
+        69.974,
+        160.29000000000002,
+        77.026
+      ],
+      "townEaves": [
+        153.58,
+        69.70000004768372,
+        160.58,
+        77.29999995231628
+      ],
+      "routeBodyMarginM": 3.9088,
+      "serviceBodyMarginM": 37.7941
+    },
+    {
+      "id": "east-e3",
+      "district": "east",
+      "profile": "garden",
+      "retainId": false,
+      "asset": {
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/garden-760x700.glb",
+        "sha": "9c32d5bb02d4587ef4d5e2536e65dd5e704924f99a51d93e5720a44222f8f15e",
+        "min": [
+          -3.799999952316284,
+          0.0,
+          -3.5
+        ],
+        "max": [
+          3.799999952316284,
+          4.989999771118164,
+          3.5
+        ]
+      },
+      "townXZ": [
+        161.08,
+        88.0
+      ],
+      "yaw": -1.5707963267948966,
+      "front": [
+        -1.0,
+        0.0
+      ],
+      "townFacadeXZ": [
+        157.92000000000002,
+        85.85
+      ],
+      "facingRoute": "east-row",
+      "approachKind": "signed-road",
+      "nearestApproach": [
+        149.8574,
+        87.0018
+      ],
+      "bodyLocal": [
+        -3.526,
+        -3.21,
+        3.526,
+        3.184
+      ],
+      "townBody": [
+        157.89600000000002,
+        84.474,
+        164.29000000000002,
+        91.526
+      ],
+      "townEaves": [
+        157.58,
+        84.20000004768372,
+        164.58,
+        91.79999995231628
+      ],
+      "routeBodyMarginM": 6.396,
+      "serviceBodyMarginM": 47.5348
+    },
+    {
+      "id": "east-e4",
+      "district": "east",
+      "profile": "garden",
+      "retainId": false,
+      "asset": {
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/garden-760x615.glb",
+        "sha": "9da2a093a64b1e07986880336a87a1df2d8a3e9ce8f8b44877febc65cfb3b708",
+        "min": [
+          -3.799999952316284,
+          0.0,
+          -3.075000047683716
+        ],
+        "max": [
+          3.799999952316284,
+          4.989999771118164,
+          3.075000047683716
+        ]
+      },
+      "townXZ": [
+        160.5,
+        101.08
+      ],
+      "yaw": -1.5707963267948966,
+      "front": [
+        -1.0,
+        0.0
+      ],
+      "townFacadeXZ": [
+        157.765,
+        98.92999999999999
+      ],
+      "facingRoute": "east-row",
+      "approachKind": "signed-road",
+      "nearestApproach": [
+        148.53687861271678,
+        97.51028901734104
+      ],
+      "bodyLocal": [
+        -3.526,
+        -2.785,
+        3.526,
+        2.7590000000000003
+      ],
+      "townBody": [
+        157.74099999999999,
+        97.554,
+        163.285,
+        104.606
+      ],
+      "townEaves": [
+        157.42499995231628,
+        97.28000004768371,
+        163.57500004768372,
+        104.87999995231628
+      ],
+      "routeBodyMarginM": 7.6037,
+      "serviceBodyMarginM": 47.3572
+    },
+    {
+      "id": "quay-q2",
+      "district": "quay",
+      "profile": "worker",
+      "retainId": false,
+      "asset": {
+        "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/worker-680x700.glb",
+        "sha": "0c40ef63dca93554e3f9cee3fef28f78b5e160d20b4fc2572958eb49e4af0515",
+        "min": [
+          -3.4000000953674316,
+          0.0,
+          -3.5
+        ],
+        "max": [
+          3.4000000953674316,
+          4.610000133514404,
+          3.5
+        ]
+      },
+      "townXZ": [
+        78.58,
+        126.0
+      ],
+      "yaw": 0.0,
+      "front": [
+        0.0,
+        1.0
+      ],
+      "townFacadeXZ": [
+        76.83,
+        129.16
+      ],
+      "facingRoute": "quay-return",
+      "approachKind": "signed-road",
+      "nearestApproach": [
+        75.71178082191781,
+        132.14191780821918
+      ],
+      "bodyLocal": [
+        -3.126,
+        -3.21,
+        3.126,
+        3.184
+      ],
+      "townBody": [
+        75.454,
+        122.79,
+        81.706,
+        129.184
+      ],
+      "townEaves": [
+        75.17999990463257,
+        122.5,
+        81.98000009536743,
+        129.5
+      ],
+      "routeBodyMarginM": 0.9291,
+      "serviceBodyMarginM": 33.294
+    }
+  ],
+  "protected": [
+    {
+      "id": "guild",
+      "townFootprint": [
+        [
+          97,
+          53
+        ],
+        [
+          120,
+          53
+        ],
+        [
+          120,
+          59
+        ],
+        [
+          123,
+          59
+        ],
+        [
+          123,
+          73
+        ],
+        [
+          97,
+          73
+        ]
+      ],
+      "townDoor": [
+        107,
+        73
+      ],
+      "worldDoorXZ": [
+        501.0,
+        -40.0
+      ],
+      "approachRoute": "arrival",
+      "doorOutward": [
+        0.0,
+        1.0
+      ],
+      "interiorIntent": true,
+      "meshOrHullAdded": false,
+      "reason": "keep current adopted interior and exact threshold"
+    },
+    {
+      "id": "inn",
+      "townFootprint": [
+        [
+          124,
+          105
+        ],
+        [
+          146,
+          105
+        ],
+        [
+          146,
+          112
+        ],
+        [
+          151,
+          112
+        ],
+        [
+          151,
+          125
+        ],
+        [
+          124,
+          125
+        ]
+      ],
+      "townDoor": [
+        124,
+        112
+      ],
+      "worldDoorXZ": [
+        518.0,
+        -1.0
+      ],
+      "approachRoute": "inn",
+      "doorOutward": [
+        -1.0,
+        0.0
+      ],
+      "interiorIntent": true,
+      "meshOrHullAdded": false,
+      "reason": "requires service-preserving real entrance/staging; never a closed shell"
+    },
+    {
+      "id": "apothecary",
+      "townFootprint": [
+        [
+          74,
+          57
+        ],
+        [
+          85,
+          57
+        ],
+        [
+          85,
+          68
+        ],
+        [
+          74,
+          68
+        ]
+      ],
+      "townDoor": [
+        85,
+        60
+      ],
+      "worldDoorXZ": [
+        479.0,
+        -53.0
+      ],
+      "approachRoute": "chemist",
+      "doorOutward": [
+        1.0,
+        0.0
+      ],
+      "interiorIntent": true,
+      "meshOrHullAdded": false,
+      "reason": "requires service-preserving real entrance/staging; never a closed shell"
+    },
+    {
+      "id": "mill",
+      "townFootprint": [
+        [
+          32,
+          77
+        ],
+        [
+          47,
+          77
+        ],
+        [
+          47,
+          92
+        ],
+        [
+          32,
+          92
+        ]
+      ],
+      "townDoor": [
+        39,
+        92
+      ],
+      "worldDoorXZ": [
+        433.0,
+        -21.0
+      ],
+      "approachRoute": "mill-access",
+      "doorOutward": [
+        0.0,
+        1.0
+      ],
+      "interiorIntent": true,
+      "meshOrHullAdded": false,
+      "reason": "requires service-preserving real entrance/staging; never a closed shell"
+    },
+    {
+      "id": "warehouse",
+      "townFootprint": [
+        [
+          71,
+          70
+        ],
+        [
+          82,
+          70
+        ],
+        [
+          82,
+          81
+        ],
+        [
+          71,
+          81
+        ]
+      ],
+      "townDoor": [
+        78,
+        81
+      ],
+      "worldDoorXZ": [
+        472.0,
+        -32.0
+      ],
+      "approachRoute": "yard-access",
+      "doorOutward": [
+        0.0,
+        1.0
+      ],
+      "interiorIntent": true,
+      "meshOrHullAdded": false,
+      "reason": "requires service-preserving real entrance/staging; never a closed shell"
+    },
+    {
+      "id": "merchant",
+      "townFootprint": [
+        [
+          126,
+          84
+        ],
+        [
+          139,
+          84
+        ],
+        [
+          139,
+          96
+        ],
+        [
+          126,
+          96
+        ]
+      ],
+      "townDoor": [
+        126,
+        91
+      ],
+      "worldDoorXZ": [
+        520.0,
+        -22.0
+      ],
+      "approachRoute": "market-shop",
+      "doorOutward": [
+        -1.0,
+        0.0
+      ],
+      "interiorIntent": true,
+      "meshOrHullAdded": false,
+      "reason": "requires service-preserving real entrance/staging; never a closed shell"
+    },
+    {
+      "id": "smith",
+      "townFootprint": [
+        [
+          100,
+          117
+        ],
+        [
+          111,
+          117
+        ],
+        [
+          111,
+          125
+        ],
+        [
+          100,
+          125
+        ],
+        [
+          100,
+          123
+        ],
+        [
+          96,
+          123
+        ],
+        [
+          96,
+          117
+        ]
+      ],
+      "townDoor": [
+        111,
+        121
+      ],
+      "worldDoorXZ": [
+        505.0,
+        8.0
+      ],
+      "approachRoute": "smith-access",
+      "doorOutward": [
+        1.0,
+        0.0
+      ],
+      "interiorIntent": true,
+      "meshOrHullAdded": false,
+      "reason": "requires service-preserving real entrance/staging; never a closed shell"
+    },
+    {
+      "id": "quay-q1",
+      "townFootprint": [
+        [
+          68,
+          115
+        ],
+        [
+          74,
+          115
+        ],
+        [
+          74,
+          120
+        ],
+        [
+          68,
+          120
+        ]
+      ],
+      "townDoor": null,
+      "worldDoorXZ": null,
+      "approachRoute": null,
+      "doorOutward": null,
+      "interiorIntent": false,
+      "meshOrHullAdded": false,
+      "reason": "requires service-preserving real entrance/staging; never a closed shell"
+    },
+    {
+      "id": "repair-home",
+      "townFootprint": [
+        [
+          144,
+          146
+        ],
+        [
+          154,
+          146
+        ],
+        [
+          154,
+          157
+        ],
+        [
+          144,
+          157
+        ]
+      ],
+      "townDoor": [
+        144,
+        150
+      ],
+      "worldDoorXZ": [
+        538.0,
+        37.0
+      ],
+      "approachRoute": "homestead-lane",
+      "doorOutward": [
+        -1.0,
+        0.0
+      ],
+      "interiorIntent": true,
+      "meshOrHullAdded": false,
+      "reason": "requires service-preserving real entrance/staging; never a closed shell"
+    },
+    {
+      "id": "modelhouse-node",
+      "townFootprint": [
+        [
+          141,
+          85
+        ],
+        [
+          146,
+          85
+        ],
+        [
+          146,
+          91
+        ],
+        [
+          141,
+          91
+        ]
+      ],
+      "townDoor": [
+        146,
+        88
+      ],
+      "worldDoorXZ": [
+        540.0,
+        -25.0
+      ],
+      "approachRoute": null,
+      "doorOutward": null,
+      "interiorIntent": false,
+      "meshOrHullAdded": false,
+      "reason": "requires service-preserving real entrance/staging; never a closed shell"
+    },
+    {
+      "id": "bloom-node",
+      "townFootprint": [
+        [
+          165,
+          108
+        ],
+        [
+          171,
+          108
+        ],
+        [
+          171,
+          114
+        ],
+        [
+          165,
+          114
+        ]
+      ],
+      "townDoor": [
+        165,
+        111
+      ],
+      "worldDoorXZ": [
+        559.0,
+        -2.0
+      ],
+      "approachRoute": null,
+      "doorOutward": null,
+      "interiorIntent": false,
+      "meshOrHullAdded": false,
+      "reason": "requires service-preserving real entrance/staging; never a closed shell"
+    }
+  ]
+}

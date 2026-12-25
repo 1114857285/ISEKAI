@@ -1,0 +1,69 @@
+system isekai_arrow_trail
+duration 0.22
+
+emitter readable_base_arrow_air_wake
+renderer Ribbon
+blend Alpha
+burst 1
+duration 0.035
+lifetime 0.07 0.13
+velocity 0.02 0.08
+velocityCone 6
+gravity 0.0
+drag 7.8
+size 0.004 0.0
+emissive 4.8
+bloom 1.36
+ribbonSegments 6
+ribbonLength 0.86
+ribbonTaper 0.998
+ribbonArc 0.015
+ribbonNoise 0.025
+ribbonUvScale 3.0
+colorOverLife 0.0 1.0 0.96 0.82 0.84 0.26 1.0 0.62 0.20 0.62 1.0 0.20 0.22 0.08 0.0
+sizeOverLife 0.0 0.003 0.26 0.006 1.0 0.0
+end
+
+emitter arrow_fletching_needles
+renderer Spark
+blend Additive
+texture Res/Effects/slash/texture/T_Spark_M.PNG
+atlas 1 1 0
+burst 2
+duration 0.04
+lifetime 0.08 0.18
+velocity 0.28 1.45
+velocityCone 32
+gravity -0.34
+drag 3.4
+size 0.007 0.0
+aspect 9.2
+emissive 3.8
+bloom 1.14
+curlNoise 0.38 5.8
+jitter 0.06 0.045 0.08
+colorOverLife 0.0 1.0 0.88 0.48 0.88 0.28 1.0 0.54 0.10 0.62 1.0 0.12 0.16 0.04 0.0
+sizeOverLife 0.0 0.006 0.26 0.009 1.0 0.0
+end
+
+emitter arrow_speed_glints
+renderer TextureAtlas
+blend Additive
+texture Res/Effects/vfx_atlas_kenney_4x4.png
+atlas 4 4 12
+burst 1
+duration 0.035
+lifetime 0.06 0.14
+velocity 0.15 0.72
+velocityCone 42
+gravity -0.12
+drag 4.0
+size 0.008 0.0
+aspect 0.40
+angularVelocity 0.22
+emissive 3.4
+bloom 1.08
+jitter 0.07 0.05 0.08
+colorOverLife 0.0 1.0 1.0 0.84 0.78 0.28 1.0 0.54 0.12 0.54 1.0 0.18 0.14 0.04 0.0
+sizeOverLife 0.0 0.004 0.22 0.010 1.0 0.0
+end

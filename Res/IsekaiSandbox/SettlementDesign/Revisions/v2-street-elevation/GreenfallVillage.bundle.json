@@ -1,0 +1,595 @@
+{
+  "schema": "ai.native.room_sketch_bundle.v0.1",
+  "sketch": {
+    "schema": "ai.native.room_sketch.v0.6",
+    "id": "isekai-greenfall-study-v1-market-edge",
+    "title": "绿落镇 · 市集边线",
+    "revision": 0,
+    "units": "meters",
+    "history": [],
+    "levels": [
+      {
+        "id": "l-ground",
+        "name": "草案相对地面",
+        "elevationMeters": 0
+      }
+    ],
+    "rooms": [
+      {
+        "id": "r-arrival",
+        "name": "南侧抵达街",
+        "purpose": "从世界地图自然落地，回头就能离开，不自动触发任务。",
+        "x": -12,
+        "y": 0,
+        "w": 12,
+        "h": 12,
+        "levelId": "l-ground",
+        "environment": "outdoor"
+      },
+      {
+        "id": "r-square",
+        "name": "井边广场",
+        "purpose": "绕井向摊位或看板，留出同行者通过和相机观察的空间。",
+        "x": -9,
+        "y": -12,
+        "w": 16,
+        "h": 12,
+        "levelId": "l-ground",
+        "environment": "outdoor"
+      },
+      {
+        "id": "r-guild",
+        "name": "行会接待厅",
+        "purpose": "玩家自己决定是否了解工作，接待员、看板和商人不是同一个交互。",
+        "x": 7,
+        "y": -8,
+        "w": 12,
+        "h": 10,
+        "levelId": "l-ground",
+        "environment": "indoor"
+      },
+      {
+        "id": "r-tavern",
+        "name": "西巷酒馆",
+        "purpose": "听道路消息，再决定出镇方向；这里不冒充恢复长椅。",
+        "x": -19,
+        "y": -11,
+        "w": 10,
+        "h": 9,
+        "levelId": "l-ground",
+        "environment": "indoor"
+      }
+    ],
+    "doors": [
+      {
+        "id": "d-arrival-square",
+        "roomId": "r-arrival",
+        "otherRoomId": "r-square",
+        "side": "north",
+        "at": 0.625,
+        "width": 4
+      },
+      {
+        "id": "d-square-guild",
+        "roomId": "r-square",
+        "otherRoomId": "r-guild",
+        "side": "east",
+        "at": 0.6666666666666666,
+        "width": 2.8
+      },
+      {
+        "id": "d-square-tavern",
+        "roomId": "r-square",
+        "otherRoomId": "r-tavern",
+        "side": "west",
+        "at": 0.4583333333333333,
+        "width": 2.4
+      }
+    ],
+    "startRoomId": "r-arrival",
+    "goalRoomId": "r-guild",
+    "verticalConnections": [],
+    "floorVoids": [],
+    "outdoorRegion": {
+      "schema": "ai.native.outdoor_region.v1",
+      "id": "isekai-greenfall-study-v1-market-edge-exterior",
+      "revision": 0,
+      "name": "井旁主街",
+      "prompt": "南侧正式入口到井边的设计分支。初次抵达时，看井、布棚和行会招牌判断方向；听传闻、接差事、补给和直接离开都可以。",
+      "strokes": [
+        {
+          "radiusMeters": 24,
+          "points": [
+            [
+              -5,
+              -11
+            ],
+            [
+              5,
+              -11
+            ]
+          ]
+        },
+        {
+          "radiusMeters": 24,
+          "points": [
+            [
+              -5,
+              -2
+            ],
+            [
+              5,
+              -2
+            ]
+          ]
+        }
+      ]
+    },
+    "outdoorConnections": {
+      "schema": "ai.native.outdoor_connections.v1",
+      "authoringId": "a690b037-7610-101d-992c-97edb9e52b5e",
+      "terrainPortals": [
+        {
+          "id": "outer-approach",
+          "kind": "terrain_threshold",
+          "roomId": "r-arrival",
+          "edgeIndex": 2,
+          "at": 0.5,
+          "width": 3.6,
+          "roadId": "arrival-road",
+          "padId": "outer-approach-pad"
+        }
+      ],
+      "terrainRoads": [
+        {
+          "id": "arrival-road",
+          "terrainPortalId": "outer-approach",
+          "widthMeters": 3,
+          "polyline": [
+            [
+              -12,
+              -25
+            ],
+            [
+              -12,
+              -20
+            ],
+            [
+              -6,
+              -16.5
+            ],
+            [
+              -6,
+              -12
+            ]
+          ]
+        }
+      ],
+      "terrainJunctions": [],
+      "primaryTerrainPortalId": "outer-approach",
+      "targetRoomId": "r-guild"
+    }
+  },
+  "graph": {
+    "schema": "ai.native.room_sketch_design_graph.v0.1",
+    "source": {
+      "schema": "ai.native.room_sketch.v0.6",
+      "documentId": "isekai-greenfall-study-v1-market-edge",
+      "revision": 0,
+      "kind": "structured_room_canvas"
+    },
+    "spaces": [
+      {
+        "id": "r-arrival",
+        "name": "南侧抵达街",
+        "purpose": "从世界地图自然落地，回头就能离开，不自动触发任务。",
+        "environment": "outdoor",
+        "sketchBounds": {
+          "x": -12,
+          "y": 0,
+          "width": 12,
+          "depth": 12
+        },
+        "intentOwner": "developer"
+      },
+      {
+        "id": "r-square",
+        "name": "井边广场",
+        "purpose": "绕井向摊位或看板，留出同行者通过和相机观察的空间。",
+        "environment": "outdoor",
+        "sketchBounds": {
+          "x": -9,
+          "y": -12,
+          "width": 16,
+          "depth": 12
+        },
+        "intentOwner": "developer"
+      },
+      {
+        "id": "r-guild",
+        "name": "行会接待厅",
+        "purpose": "玩家自己决定是否了解工作，接待员、看板和商人不是同一个交互。",
+        "environment": "indoor",
+        "sketchBounds": {
+          "x": 7,
+          "y": -8,
+          "width": 12,
+          "depth": 10
+        },
+        "intentOwner": "developer"
+      },
+      {
+        "id": "r-tavern",
+        "name": "西巷酒馆",
+        "purpose": "听道路消息，再决定出镇方向；这里不冒充恢复长椅。",
+        "environment": "indoor",
+        "sketchBounds": {
+          "x": -19,
+          "y": -11,
+          "width": 10,
+          "depth": 9
+        },
+        "intentOwner": "developer"
+      }
+    ],
+    "portals": [
+      {
+        "id": "d-arrival-square",
+        "roomId": "r-arrival",
+        "otherRoomId": "r-square",
+        "side": "north",
+        "at": 0.625,
+        "width": 4
+      },
+      {
+        "id": "d-square-guild",
+        "roomId": "r-square",
+        "otherRoomId": "r-guild",
+        "side": "east",
+        "at": 0.6666666666666666,
+        "width": 2.8
+      },
+      {
+        "id": "d-square-tavern",
+        "roomId": "r-square",
+        "otherRoomId": "r-tavern",
+        "side": "west",
+        "at": 0.4583333333333333,
+        "width": 2.4
+      }
+    ],
+    "levels": [
+      {
+        "id": "l-ground",
+        "name": "草案相对地面",
+        "elevationMeters": 0
+      }
+    ],
+    "verticalConnections": [],
+    "floorVoids": [],
+    "spaceLevels": [
+      {
+        "roomId": "r-arrival",
+        "levelId": "l-ground"
+      },
+      {
+        "roomId": "r-square",
+        "levelId": "l-ground"
+      },
+      {
+        "roomId": "r-guild",
+        "levelId": "l-ground"
+      },
+      {
+        "roomId": "r-tavern",
+        "levelId": "l-ground"
+      }
+    ],
+    "nativeCompilationStatus": "vertical_runtime_lowering_pending",
+    "startRoomId": "r-arrival",
+    "goalRoomId": "r-guild",
+    "findings": [],
+    "routeTestGoalStatus": "specified_not_runtime_verified",
+    "interpretation": {
+      "policyId": "same_level_only_v0.5",
+      "sourceRevision": 0,
+      "requiresAcceptance": false,
+      "canApply": false,
+      "changes": [],
+      "proposedSpaces": [
+        {
+          "id": "r-arrival",
+          "name": "南侧抵达街",
+          "purpose": "从世界地图自然落地，回头就能离开，不自动触发任务。",
+          "x": -12,
+          "y": 0,
+          "w": 12,
+          "h": 12,
+          "levelId": "l-ground",
+          "environment": "outdoor"
+        },
+        {
+          "id": "r-square",
+          "name": "井边广场",
+          "purpose": "绕井向摊位或看板，留出同行者通过和相机观察的空间。",
+          "x": -9,
+          "y": -12,
+          "w": 16,
+          "h": 12,
+          "levelId": "l-ground",
+          "environment": "outdoor"
+        },
+        {
+          "id": "r-guild",
+          "name": "行会接待厅",
+          "purpose": "玩家自己决定是否了解工作，接待员、看板和商人不是同一个交互。",
+          "x": 7,
+          "y": -8,
+          "w": 12,
+          "h": 10,
+          "levelId": "l-ground",
+          "environment": "indoor"
+        },
+        {
+          "id": "r-tavern",
+          "name": "西巷酒馆",
+          "purpose": "听道路消息，再决定出镇方向；这里不冒充恢复长椅。",
+          "x": -19,
+          "y": -11,
+          "w": 10,
+          "h": 9,
+          "levelId": "l-ground",
+          "environment": "indoor"
+        }
+      ],
+      "proposedPortals": [
+        {
+          "id": "d-arrival-square",
+          "roomId": "r-arrival",
+          "otherRoomId": "r-square",
+          "side": "north",
+          "at": 0.625,
+          "width": 4
+        },
+        {
+          "id": "d-square-guild",
+          "roomId": "r-square",
+          "otherRoomId": "r-guild",
+          "side": "east",
+          "at": 0.6666666666666666,
+          "width": 2.8
+        },
+        {
+          "id": "d-square-tavern",
+          "roomId": "r-square",
+          "otherRoomId": "r-tavern",
+          "side": "west",
+          "at": 0.4583333333333333,
+          "width": 2.4
+        }
+      ]
+    },
+    "doorMergeProposal": {
+      "requiresAcceptance": false,
+      "groups": []
+    },
+    "status": "authoring_ready_pending_native",
+    "runtimeVerified": false,
+    "actorPlaytestAuthorized": false
+  },
+  "constructionPlan": null,
+  "roomThemeRequest": {
+    "schema": "ai.native.room_theme_request.v0.2",
+    "status": "authoring_input_only",
+    "source": {
+      "mapId": "isekai-greenfall-study-v1-market-edge",
+      "units": "meters",
+      "coordinateConvention": "sketch_x_right_y_down_to_world_x_right_z_negative",
+      "rooms": [
+        {
+          "roomId": "r-arrival",
+          "name": "南侧抵达街",
+          "levelId": "l-ground",
+          "environment": "outdoor",
+          "promptUnits": [
+            {
+              "id": "r-arrival/purpose",
+              "text": "从世界地图自然落地，回头就能离开，不自动触发任务。"
+            }
+          ],
+          "outline": [
+            [
+              -12,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              12
+            ],
+            [
+              -12,
+              12
+            ]
+          ],
+          "grossAreaM2": 144,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-arrival-square"
+          ]
+        },
+        {
+          "roomId": "r-square",
+          "name": "井边广场",
+          "levelId": "l-ground",
+          "environment": "outdoor",
+          "promptUnits": [
+            {
+              "id": "r-square/purpose",
+              "text": "绕井向摊位或看板，留出同行者通过和相机观察的空间。"
+            }
+          ],
+          "outline": [
+            [
+              -9,
+              -12
+            ],
+            [
+              7,
+              -12
+            ],
+            [
+              7,
+              0
+            ],
+            [
+              -9,
+              0
+            ]
+          ],
+          "grossAreaM2": 192,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-arrival-square",
+            "d-square-guild",
+            "d-square-tavern"
+          ]
+        },
+        {
+          "roomId": "r-guild",
+          "name": "行会接待厅",
+          "levelId": "l-ground",
+          "environment": "indoor",
+          "promptUnits": [
+            {
+              "id": "r-guild/purpose",
+              "text": "玩家自己决定是否了解工作，接待员、看板和商人不是同一个交互。"
+            }
+          ],
+          "outline": [
+            [
+              7,
+              -8
+            ],
+            [
+              19,
+              -8
+            ],
+            [
+              19,
+              2
+            ],
+            [
+              7,
+              2
+            ]
+          ],
+          "grossAreaM2": 120,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-square-guild"
+          ]
+        },
+        {
+          "roomId": "r-tavern",
+          "name": "西巷酒馆",
+          "levelId": "l-ground",
+          "environment": "indoor",
+          "promptUnits": [
+            {
+              "id": "r-tavern/purpose",
+              "text": "听道路消息，再决定出镇方向；这里不冒充恢复长椅。"
+            }
+          ],
+          "outline": [
+            [
+              -19,
+              -11
+            ],
+            [
+              -9,
+              -11
+            ],
+            [
+              -9,
+              -2
+            ],
+            [
+              -19,
+              -2
+            ]
+          ],
+          "grossAreaM2": 90,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-square-tavern"
+          ]
+        }
+      ],
+      "doors": [
+        {
+          "id": "d-arrival-square",
+          "roomId": "r-arrival",
+          "otherRoomId": "r-square",
+          "side": "north",
+          "at": 0.625,
+          "width": 4
+        },
+        {
+          "id": "d-square-guild",
+          "roomId": "r-square",
+          "otherRoomId": "r-guild",
+          "side": "east",
+          "at": 0.6666666666666666,
+          "width": 2.8
+        },
+        {
+          "id": "d-square-tavern",
+          "roomId": "r-square",
+          "otherRoomId": "r-tavern",
+          "side": "west",
+          "at": 0.4583333333333333,
+          "width": 2.4
+        }
+      ],
+      "levels": [
+        {
+          "id": "l-ground",
+          "name": "草案相对地面",
+          "elevationMeters": 0
+        }
+      ],
+      "verticalConnections": [],
+      "floorVoids": [],
+      "startRoomId": "r-arrival",
+      "goalRoomId": "r-guild"
+    },
+    "roomsWithPrompt": 4,
+    "missingPromptRoomIds": [],
+    "activityIntent": {
+      "schema": "ai.native.purpose_outcome_intent.v1",
+      "status": "not_requested",
+      "mapId": "isekai-greenfall-study-v1-market-edge",
+      "sourceRevision": 0,
+      "intent": null,
+      "findings": [],
+      "runtimeVerified": false,
+      "actorPlaytestAuthorized": false
+    },
+    "areaMeaning": "gross_outline_not_usable_area",
+    "derivedDataPolicy": "recompute_from_sketch_on_import",
+    "designGenerated": false,
+    "runtimeVerified": false,
+    "actorPlaytestAuthorized": false
+  },
+  "derivedDataPolicy": "recompute_from_sketch_on_import",
+  "runtimeVerified": false,
+  "actorPlaytestAuthorized": false
+}

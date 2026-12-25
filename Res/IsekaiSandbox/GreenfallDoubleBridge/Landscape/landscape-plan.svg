@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="332 -151 327 321" role="img" aria-labelledby="title desc">
+  <title id="title">Greenfall basin and physical rim — design geometry, not a game capture</title>
+  <desc id="desc">Exact world XZ metres. Blue is preserved fishing water, red is the real stone and rock rim, green is the protected town, and the whole gray rectangle is the actual unified native ground.</desc>
+  <rect x="332" y="-151" width="327" height="321" fill="#263c34"/>
+  <rect x="349.5" y="-136.5" width="288" height="288" fill="#879286" stroke="#d7dcca" stroke-width=".65" stroke-dasharray="1.5 1.5"/>
+  <polygon fill="#a3a57a" stroke="#93452c" stroke-width="2.25" stroke-linejoin="round" points="365,78 352.4,67 352.4,23 357,9 357,-41 367,-93 387,-121.2 424,-121.8 463,-121.2 502,-121.7 544,-121.2 587,-121.3 591,-98 587,-75 589,-45 589,-5 588,35 588,63 566,83 539,91 485,92 431,90 391,82"/>
+  <rect x="392" y="-117" width="190" height="174" fill="#b9c489" stroke="#445938" stroke-width=".5" stroke-dasharray="2 1.3"/>
+  <rect x="355.5" y="31.5" width="33" height="24" fill="#63899a" fill-opacity=".86" stroke="#3e6981" stroke-width=".75"/>
+  <path d="M451 -113 455 -86 458 -65 453 -43 450 -24 446 -12 440 3 443 30 450 51" fill="none" stroke="#6a91a5" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M517 37 517 19 513 6 509 -5 503 -15 501 -26 501 -40" fill="none" stroke="#e4d2aa" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M503 -15 480 -14 462 -13 436 -13 432 -13 424 -18 420 -26 420 -41 428 -51 445 -59 471 -59" fill="none" stroke="#e4d2aa" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="436" y1="-13" x2="462" y2="-13" stroke="#9e7644" stroke-width="4.8"/><line x1="445" y1="-59" x2="471" y2="-59" stroke="#9e7644" stroke-width="3.2"/>
+  <g fill="#49594c" stroke="#faf0cc" stroke-width=".55">
+    <circle cx="517" cy="37" r="2.25"/><circle cx="503" cy="-15" r="2.25"/><circle cx="501" cy="-40" r="2.25"/><circle cx="471" cy="-59" r="2.25"/>
+  </g>
+  <g font-family="sans-serif" font-size="4.25" fill="#e9edde">
+    <text x="354" y="-141">GREENFALL · NATIVE GROUND AND PHYSICAL RIM · XZ metres</text>
+    <text fill="#263c34" x="521" y="38.5">South gate</text><text fill="#263c34" x="509" y="-14.2">Market</text>
+    <text fill="#263c34" x="506" y="-39">Guild</text><text fill="#263c34" x="475" y="-58">Timber bridge</text>
+    <text x="357" y="43">Historic lake</text><text x="357" y="48.8">preserved</text>
+    <text fill="#394943" x="610" y="-55">Native ground</text><text fill="#394943" x="610" y="-49">continues</text><text fill="#394943" x="610" y="-43">past the wall</text>
+    <text x="353" y="162">Structure plan only. Outer visual landform continues another 460 m beyond the native rectangle.</text>
+    <path d="M603 121 h25 m-25 -1.3v2.6 m25 -2.6v2.6" stroke="#2d463a" stroke-width="1"/><text x="606" y="118" fill="#2d463a">25 m</text>
+    <path d="M627 -116 v-14 l-1.2 2.4 m1.2 -2.4l1.2 2.4" stroke="#2d463a" stroke-width=".7" fill="none"/><text x="624.7" y="-132" fill="#2d463a">N</text>
+  </g>
+</svg>

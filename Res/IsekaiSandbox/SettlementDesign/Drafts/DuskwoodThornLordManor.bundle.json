@@ -1,0 +1,596 @@
+{
+  "schema": "ai.native.room_sketch_bundle.v0.1",
+  "sketch": {
+    "schema": "ai.native.room_sketch.v0.6",
+    "id": "isekai-duskwood-study-v1-hearth-watch",
+    "title": "暮林荆棘领主庄 · 林火会合",
+    "revision": 0,
+    "units": "meters",
+    "history": [],
+    "levels": [
+      {
+        "id": "l-ground",
+        "name": "草案相对地面",
+        "elevationMeters": 0.3
+      }
+    ],
+    "rooms": [
+      {
+        "id": "r-lantern",
+        "name": "灯根门庭",
+        "purpose": "一道门廊指回林路；不把每一根灯柱都变成交互。",
+        "x": -2,
+        "y": 6,
+        "w": 10,
+        "h": 12,
+        "levelId": "l-ground",
+        "environment": "outdoor"
+      },
+      {
+        "id": "r-hearth",
+        "name": "火塘空地",
+        "purpose": "以火塘为会合地，选择处理巡守事务或查看菌料。",
+        "x": -2,
+        "y": -8,
+        "w": 14,
+        "h": 14,
+        "levelId": "l-ground",
+        "environment": "outdoor"
+      },
+      {
+        "id": "r-pantry",
+        "name": "菌香酵房",
+        "purpose": "月冠孢子在这里转成护林香，陈列已存料与成品。",
+        "x": -12,
+        "y": -2,
+        "w": 10,
+        "h": 8,
+        "levelId": "l-ground",
+        "environment": "indoor"
+      },
+      {
+        "id": "r-hall",
+        "name": "庄园议事间",
+        "purpose": "接洽林务巡守，庄台与火塘分开。",
+        "x": -2,
+        "y": -18,
+        "w": 12,
+        "h": 10,
+        "levelId": "l-ground",
+        "environment": "indoor"
+      }
+    ],
+    "doors": [
+      {
+        "id": "d-lantern-hearth",
+        "roomId": "r-lantern",
+        "otherRoomId": "r-hearth",
+        "side": "north",
+        "at": 0.5,
+        "width": 3
+      },
+      {
+        "id": "d-hearth-pantry",
+        "roomId": "r-hearth",
+        "otherRoomId": "r-pantry",
+        "side": "west",
+        "at": 0.7142857142857143,
+        "width": 2.2
+      },
+      {
+        "id": "d-hearth-hall",
+        "roomId": "r-hearth",
+        "otherRoomId": "r-hall",
+        "side": "north",
+        "at": 0.42857142857142855,
+        "width": 2.8
+      }
+    ],
+    "startRoomId": "r-lantern",
+    "goalRoomId": "r-pantry",
+    "verticalConnections": [],
+    "floorVoids": [],
+    "outdoorRegion": {
+      "schema": "ai.native.outdoor_region.v1",
+      "id": "isekai-duskwood-study-v1-hearth-watch-exterior",
+      "revision": 0,
+      "name": "火塘集会地",
+      "prompt": "由门识火，由火辨庄。火塘是约人出林的地方；林务与菌香生产各有专处，不复制人类城镇的石铺市场。",
+      "strokes": [
+        {
+          "radiusMeters": 22,
+          "points": [
+            [
+              0,
+              -19
+            ]
+          ]
+        },
+        {
+          "radiusMeters": 22,
+          "points": [
+            [
+              0,
+              -6.5
+            ]
+          ]
+        },
+        {
+          "radiusMeters": 22,
+          "points": [
+            [
+              0,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    "outdoorConnections": {
+      "schema": "ai.native.outdoor_connections.v1",
+      "authoringId": "7512edfb-5887-ecbd-c17b-8f15806ee312",
+      "terrainPortals": [
+        {
+          "id": "outer-approach",
+          "kind": "terrain_threshold",
+          "roomId": "r-lantern",
+          "edgeIndex": 2,
+          "at": 0.5,
+          "width": 3.6,
+          "roadId": "arrival-road",
+          "padId": "outer-approach-pad"
+        }
+      ],
+      "terrainRoads": [
+        {
+          "id": "arrival-road",
+          "terrainPortalId": "outer-approach",
+          "widthMeters": 3,
+          "polyline": [
+            [
+              9,
+              -31
+            ],
+            [
+              9,
+              -26
+            ],
+            [
+              3,
+              -22.5
+            ],
+            [
+              3,
+              -18
+            ]
+          ]
+        }
+      ],
+      "terrainJunctions": [],
+      "primaryTerrainPortalId": "outer-approach",
+      "targetRoomId": "r-pantry"
+    }
+  },
+  "graph": {
+    "schema": "ai.native.room_sketch_design_graph.v0.1",
+    "source": {
+      "schema": "ai.native.room_sketch.v0.6",
+      "documentId": "isekai-duskwood-study-v1-hearth-watch",
+      "revision": 0,
+      "kind": "structured_room_canvas"
+    },
+    "spaces": [
+      {
+        "id": "r-lantern",
+        "name": "灯根门庭",
+        "purpose": "一道门廊指回林路；不把每一根灯柱都变成交互。",
+        "environment": "outdoor",
+        "sketchBounds": {
+          "x": -2,
+          "y": 6,
+          "width": 10,
+          "depth": 12
+        },
+        "intentOwner": "developer"
+      },
+      {
+        "id": "r-hearth",
+        "name": "火塘空地",
+        "purpose": "以火塘为会合地，选择处理巡守事务或查看菌料。",
+        "environment": "outdoor",
+        "sketchBounds": {
+          "x": -2,
+          "y": -8,
+          "width": 14,
+          "depth": 14
+        },
+        "intentOwner": "developer"
+      },
+      {
+        "id": "r-pantry",
+        "name": "菌香酵房",
+        "purpose": "月冠孢子在这里转成护林香，陈列已存料与成品。",
+        "environment": "indoor",
+        "sketchBounds": {
+          "x": -12,
+          "y": -2,
+          "width": 10,
+          "depth": 8
+        },
+        "intentOwner": "developer"
+      },
+      {
+        "id": "r-hall",
+        "name": "庄园议事间",
+        "purpose": "接洽林务巡守，庄台与火塘分开。",
+        "environment": "indoor",
+        "sketchBounds": {
+          "x": -2,
+          "y": -18,
+          "width": 12,
+          "depth": 10
+        },
+        "intentOwner": "developer"
+      }
+    ],
+    "portals": [
+      {
+        "id": "d-lantern-hearth",
+        "roomId": "r-lantern",
+        "otherRoomId": "r-hearth",
+        "side": "north",
+        "at": 0.5,
+        "width": 3
+      },
+      {
+        "id": "d-hearth-pantry",
+        "roomId": "r-hearth",
+        "otherRoomId": "r-pantry",
+        "side": "west",
+        "at": 0.7142857142857143,
+        "width": 2.2
+      },
+      {
+        "id": "d-hearth-hall",
+        "roomId": "r-hearth",
+        "otherRoomId": "r-hall",
+        "side": "north",
+        "at": 0.42857142857142855,
+        "width": 2.8
+      }
+    ],
+    "levels": [
+      {
+        "id": "l-ground",
+        "name": "草案相对地面",
+        "elevationMeters": 0.3
+      }
+    ],
+    "verticalConnections": [],
+    "floorVoids": [],
+    "spaceLevels": [
+      {
+        "roomId": "r-lantern",
+        "levelId": "l-ground"
+      },
+      {
+        "roomId": "r-hearth",
+        "levelId": "l-ground"
+      },
+      {
+        "roomId": "r-pantry",
+        "levelId": "l-ground"
+      },
+      {
+        "roomId": "r-hall",
+        "levelId": "l-ground"
+      }
+    ],
+    "nativeCompilationStatus": "vertical_runtime_lowering_pending",
+    "startRoomId": "r-lantern",
+    "goalRoomId": "r-pantry",
+    "findings": [],
+    "routeTestGoalStatus": "specified_not_runtime_verified",
+    "interpretation": {
+      "policyId": "same_level_only_v0.5",
+      "sourceRevision": 0,
+      "requiresAcceptance": false,
+      "canApply": false,
+      "changes": [],
+      "proposedSpaces": [
+        {
+          "id": "r-lantern",
+          "name": "灯根门庭",
+          "purpose": "一道门廊指回林路；不把每一根灯柱都变成交互。",
+          "x": -2,
+          "y": 6,
+          "w": 10,
+          "h": 12,
+          "levelId": "l-ground",
+          "environment": "outdoor"
+        },
+        {
+          "id": "r-hearth",
+          "name": "火塘空地",
+          "purpose": "以火塘为会合地，选择处理巡守事务或查看菌料。",
+          "x": -2,
+          "y": -8,
+          "w": 14,
+          "h": 14,
+          "levelId": "l-ground",
+          "environment": "outdoor"
+        },
+        {
+          "id": "r-pantry",
+          "name": "菌香酵房",
+          "purpose": "月冠孢子在这里转成护林香，陈列已存料与成品。",
+          "x": -12,
+          "y": -2,
+          "w": 10,
+          "h": 8,
+          "levelId": "l-ground",
+          "environment": "indoor"
+        },
+        {
+          "id": "r-hall",
+          "name": "庄园议事间",
+          "purpose": "接洽林务巡守，庄台与火塘分开。",
+          "x": -2,
+          "y": -18,
+          "w": 12,
+          "h": 10,
+          "levelId": "l-ground",
+          "environment": "indoor"
+        }
+      ],
+      "proposedPortals": [
+        {
+          "id": "d-lantern-hearth",
+          "roomId": "r-lantern",
+          "otherRoomId": "r-hearth",
+          "side": "north",
+          "at": 0.5,
+          "width": 3
+        },
+        {
+          "id": "d-hearth-pantry",
+          "roomId": "r-hearth",
+          "otherRoomId": "r-pantry",
+          "side": "west",
+          "at": 0.7142857142857143,
+          "width": 2.2
+        },
+        {
+          "id": "d-hearth-hall",
+          "roomId": "r-hearth",
+          "otherRoomId": "r-hall",
+          "side": "north",
+          "at": 0.42857142857142855,
+          "width": 2.8
+        }
+      ]
+    },
+    "doorMergeProposal": {
+      "requiresAcceptance": false,
+      "groups": []
+    },
+    "status": "authoring_ready_pending_native",
+    "runtimeVerified": false,
+    "actorPlaytestAuthorized": false
+  },
+  "constructionPlan": null,
+  "roomThemeRequest": {
+    "schema": "ai.native.room_theme_request.v0.2",
+    "status": "authoring_input_only",
+    "source": {
+      "mapId": "isekai-duskwood-study-v1-hearth-watch",
+      "units": "meters",
+      "coordinateConvention": "sketch_x_right_y_down_to_world_x_right_z_negative",
+      "rooms": [
+        {
+          "roomId": "r-lantern",
+          "name": "灯根门庭",
+          "levelId": "l-ground",
+          "environment": "outdoor",
+          "promptUnits": [
+            {
+              "id": "r-lantern/purpose",
+              "text": "一道门廊指回林路；不把每一根灯柱都变成交互。"
+            }
+          ],
+          "outline": [
+            [
+              -2,
+              6
+            ],
+            [
+              8,
+              6
+            ],
+            [
+              8,
+              18
+            ],
+            [
+              -2,
+              18
+            ]
+          ],
+          "grossAreaM2": 120,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-lantern-hearth"
+          ]
+        },
+        {
+          "roomId": "r-hearth",
+          "name": "火塘空地",
+          "levelId": "l-ground",
+          "environment": "outdoor",
+          "promptUnits": [
+            {
+              "id": "r-hearth/purpose",
+              "text": "以火塘为会合地，选择处理巡守事务或查看菌料。"
+            }
+          ],
+          "outline": [
+            [
+              -2,
+              -8
+            ],
+            [
+              12,
+              -8
+            ],
+            [
+              12,
+              6
+            ],
+            [
+              -2,
+              6
+            ]
+          ],
+          "grossAreaM2": 196,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-lantern-hearth",
+            "d-hearth-pantry",
+            "d-hearth-hall"
+          ]
+        },
+        {
+          "roomId": "r-pantry",
+          "name": "菌香酵房",
+          "levelId": "l-ground",
+          "environment": "indoor",
+          "promptUnits": [
+            {
+              "id": "r-pantry/purpose",
+              "text": "月冠孢子在这里转成护林香，陈列已存料与成品。"
+            }
+          ],
+          "outline": [
+            [
+              -12,
+              -2
+            ],
+            [
+              -2,
+              -2
+            ],
+            [
+              -2,
+              6
+            ],
+            [
+              -12,
+              6
+            ]
+          ],
+          "grossAreaM2": 80,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-hearth-pantry"
+          ]
+        },
+        {
+          "roomId": "r-hall",
+          "name": "庄园议事间",
+          "levelId": "l-ground",
+          "environment": "indoor",
+          "promptUnits": [
+            {
+              "id": "r-hall/purpose",
+              "text": "接洽林务巡守，庄台与火塘分开。"
+            }
+          ],
+          "outline": [
+            [
+              -2,
+              -18
+            ],
+            [
+              10,
+              -18
+            ],
+            [
+              10,
+              -8
+            ],
+            [
+              -2,
+              -8
+            ]
+          ],
+          "grossAreaM2": 120,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-hearth-hall"
+          ]
+        }
+      ],
+      "doors": [
+        {
+          "id": "d-lantern-hearth",
+          "roomId": "r-lantern",
+          "otherRoomId": "r-hearth",
+          "side": "north",
+          "at": 0.5,
+          "width": 3
+        },
+        {
+          "id": "d-hearth-pantry",
+          "roomId": "r-hearth",
+          "otherRoomId": "r-pantry",
+          "side": "west",
+          "at": 0.7142857142857143,
+          "width": 2.2
+        },
+        {
+          "id": "d-hearth-hall",
+          "roomId": "r-hearth",
+          "otherRoomId": "r-hall",
+          "side": "north",
+          "at": 0.42857142857142855,
+          "width": 2.8
+        }
+      ],
+      "levels": [
+        {
+          "id": "l-ground",
+          "name": "草案相对地面",
+          "elevationMeters": 0.3
+        }
+      ],
+      "verticalConnections": [],
+      "floorVoids": [],
+      "startRoomId": "r-lantern",
+      "goalRoomId": "r-pantry"
+    },
+    "roomsWithPrompt": 4,
+    "missingPromptRoomIds": [],
+    "activityIntent": {
+      "schema": "ai.native.purpose_outcome_intent.v1",
+      "status": "not_requested",
+      "mapId": "isekai-duskwood-study-v1-hearth-watch",
+      "sourceRevision": 0,
+      "intent": null,
+      "findings": [],
+      "runtimeVerified": false,
+      "actorPlaytestAuthorized": false
+    },
+    "areaMeaning": "gross_outline_not_usable_area",
+    "derivedDataPolicy": "recompute_from_sketch_on_import",
+    "designGenerated": false,
+    "runtimeVerified": false,
+    "actorPlaytestAuthorized": false
+  },
+  "derivedDataPolicy": "recompute_from_sketch_on_import",
+  "runtimeVerified": false,
+  "actorPlaytestAuthorized": false
+}

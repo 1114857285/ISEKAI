@@ -1,0 +1,119 @@
+system isekai_slash_pack_fire
+duration 0.38
+
+emitter readable_base_fire_graph_base
+renderer TextureAtlas
+blend Alpha
+texture Res/Effects/slash/texture/T_Fire_M_BW.PNG
+atlas 1 1 0
+burst 2
+duration 0.08
+lifetime 0.18 0.42
+velocity 0.16 0.82
+velocityCone 58
+gravity 0.08
+drag 1.8
+size 0.018 0.004
+aspect 1.10
+angularVelocity 0.28
+emissive 6.8
+bloom 1.78
+curlNoise 1.22 3.2
+vortex 1.8 0.52
+jitter 0.11 0.07 0.11
+colorOverLife 0.0 1.0 1.0 0.82 0.94 0.22 1.0 0.34 0.045 0.80 1.0 0.22 0.02 0.004 0.0
+sizeOverLife 0.0 0.014 0.20 0.050 0.58 0.032 1.0 0.004
+end
+
+emitter fire_edge_thread
+renderer Ribbon
+blend Additive
+burst 1
+duration 0.06
+lifetime 0.10 0.22
+velocity 0.30 1.10
+velocityCone 24
+gravity -0.16
+drag 4.5
+size 0.004 0.0
+emissive 6.4
+bloom 1.68
+ribbonSegments 10
+ribbonLength 0.88
+ribbonTaper 0.995
+ribbonArc 0.36
+ribbonNoise 0.28
+ribbonUvScale 2.6
+jitter 0.08 0.05 0.08
+colorOverLife 0.0 1.0 1.0 0.82 1.0 0.20 1.0 0.36 0.045 0.86 1.0 0.20 0.02 0.004 0.0
+sizeOverLife 0.0 0.003 0.22 0.007 1.0 0.0
+end
+
+emitter fire_edge_licks
+renderer TextureAtlas
+blend Additive
+texture Res/Effects/slash/texture/T_Fire_M_BW.PNG
+atlas 1 1 0
+burst 3
+duration 0.07
+lifetime 0.16 0.40
+velocity 0.25 1.20
+velocityCone 52
+gravity 0.12
+drag 1.6
+size 0.014 0.0
+aspect 0.70
+angularVelocity 0.34
+emissive 5.8
+bloom 1.55
+curlNoise 1.18 3.4
+vortex 1.6 0.46
+jitter 0.11 0.06 0.11
+colorOverLife 0.0 1.0 0.94 0.62 0.92 0.24 1.0 0.38 0.055 0.82 1.0 0.28 0.02 0.003 0.0
+sizeOverLife 0.0 0.006 0.20 0.018 0.58 0.012 1.0 0.0
+end
+
+emitter fire_edge_embers
+renderer Spark
+blend Additive
+texture Res/Effects/slash/texture/T_Spark_M.PNG
+atlas 1 1 0
+burst 4
+duration 0.08
+lifetime 0.18 0.46
+velocity 0.55 2.8
+velocityCone 74
+gravity -2.2
+drag 1.9
+size 0.008 0.0
+aspect 6.2
+emissive 4.5
+bloom 1.30
+curlNoise 0.82 4.2
+jitter 0.13 0.08 0.13
+colorOverLife 0.0 1.0 0.66 0.12 0.94 0.34 0.84 0.18 0.025 0.66 1.0 0.18 0.008 0.0 0.0
+sizeOverLife 0.0 0.007 0.30 0.010 1.0 0.0
+end
+
+emitter fire_edge_soot
+renderer Smoke
+blend Alpha
+texture Res/Effects/slash/texture/T_SmokeCircle_00_512pix.PNG
+noiseTexture Res/Effects/slash/texture/T_microNoiseTiled_06.PNG
+atlas 1 1 0
+burst 1
+duration 0.08
+lifetime 0.28 0.58
+velocity 0.12 0.65
+velocityCone 70
+gravity 0.05
+drag 1.35
+size 0.026 0.14
+aspect 0.90
+emissive 0.05
+bloom 0.05
+curlNoise 1.30 2.4
+jitter 0.10 0.06 0.10
+colorOverLife 0.0 0.30 0.12 0.055 0.22 0.44 0.10 0.065 0.048 0.16 1.0 0.03 0.022 0.018 0.0
+sizeOverLife 0.0 0.020 0.38 0.07 1.0 0.15
+end

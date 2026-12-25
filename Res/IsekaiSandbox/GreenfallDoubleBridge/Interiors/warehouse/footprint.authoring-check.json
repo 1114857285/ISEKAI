@@ -1,0 +1,19 @@
+{
+  "buildingId": "warehouse",
+  "status": "static_interior_projection_only",
+  "gridMeters": 0.12,
+  "clearanceRadius": 0.375,
+  "notes": "Orthogonal box projection and 0.12m sample grid. Door approach origin already inside. No native contacts, real door motion, terrain, Controller, scene, graphics or gameplay asserted.",
+  "interiorDoorSeedWorldXZ": [
+    472,
+    -32.72
+  ],
+  "samples": 5011,
+  "results": [
+    {
+      "id": "Isekai.Greenfall.Relief.Interact.Granary",
+      "nearestSupportedWalkCostMeters": 7.8,
+      "status": "candidate_reachable"
+    }
+  ]
+}

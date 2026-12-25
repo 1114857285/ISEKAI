@@ -1,0 +1,35 @@
+system isekai_pair_arrow_contact
+duration 0.14
+
+emitter hard_arrow_contact
+renderer SoftDisc
+blend Additive
+burst 1
+duration 0.020
+lifetime 0.072 0.094
+velocity 0.0 0.0
+emissive 2.1
+bloom 0.52
+softness 0.43
+colorOverLife 0.0 0.88 0.96 1.0 0.85 0.33 0.62 0.80 1.0 0.45 1.0 0.28 0.48 0.83 0.0
+sizeOverLife 0.0 0.022 0.27 0.036 1.0 0.048
+end
+
+emitter return_on_arrow_line
+renderer Spark
+blend Additive
+texture Res/Effects/slash/texture/T_Spark_M.PNG
+atlas 1 1 0
+burst 4
+duration 0.020
+lifetime 0.068 0.13
+velocity 2.25 3.45
+velocityCone 13
+gravity -0.6
+drag 5.8
+aspect 10.0
+emissive 2.1
+bloom 0.54
+colorOverLife 0.0 0.83 0.95 1.0 0.91 0.31 0.48 0.72 1.0 0.59 1.0 0.32 0.46 0.81 0.0
+sizeOverLife 0.0 0.008 0.22 0.010 1.0 0.0
+end

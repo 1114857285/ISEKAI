@@ -1,0 +1,4 @@
+#define TERRAIN_AUTHORED_PBR 1
+#define TERRAIN_STOCHASTIC_PASTURE 1
+#define SHADOW_RECEIVER_GATHER_SOFT 1
+#include "terrain_ps.hlsl"

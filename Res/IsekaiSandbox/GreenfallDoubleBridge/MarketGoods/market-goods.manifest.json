@@ -1,0 +1,113 @@
+{
+  "scope": "unbound editable asset; no game runtime, interaction, collision or placement evidence",
+  "units": "1 metre per unit, Y up; floor pivot at 0,0,0; open-view side +Z; sequence toward +X",
+  "asset": "double-bridge-market-goods.glb",
+  "maximumAuthorEnvelopeMeters": [
+    1.84,
+    0.69,
+    0.78
+  ],
+  "sizing": "portable vessels; all sizes are Isekai design except the documented scale reference",
+  "parts": {
+    "intake_willow_basket": {
+      "minMeters": [
+        -0.885,
+        0.0,
+        -0.16095762683581954
+      ],
+      "maxMeters": [
+        -0.317,
+        0.5670000000000001,
+        0.30895762683581945
+      ]
+    },
+    "loose_goods_crate": {
+      "minMeters": [
+        -0.28900000000000003,
+        0,
+        -0.256
+      ],
+      "maxMeters": [
+        0.257,
+        0.357,
+        0.182
+      ]
+    },
+    "weighed_and_tied_dispatch": {
+      "minMeters": [
+        0.27699999999999997,
+        0,
+        -0.194
+      ],
+      "maxMeters": [
+        0.919,
+        0.494,
+        0.183
+      ]
+    }
+  },
+  "stats": {
+    "sha256": "2545c818caea2e9a8f4e1a49c3379c57f5b9bf120cc12de89070b8d50ea36cb6",
+    "min": [
+      -0.8849999904632568,
+      0.0,
+      -0.25600001215934753
+    ],
+    "max": [
+      0.9190000295639038,
+      0.5669999718666077,
+      0.30895763635635376
+    ],
+    "triangles": 1786,
+    "primitives": 5,
+    "bytes": 255256,
+    "embeddedBaseColorTextures": 5
+  },
+  "materials": {
+    "willow": {
+      "triangles": 564,
+      "uniqueVertexAttributeTuples": 1039,
+      "roughness": 0.88,
+      "metallic": 0.0,
+      "baseColor": "embedded 256x256 original repeat sRGB PNG",
+      "minimumTriangleEdgeTexelsPerMeter": 224.487,
+      "maximumEdgeDensityRatio": 1.000331
+    },
+    "dark_oak": {
+      "triangles": 596,
+      "uniqueVertexAttributeTuples": 1090,
+      "roughness": 0.83,
+      "metallic": 0.0,
+      "baseColor": "embedded 256x256 original repeat sRGB PNG",
+      "minimumTriangleEdgeTexelsPerMeter": 186.849,
+      "maximumEdgeDensityRatio": 1.000064
+    },
+    "hemp_linen": {
+      "triangles": 176,
+      "uniqueVertexAttributeTuples": 334,
+      "roughness": 0.94,
+      "metallic": 0.0,
+      "baseColor": "embedded 256x256 original repeat sRGB PNG",
+      "minimumTriangleEdgeTexelsPerMeter": 198.449,
+      "maximumEdgeDensityRatio": 1.000002
+    },
+    "orchard_russet": {
+      "triangles": 208,
+      "uniqueVertexAttributeTuples": 382,
+      "roughness": 0.81,
+      "metallic": 0.0,
+      "baseColor": "embedded 256x256 original repeat sRGB PNG",
+      "minimumTriangleEdgeTexelsPerMeter": 213.29,
+      "maximumEdgeDensityRatio": 1.000203
+    },
+    "orchard_gold": {
+      "triangles": 242,
+      "uniqueVertexAttributeTuples": 462,
+      "roughness": 0.86,
+      "metallic": 0.0,
+      "baseColor": "embedded 256x256 original repeat sRGB PNG",
+      "minimumTriangleEdgeTexelsPerMeter": 208.092,
+      "maximumEdgeDensityRatio": 1.000185
+    }
+  }
+}

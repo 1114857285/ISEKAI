@@ -1,0 +1,157 @@
+system battlefield_elite_cleave
+duration 0.74
+
+emitter readable_base_cleave_blade_needles
+renderer Spark
+blend Alpha
+burst 60
+duration 0.10
+lifetime 0.08 0.30
+velocity 2.8 10.8
+velocityCone 62
+gravity -3.2
+drag 2.4
+size 0.009 0.0
+aspect 14.0
+emissive 7.2
+bloom 1.82
+curlNoise 0.28 6.8
+offset 0.0 0.05 0.28
+jitter 0.48 0.18 0.24
+colorOverLife 0.0 1.0 1.0 1.0 1.0 0.18 0.48 0.88 1.0 0.80 1.0 0.12 0.12 0.42 0.0
+sizeOverLife 0.0 0.008 0.18 0.012 1.0 0.0
+emissiveOverLife 0.0 8.8 0.18 6.4 1.0 0.0
+end
+
+emitter cleave_cross_sparks
+renderer Spark
+blend Additive
+burst 38
+duration 0.14
+lifetime 0.16 0.52
+velocity 1.2 6.4
+velocityCone 88
+gravity -4.4
+drag 1.8
+size 0.008 0.0
+aspect 7.6
+emissive 5.2
+bloom 1.44
+curlNoise 0.72 4.6
+vortex 1.8 1.0
+jitter 0.58 0.22 0.34
+colorOverLife 0.0 0.82 0.96 1.0 1.0 0.30 0.26 0.70 1.0 0.72 1.0 0.08 0.08 0.30 0.0
+sizeOverLife 0.0 0.009 0.28 0.007 1.0 0.0
+end
+
+emitter cleave_ground_fragments
+renderer Spark
+blend Additive
+burst 28
+duration 0.16
+lifetime 0.24 0.72
+velocity 0.7 4.2
+velocityCone 82
+gravity -5.6
+drag 1.35
+size 0.007 0.0
+aspect 4.4
+emissive 4.2
+bloom 1.20
+curlNoise 0.48 3.4
+jitter 0.72 0.08 0.42
+colorOverLife 0.0 0.64 0.86 1.0 0.94 0.36 0.20 0.52 1.0 0.62 1.0 0.06 0.06 0.22 0.0
+sizeOverLife 0.0 0.008 0.34 0.006 1.0 0.0
+end
+
+emitter cleave_broken_edge_echoes
+renderer TextureAtlas
+blend Additive
+texture Res/Effects/vfx_atlas_kenney_4x4.png
+atlas 4 4 13
+burst 10
+duration 0.12
+lifetime 0.12 0.34
+velocity 1.0 4.8
+velocityCone 54
+gravity -1.8
+drag 2.4
+size 0.008 0.0
+aspect 0.38
+angularVelocity -0.34
+emissive 5.8
+bloom 1.54
+curlNoise 0.62 5.4
+offset 0.0 0.06 0.30
+jitter 0.44 0.16 0.26
+colorOverLife 0.0 1.0 1.0 1.0 0.94 0.22 0.40 0.82 1.0 0.74 1.0 0.07 0.10 0.40 0.0
+sizeOverLife 0.0 0.004 0.18 0.012 1.0 0.0
+end
+
+emitter cleave_ground_dust_bursts
+renderer Smoke
+blend Alpha
+texture Res/Effects/slash/texture/T_SmokeCircle_00_512pix.PNG
+noiseTexture Res/Effects/slash/texture/T_Sand_M_00.PNG
+atlas 1 1 0
+burst 8
+duration 0.18
+lifetime 0.30 0.72
+velocity 0.8 4.8
+velocityCone 88
+gravity -0.30
+drag 1.45
+size 0.018 0.10
+aspect 1.20
+emissive 0.0
+bloom 0.03
+curlNoise 0.92 2.8
+jitter 0.54 0.04 0.46
+colorOverLife 0.0 0.48 0.39 0.28 0.38 0.38 0.28 0.21 0.19 0.24 1.0 0.13 0.10 0.075 0.0
+sizeOverLife 0.0 0.018 0.38 0.065 1.0 0.11
+end
+
+emitter cleave_voxel_ground_debris
+renderer MeshProxy
+blend Alpha
+mesh CubeDebris
+burst 12
+duration 0.16
+lifetime 0.38 0.82
+velocity 1.2 4.4
+velocityCone 84
+gravity -14.5
+drag 0.78
+size 0.018 0.004
+meshScale 0.96
+meshSpin 9.0
+meshRandomYaw true
+jitter 0.62 0.035 0.54
+colorOverLife 0.0 0.52 0.38 0.24 1.0 0.44 0.34 0.24 0.16 0.88 1.0 0.15 0.10 0.07 0.0
+sizeOverLife 0.0 0.018 0.62 0.014 1.0 0.004
+end
+
+emitter cleave_fine_arc_filaments
+renderer Ribbon
+blend Additive
+burst 4
+duration 0.09
+lifetime 0.12 0.24
+velocity 0.5 2.0
+velocityCone 34
+gravity -0.5
+drag 4.2
+size 0.0035 0.0
+emissive 6.8
+bloom 1.68
+ribbonSegments 12
+ribbonLength 1.72
+ribbonTaper 0.998
+ribbonArc 0.68
+ribbonNoise 0.24
+ribbonUvScale 2.8
+offset 0.0 0.06 0.26
+jitter 0.18 0.12 0.14
+colorOverLife 0.0 1.0 1.0 1.0 1.0 0.22 0.42 0.84 1.0 0.70 1.0 0.08 0.10 0.34 0.0
+sizeOverLife 0.0 0.003 0.22 0.006 1.0 0.0
+end

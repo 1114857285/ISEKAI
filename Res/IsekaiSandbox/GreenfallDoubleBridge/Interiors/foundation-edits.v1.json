@@ -1,0 +1,2036 @@
+{
+  "schema": "isekai.greenfall.interior_foundation_sculpt.v1",
+  "status": "offline_composition_deltas_not_runtime_verified",
+  "base": {
+    "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownGround/greenfall-double-bridge-town.dxterrain",
+    "sha256": "55b8e1ba2cb94aefed5c992fb3de8b91bf4bc37ef3cc973e6bbb0f0379b50655",
+    "origin": [
+      349.5,
+      -136.5
+    ],
+    "spacing": 1.125,
+    "n": 257
+  },
+  "sampleDiagonal": "00_to_11",
+  "sampleStepMeters": 0.1,
+  "patch": [
+    {
+      "i": 105,
+      "j": 72,
+      "baseHeight": 0.593236,
+      "height": 0.53,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 106,
+      "j": 72,
+      "baseHeight": 0.740342,
+      "height": 0.53,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 107,
+      "j": 72,
+      "baseHeight": 0.795633,
+      "height": 0.53,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 108,
+      "j": 72,
+      "baseHeight": 0.798,
+      "height": 0.53,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 109,
+      "j": 72,
+      "baseHeight": 0.795665,
+      "height": 0.53,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 110,
+      "j": 72,
+      "baseHeight": 0.743584,
+      "height": 0.53,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 111,
+      "j": 72,
+      "baseHeight": 0.61829,
+      "height": 0.53,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 106,
+      "j": 73,
+      "baseHeight": 0.578512,
+      "height": 0.53,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 107,
+      "j": 73,
+      "baseHeight": 0.66811,
+      "height": 0.53,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 108,
+      "j": 73,
+      "baseHeight": 0.697023,
+      "height": 0.53,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 109,
+      "j": 73,
+      "baseHeight": 0.66998,
+      "height": 0.53,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 110,
+      "j": 73,
+      "baseHeight": 0.591407,
+      "height": 0.53,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 115,
+      "j": 73,
+      "baseHeight": 0.527329,
+      "height": 0.63,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 115,
+      "j": 74,
+      "baseHeight": 0.551297,
+      "height": 0.63,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 115,
+      "j": 75,
+      "baseHeight": 0.578326,
+      "height": 0.63,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 115,
+      "j": 76,
+      "baseHeight": 0.607091,
+      "height": 0.53,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 114,
+      "j": 77,
+      "baseHeight": 0.551456,
+      "height": 0.53,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 115,
+      "j": 77,
+      "baseHeight": 0.636384,
+      "height": 0.53,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 114,
+      "j": 78,
+      "baseHeight": 0.577727,
+      "height": 0.53,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 115,
+      "j": 78,
+      "baseHeight": 0.665144,
+      "height": 0.53,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 114,
+      "j": 79,
+      "baseHeight": 0.602857,
+      "height": 0.53,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 115,
+      "j": 79,
+      "baseHeight": 0.692486,
+      "height": 0.53,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 113,
+      "j": 80,
+      "baseHeight": 0.547825,
+      "height": 0.53,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 114,
+      "j": 80,
+      "baseHeight": 0.626181,
+      "height": 0.53,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 115,
+      "j": 80,
+      "baseHeight": 0.717706,
+      "height": 0.53,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 113,
+      "j": 81,
+      "baseHeight": 0.567758,
+      "height": 0.53,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 114,
+      "j": 81,
+      "baseHeight": 0.647184,
+      "height": 0.53,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 115,
+      "j": 81,
+      "baseHeight": 0.740274,
+      "height": 0.53,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 113,
+      "j": 82,
+      "baseHeight": 0.58514,
+      "height": 0.53,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 114,
+      "j": 82,
+      "baseHeight": 0.665491,
+      "height": 0.53,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 115,
+      "j": 82,
+      "baseHeight": 0.759813,
+      "height": 0.53,
+      "buildingId": "apothecary"
+    },
+    {
+      "i": 149,
+      "j": 114,
+      "baseHeight": 1.184175,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 150,
+      "j": 114,
+      "baseHeight": 1.179334,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 151,
+      "j": 114,
+      "baseHeight": 1.160282,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 152,
+      "j": 114,
+      "baseHeight": 1.133033,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 153,
+      "j": 114,
+      "baseHeight": 1.100522,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 154,
+      "j": 114,
+      "baseHeight": 1.065069,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 149,
+      "j": 115,
+      "baseHeight": 1.172504,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 150,
+      "j": 115,
+      "baseHeight": 1.165509,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 151,
+      "j": 115,
+      "baseHeight": 1.149906,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 152,
+      "j": 115,
+      "baseHeight": 1.125989,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 153,
+      "j": 115,
+      "baseHeight": 1.096211,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 154,
+      "j": 115,
+      "baseHeight": 1.062855,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 149,
+      "j": 116,
+      "baseHeight": 1.155764,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 150,
+      "j": 116,
+      "baseHeight": 1.149671,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 151,
+      "j": 116,
+      "baseHeight": 1.138004,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 152,
+      "j": 116,
+      "baseHeight": 1.117566,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 153,
+      "j": 116,
+      "baseHeight": 1.090744,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 154,
+      "j": 116,
+      "baseHeight": 1.059767,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 149,
+      "j": 117,
+      "baseHeight": 1.139024,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 150,
+      "j": 117,
+      "baseHeight": 1.132937,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 151,
+      "j": 117,
+      "baseHeight": 1.12457,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 152,
+      "j": 117,
+      "baseHeight": 1.107683,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 153,
+      "j": 117,
+      "baseHeight": 1.083983,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 154,
+      "j": 117,
+      "baseHeight": 1.055631,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 149,
+      "j": 118,
+      "baseHeight": 1.122284,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 150,
+      "j": 118,
+      "baseHeight": 1.116197,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 151,
+      "j": 118,
+      "baseHeight": 1.109651,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 152,
+      "j": 118,
+      "baseHeight": 1.096303,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 153,
+      "j": 118,
+      "baseHeight": 1.07582,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 154,
+      "j": 118,
+      "baseHeight": 1.050282,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 150,
+      "j": 119,
+      "baseHeight": 1.099456,
+      "height": 1.079,
+      "buildingId": "inn"
+    },
+    {
+      "i": 151,
+      "j": 119,
+      "baseHeight": 1.093369,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 152,
+      "j": 119,
+      "baseHeight": 1.083441,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 153,
+      "j": 119,
+      "baseHeight": 1.066188,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 150,
+      "j": 120,
+      "baseHeight": 1.082716,
+      "height": 1.079,
+      "buildingId": "inn"
+    },
+    {
+      "i": 151,
+      "j": 120,
+      "baseHeight": 1.076629,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 152,
+      "j": 120,
+      "baseHeight": 1.069172,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 153,
+      "j": 120,
+      "baseHeight": 1.055072,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 151,
+      "j": 121,
+      "baseHeight": 1.059889,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 152,
+      "j": 121,
+      "baseHeight": 1.053625,
+      "height": 1.046,
+      "buildingId": "inn"
+    },
+    {
+      "i": 109,
+      "j": 83,
+      "baseHeight": 0.38868,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 110,
+      "j": 83,
+      "baseHeight": 0.424823,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 111,
+      "j": 83,
+      "baseHeight": 0.473755,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 112,
+      "j": 83,
+      "baseHeight": 0.531641,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 113,
+      "j": 83,
+      "baseHeight": 0.599738,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 108,
+      "j": 84,
+      "baseHeight": 0.377096,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 109,
+      "j": 84,
+      "baseHeight": 0.398498,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 110,
+      "j": 84,
+      "baseHeight": 0.43538,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 111,
+      "j": 84,
+      "baseHeight": 0.484684,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 112,
+      "j": 84,
+      "baseHeight": 0.542836,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 113,
+      "j": 84,
+      "baseHeight": 0.611421,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 108,
+      "j": 85,
+      "baseHeight": 0.382958,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 109,
+      "j": 85,
+      "baseHeight": 0.405435,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 110,
+      "j": 85,
+      "baseHeight": 0.442982,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 111,
+      "j": 85,
+      "baseHeight": 0.492641,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 112,
+      "j": 85,
+      "baseHeight": 0.551136,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 113,
+      "j": 85,
+      "baseHeight": 0.620152,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 108,
+      "j": 86,
+      "baseHeight": 0.38631,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 109,
+      "j": 86,
+      "baseHeight": 0.409708,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 110,
+      "j": 86,
+      "baseHeight": 0.447801,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 111,
+      "j": 86,
+      "baseHeight": 0.497763,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 112,
+      "j": 86,
+      "baseHeight": 0.556594,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 113,
+      "j": 86,
+      "baseHeight": 0.625926,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 108,
+      "j": 87,
+      "baseHeight": 0.387505,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 109,
+      "j": 87,
+      "baseHeight": 0.411615,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 110,
+      "j": 87,
+      "baseHeight": 0.450035,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 111,
+      "j": 87,
+      "baseHeight": 0.500083,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 112,
+      "j": 87,
+      "baseHeight": 0.559037,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 113,
+      "j": 87,
+      "baseHeight": 0.628437,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 108,
+      "j": 88,
+      "baseHeight": 0.386974,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 109,
+      "j": 88,
+      "baseHeight": 0.411586,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 110,
+      "j": 88,
+      "baseHeight": 0.45016,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 111,
+      "j": 88,
+      "baseHeight": 0.500151,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 112,
+      "j": 88,
+      "baseHeight": 0.559125,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 113,
+      "j": 88,
+      "baseHeight": 0.628547,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 108,
+      "j": 89,
+      "baseHeight": 0.385202,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 109,
+      "j": 89,
+      "baseHeight": 0.410091,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 110,
+      "j": 89,
+      "baseHeight": 0.448627,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 111,
+      "j": 89,
+      "baseHeight": 0.498395,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 112,
+      "j": 89,
+      "baseHeight": 0.557252,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 113,
+      "j": 89,
+      "baseHeight": 0.62661,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 108,
+      "j": 90,
+      "baseHeight": 0.382713,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 109,
+      "j": 90,
+      "baseHeight": 0.407644,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 110,
+      "j": 90,
+      "baseHeight": 0.445941,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 111,
+      "j": 90,
+      "baseHeight": 0.495305,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 112,
+      "j": 90,
+      "baseHeight": 0.553884,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 113,
+      "j": 90,
+      "baseHeight": 0.62305,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 108,
+      "j": 91,
+      "baseHeight": 0.380043,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 109,
+      "j": 91,
+      "baseHeight": 0.404782,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 110,
+      "j": 91,
+      "baseHeight": 0.442637,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 111,
+      "j": 91,
+      "baseHeight": 0.491413,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 112,
+      "j": 91,
+      "baseHeight": 0.549529,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 113,
+      "j": 91,
+      "baseHeight": 0.618347,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 108,
+      "j": 92,
+      "baseHeight": 0.377718,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 109,
+      "j": 92,
+      "baseHeight": 0.402042,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 110,
+      "j": 92,
+      "baseHeight": 0.439259,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 111,
+      "j": 92,
+      "baseHeight": 0.487265,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 112,
+      "j": 92,
+      "baseHeight": 0.544728,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 113,
+      "j": 92,
+      "baseHeight": 0.613013,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 107,
+      "j": 93,
+      "baseHeight": 0.359489,
+      "height": 0.404489,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 108,
+      "j": 93,
+      "baseHeight": 0.376231,
+      "height": 0.406,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 109,
+      "j": 93,
+      "baseHeight": 0.399937,
+      "height": 0.406,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 111,
+      "j": 93,
+      "baseHeight": 0.483405,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 112,
+      "j": 93,
+      "baseHeight": 0.540022,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 113,
+      "j": 93,
+      "baseHeight": 0.607575,
+      "height": 0.376,
+      "buildingId": "warehouse"
+    },
+    {
+      "i": 128,
+      "j": 124,
+      "baseHeight": 0.964957,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 129,
+      "j": 124,
+      "baseHeight": 0.992245,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 130,
+      "j": 124,
+      "baseHeight": 1.019311,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 131,
+      "j": 124,
+      "baseHeight": 1.044857,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 132,
+      "j": 124,
+      "baseHeight": 1.067496,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 133,
+      "j": 124,
+      "baseHeight": 1.085803,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 134,
+      "j": 124,
+      "baseHeight": 1.098359,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 135,
+      "j": 124,
+      "baseHeight": 1.1038,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 136,
+      "j": 124,
+      "baseHeight": 1.100978,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 137,
+      "j": 124,
+      "baseHeight": 1.094891,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 138,
+      "j": 124,
+      "baseHeight": 1.088804,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 139,
+      "j": 124,
+      "baseHeight": 1.082716,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 129,
+      "j": 125,
+      "baseHeight": 0.961475,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 130,
+      "j": 125,
+      "baseHeight": 0.989784,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 131,
+      "j": 125,
+      "baseHeight": 1.016753,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 132,
+      "j": 125,
+      "baseHeight": 1.041017,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 133,
+      "j": 125,
+      "baseHeight": 1.061191,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 134,
+      "j": 125,
+      "baseHeight": 1.075917,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 135,
+      "j": 125,
+      "baseHeight": 1.083913,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 136,
+      "j": 125,
+      "baseHeight": 1.084031,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 137,
+      "j": 125,
+      "baseHeight": 1.078151,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 138,
+      "j": 125,
+      "baseHeight": 1.072064,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 139,
+      "j": 125,
+      "baseHeight": 1.065976,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 130,
+      "j": 126,
+      "baseHeight": 0.959165,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 131,
+      "j": 126,
+      "baseHeight": 0.987679,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 132,
+      "j": 126,
+      "baseHeight": 1.013667,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 133,
+      "j": 126,
+      "baseHeight": 1.035763,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 134,
+      "j": 126,
+      "baseHeight": 1.052647,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 135,
+      "j": 126,
+      "baseHeight": 1.063098,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 136,
+      "j": 126,
+      "baseHeight": 1.066048,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 137,
+      "j": 126,
+      "baseHeight": 1.061411,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 138,
+      "j": 126,
+      "baseHeight": 1.055324,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 139,
+      "j": 126,
+      "baseHeight": 1.049236,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 132,
+      "j": 127,
+      "baseHeight": 0.985379,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 133,
+      "j": 127,
+      "baseHeight": 1.009464,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 134,
+      "j": 127,
+      "baseHeight": 1.028528,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 135,
+      "j": 127,
+      "baseHeight": 1.041387,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 136,
+      "j": 127,
+      "baseHeight": 1.047029,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 137,
+      "j": 127,
+      "baseHeight": 1.044671,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 138,
+      "j": 127,
+      "baseHeight": 1.038583,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 133,
+      "j": 128,
+      "baseHeight": 0.982254,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 134,
+      "j": 128,
+      "baseHeight": 1.003533,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 135,
+      "j": 128,
+      "baseHeight": 1.018788,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 136,
+      "j": 128,
+      "baseHeight": 1.02704,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 137,
+      "j": 128,
+      "baseHeight": 1.027543,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 138,
+      "j": 128,
+      "baseHeight": 1.021843,
+      "height": 0.991,
+      "buildingId": "smith"
+    },
+    {
+      "i": 134,
+      "j": 129,
+      "baseHeight": 0.977643,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 135,
+      "j": 129,
+      "baseHeight": 0.995299,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 136,
+      "j": 129,
+      "baseHeight": 1.006116,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 137,
+      "j": 129,
+      "baseHeight": 1.009379,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 138,
+      "j": 129,
+      "baseHeight": 1.005103,
+      "height": 0.991,
+      "buildingId": "smith"
+    },
+    {
+      "i": 135,
+      "j": 130,
+      "baseHeight": 0.970923,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 136,
+      "j": 130,
+      "baseHeight": 0.975804,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 137,
+      "j": 130,
+      "baseHeight": 0.982059,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 138,
+      "j": 130,
+      "baseHeight": 0.980154,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 137,
+      "j": 131,
+      "baseHeight": 0.960333,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 138,
+      "j": 131,
+      "baseHeight": 0.960785,
+      "height": 0.958,
+      "buildingId": "smith"
+    },
+    {
+      "i": 167,
+      "j": 150,
+      "baseHeight": 0.543514,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 168,
+      "j": 150,
+      "baseHeight": 0.519008,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 169,
+      "j": 150,
+      "baseHeight": 0.49611,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 170,
+      "j": 150,
+      "baseHeight": 0.479242,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 171,
+      "j": 150,
+      "baseHeight": 0.470455,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 172,
+      "j": 150,
+      "baseHeight": 0.470908,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 173,
+      "j": 150,
+      "baseHeight": 0.481049,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 174,
+      "j": 150,
+      "baseHeight": 0.498002,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 175,
+      "j": 150,
+      "baseHeight": 0.519704,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 176,
+      "j": 150,
+      "baseHeight": 0.545867,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 177,
+      "j": 150,
+      "baseHeight": 0.576174,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 167,
+      "j": 151,
+      "baseHeight": 0.5282,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 168,
+      "j": 151,
+      "baseHeight": 0.502289,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 169,
+      "j": 151,
+      "baseHeight": 0.478145,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 174,
+      "j": 151,
+      "baseHeight": 0.4786,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 175,
+      "j": 151,
+      "baseHeight": 0.50084,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 176,
+      "j": 151,
+      "baseHeight": 0.527673,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 177,
+      "j": 151,
+      "baseHeight": 0.558771,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 167,
+      "j": 152,
+      "baseHeight": 0.514752,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 168,
+      "j": 152,
+      "baseHeight": 0.487586,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 175,
+      "j": 152,
+      "baseHeight": 0.483388,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 176,
+      "j": 152,
+      "baseHeight": 0.51066,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 177,
+      "j": 152,
+      "baseHeight": 0.542306,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 175,
+      "j": 153,
+      "baseHeight": 0.467889,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 176,
+      "j": 153,
+      "baseHeight": 0.495385,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 177,
+      "j": 153,
+      "baseHeight": 0.52735,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 167,
+      "j": 154,
+      "baseHeight": 0.494149,
+      "height": 0.496,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 176,
+      "j": 154,
+      "baseHeight": 0.482352,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 177,
+      "j": 154,
+      "baseHeight": 0.514426,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 167,
+      "j": 155,
+      "baseHeight": 0.489876,
+      "height": 0.496,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 176,
+      "j": 155,
+      "baseHeight": 0.473797,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 177,
+      "j": 155,
+      "baseHeight": 0.505804,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 176,
+      "j": 156,
+      "baseHeight": 0.46877,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 177,
+      "j": 156,
+      "baseHeight": 0.500567,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 167,
+      "j": 157,
+      "baseHeight": 0.486433,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 176,
+      "j": 157,
+      "baseHeight": 0.46699,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 177,
+      "j": 157,
+      "baseHeight": 0.498479,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 167,
+      "j": 158,
+      "baseHeight": 0.486264,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 176,
+      "j": 158,
+      "baseHeight": 0.46858,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 177,
+      "j": 158,
+      "baseHeight": 0.499707,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 167,
+      "j": 159,
+      "baseHeight": 0.486063,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 176,
+      "j": 159,
+      "baseHeight": 0.472896,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 177,
+      "j": 159,
+      "baseHeight": 0.503655,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 167,
+      "j": 160,
+      "baseHeight": 0.473995,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 176,
+      "j": 160,
+      "baseHeight": 0.47198,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 177,
+      "j": 160,
+      "baseHeight": 0.502411,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 176,
+      "j": 161,
+      "baseHeight": 0.46708,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    },
+    {
+      "i": 177,
+      "j": 161,
+      "baseHeight": 0.499591,
+      "height": 0.466,
+      "buildingId": "repair-home"
+    }
+  ],
+  "buildings": [
+    {
+      "id": "apothecary",
+      "bindingSha256": "79a621714293d378a2108860d3689163ba5744aaac638f0b55f5a6b8d44bba4b",
+      "changedSamples": 31,
+      "penetrationBefore": 0.14800000000000002,
+      "penetrationAfter": -0.02690723062982736,
+      "maxResidualWorldXZ": [
+        478.825,
+        -53.175
+      ],
+      "doorCentreSeamMeters": 0.016079111111111044,
+      "maximumDoorSeam": 0.019571111111111095,
+      "serviceAreas": [
+        {
+          "id": "Isekai.Greenfall.Industry.MoonleafApothecary.Interact.Workbench",
+          "at": [
+            476.15,
+            0.65,
+            -52.55
+          ],
+          "actualSourceHeightAtFeet": 0.3919319111111095,
+          "indoorFinishedFloorMinusBareHeight": 0.25806808888889055
+        },
+        {
+          "id": "Isekai.Greenfall.Industry.MoonleafApothecary.Interact.ManualMortar",
+          "at": [
+            470.35,
+            0.65,
+            -50.445
+          ],
+          "actualSourceHeightAtFeet": 0.2446311111111113,
+          "indoorFinishedFloorMinusBareHeight": 0.4053688888888887
+        },
+        {
+          "id": "Isekai.Greenfall.Industry.MoonleafApothecary.Interact.ManualCauldron",
+          "at": [
+            470.35,
+            0.65,
+            -52.61
+          ],
+          "actualSourceHeightAtFeet": 0.34035148888888844,
+          "indoorFinishedFloorMinusBareHeight": 0.3096485111111116
+        },
+        {
+          "id": "Isekai.Greenfall.Industry.MoonleafApothecary.Interact.ManualClarification",
+          "at": [
+            472.67,
+            0.65,
+            -52.55
+          ],
+          "actualSourceHeightAtFeet": 0.3356341200000004,
+          "indoorFinishedFloorMinusBareHeight": 0.3143658799999996
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "inn",
+      "bindingSha256": "6bde11450b2bd248f23e5d2588b30bacb6df499aee741070f33793b915d4ea61",
+      "changedSamples": 40,
+      "penetrationBefore": 0.07526355555555564,
+      "penetrationAfter": -0.01805066666666666,
+      "maxResidualWorldXZ": [
+        518.125,
+        -2.575
+      ],
+      "doorCentreSeamMeters": 0.02460977777777784,
+      "maximumDoorSeam": 0.037135110367110924,
+      "serviceAreas": [
+        {
+          "id": "Isekai.Greenfall.Tavern.Interact.Counter",
+          "at": [
+            530.6,
+            1.1,
+            -4.48
+          ],
+          "actualSourceHeightAtFeet": 0.8586456444444442,
+          "indoorFinishedFloorMinusBareHeight": 0.24135435555555584
+        },
+        {
+          "id": "Isekai.Greenfall.Tavern.Interact.Sign",
+          "at": [
+            519.1,
+            1.1,
+            -3.1
+          ],
+          "actualSourceHeightAtFeet": 1.046,
+          "indoorFinishedFloorMinusBareHeight": 0.05400000000000005
+        },
+        {
+          "id": "Isekai.Greenfall.Tavern.Npc.TavernKeeper",
+          "at": [
+            530.95,
+            1.1,
+            -7.47
+          ],
+          "actualSourceHeightAtFeet": 0.8626685599999997,
+          "indoorFinishedFloorMinusBareHeight": 0.2373314400000004
+        },
+        {
+          "id": "Isekai.Greenfall.Tavern.Npc.Traveler",
+          "at": [
+            525,
+            1.1,
+            5.7
+          ],
+          "actualSourceHeightAtFeet": 0.9350866000000002,
+          "indoorFinishedFloorMinusBareHeight": 0.16491339999999988
+        },
+        {
+          "id": "Isekai.Greenfall.Tavern.Npc.Merchant",
+          "at": [
+            535.4,
+            1.1,
+            7.199999999999999
+          ],
+          "actualSourceHeightAtFeet": 0.7967990222222227,
+          "indoorFinishedFloorMinusBareHeight": 0.30320097777777744
+        },
+        {
+          "id": "Isekai.Greenfall.Tavern.Npc.Adventurer",
+          "at": [
+            539,
+            1.1,
+            6.8
+          ],
+          "actualSourceHeightAtFeet": 0.7465133999999998,
+          "indoorFinishedFloorMinusBareHeight": 0.3534866000000003
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "warehouse",
+      "bindingSha256": "2595d986327831638eed8f2d7bf97dc75641085b05bf6fc39b76cf384b0ae9ae",
+      "changedSamples": 65,
+      "penetrationBefore": 0.14917437314970633,
+      "penetrationAfter": -0.009752133333330693,
+      "maxResidualWorldXZ": [
+        473.025,
+        -32.175
+      ],
+      "doorCentreSeamMeters": 0.027333333333333376,
+      "maximumDoorSeam": 0.029123155521977917,
+      "serviceAreas": [
+        {
+          "id": "Isekai.Greenfall.Relief.Interact.Granary",
+          "at": [
+            473.78,
+            0.43,
+            -39.12
+          ],
+          "actualSourceHeightAtFeet": 0.376,
+          "indoorFinishedFloorMinusBareHeight": 0.05399999999999999
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "merchant",
+      "bindingSha256": "2213b170f90121b05aca96b13a734f28f44c3fb1a11b33637e333ba287f96257",
+      "changedSamples": 0,
+      "penetrationBefore": -0.009357666666664821,
+      "penetrationAfter": -0.009357666666664821,
+      "maxResidualWorldXZ": [
+        520.125,
+        -17.175
+      ],
+      "doorCentreSeamMeters": 0.02340733333333267,
+      "maximumDoorSeam": 0.033793423216799345,
+      "serviceAreas": [
+        {
+          "id": "Isekai.Greenfall.Shop.Interact.MerchantCounter",
+          "at": [
+            525.58,
+            1.08,
+            -23.2
+          ],
+          "actualSourceHeightAtFeet": 0.8426060888888885,
+          "indoorFinishedFloorMinusBareHeight": 0.23739391111111152
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "smith",
+      "bindingSha256": "925d6ad5c9b16263d8bf3c704299bd13bf2bc953bdfb924ed76901b12521d6e4",
+      "changedSamples": 57,
+      "penetrationBefore": 0.07202313333333321,
+      "penetrationAfter": -0.019855844444426007,
+      "maxResidualWorldXZ": [
+        504.825,
+        7.525
+      ],
+      "doorCentreSeamMeters": 0.02056111111111114,
+      "maximumDoorSeam": 0.02056111111111114,
+      "serviceAreas": [
+        {
+          "id": "Isekai.Greenfall.Smith.Interact.ColdBench",
+          "at": [
+            503.15,
+            1.012,
+            9.72
+          ],
+          "actualSourceHeightAtFeet": 0.958,
+          "indoorFinishedFloorMinusBareHeight": 0.05400000000000005
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "repair-home",
+      "bindingSha256": "3624d1872692c048688958bceae5aeae645ce91f9c5c8df0b715206dab25079c",
+      "changedSamples": 48,
+      "penetrationBefore": 0.02069997777783894,
+      "penetrationAfter": -0.03544600000000003,
+      "maxResidualWorldXZ": [
+        538.125,
+        35.625
+      ],
+      "doorCentreSeamMeters": 0.042267555555555225,
+      "maximumDoorSeam": 0.04395888888888844,
+      "serviceAreas": [
+        {
+          "id": "Isekai.Greenfall.HalfHouse.Interact.Roof",
+          "at": [
+            537.1,
+            0.52,
+            39.1
+          ],
+          "actualSourceHeightAtFeet": 0.49304382222222154,
+          "indoorFinishedFloorMinusBareHeight": 0.02695617777777848
+        },
+        {
+          "id": "Isekai.Greenfall.HalfHouse.Interact.Hearth",
+          "at": [
+            543.2,
+            0.52,
+            35.3
+          ],
+          "actualSourceHeightAtFeet": 0.42385308888888923,
+          "indoorFinishedFloorMinusBareHeight": 0.09614691111111079
+        },
+        {
+          "id": "Isekai.Greenfall.HalfHouse.Interact.Lock",
+          "at": [
+            537.2,
+            0.52,
+            36.5
+          ],
+          "actualSourceHeightAtFeet": 0.5019993333333321,
+          "indoorFinishedFloorMinusBareHeight": 0.018000666666667886
+        }
+      ],
+      "issues": []
+    }
+  ],
+  "routeImpact": [
+    {
+      "id": "arrival",
+      "maximumHeightDelta": 0,
+      "at": null
+    },
+    {
+      "id": "north-link",
+      "maximumHeightDelta": 0,
+      "at": null
+    },
+    {
+      "id": "market-crossing",
+      "maximumHeightDelta": 0.005955555555556491,
+      "at": [
+        469.9,
+        -56.6
+      ]
+    },
+    {
+      "id": "mill-access",
+      "maximumHeightDelta": 0,
+      "at": null
+    },
+    {
+      "id": "yard-access",
+      "maximumHeightDelta": 0.010000000000000286,
+      "at": [
+        470.25,
+        -31
+      ]
+    },
+    {
+      "id": "notice-start",
+      "maximumHeightDelta": 0,
+      "at": null
+    },
+    {
+      "id": "inn",
+      "maximumHeightDelta": 0,
+      "at": null
+    },
+    {
+      "id": "chemist",
+      "maximumHeightDelta": 0,
+      "at": null
+    },
+    {
+      "id": "market-shop",
+      "maximumHeightDelta": 0,
+      "at": null
+    },
+    {
+      "id": "smith-access",
+      "maximumHeightDelta": 0,
+      "at": null
+    },
+    {
+      "id": "homestead-lane",
+      "maximumHeightDelta": 0,
+      "at": null
+    },
+    {
+      "id": "east-row",
+      "maximumHeightDelta": 0,
+      "at": null
+    },
+    {
+      "id": "quay-return",
+      "maximumHeightDelta": 0,
+      "at": null
+    }
+  ]
+}

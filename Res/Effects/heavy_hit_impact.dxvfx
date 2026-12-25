@@ -1,0 +1,112 @@
+system isekai_particle_heavy_hit_impact
+duration 0.72
+
+emitter readable_base_heavy_contact_needles
+renderer Spark
+blend Alpha
+texture Res/Effects/slash/texture/T_Spark_M.PNG
+atlas 1 1 0
+burst 22
+duration 0.08
+lifetime 0.07 0.22
+velocity 3.8 11.8
+velocityCone 82
+gravity -4.5
+drag 4.8
+size 0.018 0.0
+aspect 14.0
+emissive 6.8
+bloom 1.85
+curlNoise 0.18 7.0
+jitter 0.05 0.05 0.05
+colorOverLife 0.0 1.0 0.94 0.70 1.0 0.20 1.0 0.38 0.05 0.92 1.0 0.08 0.01 0.0 0.0
+sizeOverLife 0.0 0.012 0.16 0.022 1.0 0.0
+emissiveOverLife 0.0 8.0 0.14 5.4 1.0 0.0
+end
+
+emitter heavy_secondary_shards
+renderer Spark
+blend Additive
+texture Res/Effects/slash/texture/T_Spark_M.PNG
+atlas 1 1 0
+burst 11
+duration 0.12
+lifetime 0.18 0.46
+velocity 1.6 7.0
+velocityCone 88
+gravity -8.4
+drag 2.2
+size 0.011 0.0
+aspect 8.6
+emissive 4.1
+bloom 1.20
+curlNoise 0.38 4.6
+jitter 0.08 0.07 0.08
+colorOverLife 0.0 1.0 0.58 0.10 0.92 0.42 0.88 0.18 0.03 0.66 1.0 0.10 0.01 0.0 0.0
+sizeOverLife 0.0 0.010 0.26 0.013 1.0 0.0
+end
+
+emitter heavy_fragmented_dust
+renderer Smoke
+blend Alpha
+texture Res/Effects/slash/texture/T_SmokeCircle_00_512pix.PNG
+noiseTexture Res/Effects/slash/texture/T_Sand_M_00.PNG
+atlas 1 1 0
+burst 5
+duration 0.16
+lifetime 0.30 0.62
+velocity 0.35 2.2
+velocityCone 76
+gravity -0.2
+drag 1.8
+size 0.065 0.28
+aspect 1.18
+emissive 0.0
+bloom 0.05
+curlNoise 0.72 2.6
+jitter 0.12 0.06 0.12
+colorOverLife 0.0 0.46 0.34 0.24 0.42 0.42 0.34 0.25 0.17 0.24 1.0 0.22 0.16 0.11 0.0
+sizeOverLife 0.0 0.045 0.42 0.16 1.0 0.30
+end
+
+emitter heavy_armor_break_crowns
+renderer TextureAtlas
+blend Additive
+texture Res/Effects/slash/texture/T_raindrop_splash.PNG
+atlas 1 1 0
+burst 4
+duration 0.09
+lifetime 0.10 0.26
+velocity 1.2 4.8
+velocityCone 84
+gravity -4.8
+drag 3.4
+size 0.014 0.0
+aspect 0.78
+angularVelocity -0.58
+emissive 4.6
+bloom 1.28
+jitter 0.07 0.05 0.07
+colorOverLife 0.0 1.0 0.82 0.34 0.90 0.22 1.0 0.30 0.035 0.72 1.0 0.10 0.01 0.0 0.0
+sizeOverLife 0.0 0.008 0.20 0.020 1.0 0.0
+end
+
+emitter heavy_voxel_armor_chips
+renderer MeshProxy
+blend Alpha
+mesh CubeDebris
+burst 4
+duration 0.10
+lifetime 0.24 0.48
+velocity 1.0 3.6
+velocityCone 82
+gravity -12.0
+drag 1.0
+size 0.014 0.003
+meshScale 0.70
+meshSpin 8.0
+meshRandomYaw true
+jitter 0.10 0.04 0.10
+colorOverLife 0.0 0.46 0.36 0.25 1.0 0.48 0.32 0.22 0.14 0.80 1.0 0.12 0.08 0.05 0.0
+sizeOverLife 0.0 0.014 0.62 0.010 1.0 0.003
+end

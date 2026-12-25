@@ -1,0 +1,139 @@
+DX12_ENEMY_ARCHETYPES 2
+
+# First playable training enemy presets.
+# This file is loaded when the gameplay test level spawns its actors.
+
+archetype Grunt
+maxHealth 80.0
+maxStamina 80.0
+aggroRadius 7.5
+attackRange 1.70
+preferredDistance 1.38
+leashRadius 10.5
+moveSpeed 1.35
+backoffSpeed 0.45
+strafeSpeed 0.24
+faceTurnSpeed 8.0
+attackCooldown 1.35
+hurtboxCenter 0.0 0.85 0.0
+hurtboxHalfExtents 0.48 0.85 0.48
+end
+
+archetype MutantGrunt
+maxHealth 95.0
+maxStamina 80.0
+aggroRadius 8.5
+attackRange 1.95
+preferredDistance 1.55
+leashRadius 12.0
+moveSpeed 1.45
+backoffSpeed 0.32
+strafeSpeed 0.12
+faceTurnSpeed 7.0
+attackCooldown 1.55
+aiProfile 0
+allowSweepAttack 1
+allowPunchAttack 0
+allowJumpAttack 0
+decisionSkill 0.20
+repositionChance 0.10
+modelScale 1.0
+hurtboxCenter 0.0 0.95 0.0
+hurtboxHalfExtents 0.56 0.95 0.56
+end
+
+archetype MutantBoss
+maxHealth 420.0
+maxStamina 160.0
+aggroRadius 18.0
+attackRange 5.8
+preferredDistance 2.45
+leashRadius 24.0
+moveSpeed 1.85
+backoffSpeed 0.70
+strafeSpeed 0.55
+faceTurnSpeed 11.0
+attackCooldown 0.92
+jumpAttackMinRange 2.35
+jumpAttackMaxRange 5.8
+aiProfile 1
+allowSweepAttack 1
+allowPunchAttack 1
+allowJumpAttack 1
+decisionSkill 0.78
+repositionChance 0.45
+modelScale 2.05
+hurtboxCenter 0.0 1.90 0.0
+hurtboxHalfExtents 1.10 1.90 1.10
+end
+
+archetype Archer
+maxHealth 70.0
+maxStamina 80.0
+aggroRadius 15.0
+attackRange 12.0
+preferredDistance 8.5
+leashRadius 20.0
+moveSpeed 0.85
+backoffSpeed 0.65
+strafeSpeed 0.18
+faceTurnSpeed 7.5
+attackCooldown 1.75
+aiProfile 2
+allowSweepAttack 0
+allowPunchAttack 0
+allowJumpAttack 0
+decisionSkill 0.45
+repositionChance 0.25
+ranged 1
+animationSet Archer
+projectileSpeed 15.0
+projectileDamage 18.0
+projectileRadius 0.18
+projectileLifetime 3.2
+projectileLaunchHeight 1.35
+projectileLaunchForward 0.52
+projectileTrailInterval 0.030
+modelScale 1.0
+hurtboxCenter 0.0 0.95 0.0
+hurtboxHalfExtents 0.46 0.95 0.46
+end
+
+archetype TrainingDummy
+maxHealth 180.0
+maxStamina 100.0
+hurtboxCenter 0.0 0.55 0.0
+hurtboxHalfExtents 0.55 0.75 0.55
+end
+
+archetype Heavy
+maxHealth 160.0
+maxStamina 110.0
+aggroRadius 8.5
+attackRange 1.95
+preferredDistance 1.60
+leashRadius 12.0
+moveSpeed 1.05
+backoffSpeed 0.30
+strafeSpeed 0.16
+faceTurnSpeed 6.0
+attackCooldown 1.85
+hurtboxCenter 0.0 0.95 0.0
+hurtboxHalfExtents 0.62 0.95 0.62
+end
+
+archetype Fast
+maxHealth 55.0
+maxStamina 80.0
+aggroRadius 8.0
+attackRange 1.45
+preferredDistance 1.20
+leashRadius 11.0
+moveSpeed 2.10
+backoffSpeed 0.80
+strafeSpeed 0.42
+faceTurnSpeed 12.0
+attackCooldown 0.95
+hurtboxCenter 0.0 0.78 0.0
+hurtboxHalfExtents 0.42 0.78 0.42
+end

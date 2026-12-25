@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ISEKAI · 重定向对照</title>
+  <style>
+    :root { color-scheme: dark; --bg:#13171d; --panel:#1c222a; --stage:#131920; --border:#364250; --text:#e8edf4; --muted:#adbac9; --source:#8cc7ee; --target:#9dddc7; --active:#ffc574; --bad:#ffad9f; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--text); font:14px/1.55 system-ui,sans-serif; }
+    main { max-width:1540px; margin:auto; padding:clamp(16px,3vw,38px); }
+    header,.controls,.stage-title,.timeline,.frame-buttons { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+    header,.stage-title { justify-content:space-between; }
+    h1,h2,p { margin:0; }
+    h1 { font-size:clamp(23px,4vw,34px); letter-spacing:.02em; }
+    h2 { font-size:16px; }
+    .note,dd,small,summary,.hint { color:var(--muted); }
+    .controls { margin:20px 0 12px; }
+    .controls fieldset { display:flex; align-items:center; gap:5px; margin:0; border:0; padding:0; min-width:0; }
+    .controls fieldset + fieldset { border-left:1px solid var(--border); padding-left:10px; }
+    button,select { color:inherit; font:inherit; border:1px solid var(--border); background:#242e39; border-radius:5px; padding:6px 10px; cursor:pointer; }
+    button[aria-pressed="true"] { color:#15202b; border-color:var(--source); background:var(--source); }
+    button:disabled { cursor:default; opacity:.48; }
+    button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible { outline:2px solid var(--active); outline-offset:3px; }
+    .stages { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+    .card { background:var(--panel); border:1px solid var(--border); border-radius:8px; min-width:0; overflow:hidden; }
+    .stage-title { padding:10px 13px; min-height:47px; }
+    .stage[data-side="source"] h2 { color:var(--source); }
+    .stage[data-side="target"] h2 { color:var(--target); }
+    figure { margin:0; display:grid; place-items:center; aspect-ratio:16/10; background:var(--stage); position:relative; }
+    figure > img,figure > svg { position:absolute; inset:0; width:100%; height:100%; object-fit:contain; }
+    figure > p { padding:24px; text-align:center; }
+    [hidden] { display:none !important; }
+    .joint { cursor:pointer; }
+    .joint:focus-visible { stroke:var(--active); stroke-width:4px; outline:none; }
+    .timeline { background:var(--panel); margin-top:12px; padding:12px; border:1px solid var(--border); border-radius:8px; }
+    input[type="range"] { min-width:90px; flex:1 0 34%; accent-color:var(--source); }
+    .frame-buttons { flex-basis:100%; padding-top:4px; }
+    .frame-buttons button { font-size:12px; padding:4px 9px; }
+    #current-frame { font-variant-numeric:tabular-nums; }
+    .results { margin-top:14px; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2fr); gap:12px; }
+    .results section { padding:12px; }
+    dl { margin:8px 0; }
+    dl div { display:flex; justify-content:space-between; gap:8px; padding:5px 0; border-bottom:1px solid var(--border); }
+    dd { margin:0; text-align:right; overflow-wrap:anywhere; }
+    .pass { color:var(--target); }
+    .fail { color:var(--bad); }
+    .scroll { position:relative; overflow:auto; max-height:320px; margin-top:8px; }
+    table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; }
+    th,td { text-align:left; padding:7px 8px; border-bottom:1px solid var(--border); white-space:nowrap; }
+    th { position:sticky; top:0; background:var(--panel); z-index:1; }
+    tr.selected { background:#333444; }
+    td button { border-color:transparent; padding:4px 7px; }
+    details { margin-top:14px; overflow-wrap:anywhere; }
+    summary { cursor:pointer; }
+    @media(max-width:820px) { .results { grid-template-columns:1fr; } }
+    @media(max-width:460px) { .stages { grid-template-columns:1fr; } .controls fieldset + fieldset { border-left:0; padding-left:0; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div><h1 data-text="title">重定向对照</h1><p class="note" data-text="subtitle"></p></div>
+    <select id="language" aria-label="语言 / 言語"><option value="zh">简体中文</option><option value="ja">日本語</option></select>
+  </header>
+  <p id="load-error" class="fail" role="alert" hidden></p>
+  <div id="viewer" hidden>
+    <div class="controls">
+      <fieldset id="gaits"><button type="button" data-gait="walk" data-text="walk"></button><button type="button" data-gait="run" data-text="run"></button></fieldset>
+      <fieldset id="modes"><button type="button" data-mode="model" data-text="models"></button><button type="button" data-mode="joints" data-text="joints"></button></fieldset>
+      <label id="camera-control"><span data-text="camera"></span> <select id="camera"><option value="left" data-text="left"></option><option value="front" data-text="front"></option><option value="right" data-text="right"></option><option value="back" data-text="back"></option></select></label>
+      <label id="overlay-control"><input type="checkbox" id="overlay"> <span data-text="overlay"></span></label>
+    </div>
+    <div class="stages">
+      <section class="card stage" data-side="source">
+        <div class="stage-title"><h2>Mixamo Mannequin</h2><small id="source-caption"></small></div>
+        <figure><img id="source-image" hidden><svg id="source-svg" viewBox="0 0 480 300" hidden></svg><p id="source-missing" hidden></p></figure>
+      </section>
+      <section class="card stage" data-side="target">
+        <div class="stage-title"><h2>Isekai CubeRig</h2><small id="target-caption"></small></div>
+        <figure><img id="target-image" hidden><svg id="target-svg" viewBox="0 0 480 300" hidden></svg><p id="target-missing" hidden></p></figure>
+      </section>
+    </div>
+    <section class="timeline" id="timeline">
+      <button id="previous" type="button">◀</button><button id="play" type="button"></button><button id="next" type="button">▶</button>
+      <input id="step" type="range" min="0" value="0" step="1"><output id="current-frame" for="step"></output>
+      <div id="captures" class="frame-buttons"></div>
+      <p id="coverage" class="hint"></p>
+      <p id="view-note" class="hint"></p>
+      <p id="selected-info"></p>
+    </section>
+    <div class="results">
+      <section class="card" aria-labelledby="frame-heading"><h2 id="frame-heading" data-text="measurement"></h2><dl id="metrics"></dl></section>
+      <section class="card" aria-labelledby="bone-heading">
+        <h2 id="bone-heading" data-text="mapping"></h2><div class="scroll">
+        <table><thead><tr><th scope="col">Mixamo</th><th scope="col">CubeRig</th><th scope="col" data-text="direction"></th><th scope="col" data-text="drawDelta"></th></tr></thead><tbody id="mapping"></tbody></table>
+        </div><p class="hint" data-text="mappingNote"></p>
+      </section>
+    </div>
+    <details><summary data-text="provenance"></summary><dl id="provenance"></dl></details>
+  </div>
+</main>
+<script type="application/json" id="comparison-data">__ISEKAI_COMPARISON_DATA__</script>
+<script>
+'use strict';
+const words = {
+  zh: {
+    coverage:'实机姿势覆盖', noNative:'该动作相位没有实机呈现记录',
+    title:'重定向对照', subtitle:'同一步查看标准模型与游戏实机姿态', walk:'走路', run:'跑步', models:'模型原图', joints:'骨骼节点', camera:'骨骼视角', left:'左侧', front:'正面', right:'右侧', back:'背面', overlay:'叠加骨骼', previous:'上一步', next:'下一步', play:'播放', pause:'暂停', sample:'采样步', capture:'原图', engineTick:'模拟 tick', captureMissing:'这一步没有对应原图。可切换到骨骼节点查看已记录的姿势。', poseMissing:'这一步没有对应的骨骼采样。', missingFile:'对照数据未载入。请打开由对照工具生成的 HTML。', sourceImage:'官方 Mannequin 离线渲染', targetImage:'游戏实机原图', targetBones:'游戏实机骨骼图', sourceProjection:'官方 Mannequin 骨骼采样', targetProjection:'游戏实机显示骨骼采样', imageNote:'原图使用固定机位。原图按钮标出可逐步核对的采样。', jointNote:'两侧共用米制比例，各自以髋部为水平中心，保留垂直高度。播放按已记录的采样步推进，缺步保持空缺。', captures:'有原图的采样', measurement:'本步测量', mapping:'骨骼映射', direction:'方向误差 / 门槛', drawDelta:'采样→实绘', mappingNote:'方向误差比较原始 FBX 与 CubeRig 采样的骨段方向。采样→实绘比较游戏内对应点的位置。破折号表示该节点没有方向测量。', sourceGate:'原始姿势对齐', displayGate:'游戏采样与实绘一致性', hipGate:'髋高误差 / 门槛', pass:'通过', fail:'超差', provenance:'查看资产与帧凭据', build:'游戏构建 SHA-256', reference:'官方参考 FBX SHA-256', session:'会话', clip:'游戏动作', sourceFbx:'原始动作 FBX', originalFrames:'原图 / 骨骼图的实机帧', presented:'呈现帧', epoch:'复位世代', pose:'姿势摘要', measureMissing:'无方向测量', allBones:'骨骼映射表', pickAction:'动作', pickMode:'显示模式', scrub:'选择采样步'
+  },
+  ja: {
+    coverage:'実機ポーズの記録範囲', noNative:'このモーション位相の実機描画記録はありません',
+    title:'リターゲット比較', subtitle:'基準モデルとゲーム内のポーズを同じステップで確認', walk:'歩行', run:'走行', models:'モデル画像', joints:'ボーン', camera:'ボーンの視点', left:'左側面', front:'正面', right:'右側面', back:'背面', overlay:'ボーンを重ねる', previous:'前のステップ', next:'次のステップ', play:'再生', pause:'一時停止', sample:'サンプル', capture:'画像', engineTick:'シミュレーション tick', captureMissing:'このステップの比較画像はありません。記録済みのポーズは「ボーン」で確認できます。', poseMissing:'このステップのボーンデータはありません。', missingFile:'比較データを読み込めませんでした。比較ツールで出力した HTML を開いてください。', sourceImage:'公式 Mannequin のオフラインレンダリング', targetImage:'実機キャプチャー', targetBones:'実機のボーン表示', sourceProjection:'公式 Mannequin のボーンサンプル', targetProjection:'実機で表示したボーンのサンプル', imageNote:'画像は固定カメラで取得しています。画像ボタンで対応するステップに移動できます。', jointNote:'左右の投影スケールはメートル単位で統一し、水平方向は各モデルの腰を基準にそろえています。高さは保持します。未記録のステップは空欄になります。', captures:'画像のあるステップ', measurement:'このステップの計測結果', mapping:'ボーンの対応', direction:'方向の誤差 / 許容値', drawDelta:'サンプルと描画の差', mappingNote:'方向の誤差は元の FBX と CubeRig のボーン方向の差です。サンプルと描画の差は、ゲーム内で対応する点の位置の差です。ダッシュは方向の計測がないことを示します。', sourceGate:'元のポーズとの一致', displayGate:'サンプルと実機描画の一致', hipGate:'腰の高さの誤差 / 許容値', pass:'合格', fail:'許容値超過', provenance:'アセットとフレームの記録を表示', build:'ゲームビルドの SHA-256', reference:'基準 FBX の SHA-256', session:'セッション', clip:'ゲーム内のモーション', sourceFbx:'元のモーション FBX', originalFrames:'実機フレーム（描画 / ボーン表示）', presented:'描画フレーム', epoch:'リセット世代', pose:'ポーズのハッシュ', measureMissing:'方向の計測なし', allBones:'ボーン対応表', pickAction:'モーション', pickMode:'表示モード', scrub:'サンプルを選択'
+  }
+};
+
+const $ = id => document.getElementById(id);
+const by = selector => [...document.querySelectorAll(selector)];
+const ns = 'http://www.w3.org/2000/svg';
+const dims = [480,300];
+const ambiguous = '—';
+let language = 'zh';
+const t = key => words[language][key];
+let data;
+const state = { gait:'walk', mode:'model', camera:'left', step:20, selected:'', overlay:false, playing:false };
+let animationRequest;
+let playback;
+
+function localize() {
+  document.documentElement.lang = language === 'ja' ? 'ja' : 'zh-CN';
+  document.title = `ISEKAI · ${t('title')}`;
+  by('[data-text]').forEach(node => { node.textContent = t(node.dataset.text); });
+  for (const [id,key] of Object.entries({gaits:'pickAction', modes:'pickMode', step:'scrub', previous:'previous', next:'next'})) {
+    $(id).setAttribute('aria-label',t(key));
+  }
+}
+
+function modelUrl(value) {
+  return typeof value === 'string' && value.startsWith('data:image/png;base64,') ? value : null;
+}
+
+function svgNode(type, props) {
+  const node = document.createElementNS(ns,type);
+  for (const [key,value] of Object.entries(props)) node.setAttribute(key,String(value));
+  return node;
+}
+
+function number(value, digits = 2) {
+  return Number.isFinite(value) ? value.toFixed(digits) : ambiguous;
+}
+
+function color(side) { return side === 'source' ? '#8cc7ee' : '#9dddc7'; }
+function jointName(bone,side) { return side === 'source' ? bone.sourceName : bone.targetName; }
+function current() { return data.gaits[state.gait]; }
+function sample() { return current().frames.find(frame => frame.step === state.step); }
+function lastStep() { return current().frames.at(-1).step; }
+
+function segmentFor(frame,bone) {
+  return frame?.segments.find(segment => segment.to === bone.id || segment.to === bone.targetName || segment.sourceTo === bone.sourceName);
+}
+
+function initialSelection(frame) {
+  const available = data.bones.map(bone => [bone,segmentFor(frame,bone)]);
+  return available.filter(([,metric]) => metric && !metric.pass)
+    .sort(([,a],[,b]) => (b.errorDeg - b.toleranceDeg) - (a.errorDeg - a.toleranceDeg))[0]?.[0].id ?? data.bones[0]?.id ?? '';
+}
+
+function projectWorld(joint, hips, scale) {
+  const x = joint[0] - hips[0];
+  const z = joint[2] - hips[2];
+  const horizontal = {left:-z,front:-x,right:z,back:x}[state.camera];
+  return [dims[0]/2 + horizontal*scale, dims[1]-22-joint[1]*scale];
+}
+
+function selectBone(bone, restoreFocus = false) {
+  state.selected = bone.id;
+  stopPlayback();
+  if (state.mode === 'model' && !state.overlay) state.mode = 'joints';
+  render();
+  if (restoreFocus) by('#mapping button').find(button => button.dataset.bone === bone.id)?.focus({preventScroll:true});
+}
+
+function drawSkeleton(svg, side, points, overlay) {
+  const byId = new Map(data.bones.map(bone => [bone.id,bone]));
+  const selected = byId.get(state.selected);
+  if (!overlay) {
+    const guide = svgNode('g',{'aria-hidden':'true'});
+    for (const tick of [0,0.5,1,1.5,2]) {
+      const y = dims[1]-22-tick*118;
+      guide.append(svgNode('line',{x1:24,x2:456,y1:y,y2:y,stroke:'#33404d','stroke-width':1}));
+      const label = svgNode('text',{x:27,y:y-5,fill:'#b8c4d1','font-size':11});
+      label.textContent = `${tick} m`;
+      guide.append(label);
+    }
+    svg.append(guide);
+    if (side === 'source') {
+      for (const bone of data.referenceBones ?? []) {
+        const start = points[bone.parent];
+        const end = points[bone.id];
+        if (!start || !end) continue;
+        svg.append(svgNode('line',{x1:start[0],y1:start[1],x2:end[0],y2:end[1],stroke:color(side),'stroke-width':1,opacity:.26}));
+      }
+    }
+  }
+  for (const bone of data.bones) {
+    const parent = byId.get(bone.parent);
+    const start = parent && points[jointName(parent,side)];
+    const end = points[jointName(bone,side)];
+    if (!start || !end) continue;
+    const active = selected?.id === bone.id;
+    svg.append(svgNode('line',{x1:start[0],y1:start[1],x2:end[0],y2:end[1],stroke:active?'#ffc574':color(side),'stroke-width':active?4:1.75,opacity:active?1:.68}));
+  }
+  for (const bone of data.bones) {
+    const name = jointName(bone,side);
+    const point = points[name];
+    if (!point) continue;
+    const active = selected?.id === bone.id;
+    const joint = svgNode('circle',{class:'joint',cx:point[0],cy:point[1],r:active?5:3.25,fill:active?'#ffc574':color(side),stroke:'#18222b','stroke-width':1.15,role:'button',tabindex:'0','aria-label':name,'aria-pressed':String(active)});
+    const tooltip = svgNode('title',{});
+    tooltip.textContent = name;
+    joint.append(tooltip);
+    joint.addEventListener('click',() => selectBone(bone));
+    joint.addEventListener('keydown',event => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        selectBone(bone,true);
+      }
+    });
+    svg.append(joint);
+  }
+}
+
+function renderStage(side,frame) {
+  const image = $(`${side}-image`);
+  const svg = $(`${side}-svg`);
+  const missing = $(`${side}-missing`);
+  const caption = $(`${side}-caption`);
+  image.hidden = missing.hidden = true;
+  svg.toggleAttribute('hidden',true);
+  svg.replaceChildren();
+  const source = side === 'source';
+  if (state.mode === 'model') {
+    const nativeBones = state.overlay && modelUrl(frame?.images?.targetBones);
+    const url = modelUrl(source ? frame?.images?.source : nativeBones || frame?.images?.target);
+    const label = source ? 'sourceImage' : nativeBones ? 'targetBones' : 'targetImage';
+    caption.textContent = t(label);
+    if (!url) {
+      missing.textContent = t('captureMissing');
+      missing.hidden = false;
+      return;
+    }
+    if (image.getAttribute('src') !== url) image.src = url;
+    image.alt = t(label);
+    image.hidden = false;
+    if (state.overlay && source && frame.images.sourceScreen && image.complete && image.naturalWidth > 0) {
+      const projected = Object.fromEntries(Object.entries(frame.images.sourceScreen)
+        .filter(([,p]) => Array.isArray(p) && p.length === 2 && p.every(Number.isFinite))
+        .map(([name,p]) => [name,[p[0]*image.naturalWidth,p[1]*image.naturalHeight]]));
+      svg.setAttribute('viewBox',`0 0 ${image.naturalWidth} ${image.naturalHeight}`);
+      svg.setAttribute('aria-label',t('sourceProjection'));
+      drawSkeleton(svg,side,projected,true);
+      svg.removeAttribute('hidden');
+    }
+    return;
+  }
+  const joints = source ? frame?.sourceJoints : frame?.targetJoints;
+  const root = data.bones.find(bone => bone.parent === null);
+  const hips = root && joints?.[jointName(root,side)];
+  caption.textContent = t(source ? 'sourceProjection' : 'targetProjection');
+  if (!hips) {
+    missing.textContent = t(!source && frame?.tick === null ? 'noNative' : 'poseMissing');
+    missing.hidden = false;
+    return;
+  }
+  const points = Object.fromEntries(Object.entries(joints).map(([name,joint]) => [name,projectWorld(joint,hips,118)]));
+  svg.setAttribute('viewBox',`0 0 ${dims.join(' ')}`);
+  svg.setAttribute('aria-label',caption.textContent);
+  drawSkeleton(svg,side,points,false);
+  svg.removeAttribute('hidden');
+}
+
+function addDetail(list,label,value,classification = '') {
+  const row = document.createElement('div');
+  const term = document.createElement('dt');
+  const detail = document.createElement('dd');
+  term.textContent = label;
+  detail.textContent = value ?? ambiguous;
+  if (classification) detail.className = classification;
+  row.append(term,detail);
+  list.append(row);
+}
+
+function labelPass(value) { return value === true ? t('pass') : value === false ? t('fail') : ambiguous; }
+function classPass(value) { return value === true ? 'pass' : value === false ? 'fail' : ''; }
+function direction(metric) { return metric ? `${number(metric.errorDeg,3)}° / ${number(metric.toleranceDeg,3)}°` : ambiguous; }
+
+function displayDelta(frame,bone) {
+  const sampled = frame?.rawJoints?.[bone.targetName];
+  const displayed = frame?.targetJoints?.[bone.targetName];
+  if (!sampled || !displayed) return ambiguous;
+  return `${number(Math.hypot(...sampled.map((position,axis) => position - displayed[axis]))*1000,3)} mm`;
+}
+
+function renderMetrics(frame) {
+  const metrics = $('metrics');
+  const table = $('mapping');
+  const scroll = table.closest('.scroll');
+  const previousTop = scroll.scrollTop;
+  metrics.replaceChildren();
+  table.replaceChildren();
+  const values = frame?.metrics;
+  addDetail(metrics,t('sourceGate'),labelPass(values?.sourcePosePass),classPass(values?.sourcePosePass));
+  addDetail(metrics,t('displayGate'),labelPass(values?.displayPosePass),classPass(values?.displayPosePass));
+  const height = [values?.hipHeightErrorMeters,values?.hipHeightLimitMeters];
+  addDetail(metrics,t('hipGate'),height.every(Number.isFinite) ? `${number(height[0]*1000)} / ${number(height[1]*1000)} mm` : ambiguous);
+  for (const bone of data.bones) {
+    const metric = segmentFor(frame,bone);
+    const row = document.createElement('tr');
+    const source = document.createElement('td');
+    const target = document.createElement('td');
+    const angle = document.createElement('td');
+    const delta = document.createElement('td');
+    const button = document.createElement('button');
+    const active = bone.id === state.selected;
+    if (active) row.classList.add('selected');
+    source.textContent = bone.sourceName;
+    button.type = 'button';
+    button.dataset.bone = bone.id;
+    button.textContent = bone.targetName;
+    button.setAttribute('aria-pressed',String(active));
+    button.addEventListener('click',() => selectBone(bone,true));
+    target.append(button);
+    angle.textContent = direction(metric);
+    angle.className = classPass(metric?.pass);
+    delta.textContent = displayDelta(frame,bone);
+    row.append(source,target,angle,delta);
+    table.append(row);
+    if (active) {
+      const selectedInfo = $('selected-info');
+      selectedInfo.className = classPass(metric?.pass) || 'hint';
+      selectedInfo.textContent = metric
+        ? `${metric.sourceFrom} → ${metric.sourceTo}  /  ${metric.from} → ${metric.to}  ·  ${direction(metric)}  ·  ${labelPass(metric.pass)}`
+        : `${bone.sourceName} ↔ ${bone.targetName}  ·  ${t('measureMissing')}`;
+    }
+  }
+  scroll.scrollTop = previousTop;
+}
+
+function renderProvenance(frame) {
+  const list = $('provenance');
+  list.replaceChildren();
+  addDetail(list,t('build'),data.buildSha256);
+  addDetail(list,t('reference'),data.reference?.sha256);
+  addDetail(list,t('sourceFbx'),[current().sourceFbx,current().sourceSha256].filter(Boolean).join(' · '));
+  addDetail(list,t('clip'),[current().clipPath,current().clipSha256].filter(Boolean).join(' · '));
+  addDetail(list,t('session'),current().sessionId);
+  addDetail(list,t('epoch'),frame?.epoch);
+  addDetail(list,t('presented'),frame?.frameId);
+  if (frame?.images) addDetail(list,t('originalFrames'),`${frame.images.cleanFrameId ?? ambiguous} / ${frame.images.bonesFrameId ?? ambiguous}`);
+  addDetail(list,t('pose'),frame?.poseHash);
+}
+
+function render() {
+  const frame = sample();
+  for (const button of by('[data-gait]')) button.setAttribute('aria-pressed',String(button.dataset.gait === state.gait));
+  for (const button of by('[data-mode]')) button.setAttribute('aria-pressed',String(button.dataset.mode === state.mode));
+  $('camera-control').hidden = state.mode !== 'joints';
+  $('overlay-control').hidden = state.mode !== 'model';
+  $('play').textContent = t(state.playing ? 'pause' : 'play');
+  $('previous').disabled = state.step <= 0;
+  $('next').disabled = state.step >= lastStep();
+  $('step').max = lastStep();
+  $('step').value = state.step;
+  $('current-frame').textContent = `${t('sample')} ${state.step} / ${lastStep()} · ${number(frame?.timeSec,3)} s · ${t('engineTick')} ${frame?.tick ?? ambiguous}`;
+  $('coverage').textContent = `${t('coverage')} ${current().presentCount ?? ambiguous} / ${current().sampleCount ?? ambiguous}`;
+  $('view-note').textContent = t(state.mode === 'model' ? 'imageNote' : 'jointNote');
+  for (const button of by('[data-capture]')) button.setAttribute('aria-pressed',String(Number(button.dataset.capture) === state.step && state.mode === 'model'));
+  renderStage('source',frame);
+  renderStage('target',frame);
+  renderMetrics(frame);
+  renderProvenance(frame);
+}
+
+function captureButtons() {
+  const controls = $('captures');
+  controls.replaceChildren();
+  const frames = current().frames.filter(frame => modelUrl(frame.images?.source) && modelUrl(frame.images?.target));
+  if (!frames.length) return;
+  const label = document.createElement('small');
+  label.textContent = t('captures');
+  controls.append(label);
+  for (const frame of frames) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.dataset.capture = frame.step;
+    button.textContent = `${t('capture')} ${frame.step}`;
+    button.addEventListener('click',() => {
+      state.mode = 'model';
+      setStep(frame.step);
+    });
+    controls.append(button);
+  }
+}
+
+function stopPlayback() {
+  state.playing = false;
+  cancelAnimationFrame(animationRequest);
+}
+
+function setStep(step) {
+  stopPlayback();
+  state.step = Math.min(lastStep(),Math.max(0,step));
+  render();
+}
+
+function advance(now) {
+  playback.startedAt ??= now;
+  const step = playback.startStep + Math.floor((now-playback.startedAt)*data.sampleHz/1000);
+  if (step >= lastStep()) { setStep(lastStep()); return; }
+  if (step !== state.step) { state.step = step; render(); }
+  animationRequest = requestAnimationFrame(advance);
+}
+
+function togglePlayback() {
+  if (state.playing) { stopPlayback(); render(); return; }
+  if (state.step >= lastStep()) state.step = current().frames[0].step;
+  state.mode = 'joints';
+  state.playing = true;
+  playback = { startStep:state.step };
+  render();
+  animationRequest = requestAnimationFrame(advance);
+}
+
+function setup() {
+  for (const button of by('[data-gait]')) button.addEventListener('click',() => {
+    state.gait = button.dataset.gait;
+    const frame = current().frames.find(frame => frame.step === state.step) ?? current().frames[0];
+    captureButtons();
+    setStep(frame.step);
+  });
+  for (const button of by('[data-mode]')) button.addEventListener('click',() => {
+    stopPlayback();
+    state.mode = button.dataset.mode;
+    render();
+  });
+  $('camera').addEventListener('change',event => { state.camera = event.target.value; render(); });
+  $('overlay').addEventListener('change',event => { state.overlay = event.target.checked; render(); });
+  $('source-image').addEventListener('load',() => { if (state.mode === 'model' && state.overlay) renderStage('source',sample()); });
+  $('previous').addEventListener('click',() => setStep(state.step-1));
+  $('next').addEventListener('click',() => setStep(state.step+1));
+  $('step').addEventListener('input',event => setStep(Number(event.target.value)));
+  $('play').addEventListener('click',togglePlayback);
+  state.step = sample()?.step ?? current().frames[0].step;
+  state.selected = initialSelection(sample());
+  captureButtons();
+  $('viewer').hidden = false;
+  render();
+  const row = by('#mapping .selected')[0];
+  if (row) tableScrollTo(row);
+}
+
+function tableScrollTo(row) {
+  const scroll = row.closest('.scroll');
+  scroll.scrollTop = Math.max(0,row.offsetTop - scroll.clientHeight/2);
+}
+
+$('language').addEventListener('change',event => {
+  language = event.target.value;
+  localize();
+  if (data) { captureButtons(); render(); }
+  else $('load-error').textContent = t('missingFile');
+});
+localize();
+try {
+  const parsed = JSON.parse($('comparison-data').textContent);
+  if (parsed.schema !== 'isekai.retarget_comparison.v1' || !parsed.bones?.length || !parsed.gaits?.walk?.frames?.length || !parsed.gaits?.run?.frames?.length) throw new Error('Unsupported comparison data');
+  data = parsed;
+  setup();
+} catch (error) {
+  console.error(error);
+  data = undefined;
+  $('viewer').hidden = true;
+  $('load-error').textContent = t('missingFile');
+  $('load-error').hidden = false;
+}
+</script>
+</body>
+</html>

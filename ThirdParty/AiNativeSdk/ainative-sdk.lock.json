@@ -1,0 +1,42 @@
+{
+    "schema":  "ai.native.sdk.consumer_lock.v1",
+    "projectId":  "isekai",
+    "packageId":  "ai-native-foundation",
+    "version":  "0.10.273",
+    "packageContentSha256":  "8a33ffd307f12921a5ec3463e6c9c9d9e6d7df34b919e8d08a3fa2caedcfa150",
+    "channel":  "canary",
+    "publicContractId":  "ai-native-project-adapter",
+    "publicContractVersion":  "1.14.0",
+    "publicContractSha256":  "b27e447adaf94b49a3d6348abdb09274cd8aaad436d3aeeb6d2b05ef8d6f9d3d",
+    "selectedOfficialProfileId":  "ai.native.map-design-react.stable",
+    "selectedOfficialProfileVersion":  "1.4.0",
+    "stableProfileCatalogSha256":  "b7b114044b9ba0505cf59e293d865812214e283adde39dea17fd4eb4d45a966c",
+    "projectCalibrationPath":  "ThirdParty/AiNativeSdk/ainative-project-calibration.v1.json",
+    "projectCalibrationSha256":  "ae8d474660fed72a4ee19c735eb4a8ebc7bac1322e7ddaec3c7e4422b138911a",
+    "projectIntegrationPath":  "ThirdParty/AiNativeSdk/ainative-project-integration.v1.json",
+    "projectIntegrationSha256":  "d21a4d5668943f25fb127d649b119c860732deb153f5055bc74befae1f75406e",
+    "consumerProfileSha256":  "17dc003afbbb3b6b7dbf76e3473a5e20b5e10ccb1a6fa7c2ece7bbd924ccd817",
+    "consumerAutomationPath":  "ThirdParty/AiNativeSdk/ainative-consumer-automation.v1.json",
+    "consumerAutomationSha256":  "b3f2b54c45a3e6234e4cf372d4f3495b59468e86092eb374764aec4814bd8a44",
+    "consumerPolicySha256":  "1af8c5677dbacdf72f4d7a66005066358294e69532c8200c6ca50816fb04b4b0",
+    "consumerRulesSha256":  "bd640ffc4b60823d2ea944cbb04e29d8c7d13c837127e4050b09078936d292c0",
+    "buildGuardSha256":  "763b1223da299b20d404baf3734d68729b43a2b3c59e438b1b1aeb96744dfd60",
+    "managedRuleBlockSha256":  "d4e7ac78ede206ccb3ef722d2ba236b452117e3484550e47fdda7ced8bb1c804",
+    "activeRulesSha256":  "aada977fccce1b116803bd2cb038b5c76cde0f5142e047fdae7018e81b4ccad8",
+    "consumerPropsSha256":  "7ee60371f5764086bde5b6fd4f5144c35cf544a424bc94b5af71f0cdc1a2e617",
+    "thinEntrySha256":  "8a9bd861f717786ef2f089060122bc941ffd7974cb09b1bdbbf0df1adcfb3a87",
+    "productActivationStatus":  "product_activated",
+    "scaffoldCreated":  [
+
+                        ],
+    "publisherMetadataUpgraded":  [
+                                      "consumer_profile",
+                                      "project_integration"
+                                  ],
+    "activatedAt":  "2026-11-23T00:19:16.6717710+09:00",
+    "packagePath":  "ThirdParty/AiNativeSdk/packages/0.10.273",
+    "gameSourceOrContentModifiedByActivation":  false,
+    "productionWriteAuthorized":  false,
+    "productActivatedAt":  "2026-11-23T00:24:59.1711704+09:00",
+    "productActivationReportPath":  "D:\\HAL\\isekai\\Docs\\IsekaiSandbox\\Evidence\\AiNativeSdk\\isekai_sdk_product_activation.report.json"
+}

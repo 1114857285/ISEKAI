@@ -1,0 +1,45 @@
+{
+  "schema": "ai.native.project_runtime_calibration.v1",
+  "projectId": "isekai",
+  "sourceOfTruth": {
+    "worldUnits": "IsekaiWorldUnits.h",
+    "playerController": "EcsGroundingComponent and PhysicsCharacterDesc",
+    "cameraProjection": "Scene.cpp gameplay projection",
+    "cameraCollision": "EcsWorld::UpdateThirdPersonCameras",
+    "semanticPalette": "AI Native Construction Plan color roles"
+  },
+  "coordinateSystem": {
+    "handedness": "left",
+    "rightAxis": "+X",
+    "upAxis": "+Y",
+    "forwardAxis": "+Z",
+    "worldUnitsPerMeter": 1.0
+  },
+  "player": {
+    "capsuleRadiusMeters": 0.34,
+    "capsuleHeightMeters": 1.80,
+    "stepHeightMeters": 0.38,
+    "maximumWalkableSlopeDegrees": 50.0,
+    "skinWidthMeters": 0.035
+  },
+  "camera": {
+    "verticalFieldOfViewDegrees": 45.0,
+    "nearPlaneMeters": 0.1,
+    "farPlaneMeters": 1000.0,
+    "collisionRadiusMeters": 0.25
+  },
+  "semanticColorRoles": [
+    "walkable_floor",
+    "structural_wall",
+    "overhead_roof",
+    "portal_threshold",
+    "prop_wood",
+    "interactable",
+    "landmark",
+    "metal",
+    "character_skin",
+    "character_cloth",
+    "character_hair"
+  ],
+  "productionWriteAuthorized": false
+}

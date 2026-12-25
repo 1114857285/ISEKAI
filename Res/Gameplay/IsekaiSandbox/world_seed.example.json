@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "worldName": "Mistral Continent MVP",
+  "overworld": {
+    "generation": "authored_fixed",
+    "coordinateScale": 2.5,
+    "entryTownId": "town_greenfall"
+  },
+  "time": {
+    "day": 1,
+    "hour": 8
+  },
+  "towns": [
+    {
+      "id": "town_greenfall",
+      "name": "Greenfall",
+      "position": [0, 0],
+      "tags": ["starter", "farming"],
+      "danger": 0.15
+    },
+    {
+      "id": "town_ironford",
+      "name": "Ironford",
+      "position": [12, -4],
+      "tags": ["mining", "frontier"],
+      "danger": 0.35
+    },
+    {
+      "id": "town_sunmarket",
+      "name": "Sunmarket",
+      "position": [-8, 7],
+      "tags": ["trade", "guild"],
+      "danger": 0.2
+    },
+    {
+      "id": "town_snowfall",
+      "name": "Snowfall",
+      "position": [-18, 17],
+      "tags": ["snow", "mountain", "shelter"],
+      "danger": 0.12
+    }
+  ],
+  "pointsOfInterest": [
+    {
+      "id": "dungeon_old_ruins",
+      "name": "Old Ruins",
+      "position": [6, 8],
+      "type": "dungeon",
+      "danger": 0.45
+    },
+    {
+      "id": "resource_wild_forest",
+      "name": "Wild Forest",
+      "position": [-10, -5],
+      "type": "resource",
+      "danger": 0.25
+    }
+  ],
+  "factions": [
+    {
+      "id": "lord_greenfall",
+      "name": "Greenfall Lordship",
+      "relationToPlayer": 0
+    },
+    {
+      "id": "demon_vanguard",
+      "name": "Demon Vanguard",
+      "relationToPlayer": -50
+    }
+  ]
+}

@@ -1,0 +1,898 @@
+{
+  "schema": "isekai.adventurer-before-packed-export.v1",
+  "assets": {
+    "player-wayfarer": {
+      "input": "Res/Model/Character/AdventurerBefore/player-wayfarer-game.glb",
+      "inputSha256": "02b30bc79a6901d3df18e5e86cc203c0f22ab76599a4067465e1ea42f9644b78",
+      "asset": "Res/Model/Character/AdventurerBefore/player-wayfarer-packed-game.glb",
+      "sha256": "f59cb2ad1bdd6fa42359fa749eece94905ace06c8e95ef1a2df03a5c6ec78b38",
+      "unpackedBytes": 1251972,
+      "bytes": 1141908,
+      "unpackedMeshNodes": 64,
+      "meshNodes": 1,
+      "unpackedPrimitives": 117,
+      "primitives": 17,
+      "renderState": "one skin with original joint order; group by exact material index and attribute schema; opaque only",
+      "proof": "coalesced attributes compared byte-for-byte; triangle index rebasing verified; material and inverse binds retained",
+      "batches": [
+        {
+          "material": "HeroWear / Oiled leather",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 5,
+          "parts": [
+            "player.belt",
+            "player.left.boot.upper",
+            "player.left.wrist.cuff",
+            "player.right.boot.upper",
+            "player.right.wrist.cuff"
+          ],
+          "vertices": 1392,
+          "triangles": 748
+        },
+        {
+          "material": "HeroWear / Folded boot hide",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 10,
+          "parts": [
+            "player.belt.fastener",
+            "player.jacket.back",
+            "player.jacket.left.front",
+            "player.jacket.left.side",
+            "player.jacket.right.front",
+            "player.jacket.right.side",
+            "player.left.boot.cuff",
+            "player.right.boot.cuff",
+            "player.skirts.left",
+            "player.skirts.right"
+          ],
+          "vertices": 2416,
+          "triangles": 1224
+        },
+        {
+          "material": "HeroWear / Twill trousers",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 5,
+          "parts": [
+            "player.body.hips",
+            "player.left.shin",
+            "player.left.thigh",
+            "player.right.shin",
+            "player.right.thigh"
+          ],
+          "vertices": 1224,
+          "triangles": 652
+        },
+        {
+          "material": "HeroWear / Indigo drill",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 7,
+          "parts": [
+            "player.body.shirt",
+            "player.collar",
+            "player.collar",
+            "player.skirts.left",
+            "player.skirts.left",
+            "player.skirts.right",
+            "player.skirts.right"
+          ],
+          "vertices": 1712,
+          "triangles": 864
+        },
+        {
+          "material": "HeroWear / Warm linen",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 3,
+          "parts": [
+            "player.collar",
+            "player.left.sleeve.cap",
+            "player.right.sleeve.cap"
+          ],
+          "vertices": 784,
+          "triangles": 408
+        },
+        {
+          "material": "Player.skin",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 3,
+          "parts": [
+            "Player.ear.L",
+            "Player.ear.R",
+            "Player.head.neck"
+          ],
+          "vertices": 152,
+          "triangles": 112
+        },
+        {
+          "material": "Player.ear.fold.L",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 1,
+          "parts": [
+            "Player.ear.L"
+          ],
+          "vertices": 6,
+          "triangles": 2
+        },
+        {
+          "material": "Player.ear.fold.R",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 1,
+          "parts": [
+            "Player.ear.R"
+          ],
+          "vertices": 6,
+          "triangles": 2
+        },
+        {
+          "material": "Player.hair.0",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 28,
+          "parts": [
+            "Player.hair.cowlick",
+            "Player.hair.crown",
+            "Player.hair.fringe.00",
+            "Player.hair.fringe.01",
+            "Player.hair.fringe.02",
+            "Player.hair.fringe.03",
+            "Player.hair.fringe.04",
+            "Player.hair.fringe.05",
+            "Player.hair.hairline.flick.R",
+            "Player.hair.mantle.00",
+            "Player.hair.mantle.01",
+            "Player.hair.mantle.02",
+            "Player.hair.mantle.03",
+            "Player.hair.mantle.04",
+            "Player.hair.mantle.05",
+            "Player.hair.mantle.06",
+            "Player.hair.mantle.07",
+            "Player.hair.mantle.08",
+            "Player.hair.nape.00",
+            "Player.hair.nape.01",
+            "Player.hair.nape.02",
+            "Player.hair.nape.03",
+            "Player.hair.nape.04",
+            "Player.hair.nape.05",
+            "Player.hair.nape.06",
+            "Player.hair.nape.07",
+            "Player.hair.occipital.flick",
+            "Player.hair.part.sweep"
+          ],
+          "vertices": 2715,
+          "triangles": 1023
+        },
+        {
+          "material": "Player.hair.1",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 27,
+          "parts": [
+            "Player.hair.cowlick",
+            "Player.hair.fringe.00",
+            "Player.hair.fringe.01",
+            "Player.hair.fringe.02",
+            "Player.hair.fringe.03",
+            "Player.hair.fringe.04",
+            "Player.hair.fringe.05",
+            "Player.hair.hairline.flick.R",
+            "Player.hair.mantle.00",
+            "Player.hair.mantle.01",
+            "Player.hair.mantle.02",
+            "Player.hair.mantle.03",
+            "Player.hair.mantle.04",
+            "Player.hair.mantle.05",
+            "Player.hair.mantle.06",
+            "Player.hair.mantle.07",
+            "Player.hair.mantle.08",
+            "Player.hair.nape.00",
+            "Player.hair.nape.01",
+            "Player.hair.nape.02",
+            "Player.hair.nape.03",
+            "Player.hair.nape.04",
+            "Player.hair.nape.05",
+            "Player.hair.nape.06",
+            "Player.hair.nape.07",
+            "Player.hair.occipital.flick",
+            "Player.hair.part.sweep"
+          ],
+          "vertices": 1659,
+          "triangles": 553
+        },
+        {
+          "material": "Player.hair.2",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 7,
+          "parts": [
+            "Player.hair.cowlick",
+            "Player.hair.fringe.01",
+            "Player.hair.fringe.03",
+            "Player.hair.mantle.00",
+            "Player.hair.mantle.03",
+            "Player.hair.mantle.06",
+            "Player.hair.part.sweep"
+          ],
+          "vertices": 366,
+          "triangles": 122
+        },
+        {
+          "material": "Player.skin",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "TEXCOORD_1",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 1,
+          "parts": [
+            "Player.head.cranium"
+          ],
+          "vertices": 543,
+          "triangles": 820
+        },
+        {
+          "material": "Player.face.painted",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "TEXCOORD_1",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 1,
+          "parts": [
+            "Player.head.cranium"
+          ],
+          "vertices": 345,
+          "triangles": 616
+        },
+        {
+          "material": "HeroWear / Chestnut hide",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 5,
+          "parts": [
+            "player.jacket.back",
+            "player.jacket.left.front",
+            "player.jacket.left.side",
+            "player.jacket.right.front",
+            "player.jacket.right.side"
+          ],
+          "vertices": 1344,
+          "triangles": 672
+        },
+        {
+          "material": "HeroWear / Worn leather edges",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 5,
+          "parts": [
+            "player.jacket.back",
+            "player.jacket.left.front",
+            "player.jacket.left.side",
+            "player.jacket.right.front",
+            "player.jacket.right.side"
+          ],
+          "vertices": 976,
+          "triangles": 488
+        },
+        {
+          "material": "HeroWear / Traveller skin",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 6,
+          "parts": [
+            "player.left.arm.fore",
+            "player.left.arm.upper",
+            "player.left.hand",
+            "player.right.arm.fore",
+            "player.right.arm.upper",
+            "player.right.hand"
+          ],
+          "vertices": 1480,
+          "triangles": 784
+        },
+        {
+          "material": "HeroWear / Boot welt",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 2,
+          "parts": [
+            "player.left.boot.sole",
+            "player.right.boot.sole"
+          ],
+          "vertices": 336,
+          "triangles": 184
+        }
+      ]
+    },
+    "nia-rainpaw": {
+      "input": "Res/Model/Character/AdventurerBefore/nia-rainpaw-game.glb",
+      "inputSha256": "eac98aa0fdae00f6375856707d72f8a9d28b3ac478d4b82a71bf2c5d4594c246",
+      "asset": "Res/Model/Character/AdventurerBefore/nia-rainpaw-packed-game.glb",
+      "sha256": "7f7d18b65ca6ce95709cfb3b868b6c0aec5378ca371e83a5152d47cff7d96ba5",
+      "unpackedBytes": 1350548,
+      "bytes": 1239228,
+      "unpackedMeshNodes": 69,
+      "meshNodes": 1,
+      "unpackedPrimitives": 125,
+      "primitives": 24,
+      "renderState": "one skin with original joint order; group by exact material index and attribute schema; opaque only",
+      "proof": "coalesced attributes compared byte-for-byte; triangle index rebasing verified; material and inverse binds retained",
+      "batches": [
+        {
+          "material": "HeroWear / Petrol wool",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 15,
+          "parts": [
+            "nia.belt",
+            "nia.collar",
+            "nia.jacket.back",
+            "nia.jacket.left.front",
+            "nia.jacket.left.side",
+            "nia.jacket.right.front",
+            "nia.jacket.right.side",
+            "nia.left.sleeve.cap",
+            "nia.left.sleeve.lower",
+            "nia.left.wrist.cuff",
+            "nia.right.sleeve.cap",
+            "nia.right.sleeve.lower",
+            "nia.right.wrist.cuff",
+            "nia.skirts.left",
+            "nia.skirts.right"
+          ],
+          "vertices": 3776,
+          "triangles": 1956
+        },
+        {
+          "material": "HeroWear / Aged fastening",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 1,
+          "parts": [
+            "nia.belt.fastener"
+          ],
+          "vertices": 64,
+          "triangles": 32
+        },
+        {
+          "material": "HeroWear / Twill trousers",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 5,
+          "parts": [
+            "nia.body.hips",
+            "nia.left.shin",
+            "nia.left.thigh",
+            "nia.right.shin",
+            "nia.right.thigh"
+          ],
+          "vertices": 1224,
+          "triangles": 652
+        },
+        {
+          "material": "HeroWear / Warm linen",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 5,
+          "parts": [
+            "nia.body.shirt",
+            "nia.collar",
+            "nia.collar",
+            "nia.left.sleeve.facing",
+            "nia.right.sleeve.facing"
+          ],
+          "vertices": 1072,
+          "triangles": 560
+        },
+        {
+          "material": "Nia.ear.outer.L",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 1,
+          "parts": [
+            "Nia.ear.L"
+          ],
+          "vertices": 8,
+          "triangles": 4
+        },
+        {
+          "material": "Nia.hair.3",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 2,
+          "parts": [
+            "Nia.ear.L",
+            "Nia.ear.R"
+          ],
+          "vertices": 54,
+          "triangles": 22
+        },
+        {
+          "material": "Nia.ear.lining.L",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 1,
+          "parts": [
+            "Nia.ear.L"
+          ],
+          "vertices": 6,
+          "triangles": 2
+        },
+        {
+          "material": "Nia.ear.bowl.L",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 1,
+          "parts": [
+            "Nia.ear.L"
+          ],
+          "vertices": 9,
+          "triangles": 3
+        },
+        {
+          "material": "Nia.ear.outer.R",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 1,
+          "parts": [
+            "Nia.ear.R"
+          ],
+          "vertices": 8,
+          "triangles": 4
+        },
+        {
+          "material": "Nia.ear.lining.R",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 1,
+          "parts": [
+            "Nia.ear.R"
+          ],
+          "vertices": 6,
+          "triangles": 2
+        },
+        {
+          "material": "Nia.ear.bowl.R",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 1,
+          "parts": [
+            "Nia.ear.R"
+          ],
+          "vertices": 9,
+          "triangles": 3
+        },
+        {
+          "material": "Nia.hair.0",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 28,
+          "parts": [
+            "Nia.hair.cheek.under.R",
+            "Nia.hair.crown",
+            "Nia.hair.fringe.00",
+            "Nia.hair.fringe.01",
+            "Nia.hair.fringe.02",
+            "Nia.hair.fringe.03",
+            "Nia.hair.fringe.04",
+            "Nia.hair.fringe.05",
+            "Nia.hair.mantle.00",
+            "Nia.hair.mantle.01",
+            "Nia.hair.mantle.02",
+            "Nia.hair.mantle.03",
+            "Nia.hair.mantle.04",
+            "Nia.hair.mantle.05",
+            "Nia.hair.mantle.06",
+            "Nia.hair.mantle.07",
+            "Nia.hair.mantle.08",
+            "Nia.hair.nape.00",
+            "Nia.hair.nape.01",
+            "Nia.hair.nape.02",
+            "Nia.hair.nape.03",
+            "Nia.hair.nape.04",
+            "Nia.hair.nape.05",
+            "Nia.hair.nape.06",
+            "Nia.hair.nape.07",
+            "Nia.hair.occipital.flick",
+            "Nia.hair.part.sweep",
+            "Nia.hair.temple.feather.L"
+          ],
+          "vertices": 2769,
+          "triangles": 1041
+        },
+        {
+          "material": "Nia.hair.1",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 27,
+          "parts": [
+            "Nia.hair.cheek.under.R",
+            "Nia.hair.fringe.00",
+            "Nia.hair.fringe.01",
+            "Nia.hair.fringe.02",
+            "Nia.hair.fringe.03",
+            "Nia.hair.fringe.04",
+            "Nia.hair.fringe.05",
+            "Nia.hair.mantle.00",
+            "Nia.hair.mantle.01",
+            "Nia.hair.mantle.02",
+            "Nia.hair.mantle.03",
+            "Nia.hair.mantle.04",
+            "Nia.hair.mantle.05",
+            "Nia.hair.mantle.06",
+            "Nia.hair.mantle.07",
+            "Nia.hair.mantle.08",
+            "Nia.hair.nape.00",
+            "Nia.hair.nape.01",
+            "Nia.hair.nape.02",
+            "Nia.hair.nape.03",
+            "Nia.hair.nape.04",
+            "Nia.hair.nape.05",
+            "Nia.hair.nape.06",
+            "Nia.hair.nape.07",
+            "Nia.hair.occipital.flick",
+            "Nia.hair.part.sweep",
+            "Nia.hair.temple.feather.L"
+          ],
+          "vertices": 1755,
+          "triangles": 585
+        },
+        {
+          "material": "Nia.hair.2",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 6,
+          "parts": [
+            "Nia.hair.fringe.01",
+            "Nia.hair.fringe.03",
+            "Nia.hair.mantle.00",
+            "Nia.hair.mantle.03",
+            "Nia.hair.mantle.06",
+            "Nia.hair.part.sweep"
+          ],
+          "vertices": 324,
+          "triangles": 108
+        },
+        {
+          "material": "Nia.skin",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "TEXCOORD_1",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 1,
+          "parts": [
+            "Nia.head.cranium"
+          ],
+          "vertices": 545,
+          "triangles": 820
+        },
+        {
+          "material": "Nia.face.painted",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "TEXCOORD_1",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 1,
+          "parts": [
+            "Nia.head.cranium"
+          ],
+          "vertices": 345,
+          "triangles": 616
+        },
+        {
+          "material": "Nia.skin",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 1,
+          "parts": [
+            "Nia.head.neck"
+          ],
+          "vertices": 92,
+          "triangles": 92
+        },
+        {
+          "material": "HeroWear / Bone piping",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 7,
+          "parts": [
+            "nia.jacket.back",
+            "nia.jacket.left.front",
+            "nia.jacket.left.side",
+            "nia.jacket.right.front",
+            "nia.jacket.right.side",
+            "nia.skirts.left",
+            "nia.skirts.right"
+          ],
+          "vertices": 1488,
+          "triangles": 744
+        },
+        {
+          "material": "HeroWear / Overcoat reverse",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 7,
+          "parts": [
+            "nia.jacket.back",
+            "nia.jacket.left.front",
+            "nia.jacket.left.side",
+            "nia.jacket.right.front",
+            "nia.jacket.right.side",
+            "nia.skirts.left",
+            "nia.skirts.right"
+          ],
+          "vertices": 2272,
+          "triangles": 1136
+        },
+        {
+          "material": "HeroWear / Nia skin",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 6,
+          "parts": [
+            "nia.left.arm.fore",
+            "nia.left.arm.upper",
+            "nia.left.hand",
+            "nia.right.arm.fore",
+            "nia.right.arm.upper",
+            "nia.right.hand"
+          ],
+          "vertices": 1480,
+          "triangles": 784
+        },
+        {
+          "material": "HeroWear / Folded boot hide",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 2,
+          "parts": [
+            "nia.left.boot.cuff",
+            "nia.right.boot.cuff"
+          ],
+          "vertices": 336,
+          "triangles": 184
+        },
+        {
+          "material": "HeroWear / Boot welt",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 2,
+          "parts": [
+            "nia.left.boot.sole",
+            "nia.right.boot.sole"
+          ],
+          "vertices": 336,
+          "triangles": 184
+        },
+        {
+          "material": "HeroWear / Oiled leather",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 2,
+          "parts": [
+            "nia.left.boot.upper",
+            "nia.right.boot.upper"
+          ],
+          "vertices": 720,
+          "triangles": 376
+        },
+        {
+          "material": "HeroWear / Ash lilac tail",
+          "attributes": [
+            "JOINTS_0",
+            "NORMAL",
+            "POSITION",
+            "TEXCOORD_0",
+            "WEIGHTS_0"
+          ],
+          "sourcePrimitives": 1,
+          "parts": [
+            "nia.tail"
+          ],
+          "vertices": 340,
+          "triangles": 176
+        }
+      ]
+    }
+  }
+}

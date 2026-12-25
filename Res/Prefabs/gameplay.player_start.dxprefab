@@ -1,0 +1,12 @@
+DX12_PREFAB 1
+prefabId gameplay.player_start
+actorType 1
+kind 2
+scale 0.45 1 0.45
+color 0.18 0.65 1 1
+collider 0
+role 2
+material 0
+trigger 0
+dynamic 0
+end

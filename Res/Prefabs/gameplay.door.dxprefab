@@ -1,0 +1,13 @@
+DX12_PREFAB 1
+prefabId gameplay.door
+actorType 2
+kind 0
+scale 1.2 2.4 0.25
+color 0.45 0.58 0.72 1
+collider 1
+role 1
+material 2
+trigger 0
+dynamic 0
+openOffset 0 1.8 0
+end

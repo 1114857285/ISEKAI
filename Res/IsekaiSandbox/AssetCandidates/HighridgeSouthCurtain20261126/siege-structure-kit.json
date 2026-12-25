@@ -1,0 +1,140 @@
+{
+  "schema": "isekai.local-art-catalog.v1",
+  "state": "asset_candidate_not_in_game",
+  "units": "m",
+  "source": "Tools/SettlementDesign/Build-SiegeStructureKit.py",
+  "material_source": "Res/IsekaiSandbox/AssetCandidates/CultureKit20261124/Textures",
+  "assets": [
+    {
+      "id": "highridge_south_curtain",
+      "asset": "highridge_south_curtain.glb",
+      "sha256": "063c9f876cc1479449bac9dd84f15dcdbaf397a83932ddfb10ff5d14f225f020",
+      "triangles": 828,
+      "purpose": "原生墙身和步道分层，用原有石料连通门楼、垛口与两侧墙。",
+      "sockets": {
+        "layout_origin": {
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "南墙面与院坪锚点；可破墙另由本局状态提交。"
+        }
+      },
+      "parts": {
+        "curtain_0_body": "错缝河石主墙；墙基略厚，墙面轻微退台，仍处于实体内。",
+        "curtain_0_deck": "浅色石步道与低调蓝灰石边；上表面就是原生站立平面。",
+        "curtain_1_body": "错缝河石主墙；墙基略厚，墙面轻微退台，仍处于实体内。",
+        "curtain_1_deck": "浅色石步道与低调蓝灰石边；上表面就是原生站立平面。",
+        "curtain_2_body": "错缝河石主墙；墙基略厚，墙面轻微退台，仍处于实体内。",
+        "curtain_2_deck": "浅色石步道与低调蓝灰石边；上表面就是原生站立平面。",
+        "curtain_6_body": "错缝河石主墙；墙基略厚，墙面轻微退台，仍处于实体内。",
+        "curtain_6_deck": "浅色石步道与低调蓝灰石边；上表面就是原生站立平面。",
+        "curtain_7_body": "错缝河石主墙；墙基略厚，墙面轻微退台，仍处于实体内。",
+        "curtain_7_deck": "浅色石步道与低调蓝灰石边；上表面就是原生站立平面。",
+        "curtain_8_body": "错缝河石主墙；墙基略厚，墙面轻微退台，仍处于实体内。",
+        "curtain_8_deck": "浅色石步道与低调蓝灰石边；上表面就是原生站立平面。",
+        "court_stair_west_tread_00": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_west_tread_01": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_west_tread_02": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_west_tread_03": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_west_tread_04": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_west_tread_05": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_west_tread_06": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_west_tread_07": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_west_tread_08": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_west_tread_09": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_west_tread_10": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_west_tread_11": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_west_tread_12": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_west_tread_13": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_west_tread_14": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_west_tread_15": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_west_tread_16": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_west_tread_17": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_west_tread_18": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_west_tread_19": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_east_tread_00": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_east_tread_01": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_east_tread_02": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_east_tread_03": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_east_tread_04": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_east_tread_05": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_east_tread_06": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_east_tread_07": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_east_tread_08": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_east_tread_09": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_east_tread_10": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_east_tread_11": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_east_tread_12": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_east_tread_13": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_east_tread_14": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_east_tread_15": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_east_tread_16": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_east_tread_17": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_east_tread_18": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。",
+        "court_stair_east_tread_19": "石板踏面与踏鼻沿用原生步高，侧脸连砌，前后不嵌套灰模。"
+      }
+    },
+    {
+      "id": "highridge_breach_intact",
+      "asset": "highridge_breach_intact.glb",
+      "sha256": "d6948f7d747e8678bdca00ea30312f56b16429fe72c2ac37435becc51f65d47c",
+      "triangles": 60,
+      "purpose": "只在西侧缺口尚未原生开放时显示；破墙后由原碎石和路面接管。",
+      "sockets": {
+        "layout_origin": {
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "南墙面与院坪锚点；可破墙另由本局状态提交。"
+        }
+      },
+      "parts": {
+        "breakaway_panel_body": "错缝河石主墙；墙基略厚，墙面轻微退台，仍处于实体内。",
+        "breakaway_panel_deck": "浅色石步道与低调蓝灰石边；上表面就是原生站立平面。"
+      }
+    },
+    {
+      "id": "highridge_breach_open",
+      "asset": "highridge_breach_open.glb",
+      "sha256": "c5bb70848273cc0d5c345d81392143f48c00a2b27db7d3bf8ee6accacccca13f",
+      "triangles": 938,
+      "purpose": "仅在原生破口已放行时显示；短碎石起伏、两侧露出断层，保留原三条通过线。",
+      "sockets": {
+        "west_breach_axis": {
+          "position_m": [
+            -9.3,
+            0.043,
+            1.85
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "原可走碎石承托中心（视觉表面上限）。"
+        }
+      },
+      "parts": {
+        "broken_mortar_bed": "压实砂浆与石屑的基底，沿原承托范围渐薄。",
+        "jamb_gravel": "角砾顺断墙两边积聚，中间只留下碎屑。",
+        "west_jamb_core": "破损后贴原墙断面，只显露砂浆和掉角石料，不新增碰撞面。",
+        "east_jamb_core": "破损后贴原墙断面，只显露砂浆和掉角石料，不新增碰撞面。"
+      }
+    }
+  ],
+  "native_layout_sha256": "7aabfa945b6108ab6a0f4edc4d106193c314490d92841e41bf4b7eebc8817b51"
+}

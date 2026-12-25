@@ -1,0 +1,273 @@
+system battlefield_elite_meteor_impact
+duration 1.36
+
+emitter readable_base_meteor_fire_graph_base
+renderer TextureAtlas
+blend Alpha
+texture Res/Effects/slash/texture/T_Fire_M_BW.PNG
+atlas 1 1 0
+burst 6
+duration 0.18
+lifetime 0.38 0.98
+velocity 0.10 0.82
+velocityCone 46
+gravity 0.10
+drag 1.65
+size 0.075 0.025
+aspect 0.96
+angularVelocity 0.26
+emissive 9.2
+bloom 2.25
+curlNoise 1.06 2.8
+vortex 1.45 1.20
+offset 0.0 0.12 0.0
+jitter 0.34 0.08 0.34
+colorOverLife 0.0 1.0 1.0 0.86 1.0 0.20 1.0 0.34 0.025 0.98 0.66 0.72 0.055 0.008 0.0
+sizeOverLife 0.0 0.075 0.18 0.300 0.58 0.230 1.0 0.025
+emissiveOverLife 0.0 14.0 0.18 10.5 0.66 4.8 1.0 0.0
+end
+
+emitter meteor_impact_compression_grains
+renderer Spark
+blend Additive
+burst 18
+duration 0.035
+lifetime 0.045 0.14
+velocity 1.0 5.2
+velocityCone 90
+gravity -1.4
+drag 5.6
+size 0.009 0.0
+aspect 2.8
+emissive 14.5
+bloom 2.75
+jitter 0.12 0.06 0.12
+colorOverLife 0.0 1.0 1.0 1.0 1.0 0.14 1.0 0.56 0.10 0.94 1.0 0.70 0.04 0.01 0.0
+sizeOverLife 0.0 0.007 0.16 0.016 1.0 0.0
+emissiveOverLife 0.0 18.0 0.14 9.2 1.0 0.0
+end
+
+emitter meteor_radial_spark_jets
+renderer Spark
+blend Additive
+burst 42
+duration 0.11
+lifetime 0.10 0.52
+velocity 5.0 20.0
+velocityCone 88
+gravity -5.8
+drag 2.0
+size 0.010 0.0
+aspect 15.0
+emissive 8.8
+bloom 2.08
+curlNoise 0.38 6.8
+jitter 0.28 0.14 0.28
+colorOverLife 0.0 1.0 0.96 0.66 1.0 0.18 1.0 0.28 0.035 0.90 1.0 0.52 0.025 0.006 0.0
+sizeOverLife 0.0 0.008 0.20 0.014 1.0 0.0
+emissiveOverLife 0.0 11.0 0.18 7.4 1.0 0.0
+end
+
+emitter meteor_ground_coverage_sparks
+renderer Spark
+blend Additive
+burst 46
+duration 0.16
+lifetime 0.10 0.42
+velocity 1.8 9.5
+velocityCone 88
+gravity -5.4
+drag 2.8
+size 0.006 0.0
+aspect 9.5
+emissive 7.8
+bloom 1.92
+curlNoise 0.42 5.6
+jitter 0.04 0.06 0.04
+colorOverLife 0.0 1.0 0.82 0.24 0.96 0.16 1.0 0.34 0.035 0.88 1.0 0.62 0.04 0.008 0.0
+sizeOverLife 0.0 0.005 0.18 0.011 1.0 0.0
+emissiveOverLife 0.0 10.0 0.16 6.8 1.0 0.0
+end
+
+emitter meteor_rising_fire_fragments
+renderer Spark
+blend Additive
+burst 20
+duration 0.20
+lifetime 0.28 0.88
+velocity 1.4 8.8
+velocityCone 58
+gravity -5.2
+drag 1.25
+size 0.010 0.0
+aspect 7.8
+emissive 6.5
+bloom 1.68
+curlNoise 1.06 4.2
+vortex 2.6 1.25
+jitter 0.42 0.18 0.42
+colorOverLife 0.0 1.0 0.62 0.10 1.0 0.28 0.92 0.18 0.025 0.82 1.0 0.34 0.018 0.004 0.0
+sizeOverLife 0.0 0.010 0.30 0.008 1.0 0.0
+end
+
+emitter readable_base_meteor_core_fire_tongues
+renderer TextureAtlas
+blend Alpha
+texture Res/Effects/slash/texture/T_Fire_M_BW.PNG
+atlas 1 1 0
+burst 14
+duration 0.18
+lifetime 0.24 0.62
+velocity 0.38 1.65
+velocityCone 44
+gravity 0.18
+drag 1.55
+size 0.018 0.010
+aspect 0.72
+angularVelocity 0.38
+emissive 7.8
+bloom 1.92
+curlNoise 1.18 3.8
+vortex 1.35 0.82
+offset 0.0 0.08 0.0
+jitter 0.26 0.08 0.26
+colorOverLife 0.0 1.0 0.98 0.76 1.0 0.24 1.0 0.50 0.08 0.92 0.70 0.82 0.10 0.014 0.0
+sizeOverLife 0.0 0.010 0.18 0.034 0.54 0.026 1.0 0.0
+emissiveOverLife 0.0 9.8 0.18 7.2 0.62 3.4 1.0 0.0
+end
+
+emitter readable_base_meteor_ground_fire_clusters
+renderer TextureAtlas
+blend Alpha
+texture Res/Effects/slash/texture/T_Fire_M_BW.PNG
+atlas 1 1 0
+burst 16
+duration 0.24
+lifetime 0.28 0.76
+velocity 0.20 1.10
+velocityCone 38
+gravity 0.12
+drag 1.82
+size 0.016 0.010
+aspect 0.82
+angularVelocity -0.24
+emissive 6.4
+bloom 1.62
+curlNoise 0.94 3.2
+vortex -0.82 0.68
+offset 0.0 0.045 0.0
+jitter 0.08 0.04 0.08
+colorOverLife 0.0 1.0 0.80 0.28 1.0 0.30 1.0 0.42 0.06 0.88 0.74 0.60 0.06 0.010 0.0
+sizeOverLife 0.0 0.008 0.22 0.024 0.60 0.018 1.0 0.0
+emissiveOverLife 0.0 8.2 0.22 5.8 0.68 2.4 1.0 0.0
+end
+
+emitter meteor_falling_embers
+renderer Spark
+blend Additive
+burst 24
+duration 0.30
+lifetime 0.48 1.28
+velocity 0.55 4.4
+velocityCone 76
+gravity -7.2
+drag 0.88
+size 0.008 0.0
+aspect 5.8
+emissive 4.6
+bloom 1.30
+curlNoise 0.82 2.8
+jitter 0.62 0.32 0.62
+colorOverLife 0.0 1.0 0.42 0.055 0.96 0.38 0.70 0.09 0.012 0.72 1.0 0.18 0.008 0.002 0.0
+sizeOverLife 0.0 0.009 0.38 0.006 1.0 0.0
+end
+
+emitter meteor_ground_dust_fragments
+renderer Smoke
+blend Alpha
+texture Res/Effects/slash/texture/T_SmokeCircle_00_512pix.PNG
+noiseTexture Res/Effects/slash/texture/T_Sand_M_00.PNG
+atlas 1 1 0
+burst 18
+duration 0.26
+lifetime 0.46 1.16
+velocity 0.85 5.8
+velocityCone 86
+gravity -0.42
+drag 1.18
+size 0.052 0.46
+aspect 1.28
+emissive 0.0
+bloom 0.03
+curlNoise 1.34 2.6
+jitter 0.42 0.10 0.42
+colorOverLife 0.0 0.48 0.34 0.20 0.42 0.36 0.26 0.18 0.20 0.28 1.0 0.12 0.08 0.055 0.0
+sizeOverLife 0.0 0.045 0.38 0.22 1.0 0.50
+end
+
+emitter meteor_outer_dust_haze
+renderer Smoke
+blend Alpha
+texture Res/Effects/slash/texture/T_SmokeCircle_00_512pix.PNG
+noiseTexture Res/Effects/slash/texture/T_Sand_M_00.PNG
+atlas 1 1 0
+burst 16
+duration 0.38
+lifetime 0.62 1.42
+velocity 0.25 2.2
+velocityCone 88
+gravity -0.10
+drag 1.40
+size 0.034 0.30
+aspect 1.45
+emissive 0.0
+bloom 0.01
+curlNoise 0.92 1.8
+jitter 0.05 0.08 0.05
+colorOverLife 0.0 0.40 0.30 0.22 0.16 0.50 0.30 0.23 0.18 0.10 1.0 0.18 0.14 0.11 0.0
+sizeOverLife 0.0 0.030 0.42 0.14 1.0 0.32
+end
+
+emitter meteor_black_smoke_shreds
+renderer Smoke
+blend Alpha
+texture Res/Effects/slash/texture/T_SmokeCircle_00_512pix.PNG
+noiseTexture Res/Effects/slash/texture/T_microNoiseTiled_06.PNG
+atlas 1 1 0
+burst 8
+duration 0.34
+lifetime 0.70 1.46
+velocity 0.42 3.6
+velocityCone 62
+gravity -0.22
+drag 0.92
+size 0.060 0.52
+aspect 1.12
+emissive 0.04
+bloom 0.05
+curlNoise 1.72 2.2
+vortex -1.8 1.25
+jitter 0.36 0.18 0.36
+colorOverLife 0.0 0.24 0.12 0.075 0.48 0.34 0.12 0.065 0.045 0.38 1.0 0.035 0.024 0.020 0.0
+sizeOverLife 0.0 0.052 0.42 0.26 1.0 0.58
+end
+
+emitter meteor_voxel_ground_debris
+renderer MeshProxy
+blend Alpha
+mesh CubeDebris
+burst 18
+duration 0.18
+lifetime 0.48 0.92
+velocity 0.75 2.55
+velocityCone 74
+gravity -15.0
+drag 0.72
+size 0.016 0.004
+meshScale 1.0
+meshSpin 9.0
+meshRandomYaw true
+jitter 0.52 0.05 0.52
+colorOverLife 0.0 0.50 0.34 0.20 1.0 0.45 0.35 0.23 0.15 0.90 1.0 0.16 0.11 0.08 0.0
+sizeOverLife 0.0 0.016 0.62 0.014 1.0 0.004
+end

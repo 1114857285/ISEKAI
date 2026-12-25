@@ -1,0 +1,127 @@
+{
+  "id": "isekai-sunglass-study-v1",
+  "name": "日璃鳞贤绿洲",
+  "startRoomId": "r-watergate",
+  "goalRoomId": "r-glass",
+  "groundLevel": {
+    "id": "l-ground",
+    "name": "草案相对地面",
+    "elevation": 0.3
+  },
+  "terrain": {
+    "name": "水柱荫市",
+    "prompt": "补给与制灯短巷。先找到水和遮荫，再选择补给商路还是追踪砂料制灯；议会不在普通补给的必经路上。"
+  },
+  "zones": [
+    {
+      "id": "r-watergate",
+      "name": "驼队水门",
+      "purpose": "热地行旅看到水柱，短暂停留或直接返程。",
+      "environment": "outdoor",
+      "sizes": [
+        [
+          12,
+          12
+        ]
+      ]
+    },
+    {
+      "id": "r-pool",
+      "name": "环池水庭",
+      "purpose": "区分取水侧和通行侧，避免在水池上铺行走路径。",
+      "environment": "outdoor",
+      "sizes": [
+        [
+          16,
+          14
+        ]
+      ]
+    },
+    {
+      "id": "r-shade",
+      "name": "遮荫货街",
+      "purpose": "沿荫棚抵达制灯工坊，无需进入议会。",
+      "environment": "outdoor",
+      "sizes": [
+        [
+          12,
+          10
+        ]
+      ]
+    },
+    {
+      "id": "r-glass",
+      "name": "蜃灯玻璃坊",
+      "purpose": "从日砂到蜃灯是专门的生产活动。",
+      "environment": "indoor",
+      "sizes": [
+        [
+          12,
+          9
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "d-watergate-pool",
+      "from": "r-watergate",
+      "to": "r-pool",
+      "sides": [
+        "north"
+      ],
+      "width": 4
+    },
+    {
+      "id": "d-pool-shade",
+      "from": "r-pool",
+      "to": "r-shade",
+      "sides": [
+        "east"
+      ],
+      "width": 3.2
+    },
+    {
+      "id": "d-shade-glass",
+      "from": "r-shade",
+      "to": "r-glass",
+      "sides": [
+        "east"
+      ],
+      "width": 2.4
+    }
+  ],
+  "portals": [
+    {
+      "id": "outer-approach",
+      "roadId": "arrival-road",
+      "room": "r-watergate",
+      "side": "south",
+      "role": "primary",
+      "width": 3.6,
+      "roadWidth": 3
+    }
+  ],
+  "variants": [
+    {
+      "id": "water-and-sand",
+      "name": "日璃鳞贤绿洲 · 饮水与制灯"
+    }
+  ],
+  "projectBrief": {
+    "registeredNode": "SunglassScaleSageOasis",
+    "playerIntent": "先找到水和遮荫，再选择补给商路还是追踪砂料制灯；议会不在普通补给的必经路上。",
+    "keep": "保留水庭、荫市、玻璃工坊；本地议会台是地标，不重命名或取代独立 SunglassOasisCouncil。",
+    "sourceReferences": [
+      "water-court",
+      "water-column",
+      "shade-bazaar",
+      "glass-workshop",
+      "sunglass_mirage_lantern_works"
+    ],
+    "question": "从水门能否只补给就走而不触发议会？",
+    "rejected": "否决以政治手续阻断饮水、贸易与返程。",
+    "geometryAuthority": "independent_relative_layout_only; not production coordinates, aliases, facilities or portals",
+    "scope": "bounded functional districts; not the full existing settlement"
+  }
+}

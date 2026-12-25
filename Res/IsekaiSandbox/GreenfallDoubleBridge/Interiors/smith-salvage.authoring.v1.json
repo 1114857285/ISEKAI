@@ -1,0 +1,14 @@
+{
+  "schema": "isekai.greenfall.service_interior.smith_salvage.v1",
+  "buildingId": "smith",
+  "service": {
+    "id": "Isekai.Greenfall.Smith.Interact.ColdBench",
+    "kind": "newStaticProp",
+    "label": "Greenfall Merchant - smithy salvage counter",
+    "businessId": "greenfall",
+    "allowedOfferId": "sell_monster_material",
+    "xz": [-1.85, 1.72],
+    "yaw": 0,
+    "purpose": "Buy scavenged Monster Materials using the existing Greenfall market transaction. No equipment repair or condition changes."
+  }
+}

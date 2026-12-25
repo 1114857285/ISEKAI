@@ -1,0 +1,90 @@
+system isekai_attack_slam_finisher
+duration 0.82
+
+emitter readable_base_slam_downward_contact_needles
+renderer Spark
+blend Alpha
+texture Res/Effects/slash/texture/T_Spark_M.PNG
+atlas 1 1 0
+burst 18
+duration 0.09
+lifetime 0.08 0.28
+velocity 3.4 10.5
+velocityCone 78
+gravity -6.8
+drag 3.0
+size 0.014 0.0
+aspect 13.2
+emissive 6.8
+bloom 1.78
+curlNoise 0.28 6.0
+jitter 0.12 0.06 0.12
+colorOverLife 0.0 1.0 0.96 0.76 1.0 0.20 1.0 0.34 0.045 0.90 1.0 0.12 0.015 0.0 0.0
+sizeOverLife 0.0 0.010 0.18 0.020 1.0 0.0
+emissiveOverLife 0.0 8.2 0.16 5.6 1.0 0.0
+end
+
+emitter slam_dirt_burstlets
+renderer TextureAtlas
+blend Alpha
+texture Res/Effects/vfx_atlas_kenney_4x4.png
+atlas 4 4 15
+burst 4
+duration 0.12
+lifetime 0.18 0.46
+velocity 1.1 4.6
+velocityCone 84
+gravity -7.8
+drag 1.9
+size 0.014 0.0
+aspect 0.74
+angularVelocity 0.66
+emissive 0.0
+bloom 0.0
+jitter 0.18 0.04 0.18
+colorOverLife 0.0 0.56 0.40 0.22 0.76 0.38 0.40 0.29 0.17 0.48 1.0 0.14 0.08 0.04 0.0
+sizeOverLife 0.0 0.008 0.22 0.024 1.0 0.0
+end
+
+emitter slam_ground_dust_columns
+renderer Smoke
+blend Alpha
+texture Res/Effects/slash/texture/T_SmokeCircle_00_512pix.PNG
+noiseTexture Res/Effects/slash/texture/T_Sand_M_00.PNG
+atlas 1 1 0
+burst 5
+duration 0.20
+lifetime 0.36 0.84
+velocity 0.8 3.8
+velocityCone 72
+gravity -0.24
+drag 1.35
+size 0.060 0.38
+aspect 0.92
+emissive 0.0
+bloom 0.02
+curlNoise 1.15 2.4
+jitter 0.22 0.06 0.22
+colorOverLife 0.0 0.50 0.38 0.25 0.40 0.42 0.35 0.27 0.18 0.22 1.0 0.16 0.11 0.07 0.0
+sizeOverLife 0.0 0.046 0.36 0.19 1.0 0.42
+end
+
+emitter slam_voxel_crater_chips
+renderer MeshProxy
+blend Alpha
+mesh CubeDebris
+burst 8
+duration 0.16
+lifetime 0.38 0.76
+velocity 1.0 3.2
+velocityCone 80
+gravity -15.0
+drag 0.78
+size 0.018 0.004
+meshScale 0.90
+meshSpin 9.0
+meshRandomYaw true
+jitter 0.30 0.035 0.30
+colorOverLife 0.0 0.48 0.35 0.21 1.0 0.44 0.32 0.20 0.13 0.86 1.0 0.14 0.09 0.05 0.0
+sizeOverLife 0.0 0.018 0.62 0.013 1.0 0.004
+end

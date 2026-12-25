@@ -1,0 +1,138 @@
+{
+  "status": "authored_glb_cross_sections_not_native_playtest",
+  "baseBindingSha256": "753e2bf5ddf870e72fa53338cdb651f234a6b43cd0fc7433accb3c89fee11c9f",
+  "bindingSha256": "4c9461970b698b570f4ce7f4e3b458c55e1c372a2ea5645405443f374be8a75e",
+  "unchangedTerrainSha256": "05477f741c2a05cc27b90a3808f7a742fcc7e1ccf44d0431ed71f794c59819b9",
+  "playerHeightMeters": 1.8,
+  "minimumDoorHeightMeters": 2.1,
+  "visualSampleStepMeters": 0.004,
+  "conservativeFloorHeightMeters": 0.012,
+  "checks": [
+    {
+      "id": "apothecary",
+      "door": "vertical-part-13",
+      "exterior": false,
+      "oldStructuralMeters": 2.02,
+      "newStructuralMeters": 2.26,
+      "visualOldMeters": 2.008,
+      "visualNewMeters": 2.248
+    },
+    {
+      "id": "apothecary",
+      "door": "vertical-part-16",
+      "exterior": true,
+      "oldStructuralMeters": 2.02,
+      "newStructuralMeters": 2.26,
+      "visualOldMeters": 2.008,
+      "visualNewMeters": 2.248
+    },
+    {
+      "id": "inn",
+      "door": "vertical-part-25",
+      "exterior": true,
+      "oldStructuralMeters": 2.02,
+      "newStructuralMeters": 2.26,
+      "visualOldMeters": 2.008,
+      "visualNewMeters": 2.248
+    },
+    {
+      "id": "inn",
+      "door": "vertical-part-30",
+      "exterior": false,
+      "oldStructuralMeters": 2.02,
+      "newStructuralMeters": 2.26,
+      "visualOldMeters": 2.008,
+      "visualNewMeters": 2.248
+    },
+    {
+      "id": "inn",
+      "door": "vertical-part-33",
+      "exterior": false,
+      "oldStructuralMeters": 2.02,
+      "newStructuralMeters": 2.26,
+      "visualOldMeters": 2.008,
+      "visualNewMeters": 2.248
+    },
+    {
+      "id": "inn",
+      "door": "vertical-part-36",
+      "exterior": false,
+      "oldStructuralMeters": 2.02,
+      "newStructuralMeters": 2.26,
+      "visualOldMeters": 2.008,
+      "visualNewMeters": 2.248
+    },
+    {
+      "id": "warehouse",
+      "door": "vertical-part-9",
+      "exterior": true,
+      "oldStructuralMeters": 2.02,
+      "newStructuralMeters": 2.26,
+      "visualOldMeters": 2.008,
+      "visualNewMeters": 2.248
+    },
+    {
+      "id": "warehouse",
+      "door": "vertical-part-14",
+      "exterior": false,
+      "oldStructuralMeters": 2.02,
+      "newStructuralMeters": 2.26,
+      "visualOldMeters": 2.008,
+      "visualNewMeters": 2.248
+    },
+    {
+      "id": "warehouse",
+      "door": "vertical-part-17",
+      "exterior": false,
+      "oldStructuralMeters": 2.02,
+      "newStructuralMeters": 2.26,
+      "visualOldMeters": 2.008,
+      "visualNewMeters": 2.248
+    },
+    {
+      "id": "merchant",
+      "door": "vertical-part-16",
+      "exterior": true,
+      "oldStructuralMeters": 2.02,
+      "newStructuralMeters": 2.26,
+      "visualOldMeters": 2.008,
+      "visualNewMeters": 2.248
+    },
+    {
+      "id": "merchant",
+      "door": "vertical-part-21",
+      "exterior": false,
+      "oldStructuralMeters": 2.02,
+      "newStructuralMeters": 2.26,
+      "visualOldMeters": 2.008,
+      "visualNewMeters": 2.248
+    },
+    {
+      "id": "repair-home",
+      "door": "vertical-part-9",
+      "exterior": true,
+      "oldStructuralMeters": 2.02,
+      "newStructuralMeters": 2.26,
+      "visualOldMeters": 2.008,
+      "visualNewMeters": 2.248
+    },
+    {
+      "id": "smith",
+      "door": "vertical-part-17",
+      "exterior": false,
+      "oldStructuralMeters": 2.02,
+      "newStructuralMeters": 2.26,
+      "visualOldMeters": 2.008,
+      "visualNewMeters": 2.248
+    },
+    {
+      "id": "smith",
+      "door": "vertical-part-20",
+      "exterior": true,
+      "oldStructuralMeters": 2.02,
+      "newStructuralMeters": 2.26,
+      "visualOldMeters": 2.008,
+      "visualNewMeters": 2.248
+    }
+  ]
+}

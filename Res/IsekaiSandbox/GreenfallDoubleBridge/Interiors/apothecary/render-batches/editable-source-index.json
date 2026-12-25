@@ -1,0 +1,2367 @@
+{
+  "schema": "isekai.greenfall.apothecary_render_batch.v1",
+  "status": "offline_candidate_not_runtime_verified",
+  "originalBinding": {
+    "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/binding.json",
+    "sha256": "79a621714293d378a2108860d3689163ba5744aaac638f0b55f5a6b8d44bba4b"
+  },
+  "preservesCollisionAndServiceAnchors": true,
+  "assets": [
+    {
+      "key": "floor",
+      "inputCount": 2,
+      "original": [
+        {
+          "id": "apothecary-finish-d760c0a3daa540",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.floor.e65cbbfd61a91d-1.0.0.glb",
+          "sha256": "315bbfa200bc8785ef70ad63fe012e44785f0eb46f87841b009b2977d8b97f63",
+          "localBounds": {
+            "min": [
+              -2.26999998,
+              0,
+              -5.46999979
+            ],
+            "max": [
+              2.26999998,
+              0.0500000007,
+              5.46999979
+            ]
+          },
+          "worldPosition": [
+            476.70000004999997,
+            0.61200000315,
+            -50.5
+          ],
+          "yawRadians": 0,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "floor0",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 0,
+              "firstVertex": 0,
+              "vertexCount": 528,
+              "firstIndex": 0,
+              "indexCount": 792
+            },
+            {
+              "sourcePrimitive": 1,
+              "materialName": "floor2",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 1,
+              "firstVertex": 0,
+              "vertexCount": 552,
+              "firstIndex": 0,
+              "indexCount": 828
+            },
+            {
+              "sourcePrimitive": 2,
+              "materialName": "floor1",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 2,
+              "firstVertex": 0,
+              "vertexCount": 528,
+              "firstIndex": 0,
+              "indexCount": 792
+            },
+            {
+              "sourcePrimitive": 3,
+              "materialName": "walnut",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 3,
+              "firstVertex": 0,
+              "vertexCount": 96,
+              "firstIndex": 0,
+              "indexCount": 144
+            }
+          ]
+        },
+        {
+          "id": "apothecary-finish-040f1259678171",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.floor.93195a0eee3664-1.0.0.glb",
+          "sha256": "bd238796e9ae464f894338c4b77f1f431309ff7ed3a63f54656c7772995d017f",
+          "localBounds": {
+            "min": [
+              -3.17000008,
+              0,
+              -5.46999979
+            ],
+            "max": [
+              3.17000008,
+              0.0500000007,
+              5.46999979
+            ]
+          },
+          "worldPosition": [
+            471.19999981,
+            0.61200000315,
+            -50.5
+          ],
+          "yawRadians": 0,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "floor0",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 4,
+              "firstVertex": 0,
+              "vertexCount": 1392,
+              "firstIndex": 0,
+              "indexCount": 2088
+            },
+            {
+              "sourcePrimitive": 1,
+              "materialName": "floor1",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 5,
+              "firstVertex": 0,
+              "vertexCount": 1272,
+              "firstIndex": 0,
+              "indexCount": 1908
+            },
+            {
+              "sourcePrimitive": 2,
+              "materialName": "floor2",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 6,
+              "firstVertex": 0,
+              "vertexCount": 1272,
+              "firstIndex": 0,
+              "indexCount": 1908
+            }
+          ]
+        }
+      ],
+      "sourceTriangles": 2820,
+      "sourceVertices": 5640,
+      "outputTriangles": 2820,
+      "outputVertices": 5640,
+      "outputPrimitiveCount": 7,
+      "outputPath": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/render-batches/floor.glb",
+      "outputSha256": "fcfb14f76a6334e5f86453d53a0f987d0453d610d9f65e1d1c4ae63e05bfe8e1"
+    },
+    {
+      "key": "architecture",
+      "inputCount": 16,
+      "original": [
+        {
+          "id": "apothecary-finish-fa64b2ee9d951e",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.wall.d66cb520f96504-1.0.0.glb",
+          "sha256": "eecfa1c646977adbe371a1506a1ab56c5c6b51c58c3f5178381ea7432fb797a0",
+          "localBounds": {
+            "min": [
+              -2.27999997,
+              0,
+              -0.0600000024
+            ],
+            "max": [
+              2.27999997,
+              3.18000007,
+              0.0600000024
+            ]
+          },
+          "worldPosition": [
+            476.70000004999997,
+            0.6599999849999999,
+            -45.16200018
+          ],
+          "yawRadians": 3.14159274,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "panel",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 0,
+              "firstVertex": 0,
+              "vertexCount": 24,
+              "firstIndex": 0,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 1,
+              "materialName": "walnut",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 1,
+              "firstVertex": 0,
+              "vertexCount": 24,
+              "firstIndex": 0,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 2,
+              "materialName": "plaster",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 2,
+              "firstVertex": 0,
+              "vertexCount": 864,
+              "firstIndex": 0,
+              "indexCount": 1188
+            },
+            {
+              "sourcePrimitive": 3,
+              "materialName": "wood",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 3,
+              "firstVertex": 0,
+              "vertexCount": 1152,
+              "firstIndex": 0,
+              "indexCount": 1584
+            }
+          ]
+        },
+        {
+          "id": "apothecary-finish-68f70e56d5a225",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.wall.104236e938ff26-1.0.0.glb",
+          "sha256": "37075f054fc89ba1e346d53ae982a31613f1d8fbf7214898ba02408c9c12eba3",
+          "localBounds": {
+            "min": [
+              -0.379999995,
+              0,
+              -0.0600000024
+            ],
+            "max": [
+              0.379999995,
+              3.18000007,
+              0.0600000024
+            ]
+          },
+          "worldPosition": [
+            478.838000059,
+            0.6599999849999999,
+            -51.60000002
+          ],
+          "yawRadians": -1.57079637,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "panel",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 0,
+              "firstVertex": 24,
+              "vertexCount": 24,
+              "firstIndex": 36,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 1,
+              "materialName": "walnut",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 1,
+              "firstVertex": 24,
+              "vertexCount": 24,
+              "firstIndex": 36,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 2,
+              "materialName": "plaster",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 2,
+              "firstVertex": 864,
+              "vertexCount": 672,
+              "firstIndex": 1188,
+              "indexCount": 924
+            },
+            {
+              "sourcePrimitive": 3,
+              "materialName": "wood",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 3,
+              "firstVertex": 1152,
+              "vertexCount": 384,
+              "firstIndex": 1584,
+              "indexCount": 528
+            }
+          ]
+        },
+        {
+          "id": "apothecary-finish-8022cd3d271686",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.wall.104236e938ff26-1.0.0.glb",
+          "sha256": "37075f054fc89ba1e346d53ae982a31613f1d8fbf7214898ba02408c9c12eba3",
+          "localBounds": {
+            "min": [
+              -0.379999995,
+              0,
+              -0.0600000024
+            ],
+            "max": [
+              0.379999995,
+              3.18000007,
+              0.0600000024
+            ]
+          },
+          "worldPosition": [
+            478.838000059,
+            0.6599999849999999,
+            -54.4000001
+          ],
+          "yawRadians": -1.57079637,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "panel",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 0,
+              "firstVertex": 48,
+              "vertexCount": 24,
+              "firstIndex": 72,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 1,
+              "materialName": "walnut",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 1,
+              "firstVertex": 48,
+              "vertexCount": 24,
+              "firstIndex": 72,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 2,
+              "materialName": "plaster",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 2,
+              "firstVertex": 1536,
+              "vertexCount": 672,
+              "firstIndex": 2112,
+              "indexCount": 924
+            },
+            {
+              "sourcePrimitive": 3,
+              "materialName": "wood",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 3,
+              "firstVertex": 1536,
+              "vertexCount": 384,
+              "firstIndex": 2112,
+              "indexCount": 528
+            }
+          ]
+        },
+        {
+          "id": "apothecary-finish-b8bd5872e3727d",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.wall.060958d26139b2-1.0.0.glb",
+          "sha256": "0df4f3d7ecf8880fadd5137baf179a766854d1cc12efb6c3cde8f7fbb386f682",
+          "localBounds": {
+            "min": [
+              -3.07999992,
+              0,
+              -0.0600000024
+            ],
+            "max": [
+              3.07999992,
+              3.18000007,
+              0.0600000024
+            ]
+          },
+          "worldPosition": [
+            478.838000059,
+            0.6599999849999999,
+            -48.0999999
+          ],
+          "yawRadians": -1.57079637,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "panel",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 0,
+              "firstVertex": 72,
+              "vertexCount": 24,
+              "firstIndex": 108,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 1,
+              "materialName": "walnut",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 1,
+              "firstVertex": 72,
+              "vertexCount": 24,
+              "firstIndex": 108,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 2,
+              "materialName": "plaster",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 2,
+              "firstVertex": 2208,
+              "vertexCount": 960,
+              "firstIndex": 3036,
+              "indexCount": 1320
+            },
+            {
+              "sourcePrimitive": 3,
+              "materialName": "wood",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 3,
+              "firstVertex": 1920,
+              "vertexCount": 1536,
+              "firstIndex": 2640,
+              "indexCount": 2112
+            }
+          ]
+        },
+        {
+          "id": "apothecary-finish-b6f7ae81930faa",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.wall.33e304b45405fe-1.0.0.glb",
+          "sha256": "e6cc05521d6a71be6c657e16db2817ca00dffde7bcd3435325ceee833cd54336",
+          "localBounds": {
+            "min": [
+              -0.579999983,
+              0,
+              -0.0600000024
+            ],
+            "max": [
+              0.579999983,
+              3.18000007,
+              0.0600000024
+            ]
+          },
+          "worldPosition": [
+            478.838000059,
+            0.6599999849999999,
+            -55.4000001
+          ],
+          "yawRadians": -1.57079637,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "panel",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 0,
+              "firstVertex": 96,
+              "vertexCount": 24,
+              "firstIndex": 144,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 1,
+              "materialName": "walnut",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 1,
+              "firstVertex": 96,
+              "vertexCount": 24,
+              "firstIndex": 144,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 2,
+              "materialName": "plaster",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 2,
+              "firstVertex": 3168,
+              "vertexCount": 672,
+              "firstIndex": 4356,
+              "indexCount": 924
+            },
+            {
+              "sourcePrimitive": 3,
+              "materialName": "wood",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 3,
+              "firstVertex": 3456,
+              "vertexCount": 384,
+              "firstIndex": 4752,
+              "indexCount": 528
+            }
+          ]
+        },
+        {
+          "id": "apothecary-finish-cc17d83f2b86b4",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.wall.d66cb520f96504-1.0.0.glb",
+          "sha256": "eecfa1c646977adbe371a1506a1ab56c5c6b51c58c3f5178381ea7432fb797a0",
+          "localBounds": {
+            "min": [
+              -2.27999997,
+              0,
+              -0.0600000024
+            ],
+            "max": [
+              2.27999997,
+              3.18000007,
+              0.0600000024
+            ]
+          },
+          "worldPosition": [
+            476.70000004999997,
+            0.6599999849999999,
+            -55.8380003
+          ],
+          "yawRadians": 0,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "panel",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 0,
+              "firstVertex": 120,
+              "vertexCount": 24,
+              "firstIndex": 180,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 1,
+              "materialName": "walnut",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 1,
+              "firstVertex": 120,
+              "vertexCount": 24,
+              "firstIndex": 180,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 2,
+              "materialName": "plaster",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 2,
+              "firstVertex": 3840,
+              "vertexCount": 864,
+              "firstIndex": 5280,
+              "indexCount": 1188
+            },
+            {
+              "sourcePrimitive": 3,
+              "materialName": "wood",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 3,
+              "firstVertex": 3840,
+              "vertexCount": 1152,
+              "firstIndex": 5280,
+              "indexCount": 1584
+            }
+          ]
+        },
+        {
+          "id": "apothecary-finish-63b73c260cccc8",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.wall.ba81741ef3e552-1.0.0.glb",
+          "sha256": "423cdcab7dda922f7f58840d4199ecdec44736497a3b55fe5f6ab0f8c505cf55",
+          "localBounds": {
+            "min": [
+              -0.667500019,
+              0,
+              -0.0600000024
+            ],
+            "max": [
+              0.667500019,
+              3.18000007,
+              0.0600000024
+            ]
+          },
+          "worldPosition": [
+            474.56200027,
+            0.6599999849999999,
+            -45.6875
+          ],
+          "yawRadians": 1.57079637,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "panel",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 0,
+              "firstVertex": 144,
+              "vertexCount": 24,
+              "firstIndex": 216,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 1,
+              "materialName": "walnut",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 1,
+              "firstVertex": 144,
+              "vertexCount": 24,
+              "firstIndex": 216,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 2,
+              "materialName": "plaster",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 2,
+              "firstVertex": 4704,
+              "vertexCount": 672,
+              "firstIndex": 6468,
+              "indexCount": 924
+            },
+            {
+              "sourcePrimitive": 3,
+              "materialName": "wood",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 3,
+              "firstVertex": 4992,
+              "vertexCount": 384,
+              "firstIndex": 6864,
+              "indexCount": 528
+            }
+          ]
+        },
+        {
+          "id": "apothecary-finish-44dc2f55d84a67",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.wall.3ff2eb30e75000-1.0.0.glb",
+          "sha256": "d6d432b912736fb7840c16d2cbdbc0fc66469378e28e61beb6112c6ad67e349e",
+          "localBounds": {
+            "min": [
+              -3.96749997,
+              0,
+              -0.0600000024
+            ],
+            "max": [
+              3.96749997,
+              3.18000007,
+              0.0600000024
+            ]
+          },
+          "worldPosition": [
+            474.56200027,
+            0.6599999849999999,
+            -52.012499809
+          ],
+          "yawRadians": 1.57079637,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "panel",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 0,
+              "firstVertex": 168,
+              "vertexCount": 24,
+              "firstIndex": 252,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 1,
+              "materialName": "walnut",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 1,
+              "firstVertex": 168,
+              "vertexCount": 24,
+              "firstIndex": 252,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 2,
+              "materialName": "plaster",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 2,
+              "firstVertex": 5376,
+              "vertexCount": 1056,
+              "firstIndex": 7392,
+              "indexCount": 1452
+            },
+            {
+              "sourcePrimitive": 3,
+              "materialName": "wood",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 3,
+              "firstVertex": 5376,
+              "vertexCount": 1920,
+              "firstIndex": 7392,
+              "indexCount": 2640
+            }
+          ]
+        },
+        {
+          "id": "apothecary-finish-e12ef2364c6a7e",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.ceiling.84cf8191a4a1d9-1.0.0.glb",
+          "sha256": "6c148b7a2d258438c7ae58c6a54108e186f30575376f7f78cf8d19126e90d76e",
+          "localBounds": {
+            "min": [
+              -2.1500001,
+              0,
+              -5.3499999
+            ],
+            "max": [
+              2.1500001,
+              0.129999995,
+              5.3499999
+            ]
+          },
+          "worldPosition": [
+            476.70000004999997,
+            3.7179999025,
+            -50.5
+          ],
+          "yawRadians": 0,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "plaster",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 2,
+              "firstVertex": 6432,
+              "vertexCount": 768,
+              "firstIndex": 8844,
+              "indexCount": 1056
+            }
+          ]
+        },
+        {
+          "id": "apothecary-finish-7e4433794e5a1b",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.wall.afff7990288343-1.0.0.glb",
+          "sha256": "877b08b2226fafa99e6d883fa175ac412146d6b5513dceaef0134522eacd4a01",
+          "localBounds": {
+            "min": [
+              -3.18000007,
+              0,
+              -0.0600000024
+            ],
+            "max": [
+              3.18000007,
+              3.18000007,
+              0.0600000024
+            ]
+          },
+          "worldPosition": [
+            471.19999981,
+            0.6599999849999999,
+            -45.16200018
+          ],
+          "yawRadians": 3.14159274,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "panel",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 4,
+              "firstVertex": 0,
+              "vertexCount": 24,
+              "firstIndex": 0,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 1,
+              "materialName": "plaster",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 5,
+              "firstVertex": 0,
+              "vertexCount": 24,
+              "firstIndex": 0,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 2,
+              "materialName": "wood",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 6,
+              "firstVertex": 0,
+              "vertexCount": 288,
+              "firstIndex": 0,
+              "indexCount": 396
+            },
+            {
+              "sourcePrimitive": 3,
+              "materialName": "floor0",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 7,
+              "firstVertex": 0,
+              "vertexCount": 216,
+              "firstIndex": 0,
+              "indexCount": 324
+            }
+          ]
+        },
+        {
+          "id": "apothecary-finish-fbcdd29d7e4fdc",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.wall.804ecacc9774ca-1.0.0.glb",
+          "sha256": "56a500887d6de1b6123d95393f63935d8e1de0ecb3094de391aa5dfabfa0c162",
+          "localBounds": {
+            "min": [
+              -0.667500019,
+              0,
+              -0.0600000024
+            ],
+            "max": [
+              0.667500019,
+              3.18000007,
+              0.0600000024
+            ]
+          },
+          "worldPosition": [
+            474.23799992,
+            0.6599999849999999,
+            -45.6875
+          ],
+          "yawRadians": -1.57079637,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "panel",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 4,
+              "firstVertex": 24,
+              "vertexCount": 24,
+              "firstIndex": 36,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 1,
+              "materialName": "plaster",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 5,
+              "firstVertex": 24,
+              "vertexCount": 24,
+              "firstIndex": 36,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 2,
+              "materialName": "wood",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 6,
+              "firstVertex": 288,
+              "vertexCount": 288,
+              "firstIndex": 396,
+              "indexCount": 396
+            },
+            {
+              "sourcePrimitive": 3,
+              "materialName": "floor0",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 7,
+              "firstVertex": 216,
+              "vertexCount": 24,
+              "firstIndex": 324,
+              "indexCount": 36
+            }
+          ]
+        },
+        {
+          "id": "apothecary-finish-63c7298ea67f0d",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.wall.acc718908ed26d-1.0.0.glb",
+          "sha256": "4b17f33470dcb64912626e94556218f9f25d383d1d37e7775b65fffca895ead2",
+          "localBounds": {
+            "min": [
+              -3.96749997,
+              0,
+              -0.0600000024
+            ],
+            "max": [
+              3.96749997,
+              3.18000007,
+              0.0600000024
+            ]
+          },
+          "worldPosition": [
+            474.23799992,
+            0.6599999849999999,
+            -52.012499809
+          ],
+          "yawRadians": -1.57079637,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "panel",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 4,
+              "firstVertex": 48,
+              "vertexCount": 24,
+              "firstIndex": 72,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 1,
+              "materialName": "plaster",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 5,
+              "firstVertex": 48,
+              "vertexCount": 24,
+              "firstIndex": 72,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 2,
+              "materialName": "wood",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 6,
+              "firstVertex": 576,
+              "vertexCount": 288,
+              "firstIndex": 792,
+              "indexCount": 396
+            },
+            {
+              "sourcePrimitive": 3,
+              "materialName": "floor0",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 7,
+              "firstVertex": 240,
+              "vertexCount": 264,
+              "firstIndex": 360,
+              "indexCount": 396
+            }
+          ]
+        },
+        {
+          "id": "apothecary-finish-d1e0b375accece",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.wall.afff7990288343-1.0.0.glb",
+          "sha256": "877b08b2226fafa99e6d883fa175ac412146d6b5513dceaef0134522eacd4a01",
+          "localBounds": {
+            "min": [
+              -3.18000007,
+              0,
+              -0.0600000024
+            ],
+            "max": [
+              3.18000007,
+              3.18000007,
+              0.0600000024
+            ]
+          },
+          "worldPosition": [
+            471.19999981,
+            0.6599999849999999,
+            -55.8380003
+          ],
+          "yawRadians": 0,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "panel",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 4,
+              "firstVertex": 72,
+              "vertexCount": 24,
+              "firstIndex": 108,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 1,
+              "materialName": "plaster",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 5,
+              "firstVertex": 72,
+              "vertexCount": 24,
+              "firstIndex": 108,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 2,
+              "materialName": "wood",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 6,
+              "firstVertex": 864,
+              "vertexCount": 288,
+              "firstIndex": 1188,
+              "indexCount": 396
+            },
+            {
+              "sourcePrimitive": 3,
+              "materialName": "floor0",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 7,
+              "firstVertex": 504,
+              "vertexCount": 216,
+              "firstIndex": 756,
+              "indexCount": 324
+            }
+          ]
+        },
+        {
+          "id": "apothecary-finish-147915058d9e3e",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.wall.0ebe76f71afa72-1.0.0.glb",
+          "sha256": "33f9c51a5c7190ea9b9529065bd78748cc8d8f0f0513a366d23599e03911d359",
+          "localBounds": {
+            "min": [
+              -5.48000002,
+              0,
+              -0.0600000024
+            ],
+            "max": [
+              5.48000002,
+              3.18000007,
+              0.0600000024
+            ]
+          },
+          "worldPosition": [
+            468.1620007,
+            0.6599999849999999,
+            -50.5
+          ],
+          "yawRadians": 1.57079637,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "panel",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 4,
+              "firstVertex": 96,
+              "vertexCount": 24,
+              "firstIndex": 144,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 1,
+              "materialName": "plaster",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 5,
+              "firstVertex": 96,
+              "vertexCount": 24,
+              "firstIndex": 144,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 2,
+              "materialName": "wood",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 6,
+              "firstVertex": 1152,
+              "vertexCount": 288,
+              "firstIndex": 1584,
+              "indexCount": 396
+            },
+            {
+              "sourcePrimitive": 3,
+              "materialName": "floor0",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 7,
+              "firstVertex": 720,
+              "vertexCount": 360,
+              "firstIndex": 1080,
+              "indexCount": 540
+            }
+          ]
+        },
+        {
+          "id": "apothecary-finish-90d878459e36d2",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/architecture.ceiling.96698d8ed4607e-1.0.0.glb",
+          "sha256": "a3b45da15b01c5966cf6669707017e3b70c58e68ab602406e975b6c0a5d3d480",
+          "localBounds": {
+            "min": [
+              -3.04999995,
+              0,
+              -5.3499999
+            ],
+            "max": [
+              3.04999995,
+              0.129999995,
+              5.3499999
+            ]
+          },
+          "worldPosition": [
+            471.19999981,
+            3.7179999025,
+            -50.5
+          ],
+          "yawRadians": 0,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "plaster",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 5,
+              "firstVertex": 120,
+              "vertexCount": 768,
+              "firstIndex": 180,
+              "indexCount": 1056
+            }
+          ]
+        },
+        {
+          "id": "apothecary-shell",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/shell.glb",
+          "sha256": "9fb95816670d801a1c6417d837657b9588f3dca86391382aa0349a78fb3dd0a7",
+          "localBounds": {
+            "min": [
+              -11.199999809265137,
+              -0.4000000059604645,
+              -3.190000057220459
+            ],
+            "max": [
+              0.20000000298023224,
+              5.650000095367432,
+              8.1899995803833
+            ]
+          },
+          "worldPosition": [
+            479,
+            0.65,
+            -53
+          ],
+          "yawRadians": 0,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "stone",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION",
+                "TEXCOORD_0"
+              ],
+              "outputPrimitive": 8,
+              "firstVertex": 0,
+              "vertexCount": 360,
+              "firstIndex": 0,
+              "indexCount": 360
+            },
+            {
+              "sourcePrimitive": 1,
+              "materialName": "lightWood",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION",
+                "TEXCOORD_0"
+              ],
+              "outputPrimitive": 9,
+              "firstVertex": 0,
+              "vertexCount": 504,
+              "firstIndex": 0,
+              "indexCount": 504
+            },
+            {
+              "sourcePrimitive": 2,
+              "materialName": "agedWood",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION",
+                "TEXCOORD_0"
+              ],
+              "outputPrimitive": 10,
+              "firstVertex": 0,
+              "vertexCount": 3924,
+              "firstIndex": 0,
+              "indexCount": 3924
+            },
+            {
+              "sourcePrimitive": 3,
+              "materialName": "linen",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION",
+                "TEXCOORD_0"
+              ],
+              "outputPrimitive": 11,
+              "firstVertex": 0,
+              "vertexCount": 618,
+              "firstIndex": 0,
+              "indexCount": 618
+            },
+            {
+              "sourcePrimitive": 4,
+              "materialName": "herb",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION",
+                "TEXCOORD_0"
+              ],
+              "outputPrimitive": 12,
+              "firstVertex": 0,
+              "vertexCount": 12,
+              "firstIndex": 0,
+              "indexCount": 12
+            }
+          ]
+        }
+      ],
+      "sourceTriangles": 10314,
+      "sourceVertices": 23826,
+      "outputTriangles": 10314,
+      "outputVertices": 23826,
+      "outputPrimitiveCount": 13,
+      "outputPath": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/render-batches/architecture.glb",
+      "outputSha256": "0a28926c595da0263820f36719c65cfd3fc2c3e9fbd576fb64baf130d0748f88"
+    },
+    {
+      "key": "equipment",
+      "inputCount": 12,
+      "original": [
+        {
+          "id": "apothecary-auto-235c0c0323-counter-1",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/noble.reception-desk-1.0.0.glb",
+          "sha256": "611b955933289bdbb67ec95c7ba920405a893d4202398ad2b75b397c10194285",
+          "localBounds": {
+            "min": [
+              -1.35000002,
+              0,
+              -0.495000005
+            ],
+            "max": [
+              1.35000002,
+              1.13499999,
+              0.495000005
+            ]
+          },
+          "worldPosition": [
+            476.1500001,
+            0.65,
+            -53.855000019
+          ],
+          "yawRadians": 0,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "walnut",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 0,
+              "firstVertex": 0,
+              "vertexCount": 288,
+              "firstIndex": 0,
+              "indexCount": 396
+            },
+            {
+              "sourcePrimitive": 1,
+              "materialName": "wood",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 1,
+              "firstVertex": 0,
+              "vertexCount": 768,
+              "firstIndex": 0,
+              "indexCount": 1056
+            },
+            {
+              "sourcePrimitive": 2,
+              "materialName": "brass",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 2,
+              "firstVertex": 0,
+              "vertexCount": 384,
+              "firstIndex": 0,
+              "indexCount": 528
+            },
+            {
+              "sourcePrimitive": 3,
+              "materialName": "green",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 3,
+              "firstVertex": 0,
+              "vertexCount": 24,
+              "firstIndex": 0,
+              "indexCount": 36
+            }
+          ]
+        },
+        {
+          "id": "apothecary-auto-235c0c0323-waiting-1",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/noble.bench-1.0.0.glb",
+          "sha256": "35a13d91615fc162e5c9a4f70f7593e8890bc0e4e7b382de2963e58e8bca6fcd",
+          "localBounds": {
+            "min": [
+              -0.935000002,
+              0,
+              -0.330000013
+            ],
+            "max": [
+              0.935000002,
+              0.594999969,
+              0.330000013
+            ]
+          },
+          "worldPosition": [
+            476.70000004999997,
+            0.6500000295,
+            -45.73000002
+          ],
+          "yawRadians": 3.14159274,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "walnut",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 0,
+              "firstVertex": 288,
+              "vertexCount": 1296,
+              "firstIndex": 396,
+              "indexCount": 2004
+            },
+            {
+              "sourcePrimitive": 1,
+              "materialName": "burgundy",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 4,
+              "firstVertex": 0,
+              "vertexCount": 96,
+              "firstIndex": 0,
+              "indexCount": 132
+            }
+          ]
+        },
+        {
+          "id": "apothecary-decor-7afb893c1f5f08",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/noble.framed-landscape-1.0.0.glb",
+          "sha256": "4127ea07453ba5147e0c8ed815585915524886e844e9cecae57cd4f91ce07021",
+          "localBounds": {
+            "min": [
+              -0.745000005,
+              0,
+              -0.0700000003
+            ],
+            "max": [
+              0.745000005,
+              1.11999989,
+              0.0700000003
+            ]
+          },
+          "worldPosition": [
+            476.05750012,
+            2.040000105,
+            -45.30999994
+          ],
+          "yawRadians": 3.14159274,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "green",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 3,
+              "firstVertex": 24,
+              "vertexCount": 24,
+              "firstIndex": 36,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 1,
+              "materialName": "brass",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 2,
+              "firstVertex": 384,
+              "vertexCount": 384,
+              "firstIndex": 528,
+              "indexCount": 528
+            },
+            {
+              "sourcePrimitive": 2,
+              "materialName": "wood",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 1,
+              "firstVertex": 768,
+              "vertexCount": 24,
+              "firstIndex": 1056,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 3,
+              "materialName": "paper",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 5,
+              "firstVertex": 0,
+              "vertexCount": 96,
+              "firstIndex": 0,
+              "indexCount": 180
+            },
+            {
+              "sourcePrimitive": 4,
+              "materialName": "walnut",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 0,
+              "firstVertex": 1584,
+              "vertexCount": 72,
+              "firstIndex": 2400,
+              "indexCount": 108
+            },
+            {
+              "sourcePrimitive": 5,
+              "materialName": "ivory",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 6,
+              "firstVertex": 0,
+              "vertexCount": 36,
+              "firstIndex": 0,
+              "indexCount": 36
+            }
+          ]
+        },
+        {
+          "id": "apothecary-decor-8530a4e3fa93c1",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/noble.wall-clock-1.0.0.glb",
+          "sha256": "1a93c9affa3f8cc0ac8155c2d90b5a4e308239f4cad7d0771d785eb848e9f2a1",
+          "localBounds": {
+            "min": [
+              -0.230000004,
+              0,
+              -0.1105
+            ],
+            "max": [
+              0.230000004,
+              1.05999994,
+              0.1105
+            ]
+          },
+          "worldPosition": [
+            474.75049973,
+            2.26999989,
+            -53.756249905
+          ],
+          "yawRadians": 1.57079637,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "walnut",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 0,
+              "firstVertex": 1656,
+              "vertexCount": 96,
+              "firstIndex": 2508,
+              "indexCount": 132
+            },
+            {
+              "sourcePrimitive": 1,
+              "materialName": "paper",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 5,
+              "firstVertex": 96,
+              "vertexCount": 144,
+              "firstIndex": 180,
+              "indexCount": 276
+            },
+            {
+              "sourcePrimitive": 2,
+              "materialName": "iron",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 7,
+              "firstVertex": 0,
+              "vertexCount": 336,
+              "firstIndex": 0,
+              "indexCount": 504
+            },
+            {
+              "sourcePrimitive": 3,
+              "materialName": "brass",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 2,
+              "firstVertex": 768,
+              "vertexCount": 96,
+              "firstIndex": 1056,
+              "indexCount": 168
+            }
+          ]
+        },
+        {
+          "id": "apothecary-decor-ede76a54316854",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/noble.closed-shutter-1.0.0.glb",
+          "sha256": "8bb134a2292a0107c18f019bf6d570bc24edd288e2e27036b3599b373c03ea39",
+          "localBounds": {
+            "min": [
+              -0.699999988,
+              0,
+              -0.125
+            ],
+            "max": [
+              0.699999988,
+              1.66999996,
+              0.125
+            ]
+          },
+          "worldPosition": [
+            478.030000091,
+            1.86499997,
+            -45.36500025
+          ],
+          "yawRadians": 3.14159274,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "iron",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 7,
+              "firstVertex": 336,
+              "vertexCount": 48,
+              "firstIndex": 504,
+              "indexCount": 72
+            },
+            {
+              "sourcePrimitive": 1,
+              "materialName": "ivory",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 6,
+              "firstVertex": 36,
+              "vertexCount": 384,
+              "firstIndex": 36,
+              "indexCount": 528
+            },
+            {
+              "sourcePrimitive": 2,
+              "materialName": "wood",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 1,
+              "firstVertex": 792,
+              "vertexCount": 48,
+              "firstIndex": 1092,
+              "indexCount": 72
+            },
+            {
+              "sourcePrimitive": 3,
+              "materialName": "walnut",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 0,
+              "firstVertex": 1752,
+              "vertexCount": 1920,
+              "firstIndex": 2640,
+              "indexCount": 2640
+            }
+          ]
+        },
+        {
+          "id": "apothecary-decor-cd45e098c1a585",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/noble.chandelier-1.0.0.glb",
+          "sha256": "1622b7b3b1778158d2a100e34db815824fd0c3ea87453036e805cfde8181733f",
+          "localBounds": {
+            "min": [
+              -0.46608451,
+              0,
+              -0.417749882
+            ],
+            "max": [
+              0.46608451,
+              0.920000017,
+              0.417749882
+            ]
+          },
+          "worldPosition": [
+            476.1500001,
+            2.7899998914999995,
+            -53.855000019
+          ],
+          "yawRadians": 0,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "brass",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 2,
+              "firstVertex": 864,
+              "vertexCount": 756,
+              "firstIndex": 1224,
+              "indexCount": 1320
+            },
+            {
+              "sourcePrimitive": 1,
+              "materialName": "paper",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 5,
+              "firstVertex": 240,
+              "vertexCount": 360,
+              "firstIndex": 456,
+              "indexCount": 648
+            }
+          ]
+        },
+        {
+          "id": "apothecary-decor-67b1c5c6546340",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/noble.wall-clock-1.0.0.glb",
+          "sha256": "1a93c9affa3f8cc0ac8155c2d90b5a4e308239f4cad7d0771d785eb848e9f2a1",
+          "localBounds": {
+            "min": [
+              -0.230000004,
+              0,
+              -0.1105
+            ],
+            "max": [
+              0.230000004,
+              1.05999994,
+              0.1105
+            ]
+          },
+          "worldPosition": [
+            468.3505001,
+            2.26999989,
+            -50.5
+          ],
+          "yawRadians": 1.57079637,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "walnut",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 0,
+              "firstVertex": 3672,
+              "vertexCount": 96,
+              "firstIndex": 5280,
+              "indexCount": 132
+            },
+            {
+              "sourcePrimitive": 1,
+              "materialName": "paper",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 5,
+              "firstVertex": 600,
+              "vertexCount": 144,
+              "firstIndex": 1104,
+              "indexCount": 276
+            },
+            {
+              "sourcePrimitive": 2,
+              "materialName": "iron",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 7,
+              "firstVertex": 384,
+              "vertexCount": 336,
+              "firstIndex": 576,
+              "indexCount": 504
+            },
+            {
+              "sourcePrimitive": 3,
+              "materialName": "brass",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 2,
+              "firstVertex": 1620,
+              "vertexCount": 96,
+              "firstIndex": 2544,
+              "indexCount": 168
+            }
+          ]
+        },
+        {
+          "id": "apothecary-decor-48b03fc347cb40",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/noble.closed-shutter-1.0.0.glb",
+          "sha256": "8bb134a2292a0107c18f019bf6d570bc24edd288e2e27036b3599b373c03ea39",
+          "localBounds": {
+            "min": [
+              -0.699999988,
+              0,
+              -0.125
+            ],
+            "max": [
+              0.699999988,
+              1.66999996,
+              0.125
+            ]
+          },
+          "worldPosition": [
+            468.9700003,
+            1.86499997,
+            -45.36500025
+          ],
+          "yawRadians": 3.14159274,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "iron",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 7,
+              "firstVertex": 720,
+              "vertexCount": 48,
+              "firstIndex": 1080,
+              "indexCount": 72
+            },
+            {
+              "sourcePrimitive": 1,
+              "materialName": "ivory",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 6,
+              "firstVertex": 420,
+              "vertexCount": 384,
+              "firstIndex": 564,
+              "indexCount": 528
+            },
+            {
+              "sourcePrimitive": 2,
+              "materialName": "wood",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 1,
+              "firstVertex": 840,
+              "vertexCount": 48,
+              "firstIndex": 1164,
+              "indexCount": 72
+            },
+            {
+              "sourcePrimitive": 3,
+              "materialName": "walnut",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 0,
+              "firstVertex": 3768,
+              "vertexCount": 1920,
+              "firstIndex": 5412,
+              "indexCount": 2640
+            }
+          ]
+        },
+        {
+          "id": "apothecary-decor-be86766ebb5b21",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/noble.service-pendant-1.0.0.glb",
+          "sha256": "77d94553ee96550b5d80a160b342ea24e27a1de2b597ac4f20c527c858e563e6",
+          "localBounds": {
+            "min": [
+              -0.319999993,
+              0,
+              -0.319999993
+            ],
+            "max": [
+              0.319999993,
+              0.791499972,
+              0.319999993
+            ]
+          },
+          "worldPosition": [
+            468.9425001,
+            2.9185001539999997,
+            -52.609999895
+          ],
+          "yawRadians": 0,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "iron",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 7,
+              "firstVertex": 768,
+              "vertexCount": 120,
+              "firstIndex": 1152,
+              "indexCount": 216
+            },
+            {
+              "sourcePrimitive": 1,
+              "materialName": "ivory",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 6,
+              "firstVertex": 804,
+              "vertexCount": 96,
+              "firstIndex": 1092,
+              "indexCount": 180
+            },
+            {
+              "sourcePrimitive": 2,
+              "materialName": "paper",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 5,
+              "firstVertex": 744,
+              "vertexCount": 96,
+              "firstIndex": 1380,
+              "indexCount": 180
+            }
+          ]
+        },
+        {
+          "id": "apothecary-decor-zone-32dac0e2404fd1",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/noble.chandelier-1.0.0.glb",
+          "sha256": "1622b7b3b1778158d2a100e34db815824fd0c3ea87453036e805cfde8181733f",
+          "localBounds": {
+            "min": [
+              -0.46608451,
+              0,
+              -0.417749882
+            ],
+            "max": [
+              0.46608451,
+              0.920000017,
+              0.417749882
+            ]
+          },
+          "worldPosition": [
+            478.164999962,
+            2.7899998914999995,
+            -47.19999981
+          ],
+          "yawRadians": 0,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "brass",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 2,
+              "firstVertex": 1716,
+              "vertexCount": 756,
+              "firstIndex": 2712,
+              "indexCount": 1320
+            },
+            {
+              "sourcePrimitive": 1,
+              "materialName": "paper",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 5,
+              "firstVertex": 840,
+              "vertexCount": 360,
+              "firstIndex": 1560,
+              "indexCount": 648
+            }
+          ]
+        },
+        {
+          "id": "apothecary-decor-zone-9d8b996017d2bd",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/noble.service-pendant-1.0.0.glb",
+          "sha256": "77d94553ee96550b5d80a160b342ea24e27a1de2b597ac4f20c527c858e563e6",
+          "localBounds": {
+            "min": [
+              -0.319999993,
+              0,
+              -0.319999993
+            ],
+            "max": [
+              0.319999993,
+              0.791499972,
+              0.319999993
+            ]
+          },
+          "worldPosition": [
+            473.81499958,
+            2.9185001539999997,
+            -47.19999981
+          ],
+          "yawRadians": 0,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "iron",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 7,
+              "firstVertex": 888,
+              "vertexCount": 120,
+              "firstIndex": 1368,
+              "indexCount": 216
+            },
+            {
+              "sourcePrimitive": 1,
+              "materialName": "ivory",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 6,
+              "firstVertex": 900,
+              "vertexCount": 96,
+              "firstIndex": 1272,
+              "indexCount": 180
+            },
+            {
+              "sourcePrimitive": 2,
+              "materialName": "paper",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION"
+              ],
+              "outputPrimitive": 5,
+              "firstVertex": 1200,
+              "vertexCount": 96,
+              "firstIndex": 2208,
+              "indexCount": 180
+            }
+          ]
+        },
+        {
+          "id": "apothecary-equipment",
+          "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/equipment.glb",
+          "sha256": "16209bce99bb8cc39d3d57dfb1c5965fed27be0ba34734793737e22c7fe62d5d",
+          "localBounds": {
+            "min": [
+              -10.548999786376953,
+              0,
+              -2.4800000190734863
+            ],
+            "max": [
+              -6.190999984741211,
+              2.0999999046325684,
+              5.590099811553955
+            ]
+          },
+          "worldPosition": [
+            479,
+            0.65,
+            -53
+          ],
+          "yawRadians": 0,
+          "primitives": [
+            {
+              "sourcePrimitive": 0,
+              "materialName": "agedWood",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION",
+                "TEXCOORD_0"
+              ],
+              "outputPrimitive": 8,
+              "firstVertex": 0,
+              "vertexCount": 774,
+              "firstIndex": 0,
+              "indexCount": 774
+            },
+            {
+              "sourcePrimitive": 1,
+              "materialName": "darkWood",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION",
+                "TEXCOORD_0"
+              ],
+              "outputPrimitive": 9,
+              "firstVertex": 0,
+              "vertexCount": 288,
+              "firstIndex": 0,
+              "indexCount": 288
+            },
+            {
+              "sourcePrimitive": 2,
+              "materialName": "lightWood",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION",
+                "TEXCOORD_0"
+              ],
+              "outputPrimitive": 10,
+              "firstVertex": 0,
+              "vertexCount": 252,
+              "firstIndex": 0,
+              "indexCount": 252
+            },
+            {
+              "sourcePrimitive": 3,
+              "materialName": "stone",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION",
+                "TEXCOORD_0"
+              ],
+              "outputPrimitive": 11,
+              "firstVertex": 0,
+              "vertexCount": 384,
+              "firstIndex": 0,
+              "indexCount": 384
+            },
+            {
+              "sourcePrimitive": 4,
+              "materialName": "ceramic",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION",
+                "TEXCOORD_0"
+              ],
+              "outputPrimitive": 12,
+              "firstVertex": 0,
+              "vertexCount": 2214,
+              "firstIndex": 0,
+              "indexCount": 2214
+            },
+            {
+              "sourcePrimitive": 5,
+              "materialName": "herb",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION",
+                "TEXCOORD_0"
+              ],
+              "outputPrimitive": 13,
+              "firstVertex": 0,
+              "vertexCount": 270,
+              "firstIndex": 0,
+              "indexCount": 270
+            },
+            {
+              "sourcePrimitive": 6,
+              "materialName": "paper",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION",
+                "TEXCOORD_0"
+              ],
+              "outputPrimitive": 14,
+              "firstVertex": 0,
+              "vertexCount": 72,
+              "firstIndex": 0,
+              "indexCount": 72
+            },
+            {
+              "sourcePrimitive": 7,
+              "materialName": "smithStone",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION",
+                "TEXCOORD_0"
+              ],
+              "outputPrimitive": 15,
+              "firstVertex": 0,
+              "vertexCount": 36,
+              "firstIndex": 0,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 8,
+              "materialName": "coal",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION",
+                "TEXCOORD_0"
+              ],
+              "outputPrimitive": 16,
+              "firstVertex": 0,
+              "vertexCount": 36,
+              "firstIndex": 0,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 9,
+              "materialName": "copper",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION",
+                "TEXCOORD_0"
+              ],
+              "outputPrimitive": 17,
+              "firstVertex": 0,
+              "vertexCount": 552,
+              "firstIndex": 0,
+              "indexCount": 552
+            },
+            {
+              "sourcePrimitive": 10,
+              "materialName": "tonic",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION",
+                "TEXCOORD_0"
+              ],
+              "outputPrimitive": 18,
+              "firstVertex": 0,
+              "vertexCount": 1494,
+              "firstIndex": 0,
+              "indexCount": 1494
+            },
+            {
+              "sourcePrimitive": 11,
+              "materialName": "darkIron",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION",
+                "TEXCOORD_0"
+              ],
+              "outputPrimitive": 19,
+              "firstVertex": 0,
+              "vertexCount": 36,
+              "firstIndex": 0,
+              "indexCount": 36
+            },
+            {
+              "sourcePrimitive": 12,
+              "materialName": "cloth",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION",
+                "TEXCOORD_0"
+              ],
+              "outputPrimitive": 20,
+              "firstVertex": 0,
+              "vertexCount": 336,
+              "firstIndex": 0,
+              "indexCount": 336
+            },
+            {
+              "sourcePrimitive": 13,
+              "materialName": "leaf",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION",
+                "TEXCOORD_0"
+              ],
+              "outputPrimitive": 21,
+              "firstVertex": 0,
+              "vertexCount": 1116,
+              "firstIndex": 0,
+              "indexCount": 1116
+            },
+            {
+              "sourcePrimitive": 14,
+              "materialName": "clay",
+              "surfaceAttributes": [
+                "NORMAL",
+                "POSITION",
+                "TEXCOORD_0"
+              ],
+              "outputPrimitive": 22,
+              "firstVertex": 0,
+              "vertexCount": 1080,
+              "firstIndex": 0,
+              "indexCount": 1080
+            }
+          ]
+        }
+      ],
+      "sourceTriangles": 9296,
+      "sourceVertices": 21432,
+      "outputTriangles": 9296,
+      "outputVertices": 21432,
+      "outputPrimitiveCount": 23,
+      "outputPath": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/apothecary/render-batches/equipment.glb",
+      "outputSha256": "c247c7c86d9abdef87b602da4469ec8af9230f0f6572740fcc12fd6f9724c3a4"
+    }
+  ]
+}

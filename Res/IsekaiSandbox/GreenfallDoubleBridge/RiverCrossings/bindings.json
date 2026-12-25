@@ -1,0 +1,813 @@
+{
+  "schema": "isekai.greenfall.double_bridge_crossings.v1",
+  "projectNode": "GreenfallVillage",
+  "source": {
+    "path": "Docs/MapBriefs20261122/GreenfallMarketTown/town-design.v1.json",
+    "sha256": "d97f07bd7aa6710efb9ca0a07e4f74d3cfd0654ff3dac6b835c81b45946a9268",
+    "calibrationPath": "ThirdParty/AiNativeSdk/ainative-project-calibration.v1.json",
+    "calibrationSha256": "ae8d474660fed72a4ee19c735eb4a8ebc7bac1322e7ddaec3c7e4422b138911a"
+  },
+  "axes": "input metres, x east, y up, z south; static glTF vertices coincide with Isekai axes, add worldPosition only",
+  "generatedBy": "python -B Tools/SettlementDesign/Build-DoubleBridgeRiverCrossings.py",
+  "assets": [
+    {
+      "id": "south-stone",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/RiverCrossings/south-stone.glb",
+      "sha256": "39d734d3a36ed3b3893d7a0231d9249348f46f880bdfca89cf6837601db724bb",
+      "bytes": 467960,
+      "worldPosition": [
+        449.0,
+        0.95,
+        -13
+      ],
+      "yawRadians": 0,
+      "localBounds": {
+        "min": [
+          -13.0,
+          -1.6299999952316284,
+          -3.509999990463257
+        ],
+        "max": [
+          13.0,
+          0.8399999737739563,
+          3.509999990463257
+        ]
+      },
+      "primitives": 3,
+      "vertexCount": 3248,
+      "triangles": 1756,
+      "maxRelativeUvScaleError": 2.256046203830131e-05,
+      "embeddedPngs": 6
+    },
+    {
+      "id": "north-timber",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/RiverCrossings/north-timber.glb",
+      "sha256": "3167a76a1af4a3402d0f40b9624597ba82c0f01cb7f6484902ca98d17a562282",
+      "bytes": 687320,
+      "worldPosition": [
+        458.0,
+        0.81,
+        -59
+      ],
+      "yawRadians": 0,
+      "localBounds": {
+        "min": [
+          -13.0,
+          -1.649999976158142,
+          -1.850000023841858
+        ],
+        "max": [
+          13.0,
+          1.0714999437332153,
+          1.850000023841858
+        ]
+      },
+      "primitives": 5,
+      "vertexCount": 4632,
+      "triangles": 2628,
+      "maxRelativeUvScaleError": 3.9116318488741086e-05,
+      "embeddedPngs": 10
+    },
+    {
+      "id": "mill-river",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/RiverCrossings/mill-river.glb",
+      "sha256": "68a5b5c8f6d2897da798afe246947063b0caaa206b224cce955927053ca1f74f",
+      "bytes": 79512,
+      "worldPosition": [
+        394,
+        0,
+        -113
+      ],
+      "yawRadians": 0,
+      "localBounds": {
+        "min": [
+          39.615234375,
+          -0.10000000149011612,
+          -9.915928840637207
+        ],
+        "max": [
+          70.35047912597656,
+          -0.10000000149011612,
+          180.97642517089844
+        ]
+      },
+      "primitives": 1,
+      "vertexCount": 70,
+      "triangles": 68,
+      "maxRelativeUvScaleError": 0.0,
+      "embeddedPngs": 2
+    }
+  ],
+  "colliders": [
+    {
+      "id": "Greenfall.RiverCrossings.south-stone.deck",
+      "assetId": "south-stone",
+      "shape": "Box",
+      "role": "Ground",
+      "worldCenter": [
+        449.0,
+        0.87,
+        -13
+      ],
+      "localCenter": [
+        0,
+        -0.08,
+        0
+      ],
+      "sizeMeters": [
+        26,
+        0.16,
+        5.74
+      ],
+      "halfExtentsMeters": [
+        13.0,
+        0.08,
+        2.87
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "Greenfall.RiverCrossings.south-stone.guard-north",
+      "assetId": "south-stone",
+      "shape": "Box",
+      "role": "Wall",
+      "worldCenter": [
+        449.0,
+        1.3525,
+        -15.635
+      ],
+      "localCenter": [
+        0.0,
+        0.4025,
+        -2.635
+      ],
+      "sizeMeters": [
+        25.72,
+        0.805,
+        0.47
+      ],
+      "halfExtentsMeters": [
+        12.86,
+        0.4025,
+        0.235
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "Greenfall.RiverCrossings.south-stone.guard-south",
+      "assetId": "south-stone",
+      "shape": "Box",
+      "role": "Wall",
+      "worldCenter": [
+        448.27,
+        1.3525,
+        -10.365
+      ],
+      "localCenter": [
+        -0.7299999999999995,
+        0.4025,
+        2.635
+      ],
+      "sizeMeters": [
+        24.259999999999998,
+        0.805,
+        0.47
+      ],
+      "halfExtentsMeters": [
+        12.129999999999999,
+        0.4025,
+        0.235
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "Greenfall.RiverCrossings.south-stone.pier-1",
+      "assetId": "south-stone",
+      "shape": "Box",
+      "role": "Wall",
+      "worldCenter": [
+        440.6166666666667,
+        0.05500000000000005,
+        -13
+      ],
+      "localCenter": [
+        -8.383333333333333,
+        -0.8949999999999999,
+        0
+      ],
+      "sizeMeters": [
+        0.52,
+        1.47,
+        5.66
+      ],
+      "halfExtentsMeters": [
+        0.26,
+        0.735,
+        2.83
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "Greenfall.RiverCrossings.south-stone.pier-2",
+      "assetId": "south-stone",
+      "shape": "Box",
+      "role": "Wall",
+      "worldCenter": [
+        453.09166666666664,
+        0.05500000000000005,
+        -13
+      ],
+      "localCenter": [
+        4.091666666666668,
+        -0.8949999999999999,
+        0
+      ],
+      "sizeMeters": [
+        0.52,
+        1.47,
+        5.66
+      ],
+      "halfExtentsMeters": [
+        0.26,
+        0.735,
+        2.83
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "Greenfall.RiverCrossings.north-timber.deck",
+      "assetId": "north-timber",
+      "shape": "Box",
+      "role": "Ground",
+      "worldCenter": [
+        458.0,
+        0.74,
+        -59
+      ],
+      "localCenter": [
+        0,
+        -0.07,
+        0
+      ],
+      "sizeMeters": [
+        26,
+        0.14,
+        3.7
+      ],
+      "halfExtentsMeters": [
+        13.0,
+        0.07,
+        1.85
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "Greenfall.RiverCrossings.north-timber.guard-north",
+      "assetId": "north-timber",
+      "shape": "Box",
+      "role": "Wall",
+      "worldCenter": [
+        458.0,
+        1.346,
+        -60.71
+      ],
+      "localCenter": [
+        0.0,
+        0.536,
+        -1.7100000000000002
+      ],
+      "sizeMeters": [
+        25.64,
+        1.072,
+        0.22
+      ],
+      "halfExtentsMeters": [
+        12.82,
+        0.536,
+        0.11
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "Greenfall.RiverCrossings.north-timber.guard-south",
+      "assetId": "north-timber",
+      "shape": "Box",
+      "role": "Wall",
+      "worldCenter": [
+        458.0,
+        1.346,
+        -57.29
+      ],
+      "localCenter": [
+        0.0,
+        0.536,
+        1.7100000000000002
+      ],
+      "sizeMeters": [
+        25.64,
+        1.072,
+        0.22
+      ],
+      "halfExtentsMeters": [
+        12.82,
+        0.536,
+        0.11
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "Greenfall.RiverCrossings.north-timber.pier-1-north",
+      "assetId": "north-timber",
+      "shape": "Box",
+      "role": "Wall",
+      "worldCenter": [
+        452.53636363636366,
+        -0.1399999999999999,
+        -60.31
+      ],
+      "localCenter": [
+        -5.4636363636363665,
+        -0.95,
+        -1.31
+      ],
+      "sizeMeters": [
+        0.28,
+        1.2,
+        0.28
+      ],
+      "halfExtentsMeters": [
+        0.14,
+        0.6,
+        0.14
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "Greenfall.RiverCrossings.north-timber.pier-1-south",
+      "assetId": "north-timber",
+      "shape": "Box",
+      "role": "Wall",
+      "worldCenter": [
+        452.53636363636366,
+        -0.1399999999999999,
+        -57.69
+      ],
+      "localCenter": [
+        -5.4636363636363665,
+        -0.95,
+        1.31
+      ],
+      "sizeMeters": [
+        0.28,
+        1.2,
+        0.28
+      ],
+      "halfExtentsMeters": [
+        0.14,
+        0.6,
+        0.14
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "Greenfall.RiverCrossings.north-timber.pier-1-header",
+      "assetId": "north-timber",
+      "shape": "Box",
+      "role": "Wall",
+      "worldCenter": [
+        452.53636363636366,
+        0.39000000000000007,
+        -59
+      ],
+      "localCenter": [
+        -5.4636363636363665,
+        -0.42,
+        0
+      ],
+      "sizeMeters": [
+        0.27,
+        0.25,
+        3.47
+      ],
+      "halfExtentsMeters": [
+        0.135,
+        0.125,
+        1.735
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "Greenfall.RiverCrossings.north-timber.pier-2-north",
+      "assetId": "north-timber",
+      "shape": "Box",
+      "role": "Wall",
+      "worldCenter": [
+        460.73636363636365,
+        -0.1399999999999999,
+        -60.31
+      ],
+      "localCenter": [
+        2.736363636363633,
+        -0.95,
+        -1.31
+      ],
+      "sizeMeters": [
+        0.28,
+        1.2,
+        0.28
+      ],
+      "halfExtentsMeters": [
+        0.14,
+        0.6,
+        0.14
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "Greenfall.RiverCrossings.north-timber.pier-2-south",
+      "assetId": "north-timber",
+      "shape": "Box",
+      "role": "Wall",
+      "worldCenter": [
+        460.73636363636365,
+        -0.1399999999999999,
+        -57.69
+      ],
+      "localCenter": [
+        2.736363636363633,
+        -0.95,
+        1.31
+      ],
+      "sizeMeters": [
+        0.28,
+        1.2,
+        0.28
+      ],
+      "halfExtentsMeters": [
+        0.14,
+        0.6,
+        0.14
+      ],
+      "yawRadians": 0
+    },
+    {
+      "id": "Greenfall.RiverCrossings.north-timber.pier-2-header",
+      "assetId": "north-timber",
+      "shape": "Box",
+      "role": "Wall",
+      "worldCenter": [
+        460.73636363636365,
+        0.39000000000000007,
+        -59
+      ],
+      "localCenter": [
+        2.736363636363633,
+        -0.42,
+        0
+      ],
+      "sizeMeters": [
+        0.27,
+        0.25,
+        3.47
+      ],
+      "halfExtentsMeters": [
+        0.135,
+        0.125,
+        1.735
+      ],
+      "yawRadians": 0
+    }
+  ],
+  "bridgeApproaches": [
+    {
+      "id": "south-stone",
+      "worldCenter": [
+        449.0,
+        0.95,
+        -13
+      ],
+      "deckTopY": 0.95,
+      "lengthMeters": 26,
+      "riverUnderCrossingWorldX": 446.3333333333333,
+      "clearWidthMeters": 4.8,
+      "bridgeEndTests": [
+        {
+          "worldXZ": [
+            436,
+            -13
+          ],
+          "surfaceY": 0.95,
+          "clearWidthMeters": 4.8,
+          "bankDirectionX": -1,
+          "terrainApproachMinLengthMeters": 2.4,
+          "terrainMatchingSurfaceToleranceMeters": 0.045,
+          "sampleFromBankToDeckAtMeters": [
+            -2.4,
+            -1.2,
+            -0.56,
+            -0.22,
+            0,
+            0.22,
+            0.56,
+            1.2,
+            2.4
+          ]
+        },
+        {
+          "worldXZ": [
+            462,
+            -13
+          ],
+          "surfaceY": 0.95,
+          "clearWidthMeters": 4.8,
+          "bankDirectionX": 1,
+          "terrainApproachMinLengthMeters": 2.4,
+          "terrainMatchingSurfaceToleranceMeters": 0.045,
+          "sampleFromBankToDeckAtMeters": [
+            -2.4,
+            -1.2,
+            -0.56,
+            -0.22,
+            0,
+            0.22,
+            0.56,
+            1.2,
+            2.4
+          ]
+        }
+      ],
+      "verticalWaterToDeckMeters": 1.05
+    },
+    {
+      "id": "north-timber",
+      "worldCenter": [
+        458.0,
+        0.81,
+        -59
+      ],
+      "deckTopY": 0.81,
+      "lengthMeters": 26,
+      "riverUnderCrossingWorldX": 456.6363636363636,
+      "clearWidthMeters": 3.2,
+      "bridgeEndTests": [
+        {
+          "worldXZ": [
+            445,
+            -59
+          ],
+          "surfaceY": 0.81,
+          "clearWidthMeters": 3.2,
+          "bankDirectionX": -1,
+          "terrainApproachMinLengthMeters": 2.4,
+          "terrainMatchingSurfaceToleranceMeters": 0.045,
+          "sampleFromBankToDeckAtMeters": [
+            -2.4,
+            -1.2,
+            -0.56,
+            -0.22,
+            0,
+            0.22,
+            0.56,
+            1.2,
+            2.4
+          ]
+        },
+        {
+          "worldXZ": [
+            471,
+            -59
+          ],
+          "surfaceY": 0.81,
+          "clearWidthMeters": 3.2,
+          "bankDirectionX": 1,
+          "terrainApproachMinLengthMeters": 2.4,
+          "terrainMatchingSurfaceToleranceMeters": 0.045,
+          "sampleFromBankToDeckAtMeters": [
+            -2.4,
+            -1.2,
+            -0.56,
+            -0.22,
+            0,
+            0.22,
+            0.56,
+            1.2,
+            2.4
+          ]
+        }
+      ],
+      "verticalWaterToDeckMeters": 0.91
+    }
+  ],
+  "shoreTurn": {
+    "routeId": "quay-return",
+    "worldSegmentXZ": [
+      [
+        462,
+        -13
+      ],
+      [
+        459,
+        -3
+      ]
+    ],
+    "negativeControlWorldXZ": [
+      461.375,
+      -10.917
+    ],
+    "negativeControlFormerRailDistanceMeters": 0.3169999999999997,
+    "planarNewMinimumDistanceLowerBoundMeters": 0.7028336429700583,
+    "capsuleRadiusPlusSkinMeters": 0.375,
+    "openEastLengthMeters": 1.6,
+    "clearedDryRailLocalXZ": [
+      [
+        11.399999999999999,
+        2.4
+      ],
+      [
+        13,
+        2.8699999999999997
+      ]
+    ],
+    "bridgeWorldPosition": [
+      449.0,
+      0.95,
+      -13
+    ],
+    "samples": 2090,
+    "staticOnly": true
+  },
+  "riverCorridors": {
+    "visualOnly": true,
+    "waterY": -0.1,
+    "nodeTransform": [
+      394,
+      0,
+      -113
+    ],
+    "trunkCenterlineLocalXZ": [
+      [
+        55.666666666666664,
+        -9
+      ],
+      [
+        57,
+        0
+      ],
+      [
+        61,
+        27
+      ],
+      [
+        64,
+        48
+      ],
+      [
+        59,
+        70
+      ],
+      [
+        56,
+        89
+      ],
+      [
+        52,
+        101
+      ],
+      [
+        46,
+        116
+      ],
+      [
+        49,
+        143
+      ],
+      [
+        56,
+        164
+      ],
+      [
+        61.0,
+        179
+      ]
+    ],
+    "millraceCenterlineLocalXZ": [
+      [
+        59.7,
+        67
+      ],
+      [
+        54,
+        74
+      ],
+      [
+        50,
+        80
+      ],
+      [
+        49.1,
+        87
+      ],
+      [
+        49.9,
+        93
+      ],
+      [
+        53,
+        99
+      ]
+    ],
+    "trunkHalfWidthMeters": 6.25,
+    "millraceHalfWidthMeters": 2.65,
+    "plannedTrunkWaterlineOffsetMeters": 4.9,
+    "plannedMillraceWaterlineOffsetMeters": [
+      1.15,
+      1.35
+    ],
+    "appearBeforeTerrainVerified": false,
+    "noFishGameplayChanges": true,
+    "unionSurfaceSquareMeters": 2474.0107189047435,
+    "stripsMerged": 18,
+    "triangles": 68
+  },
+  "staticBridgeChecks": [
+    {
+      "id": "south-stone",
+      "laneXZSamples": 393,
+      "deckSupportFoundInRenderedTriangles": true,
+      "analyticalProxyClearWidthMeters": 4.8,
+      "playableCenterBandAfterRadiusAndSkinMeters": 4.05,
+      "laneZOffsets": [
+        -1.9249999999999998,
+        0.0,
+        1.9249999999999998
+      ],
+      "collisionBoxes": 5,
+      "waterGroundRolePresent": false,
+      "runtimeVerified": false
+    },
+    {
+      "id": "north-timber",
+      "laneXZSamples": 393,
+      "deckSupportFoundInRenderedTriangles": true,
+      "analyticalProxyClearWidthMeters": 3.2,
+      "playableCenterBandAfterRadiusAndSkinMeters": 2.45,
+      "laneZOffsets": [
+        -1.125,
+        0.0,
+        1.125
+      ],
+      "collisionBoxes": 9,
+      "waterGroundRolePresent": false,
+      "runtimeVerified": false
+    }
+  ],
+  "runtimeVerification": {
+    "executed": false,
+    "actorPlaytestAuthorized": false,
+    "formalWholeMapAcceptance": false,
+    "remaining": [
+      "Check both banks' native terrain support and capsules through every deck/terrain seam using current calibration.",
+      "Walk all 3 calibrated lanes each way; lateral motion into rails must stop, and no ground hit on water-only surface.",
+      "Player view towards deck, cross-bridge and river bend: check wet shore continuity, both culvert junctions, no visible endcap.",
+      "Native shadow/normal/LOD/performance checks and player judgement are not implied by this manifest."
+    ]
+  },
+  "references": [
+    {
+      "id": "holme",
+      "place": "Holme Bridge, Bakewell",
+      "dateAccessed": "2026-11-23",
+      "photoDate": "unknown",
+      "photographer": "David Dunford",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1247518?section=official-list-entry",
+      "photo": "Image in Overview, Historic England listing 1247518",
+      "observation": "River-level oblique view: low coursed parapets, shaped stone coping, arches and protruding cutwaters read as one structure.",
+      "use": "South cargo bridge: continuous dressed coping and three shallow arches, with central opening placed over the signed river centerline.",
+      "limits": "Do not copy bridge outline, measured size, pitch, ornament or number of openings."
+    },
+    {
+      "id": "reaps-water",
+      "place": "Reaps Water footbridge, Hebden Dale",
+      "dateAccessed": "2026-11-23",
+      "photoDate": "2024-06-30",
+      "photographer": "Alan Kilduff",
+      "url": "https://www.penninewalker.net/30th-june-2024---high-brown-knoll-and-hebden-dale.html",
+      "photo": "On the Pennine Way, and crossing the footbridge over Reaps Water",
+      "observation": "Path-side view: timber boards and light rails leave the scene across the valley readable; stone seats make the crossing feel grounded.",
+      "use": "North footbridge: separate brown/gray timbers, paired rail beams, exposed pegs and low stone abutments.",
+      "limits": "No copy of steep approach steps or the real path width; signed bidirectional walking width stays 3.2 m."
+    },
+    {
+      "id": "itchen",
+      "place": "Winchester City Mill and bridge, River Itchen",
+      "dateAccessed": "2026-11-23",
+      "photoDate": "unknown",
+      "photographer": "National Trust Images / Phil Ripley",
+      "url": "https://www.nationaltrust.org.uk/visit/hampshire/winchester-city-mill/the-history-of-winchester-city-mill",
+      "photo": "Lead photograph: Winchester City Mill and bridge spanning the River Itchen",
+      "observation": "Street/riverside oblique view: reflective low water visually connects a hard-bank working edge and the bridge.",
+      "use": "Keep one dark teal current under both spans and the millrace, use softer directional ripple contrast, and let the terrain cover the bank overlap.",
+      "limits": "No photo textures, absolute water-color target, copied masonry or implied wheel/fishing implementation."
+    }
+  ]
+}

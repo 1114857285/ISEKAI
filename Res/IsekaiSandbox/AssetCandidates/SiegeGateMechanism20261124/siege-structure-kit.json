@@ -1,0 +1,85 @@
+{
+  "schema": "isekai.local-art-catalog.v1",
+  "state": "asset_candidate_not_in_game",
+  "units": "m",
+  "source": "Tools/SettlementDesign/Build-SiegeStructureKit.py",
+  "material_source": "Res/IsekaiSandbox/AssetCandidates/CultureKit20261124/Textures",
+  "assets": [
+    {
+      "id": "gate_frame_river",
+      "asset": "gate_frame_river.glb",
+      "sha256": "8c1954911733060ab120651482b9959a1386553fd4bd524f9b8417d21998f029",
+      "triangles": 1860,
+      "purpose": "护壁、拱圈和门轴承托；通行包络单独计量。",
+      "sockets": {
+        "aperture_axis": {
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "门洞中线；非净空证明"
+        }
+      },
+      "parts": {
+        "river_stone_cheeks": "竖向明晰的门墩、底座与连续砌缝；不挤占门洞。",
+        "spring_arch": "十一块带接缝的楔石和中央锁石；呈现门轴压在左右石墩之间。",
+        "solid_spandrel": "拱背实心填石嵌进侧墩；灰缝不能透见天空。",
+        "coping": "上沿托住门洞的顶层，并用凸缘勾出建筑厚度。"
+      }
+    },
+    {
+      "id": "ram_carriage",
+      "asset": "ram_carriage.glb",
+      "sha256": "52d70ba2382f47d82fd64bcf638de888e0ae53e5ee87c4d4400883db89675781",
+      "triangles": 860,
+      "purpose": "保持车轮和护棚接地；撞杆单独运动。",
+      "sockets": {},
+      "parts": {
+        "carriage": "低重心底座、车轮与接地轮廓；不定义移动或碰撞。",
+        "oak_canopy": "斜护棚、深色横梁与铁包角构成攻门车的剪影。"
+      }
+    },
+    {
+      "id": "ram_plunger",
+      "asset": "ram_plunger.glb",
+      "sha256": "7103227900362a5842f74e5d6eb8ecc4f1cd3a7d72142e72e9133fb11c7f22e7",
+      "triangles": 120,
+      "purpose": "单独提交；由器械蓄力与真实首碰驱动。",
+      "sockets": {
+        "presentation_contact": {
+          "position_m": [
+            0,
+            1.05,
+            1.48
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "动画与碎屑观测点，不是伤害命中体"
+        }
+      },
+      "parts": {
+        "ram_head": "单独动画件；金属撞头便于读出起手与碰撞帧。"
+      }
+    },
+    {
+      "id": "approach_blocker",
+      "asset": "approach_blocker.glb",
+      "sha256": "07bc94999901ec117d782adcb0a95e59791db617c826c4c4a3adb006168a5260",
+      "triangles": 112,
+      "purpose": "挡住一条器械首碰线；不开关假碰撞。",
+      "sockets": {},
+      "parts": {
+        "brace_stack": "楔形木撑和铁包边；在挡击用例中可见。"
+      }
+    }
+  ]
+}

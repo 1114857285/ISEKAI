@@ -1,0 +1,235 @@
+{
+  "schema": "isekai.greenfall.landscape.v1",
+  "stage": "authored_offline_candidate_not_bound",
+  "pinnedSource": {
+    "unifiedTownTerrain": "55b8e1ba2cb94aefed5c992fb3de8b91bf4bc37ef3cc973e6bbb0f0379b50655",
+    "town": "d97f07bd7aa6710efb9ca0a07e4f74d3cfd0654ff3dac6b835c81b45946a9268"
+  },
+  "map": {
+    "outline": [
+      [
+        365,
+        78
+      ],
+      [
+        352.4,
+        67
+      ],
+      [
+        352.4,
+        23
+      ],
+      [
+        357,
+        9
+      ],
+      [
+        357,
+        -41
+      ],
+      [
+        367,
+        -93
+      ],
+      [
+        387,
+        -121.2
+      ],
+      [
+        424,
+        -121.8
+      ],
+      [
+        463,
+        -121.2
+      ],
+      [
+        502,
+        -121.7
+      ],
+      [
+        544,
+        -121.2
+      ],
+      [
+        587,
+        -121.3
+      ],
+      [
+        591,
+        -98
+      ],
+      [
+        587,
+        -75
+      ],
+      [
+        589,
+        -45
+      ],
+      [
+        589,
+        -5
+      ],
+      [
+        588,
+        35
+      ],
+      [
+        588,
+        63
+      ],
+      [
+        566,
+        83
+      ],
+      [
+        539,
+        91
+      ],
+      [
+        485,
+        92
+      ],
+      [
+        431,
+        90
+      ],
+      [
+        391,
+        82
+      ]
+    ],
+    "protectedBoundsXZ": [
+      [
+        392,
+        -117
+      ],
+      [
+        582,
+        -117
+      ],
+      [
+        582,
+        57
+      ],
+      [
+        392,
+        57
+      ]
+    ],
+    "preservedHistoricLakeBoundsXZ": [
+      [
+        355.5,
+        31.5
+      ],
+      [
+        388.5,
+        31.5
+      ],
+      [
+        388.5,
+        55.5
+      ],
+      [
+        355.5,
+        55.5
+      ]
+    ],
+    "supportBoundsXZ": [
+      349.5,
+      -136.5,
+      637.5,
+      151.5
+    ],
+    "spacing": 1.125,
+    "count": 257
+  },
+  "mesh": {
+    "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Landscape/greenfall-rim.glb",
+    "sha256": "3231e28c1952b3a670e11c3beae8d8a0f1fda8dad356a01ff1a59686321c128f",
+    "at": [
+      493.5,
+      0,
+      7.5
+    ],
+    "bounds": {
+      "min": [
+        -604,
+        -2.164036989212036,
+        -604
+      ],
+      "max": [
+        604,
+        55.224952697753906,
+        604
+      ]
+    },
+    "bytes": 1173940,
+    "sections": {
+      "FarRidgesAndMeadows": {
+        "vertices": 8192,
+        "triangles": 14336
+      },
+      "PhysicalStoneAndRockRim": {
+        "vertices": 2508,
+        "triangles": 1140
+      },
+      "WoodlandDark": {
+        "vertices": 576,
+        "triangles": 192
+      },
+      "WoodlandLight": {
+        "vertices": 4104,
+        "triangles": 1368
+      },
+      "Trunks": {
+        "vertices": 1040,
+        "triangles": 520
+      }
+    },
+    "trees": 65
+  },
+  "support": {
+    "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownGround/greenfall-double-bridge-town.dxterrain",
+    "sha256": "55b8e1ba2cb94aefed5c992fb3de8b91bf4bc37ef3cc973e6bbb0f0379b50655",
+    "sourceSamples": 66049,
+    "unchanged": true
+  },
+  "integrity": {
+    "walls": 114,
+    "closedRimSamples": 4190,
+    "continuousBoxCover": true,
+    "protectedTownClearance": 2.9609065181512793,
+    "protectedLakeClearance": 1.8700000000000228,
+    "nearestPlotMargin": 22.522878558925672,
+    "routeMargins": {
+      "arrival": 50.32035424838346,
+      "north-link": 58.68778576327341,
+      "market-crossing": 56.67180129615621,
+      "mill-access": 72.14500000000001,
+      "yard-access": 86.18993712907236,
+      "notice-start": 68.67832261962327,
+      "inn": 67.82854222447452,
+      "chemist": 65.43778576327342,
+      "market-shop": 66.14500000000001,
+      "smith-access": 72.95135290816164,
+      "homestead-lane": 45.85278203083174,
+      "east-row": 42.245,
+      "quay-return": 64.69892567695489
+    },
+    "minRimRise": 3.750022110441506,
+    "writtenPhysicsPolicy": "only present in this scene; no camera clamp; owner terrain unchanged, visible Wall AABBs",
+    "savedReadback": {
+      "farMeshVertices": 8192,
+      "matchedPerimeterNodes": 1024,
+      "serializedHeightMaxError": 0
+    }
+  },
+  "needsRuntime": [
+    "scene identity beyond X560",
+    "ordinary entry, unchanged camera, eight radial push/sprint/jump tests, named source wall hits and redraw",
+    "native old/new scene ownership and no debug camera gating"
+  ],
+  "runtimeVerified": false
+}

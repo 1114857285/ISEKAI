@@ -1,0 +1,2803 @@
+{
+  "schema": "isekai.north_road_watch.content.v1",
+  "worldId": "3572068c-7e56-442e-b758-710dc90c823b",
+  "source": {
+    "handoff": "3bbbda1f4c19f8bc7b66c3ba6d56b2e9772565f9d3d0a56004a28c4ba16792b9",
+    "geometry": "45995010f390ee96fce25c2bd15fea032763e5699832d16918d3bdf6c96bc629",
+    "decorated": "eb9e8565cc007e2a6a838bbca6227c9671bb17ae2ade2e4c401b9897ceb2b9b1"
+  },
+  "terrain": {
+    "file": "terrain.dxterrain",
+    "sha256": "52ca16be6abbf5c48d3f3770807407034ff552496ca930ad52ee5ff37e2ff600",
+    "resolution": 129,
+    "spacing": 0.75
+  },
+  "assets": [
+    {
+      "file": "mesh-00.glb",
+      "source": "AiNative/Outputs/outdoor-world-drafts/3572068c-7e56-442e-b758-710dc90c823b/assets/m0.glb",
+      "sourceId": "outdoor.rock.56a3c24374726a14",
+      "origin": "world_authoring_output",
+      "sha256": "1fb2f844ebf80f908716ab5b2a413df393a6e3b57716235282bc1c14e94194c2",
+      "boundsMin": [
+        -0.899999976,
+        0,
+        -0.899999976
+      ],
+      "boundsMax": [
+        0.899999976,
+        1.29999995,
+        0.899999976
+      ]
+    },
+    {
+      "file": "mesh-01.glb",
+      "source": "AiNative/Outputs/outdoor-world-drafts/3572068c-7e56-442e-b758-710dc90c823b/assets/m1.glb",
+      "sourceId": "outdoor.groundcover.31347931c929b518",
+      "origin": "world_authoring_output",
+      "sha256": "b8b3d1a5144aafb3db7e9efccc50fb2cdd38b8ae428bbcf8b84a7fdd1597cc5b",
+      "boundsMin": [
+        -0.5,
+        0,
+        -0.150000006
+      ],
+      "boundsMax": [
+        0.5,
+        1,
+        0.150000006
+      ]
+    },
+    {
+      "file": "mesh-02.glb",
+      "source": "AiNative/Outputs/outdoor-world-drafts/3572068c-7e56-442e-b758-710dc90c823b/assets/m2.glb",
+      "sourceId": "outdoor.shrub.af0838311228f3fa",
+      "origin": "world_authoring_output",
+      "sha256": "ff09dd64d467b882164dd195ea9950e2b41f0da2f3a4794c49e7cfb41a51433b",
+      "boundsMin": [
+        -0.75,
+        0,
+        -0.75
+      ],
+      "boundsMax": [
+        0.75,
+        1.10000002,
+        0.75
+      ]
+    },
+    {
+      "file": "mesh-03.glb",
+      "source": "Res/AiNative/W3572068c7e56/p0/noble.reception-desk-1.0.0.glb",
+      "sourceId": "noble.reception-desk",
+      "origin": "foundation_blender_export",
+      "sha256": "611b955933289bdbb67ec95c7ba920405a893d4202398ad2b75b397c10194285",
+      "boundsMin": [
+        -1.35000002,
+        0,
+        -0.495000005
+      ],
+      "boundsMax": [
+        1.35000002,
+        1.13499999,
+        0.495000005
+      ]
+    },
+    {
+      "file": "mesh-04.glb",
+      "source": "Res/AiNative/W3572068c7e56/p0/noble.bench-1.0.0.glb",
+      "sourceId": "noble.bench",
+      "origin": "foundation_blender_export",
+      "sha256": "35a13d91615fc162e5c9a4f70f7593e8890bc0e4e7b382de2963e58e8bca6fcd",
+      "boundsMin": [
+        -0.935000002,
+        0,
+        -0.330000013
+      ],
+      "boundsMax": [
+        0.935000002,
+        0.594999969,
+        0.330000013
+      ]
+    },
+    {
+      "file": "mesh-05.glb",
+      "source": "Res/AiNative/W3572068c7e56/p0/noble.bookcase-1.0.0.glb",
+      "sourceId": "noble.bookcase",
+      "origin": "foundation_blender_export",
+      "sha256": "c149f3a2345ef1436e2402dcdc7336005b384092cc432363b24720983af31075",
+      "boundsMin": [
+        -1.125,
+        0,
+        -0.414999992
+      ],
+      "boundsMax": [
+        1.125,
+        3.19000006,
+        0.414999992
+      ]
+    },
+    {
+      "file": "mesh-06.glb",
+      "source": "Res/AiNative/W3572068c7e56/p0/noble.reading-desk-1.0.0.glb",
+      "sourceId": "noble.reading-desk",
+      "origin": "foundation_blender_export",
+      "sha256": "b0536d699e4178b933f9b9c365f851ea949bbd44360e4f181ae417b3c3a53e43",
+      "boundsMin": [
+        -1.14999998,
+        0,
+        -0.495000005
+      ],
+      "boundsMax": [
+        1.14999998,
+        0.904999971,
+        0.495000005
+      ]
+    },
+    {
+      "file": "mesh-07.glb",
+      "source": "Res/AiNative/W3572068c7e56/p0/noble.archive-cabinet-1.0.0.glb",
+      "sourceId": "noble.archive-cabinet",
+      "origin": "foundation_blender_export",
+      "sha256": "11703ad86f0023d7d6079316110b4c28ab01b31fc8d3db74f03512eea4aaad55",
+      "boundsMin": [
+        -1.00999999,
+        0,
+        -0.360000014
+      ],
+      "boundsMax": [
+        1.00999999,
+        1.77999997,
+        0.360000014
+      ]
+    },
+    {
+      "file": "mesh-08.glb",
+      "source": "Res/AiNative/W3572068c7e56/p0/noble.framed-landscape-1.0.0.glb",
+      "sourceId": "noble.framed-landscape",
+      "origin": "foundation_blender_export",
+      "sha256": "4127ea07453ba5147e0c8ed815585915524886e844e9cecae57cd4f91ce07021",
+      "boundsMin": [
+        -0.745000005,
+        0,
+        -0.0700000003
+      ],
+      "boundsMax": [
+        0.745000005,
+        1.11999989,
+        0.0700000003
+      ]
+    },
+    {
+      "file": "mesh-09.glb",
+      "source": "Res/AiNative/W3572068c7e56/p0/noble.wall-clock-1.0.0.glb",
+      "sourceId": "noble.wall-clock",
+      "origin": "foundation_blender_export",
+      "sha256": "1a93c9affa3f8cc0ac8155c2d90b5a4e308239f4cad7d0771d785eb848e9f2a1",
+      "boundsMin": [
+        -0.230000004,
+        0,
+        -0.1105
+      ],
+      "boundsMax": [
+        0.230000004,
+        1.05999994,
+        0.1105
+      ]
+    },
+    {
+      "file": "mesh-10.glb",
+      "source": "Res/AiNative/W3572068c7e56/p0/noble.closed-shutter-1.0.0.glb",
+      "sourceId": "noble.closed-shutter",
+      "origin": "foundation_blender_export",
+      "sha256": "8bb134a2292a0107c18f019bf6d570bc24edd288e2e27036b3599b373c03ea39",
+      "boundsMin": [
+        -0.699999988,
+        0,
+        -0.125
+      ],
+      "boundsMax": [
+        0.699999988,
+        1.66999996,
+        0.125
+      ]
+    },
+    {
+      "file": "mesh-11.glb",
+      "source": "Res/AiNative/W3572068c7e56/p0/noble.chandelier-1.0.0.glb",
+      "sourceId": "noble.chandelier",
+      "origin": "foundation_blender_export",
+      "sha256": "1622b7b3b1778158d2a100e34db815824fd0c3ea87453036e805cfde8181733f",
+      "boundsMin": [
+        -0.46608451,
+        0,
+        -0.417749882
+      ],
+      "boundsMax": [
+        0.46608451,
+        0.920000017,
+        0.417749882
+      ]
+    },
+    {
+      "file": "mesh-12.glb",
+      "source": "Res/AiNative/W3572068c7e56/p0/architecture.wall.ab8d5af31e070c-1.0.0.glb",
+      "sourceId": "architecture.wall.ab8d5af31e070c",
+      "origin": "world_authoring_output",
+      "sha256": "4868ca7253405dc8392273e5472ce0b968ba860fa00298a19d4ab2034636f998",
+      "boundsMin": [
+        -6.98000002,
+        0,
+        -0.0600000024
+      ],
+      "boundsMax": [
+        6.98000002,
+        3.18000007,
+        0.0600000024
+      ]
+    },
+    {
+      "file": "mesh-13.glb",
+      "source": "Res/AiNative/W3572068c7e56/p0/architecture.wall.70d70ecba61f92-1.0.0.glb",
+      "sourceId": "architecture.wall.70d70ecba61f92",
+      "origin": "world_authoring_output",
+      "sha256": "2e9d41586501c2d86c15c51c82491cc9a1c95833d6762b9ca8dbbbd6a372f02e",
+      "boundsMin": [
+        -2.07999992,
+        0,
+        -0.0600000024
+      ],
+      "boundsMax": [
+        2.07999992,
+        3.18000007,
+        0.0600000024
+      ]
+    },
+    {
+      "file": "mesh-14.glb",
+      "source": "Res/AiNative/W3572068c7e56/p0/architecture.wall.7fb3a459fcde9b-1.0.0.glb",
+      "sourceId": "architecture.wall.7fb3a459fcde9b",
+      "origin": "world_authoring_output",
+      "sha256": "f4d19647fd2c17bae30317452c3d683b4f7d5b6c5a7cda73bc4690d52dc91ad8",
+      "boundsMin": [
+        -0.479999989,
+        0,
+        -0.0600000024
+      ],
+      "boundsMax": [
+        0.479999989,
+        3.18000007,
+        0.0600000024
+      ]
+    },
+    {
+      "file": "mesh-15.glb",
+      "source": "Res/AiNative/W3572068c7e56/p0/architecture.wall.b9c73ea74bb097-1.0.0.glb",
+      "sourceId": "architecture.wall.b9c73ea74bb097",
+      "origin": "world_authoring_output",
+      "sha256": "3b72778818de08a8c12a9b46b7aea6f7f016a10d1d03e84e015f54b83c96e97e",
+      "boundsMin": [
+        -5.98000002,
+        0,
+        -0.0600000024
+      ],
+      "boundsMax": [
+        5.98000002,
+        3.18000007,
+        0.0600000024
+      ]
+    },
+    {
+      "file": "mesh-16.glb",
+      "source": "Res/AiNative/W3572068c7e56/p0/architecture.floor.f02e34136630cc-1.0.0.glb",
+      "sourceId": "architecture.floor.f02e34136630cc",
+      "origin": "world_authoring_output",
+      "sha256": "4f536a0957f12928b4399ac0e6565ca25f666e51fcaffaebcad26dad95f13862",
+      "boundsMin": [
+        -6.96999979,
+        0,
+        -5.96999979
+      ],
+      "boundsMax": [
+        6.96999979,
+        0.0500000007,
+        5.96999979
+      ]
+    },
+    {
+      "file": "mesh-17.glb",
+      "source": "Res/AiNative/W3572068c7e56/p0/architecture.ceiling.2cc45e3c4cf5e8-1.0.0.glb",
+      "sourceId": "architecture.ceiling.2cc45e3c4cf5e8",
+      "origin": "world_authoring_output",
+      "sha256": "5b4b684f33031ccaf158a858c6bf2053d545bfb73f13a4993fd3985b923478b5",
+      "boundsMin": [
+        -6.8499999,
+        0,
+        -5.8499999
+      ],
+      "boundsMax": [
+        6.8499999,
+        0.129999995,
+        5.8499999
+      ]
+    },
+    {
+      "file": "mesh-18.glb",
+      "source": "Res/AiNative/W3572068c7e56/p0/architecture.wall.cccbcd4aad21b1-1.0.0.glb",
+      "sourceId": "architecture.wall.cccbcd4aad21b1",
+      "origin": "world_authoring_output",
+      "sha256": "7137d8d2e98d13f6cbae6187c4f7a21b37e1a9587029de3e60cfc00f4ecc4fa5",
+      "boundsMin": [
+        -6.98000002,
+        0,
+        -0.0600000024
+      ],
+      "boundsMax": [
+        6.98000002,
+        3.18000007,
+        0.0600000024
+      ]
+    },
+    {
+      "file": "mesh-19.glb",
+      "source": "Res/AiNative/W3572068c7e56/p0/architecture.wall.ad45dde12c374a-1.0.0.glb",
+      "sourceId": "architecture.wall.ad45dde12c374a",
+      "origin": "world_authoring_output",
+      "sha256": "f42b645acb91868006e66bc2160537d41057be96077e1c3dfecf821378b3c7c9",
+      "boundsMin": [
+        -2.38000011,
+        0,
+        -0.0600000024
+      ],
+      "boundsMax": [
+        2.38000011,
+        3.18000007,
+        0.0600000024
+      ]
+    },
+    {
+      "file": "mesh-20.glb",
+      "source": "Res/AiNative/W3572068c7e56/p0/architecture.wall.08344926d1d856-1.0.0.glb",
+      "sourceId": "architecture.wall.08344926d1d856",
+      "origin": "world_authoring_output",
+      "sha256": "b0ba948a30841c87a3ffdb4773657ae0f6e8564d9f4a8fbab1c46fe9b617ec6e",
+      "boundsMin": [
+        -1.58000004,
+        0,
+        -0.0600000024
+      ],
+      "boundsMax": [
+        1.58000004,
+        3.18000007,
+        0.0600000024
+      ]
+    },
+    {
+      "file": "mesh-21.glb",
+      "source": "Res/AiNative/W3572068c7e56/p0/architecture.wall.56420bc0c7e6e9-1.0.0.glb",
+      "sourceId": "architecture.wall.56420bc0c7e6e9",
+      "origin": "world_authoring_output",
+      "sha256": "4fb1709d5dbfb4d151a9868794e4b816b8d1dd0a79a573374e8fcb78b5325bdb",
+      "boundsMin": [
+        -1.48000002,
+        0,
+        -0.0600000024
+      ],
+      "boundsMax": [
+        1.48000002,
+        3.18000007,
+        0.0600000024
+      ]
+    },
+    {
+      "file": "mesh-22.glb",
+      "source": "Res/AiNative/W3572068c7e56/p0/architecture.floor.a2037cd6d26534-1.0.0.glb",
+      "sourceId": "architecture.floor.a2037cd6d26534",
+      "origin": "world_authoring_output",
+      "sha256": "b2e556d343949f20a88282dedad3f1cc5db4e5f8dc2aa7676e8dd8f2b94cde0b",
+      "boundsMin": [
+        -6.96999979,
+        0,
+        -5.96999979
+      ],
+      "boundsMax": [
+        6.96999979,
+        0.0500000007,
+        5.96999979
+      ]
+    },
+    {
+      "file": "mesh-23.glb",
+      "source": "Res/AiNative/W3572068c7e56/p0/architecture.ceiling.4a54eb4f15c90e-1.0.0.glb",
+      "sourceId": "architecture.ceiling.4a54eb4f15c90e",
+      "origin": "world_authoring_output",
+      "sha256": "3e989921aaa2884f4b636e0032916e9fb96dcca6b7fbfc3c39f2922f0e15fe69",
+      "boundsMin": [
+        -6.8499999,
+        0,
+        -5.8499999
+      ],
+      "boundsMax": [
+        6.8499999,
+        0.129999995,
+        5.8499999
+      ]
+    },
+    {
+      "file": "mesh-24.glb",
+      "source": "Res/AiNative/W3572068c7e56/p0/architecture.wall.b9c6194ab5f876-1.0.0.glb",
+      "sourceId": "architecture.wall.b9c6194ab5f876",
+      "origin": "world_authoring_output",
+      "sha256": "f74212d8a5a3c6345b877505fe35226a681038ede9b5e2fcf93a0b36849699cd",
+      "boundsMin": [
+        -5.98000002,
+        0,
+        -0.0600000024
+      ],
+      "boundsMax": [
+        5.98000002,
+        3.18000007,
+        0.0600000024
+      ]
+    },
+    {
+      "file": "mesh-25.glb",
+      "source": "Res/AiNative/W3572068c7e56/p0/architecture.floor.ddd28b809b408c-1.0.0.glb",
+      "sourceId": "architecture.floor.ddd28b809b408c",
+      "origin": "world_authoring_output",
+      "sha256": "5b68dc67a524ad1763148e8e94c4b37738fa3d8250c891fbfd1848c7942bc7a7",
+      "boundsMin": [
+        -5.96999979,
+        0,
+        -5.96999979
+      ],
+      "boundsMax": [
+        5.96999979,
+        0.0500000007,
+        5.96999979
+      ]
+    },
+    {
+      "file": "mesh-26.glb",
+      "source": "Res/AiNative/W3572068c7e56/p0/architecture.ceiling.39444285559992-1.0.0.glb",
+      "sourceId": "architecture.ceiling.39444285559992",
+      "origin": "world_authoring_output",
+      "sha256": "f25aaed87c0295fb0778fe7c1cf0ef836d6f9c0b5fc7f19e611936b6035370da",
+      "boundsMin": [
+        -5.8499999,
+        0,
+        -5.8499999
+      ],
+      "boundsMax": [
+        5.8499999,
+        0.129999995,
+        5.8499999
+      ]
+    },
+    {
+      "file": "mesh-27.glb",
+      "source": "Res/AiNative/E3572068c7e56/shell0-0.glb",
+      "sourceId": "architecture.pbr-envelope-028538944ac0cf10-c0",
+      "origin": "world_authoring_output",
+      "sha256": "250531068462e1c33d02174c25bb0f9013c1389c31fb803ae743a61881580dab",
+      "boundsMin": [
+        -7.42000008,
+        0,
+        -6.42000008
+      ],
+      "boundsMax": [
+        7.42000008,
+        6.51999998,
+        6.42000008
+      ]
+    },
+    {
+      "file": "mesh-28.glb",
+      "source": "Res/AiNative/E3572068c7e56/shell1-0.glb",
+      "sourceId": "architecture.pbr-envelope-69f7617ec8a3dd9a-c0",
+      "origin": "world_authoring_output",
+      "sha256": "1a6948f77bf3b013715c7c018d0f35430406f65d226d3d4b1552e609bce17a18",
+      "boundsMin": [
+        -13.4200001,
+        0,
+        -6.42000008
+      ],
+      "boundsMax": [
+        13.4200001,
+        6.51999998,
+        6.42000008
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-0",
+      "kind": "box",
+      "role": "support",
+      "position": [
+        -1,
+        0.0300000012,
+        -6
+      ],
+      "size": [
+        16,
+        0.400000006,
+        12
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.319999993,
+        0.430000007,
+        0.270000011
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-1",
+      "kind": "box",
+      "role": "support",
+      "position": [
+        -16,
+        0.0300000012,
+        -7
+      ],
+      "size": [
+        14,
+        0.400000006,
+        12
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.280000001,
+        0.579999983,
+        0.340000004
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-2",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        -16,
+        3.63000011,
+        -7
+      ],
+      "size": [
+        14,
+        0.400000095,
+        12
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.579999983,
+        0.200000003,
+        0.159999996
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-3",
+      "kind": "box",
+      "role": "support",
+      "position": [
+        -8,
+        0.0300000012,
+        5
+      ],
+      "size": [
+        10,
+        0.400000006,
+        10
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.319999993,
+        0.430000007,
+        0.270000011
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-4",
+      "kind": "box",
+      "role": "support",
+      "position": [
+        4,
+        0.0300000012,
+        7
+      ],
+      "size": [
+        14,
+        0.400000006,
+        12
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.280000001,
+        0.579999983,
+        0.340000004
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-5",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        4,
+        3.63000011,
+        7
+      ],
+      "size": [
+        14,
+        0.400000095,
+        12
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.579999983,
+        0.200000003,
+        0.159999996
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-6",
+      "kind": "box",
+      "role": "support",
+      "position": [
+        17,
+        0.0300000012,
+        7
+      ],
+      "size": [
+        12,
+        0.400000006,
+        12
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.280000001,
+        0.579999983,
+        0.340000004
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-7",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        17,
+        3.63000011,
+        7
+      ],
+      "size": [
+        12,
+        0.400000095,
+        12
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.579999983,
+        0.200000003,
+        0.159999996
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-8",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        4,
+        1.83000004,
+        13
+      ],
+      "size": [
+        14,
+        3.20000005,
+        0.200000763
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.519999981,
+        0.579999983,
+        0.680000007
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-9",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        17,
+        1.83000004,
+        13
+      ],
+      "size": [
+        12,
+        3.20000005,
+        0.200000763
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.519999981,
+        0.579999983,
+        0.680000007
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-10",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        -11.1999998,
+        0.830000043,
+        10
+      ],
+      "size": [
+        3.60000038,
+        1.20000005,
+        0.200000763
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.430000007,
+        0.360000014,
+        0.25
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-11",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        -4.80000019,
+        0.830000043,
+        10
+      ],
+      "size": [
+        3.5999999,
+        1.20000005,
+        0.200000763
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.430000007,
+        0.360000014,
+        0.25
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-12",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        4,
+        1.83000004,
+        1
+      ],
+      "size": [
+        14,
+        3.20000005,
+        0.200000048
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.519999981,
+        0.579999983,
+        0.680000007
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-13",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        17,
+        1.83000004,
+        1
+      ],
+      "size": [
+        12,
+        3.20000005,
+        0.200000048
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.519999981,
+        0.579999983,
+        0.680000007
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-14",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        2,
+        0.830000043,
+        0
+      ],
+      "size": [
+        10,
+        1.20000005,
+        0.200000003
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.430000007,
+        0.360000014,
+        0.25
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-15",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        -8.5,
+        0.830000043,
+        0
+      ],
+      "size": [
+        1,
+        1.20000005,
+        0.200000003
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.430000007,
+        0.360000014,
+        0.25
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-16",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        -3.5,
+        0.830000043,
+        0
+      ],
+      "size": [
+        1,
+        1.20000005,
+        0.200000003
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.430000007,
+        0.360000014,
+        0.25
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-17",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        -11,
+        0.830000043,
+        0
+      ],
+      "size": [
+        4,
+        1.20000005,
+        0.200000003
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.430000007,
+        0.360000014,
+        0.25
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-18",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        -16,
+        1.83000004,
+        -1
+      ],
+      "size": [
+        14,
+        3.20000005,
+        0.200000048
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.519999981,
+        0.579999983,
+        0.680000007
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-19",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        -6.05000019,
+        0.830000043,
+        -12
+      ],
+      "size": [
+        5.9000001,
+        1.20000005,
+        0.200000763
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.430000007,
+        0.360000014,
+        0.25
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-20",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        4.05000019,
+        0.830000043,
+        -12
+      ],
+      "size": [
+        5.9000001,
+        1.20000005,
+        0.200000763
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.430000007,
+        0.360000014,
+        0.25
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-21",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        -16,
+        1.83000004,
+        -13
+      ],
+      "size": [
+        14,
+        3.20000005,
+        0.200000763
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.519999981,
+        0.579999983,
+        0.680000007
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-22",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        -23,
+        1.83000004,
+        -7
+      ],
+      "size": [
+        0.200000763,
+        3.20000005,
+        12
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.519999981,
+        0.579999983,
+        0.680000007
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-23",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        -13,
+        0.830000043,
+        5
+      ],
+      "size": [
+        0.200000763,
+        1.20000005,
+        10
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.430000007,
+        0.360000014,
+        0.25
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-24",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        -9,
+        0.830000043,
+        -0.5
+      ],
+      "size": [
+        0.200000763,
+        1.20000005,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.430000007,
+        0.360000014,
+        0.25
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-25",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        -9,
+        1.83000004,
+        -3.0999999
+      ],
+      "size": [
+        0.200000763,
+        3.20000005,
+        4.19999981
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.519999981,
+        0.579999983,
+        0.680000007
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-26",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        -9,
+        2.84000015,
+        -6.5
+      ],
+      "size": [
+        0.200000763,
+        1.18000007,
+        2.60000038
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.519999981,
+        0.579999983,
+        0.680000007
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-27",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        -9,
+        1.83000004,
+        -9.89999962
+      ],
+      "size": [
+        0.200000763,
+        3.20000005,
+        4.19999981
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.519999981,
+        0.579999983,
+        0.680000007
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-28",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        -9,
+        1.83000004,
+        -12.5
+      ],
+      "size": [
+        0.200000763,
+        3.20000005,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.519999981,
+        0.579999983,
+        0.680000007
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-29",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        -3,
+        0.830000043,
+        0.5
+      ],
+      "size": [
+        0.199999809,
+        1.20000005,
+        1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.430000007,
+        0.360000014,
+        0.25
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-30",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        -3,
+        1.83000004,
+        8.39999962
+      ],
+      "size": [
+        0.199999809,
+        3.20000005,
+        3.19999981
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.519999981,
+        0.579999983,
+        0.680000007
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-31",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        -3,
+        2.84000015,
+        5.5
+      ],
+      "size": [
+        0.199999809,
+        1.18000007,
+        2.60000038
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.519999981,
+        0.579999983,
+        0.680000007
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-32",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        -3,
+        1.83000004,
+        2.5999999
+      ],
+      "size": [
+        0.199999809,
+        3.20000005,
+        3.19999981
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.519999981,
+        0.579999983,
+        0.680000007
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-33",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        -3,
+        1.83000004,
+        11.5
+      ],
+      "size": [
+        0.199999809,
+        3.20000005,
+        3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.519999981,
+        0.579999983,
+        0.680000007
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-34",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        7,
+        0.830000043,
+        -6
+      ],
+      "size": [
+        0.199999809,
+        1.20000005,
+        12
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.430000007,
+        0.360000014,
+        0.25
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-35",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        11,
+        1.83000004,
+        10.6000004
+      ],
+      "size": [
+        0.200000763,
+        3.20000005,
+        4.80000019
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.519999981,
+        0.579999983,
+        0.680000007
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-36",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        11,
+        2.84000015,
+        7
+      ],
+      "size": [
+        0.200000763,
+        1.18000007,
+        2.39999962
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.519999981,
+        0.579999983,
+        0.680000007
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-37",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        11,
+        1.83000004,
+        3.4000001
+      ],
+      "size": [
+        0.200000763,
+        3.20000005,
+        4.80000019
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.519999981,
+        0.579999983,
+        0.680000007
+      ]
+    },
+    {
+      "id": "partition-fc35889a298b6ac2.vertical-part-38",
+      "kind": "box",
+      "role": "obstacle",
+      "position": [
+        23,
+        1.83000004,
+        7
+      ],
+      "size": [
+        0.200000763,
+        3.20000005,
+        12
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": [
+        0.519999981,
+        0.579999983,
+        0.680000007
+      ]
+    },
+    {
+      "id": "outdoor-instance0",
+      "kind": "mesh",
+      "role": "obstacle",
+      "position": [
+        6.96336269,
+        0.152862996,
+        -29.6355801
+      ],
+      "size": [
+        1.79999995,
+        1.29999995,
+        1.79999995
+      ],
+      "rotation": [
+        0,
+        6.21921587,
+        0
+      ],
+      "asset": 0
+    },
+    {
+      "id": "outdoor-instance1",
+      "kind": "mesh",
+      "role": "obstacle",
+      "position": [
+        5.86186361,
+        0.294537306,
+        -18.2946663
+      ],
+      "size": [
+        1.79999995,
+        1.29999995,
+        1.79999995
+      ],
+      "rotation": [
+        0,
+        3.22776365,
+        0
+      ],
+      "asset": 0
+    },
+    {
+      "id": "outdoor-instance2",
+      "kind": "mesh",
+      "role": "obstacle",
+      "position": [
+        9.40295982,
+        0.493094802,
+        -14.4908867
+      ],
+      "size": [
+        1.79999995,
+        1.29999995,
+        1.79999995
+      ],
+      "rotation": [
+        0,
+        1.53558457,
+        0
+      ],
+      "asset": 0
+    },
+    {
+      "id": "outdoor-instance3",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        -30.8845844,
+        0.576554537,
+        5.67366791
+      ],
+      "size": [
+        1,
+        1,
+        0.300000012
+      ],
+      "rotation": [
+        0,
+        5.08597469,
+        0
+      ],
+      "asset": 1
+    },
+    {
+      "id": "outdoor-instance4",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        -30.2714272,
+        0.719679832,
+        -6.95635557
+      ],
+      "size": [
+        1,
+        1,
+        0.300000012
+      ],
+      "rotation": [
+        0,
+        2.5081408,
+        0
+      ],
+      "asset": 1
+    },
+    {
+      "id": "outdoor-instance5",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        -30.6694183,
+        0.682753921,
+        2.19613457
+      ],
+      "size": [
+        1,
+        1,
+        0.300000012
+      ],
+      "rotation": [
+        0,
+        4.88835001,
+        0
+      ],
+      "asset": 1
+    },
+    {
+      "id": "outdoor-instance6",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        -30.2387314,
+        0.747465849,
+        -3.3164463
+      ],
+      "size": [
+        1,
+        1,
+        0.300000012
+      ],
+      "rotation": [
+        0,
+        0.67946589,
+        0
+      ],
+      "asset": 1
+    },
+    {
+      "id": "outdoor-instance7",
+      "kind": "mesh",
+      "role": "obstacle",
+      "position": [
+        -3.23223782,
+        0.597238183,
+        -26.9091225
+      ],
+      "size": [
+        1.5,
+        1.10000002,
+        1.5
+      ],
+      "rotation": [
+        0,
+        0.558365047,
+        0
+      ],
+      "asset": 2
+    },
+    {
+      "id": "auto-e12e79adfa-reception-1",
+      "kind": "mesh",
+      "role": "obstacle",
+      "position": [
+        -20.8549995,
+        0.797500014,
+        -7
+      ],
+      "size": [
+        2.70000005,
+        1.13499999,
+        0.99000001
+      ],
+      "rotation": [
+        0,
+        1.57079637,
+        0
+      ],
+      "asset": 3
+    },
+    {
+      "id": "auto-e12e79adfa-waiting-1",
+      "kind": "mesh",
+      "role": "obstacle",
+      "position": [
+        -16,
+        0.527500033,
+        -12.2700005
+      ],
+      "size": [
+        1.87,
+        0.594999969,
+        0.660000026
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "asset": 4
+    },
+    {
+      "id": "auto-e5c7ddacbc-books-1",
+      "kind": "mesh",
+      "role": "obstacle",
+      "position": [
+        10.1849995,
+        1.82500005,
+        3.32500005
+      ],
+      "size": [
+        2.25,
+        3.19000006,
+        0.829999983
+      ],
+      "rotation": [
+        0,
+        4.71238899,
+        0
+      ],
+      "asset": 5
+    },
+    {
+      "id": "auto-e5c7ddacbc-books-2",
+      "kind": "mesh",
+      "role": "obstacle",
+      "position": [
+        10.1849995,
+        1.82500005,
+        10.6750002
+      ],
+      "size": [
+        2.25,
+        3.19000006,
+        0.829999983
+      ],
+      "rotation": [
+        0,
+        4.71238899,
+        0
+      ],
+      "asset": 5
+    },
+    {
+      "id": "auto-e5c7ddacbc-reading-1",
+      "kind": "mesh",
+      "role": "obstacle",
+      "position": [
+        4,
+        0.682500005,
+        9.22500038
+      ],
+      "size": [
+        2.29999995,
+        0.904999971,
+        0.99000001
+      ],
+      "rotation": [
+        0,
+        4.71238899,
+        0
+      ],
+      "asset": 6
+    },
+    {
+      "id": "auto-ca49cac24a-records-work-1",
+      "kind": "mesh",
+      "role": "obstacle",
+      "position": [
+        22.1049995,
+        0.682500005,
+        2.55000019
+      ],
+      "size": [
+        2.29999995,
+        0.904999971,
+        0.99000001
+      ],
+      "rotation": [
+        0,
+        4.71238899,
+        0
+      ],
+      "asset": 6
+    },
+    {
+      "id": "auto-ca49cac24a-records-work-1-seat",
+      "kind": "mesh",
+      "role": "obstacle",
+      "position": [
+        20.1800003,
+        0.527500033,
+        2.55000019
+      ],
+      "size": [
+        1.87,
+        0.594999969,
+        0.660000026
+      ],
+      "rotation": [
+        0,
+        1.57079637,
+        0
+      ],
+      "asset": 4
+    },
+    {
+      "id": "auto-ca49cac24a-archives-1",
+      "kind": "mesh",
+      "role": "obstacle",
+      "position": [
+        15.8900003,
+        1.12,
+        12.2399998
+      ],
+      "size": [
+        2.01999998,
+        1.77999997,
+        0.720000029
+      ],
+      "rotation": [
+        0,
+        3.14159274,
+        0
+      ],
+      "asset": 7
+    },
+    {
+      "id": "auto-ca49cac24a-archives-2",
+      "kind": "mesh",
+      "role": "obstacle",
+      "position": [
+        18.1100006,
+        1.12,
+        12.2399998
+      ],
+      "size": [
+        2.01999998,
+        1.77999997,
+        0.720000029
+      ],
+      "rotation": [
+        0,
+        3.14159274,
+        0
+      ],
+      "asset": 7
+    },
+    {
+      "id": "decor-aa374f50bd40fe",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        -21.9850006,
+        2.18000007,
+        -12.6899996
+      ],
+      "size": [
+        1.49000001,
+        1.11999989,
+        0.140000001
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "asset": 8
+    },
+    {
+      "id": "decor-09efa8b81f4743",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        -22.6494999,
+        2.37999988,
+        -4.25
+      ],
+      "size": [
+        0.460000008,
+        1.05999994,
+        0.221000001
+      ],
+      "rotation": [
+        0,
+        1.57079637,
+        0
+      ],
+      "asset": 9
+    },
+    {
+      "id": "decor-689cc82063e7c3",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        -22.0300007,
+        2.27999997,
+        -1.36500025
+      ],
+      "size": [
+        1.39999998,
+        1.66999996,
+        0.25
+      ],
+      "rotation": [
+        0,
+        3.14159274,
+        0
+      ],
+      "asset": 10
+    },
+    {
+      "id": "decor-bef5ff8edaa553",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        -20.8549995,
+        2.82999992,
+        -7
+      ],
+      "size": [
+        0.93216902,
+        0.920000017,
+        0.835499763
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "asset": 11
+    },
+    {
+      "id": "decor-110cb05e0cd10b",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        4,
+        2.18000007,
+        12.6899996
+      ],
+      "size": [
+        1.49000001,
+        1.11999989,
+        0.140000001
+      ],
+      "rotation": [
+        0,
+        3.14159274,
+        0
+      ],
+      "asset": 8
+    },
+    {
+      "id": "decor-46bdd37247e5c4",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        -2.64949989,
+        2.37999988,
+        8.94999981
+      ],
+      "size": [
+        0.460000008,
+        1.05999994,
+        0.221000001
+      ],
+      "rotation": [
+        0,
+        1.57079637,
+        0
+      ],
+      "asset": 9
+    },
+    {
+      "id": "decor-faf54199a535eb",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        4,
+        2.27999997,
+        1.36500025
+      ],
+      "size": [
+        1.39999998,
+        1.66999996,
+        0.25
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "asset": 10
+    },
+    {
+      "id": "decor-8c8993d573692e",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        4,
+        2.82999992,
+        9.22500038
+      ],
+      "size": [
+        0.93216902,
+        0.920000017,
+        0.835499763
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "asset": 11
+    },
+    {
+      "id": "decor-5b411a825f7caf",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        22.6899986,
+        2.18000007,
+        4.50749969
+      ],
+      "size": [
+        1.49000001,
+        1.11999989,
+        0.140000001
+      ],
+      "rotation": [
+        0,
+        -1.57079637,
+        0
+      ],
+      "asset": 8
+    },
+    {
+      "id": "decor-197a912d20b296",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        22.5,
+        2.37999988,
+        1.35050011
+      ],
+      "size": [
+        0.460000008,
+        1.05999994,
+        0.221000001
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "asset": 9
+    },
+    {
+      "id": "decor-d831c0ae59feea",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        19.5149994,
+        2.27999997,
+        1.36500025
+      ],
+      "size": [
+        1.39999998,
+        1.66999996,
+        0.25
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "asset": 10
+    },
+    {
+      "id": "decor-0e8f2c3264dec1",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        22.1049995,
+        2.82999992,
+        2.55000019
+      ],
+      "size": [
+        0.93216902,
+        0.920000017,
+        0.835499763
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "asset": 11
+    },
+    {
+      "id": "decor-zone-8fd1f6b7f050b9",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        -16,
+        2.82999992,
+        -12.2700005
+      ],
+      "size": [
+        0.93216902,
+        0.920000017,
+        0.835499763
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "asset": 11
+    },
+    {
+      "id": "decor-zone-78971abb808271",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        -2.16499996,
+        2.82999992,
+        5.5
+      ],
+      "size": [
+        0.93216902,
+        0.920000017,
+        0.835499763
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "asset": 11
+    },
+    {
+      "id": "decor-zone-97e0eec0a95cf0",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        15.8900003,
+        2.82999992,
+        12.2399998
+      ],
+      "size": [
+        0.93216902,
+        0.920000017,
+        0.835499763
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "asset": 11
+    },
+    {
+      "id": "finish-01f796a29ca4f4",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        -16,
+        1.83000004,
+        -1.16200018
+      ],
+      "size": [
+        13.96,
+        3.18000007,
+        0.120000005
+      ],
+      "rotation": [
+        0,
+        3.14159274,
+        0
+      ],
+      "asset": 12
+    },
+    {
+      "id": "finish-61f25b34dea336",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        -9.16200066,
+        1.83000004,
+        -3.0999999
+      ],
+      "size": [
+        4.15999985,
+        3.18000007,
+        0.120000005
+      ],
+      "rotation": [
+        0,
+        -1.57079637,
+        0
+      ],
+      "asset": 13
+    },
+    {
+      "id": "finish-5806d455cd1bef",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        -9.16200066,
+        1.83000004,
+        -9.89999962
+      ],
+      "size": [
+        4.15999985,
+        3.18000007,
+        0.120000005
+      ],
+      "rotation": [
+        0,
+        -1.57079637,
+        0
+      ],
+      "asset": 13
+    },
+    {
+      "id": "finish-a785419cbc935f",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        -9.16200066,
+        1.83000004,
+        -12.5
+      ],
+      "size": [
+        0.959999979,
+        3.18000007,
+        0.120000005
+      ],
+      "rotation": [
+        0,
+        -1.57079637,
+        0
+      ],
+      "asset": 14
+    },
+    {
+      "id": "finish-5ec4cfaedcd6eb",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        -16,
+        1.83000004,
+        -12.8379993
+      ],
+      "size": [
+        13.96,
+        3.18000007,
+        0.120000005
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "asset": 12
+    },
+    {
+      "id": "finish-5e72c7b18a591f",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        -22.8379993,
+        1.83000004,
+        -7
+      ],
+      "size": [
+        11.96,
+        3.18000007,
+        0.120000005
+      ],
+      "rotation": [
+        0,
+        1.57079637,
+        0
+      ],
+      "asset": 15
+    },
+    {
+      "id": "finish-fe15118ebac134",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        -16,
+        0.217000008,
+        -7
+      ],
+      "size": [
+        13.9399996,
+        0.0500000007,
+        11.9399996
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "asset": 16
+    },
+    {
+      "id": "finish-888e0398aa4c01",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        -16,
+        3.36299992,
+        -7
+      ],
+      "size": [
+        13.6999998,
+        0.129999995,
+        11.6999998
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "asset": 17
+    },
+    {
+      "id": "finish-256e47a3936fd2",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        4,
+        1.83000004,
+        12.8379993
+      ],
+      "size": [
+        13.96,
+        3.18000007,
+        0.120000005
+      ],
+      "rotation": [
+        0,
+        3.14159274,
+        0
+      ],
+      "asset": 18
+    },
+    {
+      "id": "finish-e0627a4519098a",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        10.8379993,
+        1.83000004,
+        10.6000004
+      ],
+      "size": [
+        4.76000023,
+        3.18000007,
+        0.120000005
+      ],
+      "rotation": [
+        0,
+        -1.57079637,
+        0
+      ],
+      "asset": 19
+    },
+    {
+      "id": "finish-34b5b8bda2a1b1",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        10.8379993,
+        1.83000004,
+        3.4000001
+      ],
+      "size": [
+        4.76000023,
+        3.18000007,
+        0.120000005
+      ],
+      "rotation": [
+        0,
+        -1.57079637,
+        0
+      ],
+      "asset": 19
+    },
+    {
+      "id": "finish-48174c59f44fd6",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        4,
+        1.83000004,
+        1.16200018
+      ],
+      "size": [
+        13.96,
+        3.18000007,
+        0.120000005
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "asset": 18
+    },
+    {
+      "id": "finish-1b64172108d90a",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        -2.8380003,
+        1.83000004,
+        8.39999962
+      ],
+      "size": [
+        3.16000009,
+        3.18000007,
+        0.120000005
+      ],
+      "rotation": [
+        0,
+        1.57079637,
+        0
+      ],
+      "asset": 20
+    },
+    {
+      "id": "finish-6d6c2a1c8f823f",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        -2.8380003,
+        1.83000004,
+        2.5999999
+      ],
+      "size": [
+        3.16000009,
+        3.18000007,
+        0.120000005
+      ],
+      "rotation": [
+        0,
+        1.57079637,
+        0
+      ],
+      "asset": 20
+    },
+    {
+      "id": "finish-0b88d0b2a8c988",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        -2.8380003,
+        1.83000004,
+        11.5
+      ],
+      "size": [
+        2.96000004,
+        3.18000007,
+        0.120000005
+      ],
+      "rotation": [
+        0,
+        1.57079637,
+        0
+      ],
+      "asset": 21
+    },
+    {
+      "id": "finish-09c972b00b7b8f",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        4,
+        0.217000008,
+        7
+      ],
+      "size": [
+        13.9399996,
+        0.0500000007,
+        11.9399996
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "asset": 22
+    },
+    {
+      "id": "finish-1f90e1168df92c",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        4,
+        3.36299992,
+        7
+      ],
+      "size": [
+        13.6999998,
+        0.129999995,
+        11.6999998
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "asset": 23
+    },
+    {
+      "id": "finish-8fe56d74329f9d",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        17,
+        1.83000004,
+        12.8379993
+      ],
+      "size": [
+        11.96,
+        3.18000007,
+        0.120000005
+      ],
+      "rotation": [
+        0,
+        3.14159274,
+        0
+      ],
+      "asset": 24
+    },
+    {
+      "id": "finish-98bf998d9b46eb",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        22.8379993,
+        1.83000004,
+        7
+      ],
+      "size": [
+        11.96,
+        3.18000007,
+        0.120000005
+      ],
+      "rotation": [
+        0,
+        -1.57079637,
+        0
+      ],
+      "asset": 24
+    },
+    {
+      "id": "finish-17deb26e776411",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        17,
+        1.83000004,
+        1.16200018
+      ],
+      "size": [
+        11.96,
+        3.18000007,
+        0.120000005
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "asset": 24
+    },
+    {
+      "id": "finish-b80b8ebbe280cf",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        11.1620007,
+        1.83000004,
+        10.6000004
+      ],
+      "size": [
+        4.76000023,
+        3.18000007,
+        0.120000005
+      ],
+      "rotation": [
+        0,
+        1.57079637,
+        0
+      ],
+      "asset": 19
+    },
+    {
+      "id": "finish-602382b9999bd6",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        11.1620007,
+        1.83000004,
+        3.4000001
+      ],
+      "size": [
+        4.76000023,
+        3.18000007,
+        0.120000005
+      ],
+      "rotation": [
+        0,
+        1.57079637,
+        0
+      ],
+      "asset": 19
+    },
+    {
+      "id": "finish-2661f3b2d37b36",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        17,
+        0.217000008,
+        7
+      ],
+      "size": [
+        11.9399996,
+        0.0500000007,
+        11.9399996
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "asset": 25
+    },
+    {
+      "id": "finish-fe3e4cf278b1d6",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        17,
+        3.36299992,
+        7
+      ],
+      "size": [
+        11.6999998,
+        0.129999995,
+        11.6999998
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "asset": 26
+    },
+    {
+      "id": "exterior-building-028538944ac0cf10-0",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        -16,
+        3.08999991,
+        -7
+      ],
+      "size": [
+        14.8400002,
+        6.51999998,
+        12.8400002
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "asset": 27
+    },
+    {
+      "id": "exterior-building-69f7617ec8a3dd9a-0",
+      "kind": "mesh",
+      "role": "none",
+      "position": [
+        10,
+        3.08999991,
+        7
+      ],
+      "size": [
+        26.8400002,
+        6.51999998,
+        12.8400002
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "asset": 28
+    }
+  ],
+  "lights": [
+    {
+      "id": "fixture-decor-bef5ff8edaa553",
+      "position": [
+        -20.8549995,
+        2.31999993,
+        -7
+      ],
+      "color": [
+        1,
+        0.75999999,
+        0.460000008
+      ],
+      "radius": 12,
+      "intensity": 65,
+      "castShadows": true
+    },
+    {
+      "id": "fixture-decor-zone-8fd1f6b7f050b9",
+      "position": [
+        -16,
+        2.31999993,
+        -12.2700005
+      ],
+      "color": [
+        1,
+        0.75999999,
+        0.460000008
+      ],
+      "radius": 12,
+      "intensity": 42.25,
+      "castShadows": false
+    },
+    {
+      "id": "fixture-decor-8c8993d573692e",
+      "position": [
+        4,
+        2.31999993,
+        9.22500038
+      ],
+      "color": [
+        1,
+        0.75999999,
+        0.460000008
+      ],
+      "radius": 12,
+      "intensity": 65,
+      "castShadows": true
+    },
+    {
+      "id": "fixture-decor-zone-78971abb808271",
+      "position": [
+        -2.16499996,
+        2.31999993,
+        5.5
+      ],
+      "color": [
+        1,
+        0.75999999,
+        0.460000008
+      ],
+      "radius": 12,
+      "intensity": 26,
+      "castShadows": false
+    },
+    {
+      "id": "fixture-decor-0e8f2c3264dec1",
+      "position": [
+        22.1049995,
+        2.31999993,
+        2.55000019
+      ],
+      "color": [
+        1,
+        0.75999999,
+        0.460000008
+      ],
+      "radius": 12,
+      "intensity": 65,
+      "castShadows": false
+    },
+    {
+      "id": "fixture-decor-zone-97e0eec0a95cf0",
+      "position": [
+        15.8900003,
+        2.31999993,
+        12.2399998
+      ],
+      "color": [
+        1,
+        0.75999999,
+        0.460000008
+      ],
+      "radius": 12,
+      "intensity": 42.25,
+      "castShadows": false
+    }
+  ]
+}

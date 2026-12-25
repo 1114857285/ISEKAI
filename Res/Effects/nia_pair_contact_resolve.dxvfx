@@ -1,0 +1,63 @@
+system isekai_pair_twin_impact
+duration 0.25
+
+emitter clear_center_ink_edge
+renderer Ring
+blend Alpha
+burst 1
+duration 0.032
+lifetime 0.20 0.20
+velocity 0.0 0.0
+emissive 0.0
+bloom 0.0
+softness 1.65
+colorOverLife 0.0 0.028 0.079 0.085 0.72 0.32 0.034 0.085 0.095 0.84 0.74 0.042 0.090 0.110 0.50 1.0 0.042 0.090 0.110 0.0
+sizeOverLife 0.0 0.080275 0.41 0.3705 1.0 0.475475
+end
+
+emitter clear_center_teal_seal
+renderer Ring
+blend Additive
+burst 1
+duration 0.032
+lifetime 0.20 0.20
+velocity 0.0 0.0
+emissive 2.75
+bloom 0.83
+softness 0.88
+colorOverLife 0.0 0.89 1.0 0.80 0.91 0.32 0.35 1.0 0.85 0.82 1.0 0.10 0.48 0.43 0.0
+sizeOverLife 0.0 0.065 0.41 0.30 1.0 0.385
+end
+
+emitter compact_gold_white_pin
+renderer SoftDisc
+blend Additive
+burst 1
+duration 0.032
+lifetime 0.070 0.093
+velocity 0.0 0.0
+emissive 2.8
+bloom 0.80
+softness 0.45
+colorOverLife 0.0 1.0 0.93 0.64 0.92 0.35 0.94 0.87 0.42 0.61 1.0 0.62 0.49 0.18 0.0
+sizeOverLife 0.0 0.027 0.28 0.052 1.0 0.067
+end
+
+emitter teal_gold_terminal_slivers
+renderer Spark
+blend Additive
+texture Res/Effects/slash/texture/T_Spark_M.PNG
+atlas 1 1 0
+burst 7
+duration 0.032
+lifetime 0.09 0.21
+velocity 1.25 2.8
+velocityCone 43
+gravity -1.2
+drag 6.2
+aspect 5.4
+emissive 2.55
+bloom 0.70
+colorOverLife 0.0 1.0 0.86 0.46 0.86 0.28 0.38 0.98 0.78 0.68 1.0 0.13 0.46 0.43 0.0
+sizeOverLife 0.0 0.008 0.26 0.014 1.0 0.0
+end

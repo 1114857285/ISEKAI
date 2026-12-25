@@ -1,0 +1,1735 @@
+{
+  "schema": "isekai.double_bridge_town_building_fit.v1",
+  "status": "offline-geometry-candidate-not-runtime",
+  "designSha256": "d97f07bd7aa6710efb9ca0a07e4f74d3cfd0654ff3dac6b835c81b45946a9268",
+  "streetBaselineSha256": "096e1bfa498a5e5420f94cd899a0d04231db5f4411943a5a41d285e804215ef5",
+  "terrain": {
+    "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownGround/greenfall-double-bridge-town.dxterrain",
+    "sha256": "55b8e1ba2cb94aefed5c992fb3de8b91bf4bc37ef3cc973e6bbb0f0379b50655",
+    "worldOriginXZ": [
+      349.5,
+      -136.5
+    ],
+    "spacing": 1.125,
+    "resolution": 257
+  },
+  "townOffsetXZ": [
+    394.0,
+    -113.0
+  ],
+  "replaceInstanceAndHullIds": [
+    "market-s10",
+    "market-s9",
+    "south-s3",
+    "south-s4",
+    "south-s6",
+    "south-s7",
+    "south-s8"
+  ],
+  "assets": [
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/yard-480x535.glb",
+      "sha": "40e6b04169b8f3f55e0e48aff8e0e3f67730f5d3d6f69caf6dff646e373d6292",
+      "min": [
+        -2.4000000953674316,
+        0.0,
+        -2.674999952316284
+      ],
+      "max": [
+        2.4000000953674316,
+        4.0,
+        2.674999952316284
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/workshop-760x615.glb",
+      "sha": "0852b09f4e7d9419c9130dfb72e6bc7dd3785fc1ca9222213faa9dfcf6b4d1b5",
+      "min": [
+        -3.799999952316284,
+        0.0,
+        -3.075000047683716
+      ],
+      "max": [
+        3.799999952316284,
+        4.599999904632568,
+        3.075000047683716
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/workshop-680x700.glb",
+      "sha": "d4cea4d8daa6bdf5b6dded4a035512342a004cf2bd2aa0b6a26a02dc81126ec8",
+      "min": [
+        -3.4000000953674316,
+        0.0,
+        -3.5
+      ],
+      "max": [
+        3.4000000953674316,
+        4.599999904632568,
+        3.5
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/worker-760x700.glb",
+      "sha": "87a884014d35f7760402522be8810e0f480463c41d0096b33a1a534b50bfc3bb",
+      "min": [
+        -3.799999952316284,
+        0.0,
+        -3.5
+      ],
+      "max": [
+        3.799999952316284,
+        4.610000133514404,
+        3.5
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/worker-680x700.glb",
+      "sha": "0c40ef63dca93554e3f9cee3fef28f78b5e160d20b4fc2572958eb49e4af0515",
+      "min": [
+        -3.4000000953674316,
+        0.0,
+        -3.5
+      ],
+      "max": [
+        3.4000000953674316,
+        4.610000133514404,
+        3.5
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/garden-760x700.glb",
+      "sha": "9c32d5bb02d4587ef4d5e2536e65dd5e704924f99a51d93e5720a44222f8f15e",
+      "min": [
+        -3.799999952316284,
+        0.0,
+        -3.5
+      ],
+      "max": [
+        3.799999952316284,
+        4.989999771118164,
+        3.5
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/garden-680x535.glb",
+      "sha": "f4c7761c79a6e4d2117ee9d285206bcbc8706332c61593f9c4c9a8214e74d8f8",
+      "min": [
+        -3.4000000953674316,
+        0.0,
+        -2.674999952316284
+      ],
+      "max": [
+        3.4000000953674316,
+        4.989999771118164,
+        2.674999952316284
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Street/UV128/row_gable_86.glb",
+      "sha": "66e031c0a0a363aaeee88a1f1869a7f726b6bccc551e8c0449e5f1b684392aa4",
+      "min": [
+        -4.275988578796387,
+        0,
+        -2.747999906539917
+      ],
+      "max": [
+        4.271059513092041,
+        6.96999979019165,
+        2.7850000858306885
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/yard-760x700.glb",
+      "sha": "0704807b0cd34cf352835d8273d7c88d8badb77221eeb103cab637cfc937981d",
+      "min": [
+        -3.799999952316284,
+        0.0,
+        -3.5
+      ],
+      "max": [
+        3.799999952316284,
+        4.0,
+        3.5
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Street/UV128/shop_48.glb",
+      "sha": "138f5ed2b6d8f8e7853e5155b96ba0616225ef1352bb847e2bc512fb6e388f8d",
+      "min": [
+        -2.3664047718048096,
+        0,
+        -3.0799999237060547
+      ],
+      "max": [
+        2.3664047718048096,
+        4.730000019073486,
+        3.1619999408721924
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Street/UV128/shop_73.glb",
+      "sha": "80a07722062a7f96d38dc7806f0240c74c594d52ec093c54ba3bc533379bb105",
+      "min": [
+        -3.6162736415863037,
+        0,
+        -3.2300000190734863
+      ],
+      "max": [
+        3.6162736415863037,
+        5.190000057220459,
+        3.312000036239624
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Architecture/garden-760x615.glb",
+      "sha": "9da2a093a64b1e07986880336a87a1df2d8a3e9ce8f8b44877febc65cfb3b708",
+      "min": [
+        -3.799999952316284,
+        0.0,
+        -3.075000047683716
+      ],
+      "max": [
+        3.799999952316284,
+        4.989999771118164,
+        3.075000047683716
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Foundations/arrival.glb",
+      "sha": "44c32c0109965085e2e97735d78085466369a2eed2ea546b9bdd567315270927",
+      "min": [
+        -3.446000000000012,
+        0.3587341615358989,
+        -23.475
+      ],
+      "max": [
+        64.79000000000008,
+        1.3270789657168918,
+        17.724999999999994
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Foundations/east.glb",
+      "sha": "eb8e987f35f9230cdc041f9a46ad3461ca0cd74ee85f5df4230f6a1633620990",
+      "min": [
+        -3.9459999999999695,
+        1.0859579928716003,
+        -2.2849999999999966
+      ],
+      "max": [
+        9.290000000000077,
+        1.7103700062433869,
+        43.605999999999995
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Foundations/market.glb",
+      "sha": "68f7278e5b7411d9c3c104005ed54a8b5bf662b461b0d79bb411fff1d0d78009",
+      "min": [
+        -10.725000000000001,
+        0.7346449576483828,
+        -3.4669999999999987
+      ],
+      "max": [
+        4.069999999999993,
+        1.2649921023050947,
+        2.5799999999999983
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Foundations/north.glb",
+      "sha": "14f868b541b48e946bad08f08bff68e2ea0fb2c0ee6e750aca3562cdfb9633bf",
+      "min": [
+        -3.0259999999999962,
+        0.17595818177858885,
+        -5.1059999999999945
+      ],
+      "max": [
+        55.52600000000001,
+        0.8878942314783732,
+        9.103999999999996
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Foundations/quay.glb",
+      "sha": "de7634c7a062196f1dfbbc0bcd98aa2fc4ec516050f94bb82ed132e86a0614b0",
+      "min": [
+        -3.5460000000000207,
+        0.23075034909778175,
+        -3.210000000000001
+      ],
+      "max": [
+        2.705999999999989,
+        0.5330475033124298,
+        3.1839999999999904
+      ]
+    },
+    {
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownFit/Foundations/works.glb",
+      "sha": "e216369a438d8c3b172ca44cdccae5ba1bbe107ef035f85a5d32c33a6bc5e8bd",
+      "min": [
+        -30.20999999999998,
+        0.06355058994558126,
+        -15.605999999999995
+      ],
+      "max": [
+        2.3849999999999767,
+        0.8460841673745034,
+        39.289999999999985
+      ]
+    }
+  ],
+  "instances": [
+    {
+      "id": "pumphouse",
+      "asset": 0,
+      "at": [
+        440.0,
+        0.7052737878693471,
+        -41.0
+      ],
+      "yaw": -1.5707963267948966
+    },
+    {
+      "id": "workshop-w1",
+      "asset": 1,
+      "at": [
+        413.5,
+        0.7765060238838196,
+        -33.5
+      ],
+      "yaw": 1.5707963267948966
+    },
+    {
+      "id": "workshop-w2",
+      "asset": 2,
+      "at": [
+        413.0,
+        0.5153200668493908,
+        -21.42
+      ],
+      "yaw": 1.5707963267948966
+    },
+    {
+      "id": "worker-w3",
+      "asset": 3,
+      "at": [
+        415.0,
+        0.29139374052153727,
+        -53.08
+      ],
+      "yaw": 1.5707963267948966
+    },
+    {
+      "id": "worker-w4",
+      "asset": 4,
+      "at": [
+        421.0,
+        0.6545988434155781,
+        -4.920000000000002
+      ],
+      "yaw": 3.141592653589793
+    },
+    {
+      "id": "worker-w5",
+      "asset": 4,
+      "at": [
+        430.42,
+        0.8460841673745034,
+        -5.0
+      ],
+      "yaw": 3.141592653589793
+    },
+    {
+      "id": "south-s1",
+      "asset": 5,
+      "at": [
+        491.08,
+        0.7007467800776154,
+        17.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "id": "south-s2",
+      "asset": 6,
+      "at": [
+        502.42,
+        0.9536300679842629,
+        16.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "id": "south-s3",
+      "asset": 7,
+      "at": [
+        526.0,
+        0.7956219839519926,
+        24.5
+      ],
+      "yaw": -1.5707963267948966
+    },
+    {
+      "id": "south-s4",
+      "asset": 7,
+      "at": [
+        535.0,
+        0.790085142188602,
+        25.5
+      ],
+      "yaw": -1.5707963267948966
+    },
+    {
+      "id": "south-s5",
+      "asset": 8,
+      "at": [
+        552.58,
+        1.095542426321241,
+        6.5
+      ],
+      "yaw": -1.5707963267948966
+    },
+    {
+      "id": "south-s6",
+      "asset": 7,
+      "at": [
+        508.8,
+        0.7568003325462341,
+        30.0
+      ],
+      "yaw": 1.5707963267948966
+    },
+    {
+      "id": "south-s7",
+      "asset": 9,
+      "at": [
+        525.0,
+        0.7278670125007629,
+        32.5
+      ],
+      "yaw": -1.5707963267948966
+    },
+    {
+      "id": "south-s8",
+      "asset": 10,
+      "at": [
+        500.1,
+        1.3270789657168918,
+        -3.0
+      ],
+      "yaw": 1.5707963267948966
+    },
+    {
+      "id": "market-s9",
+      "asset": 7,
+      "at": [
+        490.0,
+        1.2649921023050947,
+        -2.0
+      ],
+      "yaw": 3.141592653589793
+    },
+    {
+      "id": "market-s10",
+      "asset": 9,
+      "at": [
+        481.5,
+        1.1024104970296225,
+        -3.0
+      ],
+      "yaw": 3.141592653589793
+    },
+    {
+      "id": "north-n1",
+      "asset": 3,
+      "at": [
+        476.5,
+        0.7072560447057089,
+        -74.58
+      ],
+      "yaw": 0.0
+    },
+    {
+      "id": "north-n2",
+      "asset": 5,
+      "at": [
+        488.5,
+        0.7259412860870355,
+        -76.58
+      ],
+      "yaw": 1.5707963267948966
+    },
+    {
+      "id": "north-n3",
+      "asset": 5,
+      "at": [
+        500.0,
+        0.8878942314783732,
+        -76.58
+      ],
+      "yaw": 0.0
+    },
+    {
+      "id": "north-n4",
+      "asset": 3,
+      "at": [
+        511.5,
+        0.8823216763602362,
+        -76.58
+      ],
+      "yaw": 0.0
+    },
+    {
+      "id": "north-n5",
+      "asset": 3,
+      "at": [
+        528.0,
+        0.514896982510886,
+        -69.08
+      ],
+      "yaw": 0.0
+    },
+    {
+      "id": "east-e1",
+      "asset": 11,
+      "at": [
+        548.58,
+        1.6679122096167667,
+        -51.5
+      ],
+      "yaw": 0.0
+    },
+    {
+      "id": "east-e2",
+      "asset": 5,
+      "at": [
+        551.08,
+        1.7103700062433869,
+        -39.5
+      ],
+      "yaw": -1.5707963267948966
+    },
+    {
+      "id": "east-e3",
+      "asset": 5,
+      "at": [
+        555.08,
+        1.4055250552495313,
+        -25.0
+      ],
+      "yaw": -1.5707963267948966
+    },
+    {
+      "id": "east-e4",
+      "asset": 11,
+      "at": [
+        554.5,
+        1.478546502537197,
+        -11.920000000000002
+      ],
+      "yaw": -1.5707963267948966
+    },
+    {
+      "id": "quay-q2",
+      "asset": 4,
+      "at": [
+        472.58,
+        0.5330475033124298,
+        13.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "id": "TownFoundation-arrival",
+      "asset": 12,
+      "at": [
+        491,
+        0.0,
+        17
+      ],
+      "yaw": 0.0
+    },
+    {
+      "id": "TownFoundation-east",
+      "asset": 13,
+      "at": [
+        549,
+        0.0,
+        -52
+      ],
+      "yaw": 0.0
+    },
+    {
+      "id": "TownFoundation-market",
+      "asset": 14,
+      "at": [
+        490,
+        0.0,
+        -2
+      ],
+      "yaw": 0.0
+    },
+    {
+      "id": "TownFoundation-north",
+      "asset": 15,
+      "at": [
+        476,
+        0.0,
+        -75
+      ],
+      "yaw": 0.0
+    },
+    {
+      "id": "TownFoundation-quay",
+      "asset": 16,
+      "at": [
+        473,
+        0.0,
+        13
+      ],
+      "yaw": 0.0
+    },
+    {
+      "id": "TownFoundation-works",
+      "asset": 17,
+      "at": [
+        440,
+        0.0,
+        -41
+      ],
+      "yaw": 0.0
+    }
+  ],
+  "hulls": [
+    {
+      "id": "pumphouse",
+      "at": [
+        440.013,
+        2.0506372499598395,
+        -41.0
+      ],
+      "size": [
+        4.744,
+        3.809273075819015,
+        4.2520000000000095
+      ],
+      "yaw": 0.0,
+      "ground": false
+    },
+    {
+      "id": "workshop-w1",
+      "at": [
+        413.487,
+        2.15556277525425,
+        -33.5
+      ],
+      "size": [
+        5.5440000000000005,
+        3.74188649725914,
+        7.0519999999999925
+      ],
+      "yaw": 0.0,
+      "ground": false
+    },
+    {
+      "id": "workshop-w2",
+      "at": [
+        412.987,
+        1.9851083579195874,
+        -21.42
+      ],
+      "size": [
+        6.394000000000002,
+        3.560423417859607,
+        6.2520000000000095
+      ],
+      "yaw": 0.0,
+      "ground": false
+    },
+    {
+      "id": "worker-w3",
+      "at": [
+        414.987,
+        1.8024721652335591,
+        -53.08
+      ],
+      "size": [
+        6.394000000000002,
+        3.477843150575956,
+        7.0519999999999925
+      ],
+      "yaw": 0.0,
+      "ground": false
+    },
+    {
+      "id": "worker-w4",
+      "at": [
+        421.0,
+        2.141635505186187,
+        -4.907000000000011
+      ],
+      "size": [
+        6.2520000000000024,
+        3.5259266764587824,
+        6.393999999999991
+      ],
+      "yaw": 0.0,
+      "ground": false
+    },
+    {
+      "id": "worker-w5",
+      "at": [
+        430.42,
+        2.166412543853123,
+        -4.986999999999995
+      ],
+      "size": [
+        6.251999999999995,
+        3.8593432470427596,
+        6.393999999999991
+      ],
+      "yaw": 0.0,
+      "ground": false
+    },
+    {
+      "id": "south-s1",
+      "at": [
+        491.08,
+        2.154740470806757,
+        16.986999999999995
+      ],
+      "size": [
+        7.0519999999999925,
+        3.5920126185417165,
+        6.393999999999991
+      ],
+      "yaw": 0.0,
+      "ground": false
+    },
+    {
+      "id": "south-s2",
+      "at": [
+        502.42,
+        2.39175004225307,
+        15.986999999999995
+      ],
+      "size": [
+        6.2520000000000095,
+        3.6237600514623862,
+        4.744000000000014
+      ],
+      "yaw": 0.0,
+      "ground": false
+    },
+    {
+      "id": "south-s3",
+      "at": [
+        525.9935,
+        2.3118616223070356,
+        24.5
+      ],
+      "size": [
+        5.173000000000002,
+        3.4675207232899137,
+        8.139999999999986
+      ],
+      "yaw": 0.0,
+      "ground": false
+    },
+    {
+      "id": "south-s4",
+      "at": [
+        534.9935,
+        2.253543594413333,
+        25.5
+      ],
+      "size": [
+        5.173000000000002,
+        3.5730830955505377,
+        8.139999999999986
+      ],
+      "yaw": 0.0,
+      "ground": false
+    },
+    {
+      "id": "south-s5",
+      "at": [
+        552.5930000000001,
+        2.483949098375108,
+        6.5
+      ],
+      "size": [
+        6.3940000000000055,
+        3.723186655892267,
+        7.0519999999999925
+      ],
+      "yaw": 0.0,
+      "ground": false
+    },
+    {
+      "id": "south-s6",
+      "at": [
+        508.8065,
+        2.275296421289444,
+        30.0
+      ],
+      "size": [
+        5.173000000000002,
+        3.4630078225135805,
+        8.139999999999986
+      ],
+      "yaw": 0.0,
+      "ground": false
+    },
+    {
+      "id": "south-s7",
+      "at": [
+        525.3065,
+        2.2576835092968413,
+        32.4975
+      ],
+      "size": [
+        5.5470000000000255,
+        3.4403670064078438,
+        4.454999999999984
+      ],
+      "yaw": 0.0,
+      "ground": false
+    },
+    {
+      "id": "south-s8",
+      "at": [
+        499.7935,
+        2.79519180228975,
+        -2.9975000000000023
+      ],
+      "size": [
+        5.847000000000008,
+        3.5637743268542827,
+        6.954999999999998
+      ],
+      "yaw": 0.0,
+      "ground": false
+    },
+    {
+      "id": "market-s9",
+      "at": [
+        490.0,
+        2.676272845162286,
+        -2.0065000000000026
+      ],
+      "size": [
+        8.139999999999986,
+        3.677438514285617,
+        5.173000000000002
+      ],
+      "yaw": 0.0,
+      "ground": false
+    },
+    {
+      "id": "market-s10",
+      "at": [
+        481.5025,
+        2.543527727339003,
+        -2.6935000000000002
+      ],
+      "size": [
+        4.454999999999998,
+        3.61776553938124,
+        5.546999999999997
+      ],
+      "yaw": 0.0,
+      "ground": false
+    },
+    {
+      "id": "north-n1",
+      "at": [
+        476.5,
+        2.13465695713626,
+        -74.593
+      ],
+      "size": [
+        7.0519999999999925,
+        3.6451981751388978,
+        6.393999999999998
+      ],
+      "yaw": 0.0,
+      "ground": false
+    },
+    {
+      "id": "north-n2",
+      "at": [
+        488.48699999999997,
+        2.211939049720764,
+        -76.58
+      ],
+      "size": [
+        6.393999999999991,
+        3.528004472732543,
+        7.0519999999999925
+      ],
+      "yaw": 0.0,
+      "ground": false
+    },
+    {
+      "id": "north-n3",
+      "at": [
+        500.0,
+        2.365077781703737,
+        -76.593
+      ],
+      "size": [
+        7.0519999999999925,
+        3.5456328995492727,
+        6.393999999999998
+      ],
+      "yaw": 0.0,
+      "ground": false
+    },
+    {
+      "id": "north-n4",
+      "at": [
+        511.5,
+        2.3736684117847027,
+        -76.593
+      ],
+      "size": [
+        7.0519999999999925,
+        3.517306529151068,
+        6.393999999999998
+      ],
+      "yaw": 0.0,
+      "ground": false
+    },
+    {
+      "id": "north-n5",
+      "at": [
+        528.0,
+        1.9704275821447375,
+        -69.093
+      ],
+      "size": [
+        7.052000000000021,
+        3.5889388007322975,
+        6.393999999999998
+      ],
+      "yaw": 0.0,
+      "ground": false
+    },
+    {
+      "id": "east-e1",
+      "at": [
+        548.58,
+        3.0019351012441837,
+        -51.513
+      ],
+      "size": [
+        7.052000000000021,
+        3.8319542167451663,
+        5.543999999999997
+      ],
+      "yaw": 0.0,
+      "ground": false
+    },
+    {
+      "id": "east-e2",
+      "at": [
+        551.0930000000001,
+        3.0562247976197128,
+        -39.5
+      ],
+      "size": [
+        6.3940000000000055,
+        3.808290417247349,
+        7.0519999999999925
+      ],
+      "yaw": 0.0,
+      "ground": false
+    },
+    {
+      "id": "east-e3",
+      "at": [
+        555.0930000000001,
+        2.892352579169802,
+        -25.0
+      ],
+      "size": [
+        6.3940000000000055,
+        3.526344952159458,
+        7.0519999999999925
+      ],
+      "yaw": 0.0,
+      "ground": false
+    },
+    {
+      "id": "east-e4",
+      "at": [
+        554.5129999999999,
+        2.980337555726369,
+        -11.920000000000002
+      ],
+      "size": [
+        5.544000000000011,
+        3.496417893621657,
+        7.0519999999999925
+      ],
+      "yaw": 0.0,
+      "ground": false
+    },
+    {
+      "id": "quay-q2",
+      "at": [
+        472.58,
+        2.0068989262051056,
+        12.986999999999995
+      ],
+      "size": [
+        6.2520000000000095,
+        3.552297154214648,
+        6.393999999999991
+      ],
+      "yaw": 0.0,
+      "ground": false
+    }
+  ],
+  "supportFit": [
+    {
+      "id": "pumphouse",
+      "facadeGroundY": 0.2991191482543945,
+      "topY": 0.7052737878693471,
+      "underTerrainY": 0.14600071205033205,
+      "fullBodyHeightRange": [
+        0.26100071205033204,
+        0.6622737878693471
+      ],
+      "exposedFrontM": 0.40615463961495263,
+      "probeCount": 52
+    },
+    {
+      "id": "workshop-w1",
+      "facadeGroundY": 0.46612942099571214,
+      "topY": 0.7765060238838196,
+      "underTerrainY": 0.28461952662467965,
+      "fullBodyHeightRange": [
+        0.39961952662467964,
+        0.7335060238838196
+      ],
+      "exposedFrontM": 0.3103766028881075,
+      "probeCount": 78
+    },
+    {
+      "id": "workshop-w2",
+      "facadeGroundY": 0.42941128161218434,
+      "topY": 0.5153200668493908,
+      "underTerrainY": 0.20489664898978377,
+      "fullBodyHeightRange": [
+        0.31989664898978376,
+        0.47232006684939076
+      ],
+      "exposedFrontM": 0.08590878523720646,
+      "probeCount": 86
+    },
+    {
+      "id": "worker-w3",
+      "facadeGroundY": 0.22986980424986944,
+      "topY": 0.29139374052153727,
+      "underTerrainY": 0.06355058994558126,
+      "fullBodyHeightRange": [
+        0.17855058994558126,
+        0.2483937405215373
+      ],
+      "exposedFrontM": 0.06152393627166783,
+      "probeCount": 88
+    },
+    {
+      "id": "worker-w4",
+      "facadeGroundY": 0.503804119825363,
+      "topY": 0.6545988434155781,
+      "underTerrainY": 0.37867216695679595,
+      "fullBodyHeightRange": [
+        0.49367216695679594,
+        0.611598843415578
+      ],
+      "exposedFrontM": 0.15079472359021506,
+      "probeCount": 80
+    },
+    {
+      "id": "worker-w5",
+      "facadeGroundY": 0.6626233943303453,
+      "topY": 0.8460841673745034,
+      "underTerrainY": 0.23674092033174343,
+      "fullBodyHeightRange": [
+        0.3517409203317434,
+        0.8030841673745034
+      ],
+      "exposedFrontM": 0.1834607730441581,
+      "probeCount": 71
+    },
+    {
+      "id": "south-s1",
+      "facadeGroundY": 0.49090266519122644,
+      "topY": 0.7007467800776154,
+      "underTerrainY": 0.3587341615358989,
+      "fullBodyHeightRange": [
+        0.47373416153589887,
+        0.6577467800776153
+      ],
+      "exposedFrontM": 0.20984411488638893,
+      "probeCount": 88
+    },
+    {
+      "id": "south-s2",
+      "facadeGroundY": 0.7302318040529889,
+      "topY": 0.9536300679842629,
+      "underTerrainY": 0.5798700165218766,
+      "fullBodyHeightRange": [
+        0.6948700165218766,
+        0.9106300679842628
+      ],
+      "exposedFrontM": 0.22339826393127393,
+      "probeCount": 62
+    },
+    {
+      "id": "south-s3",
+      "facadeGroundY": 0.7426336659325495,
+      "topY": 0.7956219839519926,
+      "underTerrainY": 0.5781012606620787,
+      "fullBodyHeightRange": [
+        0.6931012606620787,
+        0.7526219839519925
+      ],
+      "exposedFrontM": 0.05298831801944304,
+      "probeCount": 87
+    },
+    {
+      "id": "south-s4",
+      "facadeGroundY": 0.7355766832563615,
+      "topY": 0.790085142188602,
+      "underTerrainY": 0.4670020466380641,
+      "fullBodyHeightRange": [
+        0.5820020466380641,
+        0.747085142188602
+      ],
+      "exposedFrontM": 0.054508458932240544,
+      "probeCount": 87
+    },
+    {
+      "id": "south-s5",
+      "facadeGroundY": 0.8069900594817266,
+      "topY": 1.095542426321241,
+      "underTerrainY": 0.6223557704289746,
+      "fullBodyHeightRange": [
+        0.7373557704289746,
+        1.052542426321241
+      ],
+      "exposedFrontM": 0.28855236683951435,
+      "probeCount": 96
+    },
+    {
+      "id": "south-s6",
+      "facadeGroundY": 0.6673669838905333,
+      "topY": 0.7568003325462341,
+      "underTerrainY": 0.5437925100326538,
+      "fullBodyHeightRange": [
+        0.6587925100326538,
+        0.7138003325462341
+      ],
+      "exposedFrontM": 0.08943334865570085,
+      "probeCount": 78
+    },
+    {
+      "id": "south-s7",
+      "facadeGroundY": 0.6797336432668898,
+      "topY": 0.7278670125007629,
+      "underTerrainY": 0.5375000060929193,
+      "fullBodyHeightRange": [
+        0.6525000060929192,
+        0.6848670125007629
+      ],
+      "exposedFrontM": 0.048133369233873124,
+      "probeCount": 60
+    },
+    {
+      "id": "south-s8",
+      "facadeGroundY": 1.1474984063042535,
+      "topY": 1.3270789657168918,
+      "underTerrainY": 1.013304638862609,
+      "fullBodyHeightRange": [
+        1.128304638862609,
+        1.2840789657168918
+      ],
+      "exposedFrontM": 0.17958055941263829,
+      "probeCount": 86
+    },
+    {
+      "id": "market-s9",
+      "facadeGroundY": 1.2079867808024087,
+      "topY": 1.2649921023050947,
+      "underTerrainY": 0.8375535880194773,
+      "fullBodyHeightRange": [
+        0.9525535880194773,
+        1.2219921023050948
+      ],
+      "exposedFrontM": 0.057005321502686,
+      "probeCount": 78
+    },
+    {
+      "id": "market-s10",
+      "facadeGroundY": 1.0421144183476758,
+      "topY": 1.1024104970296225,
+      "underTerrainY": 0.7346449576483828,
+      "fullBodyHeightRange": [
+        0.8496449576483828,
+        1.0594104970296225
+      ],
+      "exposedFrontM": 0.06029607868194664,
+      "probeCount": 60
+    },
+    {
+      "id": "north-n1",
+      "facadeGroundY": 0.41806097043885115,
+      "topY": 0.7072560447057089,
+      "underTerrainY": 0.31205786956681136,
+      "fullBodyHeightRange": [
+        0.42705786956681135,
+        0.6642560447057089
+      ],
+      "exposedFrontM": 0.28919507426685775,
+      "probeCount": 87
+    },
+    {
+      "id": "north-n2",
+      "facadeGroundY": 0.6855274971326192,
+      "topY": 0.7259412860870355,
+      "underTerrainY": 0.44793681335449265,
+      "fullBodyHeightRange": [
+        0.5629368133544926,
+        0.6829412860870354
+      ],
+      "exposedFrontM": 0.040413788954416274,
+      "probeCount": 88
+    },
+    {
+      "id": "north-n3",
+      "facadeGroundY": 0.7933246739705405,
+      "topY": 0.8878942314783732,
+      "underTerrainY": 0.5922613319291007,
+      "fullBodyHeightRange": [
+        0.7072613319291007,
+        0.8448942314783732
+      ],
+      "exposedFrontM": 0.09456955750783269,
+      "probeCount": 88
+    },
+    {
+      "id": "north-n4",
+      "facadeGroundY": 0.8251520795292323,
+      "topY": 0.8823216763602362,
+      "underTerrainY": 0.6150151472091686,
+      "fullBodyHeightRange": [
+        0.7300151472091686,
+        0.8393216763602361
+      ],
+      "exposedFrontM": 0.057169596831003866,
+      "probeCount": 96
+    },
+    {
+      "id": "north-n5",
+      "facadeGroundY": 0.42684355007277497,
+      "topY": 0.514896982510886,
+      "underTerrainY": 0.17595818177858885,
+      "fullBodyHeightRange": [
+        0.29095818177858884,
+        0.471896982510886
+      ],
+      "exposedFrontM": 0.08805343243811103,
+      "probeCount": 80
+    },
+    {
+      "id": "east-e1",
+      "facadeGroundY": 1.3427814329995083,
+      "topY": 1.6679122096167667,
+      "underTerrainY": 1.0859579928716003,
+      "fullBodyHeightRange": [
+        1.2009579928716003,
+        1.6249122096167667
+      ],
+      "exposedFrontM": 0.3251307766172584,
+      "probeCount": 87
+    },
+    {
+      "id": "east-e2",
+      "facadeGroundY": 1.3582311858071219,
+      "topY": 1.7103700062433869,
+      "underTerrainY": 1.1520795889960385,
+      "fullBodyHeightRange": [
+        1.2670795889960385,
+        1.667370006243387
+      ],
+      "exposedFrontM": 0.352138820436265,
+      "probeCount": 88
+    },
+    {
+      "id": "east-e3",
+      "facadeGroundY": 1.238256020545959,
+      "topY": 1.4055250552495313,
+      "underTerrainY": 1.1291801030900732,
+      "fullBodyHeightRange": [
+        1.2441801030900732,
+        1.3625250552495314
+      ],
+      "exposedFrontM": 0.16726903470357235,
+      "probeCount": 96
+    },
+    {
+      "id": "east-e4",
+      "facadeGroundY": 1.3642886537975734,
+      "topY": 1.478546502537197,
+      "underTerrainY": 1.2321286089155403,
+      "fullBodyHeightRange": [
+        1.3471286089155403,
+        1.4355465025371972
+      ],
+      "exposedFrontM": 0.11425784873962375,
+      "probeCount": 80
+    },
+    {
+      "id": "quay-q2",
+      "facadeGroundY": 0.4034585898452335,
+      "topY": 0.5330475033124298,
+      "underTerrainY": 0.23075034909778175,
+      "fullBodyHeightRange": [
+        0.34575034909778174,
+        0.49004750331242974
+      ],
+      "exposedFrontM": 0.1295889134671963,
+      "probeCount": 80
+    }
+  ],
+  "gradeBlocked": [],
+  "protected": [
+    {
+      "id": "guild",
+      "townFootprint": [
+        [
+          97,
+          53
+        ],
+        [
+          120,
+          53
+        ],
+        [
+          120,
+          59
+        ],
+        [
+          123,
+          59
+        ],
+        [
+          123,
+          73
+        ],
+        [
+          97,
+          73
+        ]
+      ],
+      "townDoor": [
+        107,
+        73
+      ],
+      "worldDoorXZ": [
+        501.0,
+        -40.0
+      ],
+      "approachRoute": "arrival",
+      "doorOutward": [
+        0.0,
+        1.0
+      ],
+      "interiorIntent": true,
+      "meshOrHullAdded": false,
+      "reason": "keep current adopted interior and exact threshold"
+    },
+    {
+      "id": "inn",
+      "townFootprint": [
+        [
+          124,
+          105
+        ],
+        [
+          146,
+          105
+        ],
+        [
+          146,
+          112
+        ],
+        [
+          151,
+          112
+        ],
+        [
+          151,
+          125
+        ],
+        [
+          124,
+          125
+        ]
+      ],
+      "townDoor": [
+        124,
+        112
+      ],
+      "worldDoorXZ": [
+        518.0,
+        -1.0
+      ],
+      "approachRoute": "inn",
+      "doorOutward": [
+        -1.0,
+        0.0
+      ],
+      "interiorIntent": true,
+      "meshOrHullAdded": false,
+      "reason": "requires service-preserving real entrance/staging; never a closed shell"
+    },
+    {
+      "id": "apothecary",
+      "townFootprint": [
+        [
+          74,
+          57
+        ],
+        [
+          85,
+          57
+        ],
+        [
+          85,
+          68
+        ],
+        [
+          74,
+          68
+        ]
+      ],
+      "townDoor": [
+        85,
+        60
+      ],
+      "worldDoorXZ": [
+        479.0,
+        -53.0
+      ],
+      "approachRoute": "chemist",
+      "doorOutward": [
+        1.0,
+        0.0
+      ],
+      "interiorIntent": true,
+      "meshOrHullAdded": false,
+      "reason": "requires service-preserving real entrance/staging; never a closed shell"
+    },
+    {
+      "id": "mill",
+      "townFootprint": [
+        [
+          32,
+          77
+        ],
+        [
+          47,
+          77
+        ],
+        [
+          47,
+          92
+        ],
+        [
+          32,
+          92
+        ]
+      ],
+      "townDoor": [
+        39,
+        92
+      ],
+      "worldDoorXZ": [
+        433.0,
+        -21.0
+      ],
+      "approachRoute": "mill-access",
+      "doorOutward": [
+        0.0,
+        1.0
+      ],
+      "interiorIntent": true,
+      "meshOrHullAdded": false,
+      "reason": "requires service-preserving real entrance/staging; never a closed shell"
+    },
+    {
+      "id": "warehouse",
+      "townFootprint": [
+        [
+          71,
+          70
+        ],
+        [
+          82,
+          70
+        ],
+        [
+          82,
+          81
+        ],
+        [
+          71,
+          81
+        ]
+      ],
+      "townDoor": [
+        78,
+        81
+      ],
+      "worldDoorXZ": [
+        472.0,
+        -32.0
+      ],
+      "approachRoute": "yard-access",
+      "doorOutward": [
+        0.0,
+        1.0
+      ],
+      "interiorIntent": true,
+      "meshOrHullAdded": false,
+      "reason": "requires service-preserving real entrance/staging; never a closed shell"
+    },
+    {
+      "id": "merchant",
+      "townFootprint": [
+        [
+          126,
+          84
+        ],
+        [
+          139,
+          84
+        ],
+        [
+          139,
+          96
+        ],
+        [
+          126,
+          96
+        ]
+      ],
+      "townDoor": [
+        126,
+        91
+      ],
+      "worldDoorXZ": [
+        520.0,
+        -22.0
+      ],
+      "approachRoute": "market-shop",
+      "doorOutward": [
+        -1.0,
+        0.0
+      ],
+      "interiorIntent": true,
+      "meshOrHullAdded": false,
+      "reason": "requires service-preserving real entrance/staging; never a closed shell"
+    },
+    {
+      "id": "smith",
+      "townFootprint": [
+        [
+          100,
+          117
+        ],
+        [
+          111,
+          117
+        ],
+        [
+          111,
+          125
+        ],
+        [
+          100,
+          125
+        ],
+        [
+          100,
+          123
+        ],
+        [
+          96,
+          123
+        ],
+        [
+          96,
+          117
+        ]
+      ],
+      "townDoor": [
+        111,
+        121
+      ],
+      "worldDoorXZ": [
+        505.0,
+        8.0
+      ],
+      "approachRoute": "smith-access",
+      "doorOutward": [
+        1.0,
+        0.0
+      ],
+      "interiorIntent": true,
+      "meshOrHullAdded": false,
+      "reason": "requires service-preserving real entrance/staging; never a closed shell"
+    },
+    {
+      "id": "quay-q1",
+      "townFootprint": [
+        [
+          68,
+          115
+        ],
+        [
+          74,
+          115
+        ],
+        [
+          74,
+          120
+        ],
+        [
+          68,
+          120
+        ]
+      ],
+      "townDoor": null,
+      "worldDoorXZ": null,
+      "approachRoute": null,
+      "doorOutward": null,
+      "interiorIntent": false,
+      "meshOrHullAdded": false,
+      "reason": "requires service-preserving real entrance/staging; never a closed shell"
+    },
+    {
+      "id": "repair-home",
+      "townFootprint": [
+        [
+          144,
+          146
+        ],
+        [
+          154,
+          146
+        ],
+        [
+          154,
+          157
+        ],
+        [
+          144,
+          157
+        ]
+      ],
+      "townDoor": [
+        144,
+        150
+      ],
+      "worldDoorXZ": [
+        538.0,
+        37.0
+      ],
+      "approachRoute": "homestead-lane",
+      "doorOutward": [
+        -1.0,
+        0.0
+      ],
+      "interiorIntent": true,
+      "meshOrHullAdded": false,
+      "reason": "requires service-preserving real entrance/staging; never a closed shell"
+    },
+    {
+      "id": "modelhouse-node",
+      "townFootprint": [
+        [
+          141,
+          85
+        ],
+        [
+          146,
+          85
+        ],
+        [
+          146,
+          91
+        ],
+        [
+          141,
+          91
+        ]
+      ],
+      "townDoor": [
+        146,
+        88
+      ],
+      "worldDoorXZ": [
+        540.0,
+        -25.0
+      ],
+      "approachRoute": null,
+      "doorOutward": null,
+      "interiorIntent": false,
+      "meshOrHullAdded": false,
+      "reason": "requires service-preserving real entrance/staging; never a closed shell"
+    },
+    {
+      "id": "bloom-node",
+      "townFootprint": [
+        [
+          165,
+          108
+        ],
+        [
+          171,
+          108
+        ],
+        [
+          171,
+          114
+        ],
+        [
+          165,
+          114
+        ]
+      ],
+      "townDoor": [
+        165,
+        111
+      ],
+      "worldDoorXZ": [
+        559.0,
+        -2.0
+      ],
+      "approachRoute": null,
+      "doorOutward": null,
+      "interiorIntent": false,
+      "meshOrHullAdded": false,
+      "reason": "requires service-preserving real entrance/staging; never a closed shell"
+    }
+  ],
+  "runtimeVerified": false
+}

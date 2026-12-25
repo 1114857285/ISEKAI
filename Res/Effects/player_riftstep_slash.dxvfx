@@ -1,0 +1,96 @@
+system player_riftstep_slash
+duration 0.58
+
+# Cyan fragments form the opaque travel silhouette; no single full-screen sheet.
+emitter readable_base_riftstep_cyan_fragments
+renderer TextureAtlas
+blend Alpha
+texture Res/Effects/vfx_atlas_kenney_4x4.png
+atlas 4 4 12
+burst 12
+duration 0.08
+lifetime 0.12 0.34
+velocity 1.8 6.8
+velocityCone 38
+gravity -1.2
+drag 2.8
+size 0.016 0.002
+aspect 0.52
+angularVelocity 0.42
+emissive 3.8
+bloom 1.22
+curlNoise 0.34 6.2
+offset 0.0 0.12 0.34
+jitter 0.42 0.22 0.34
+colorOverLife 0.0 0.78 0.98 1.0 1.0 0.46 0.12 0.68 1.0 0.90 1.0 0.03 0.18 0.38 0.0
+sizeOverLife 0.0 0.010 0.20 0.022 1.0 0.002
+emissiveOverLife 0.0 4.6 0.34 3.2 1.0 0.0
+end
+
+emitter riftstep_white_cut_filaments
+renderer Ribbon
+blend Additive
+burst 2
+duration 0.06
+lifetime 0.12 0.26
+velocity 0.8 2.4
+velocityCone 24
+gravity -0.3
+drag 4.4
+size 0.004 0.0
+emissive 7.2
+bloom 1.82
+ribbonSegments 12
+ribbonLength 2.15
+ribbonTaper 0.994
+ribbonArc 0.28
+ribbonNoise 0.18
+ribbonUvScale 2.6
+offset 0.0 0.14 0.30
+jitter 0.18 0.12 0.16
+colorOverLife 0.0 1.0 1.0 1.0 1.0 0.30 0.28 0.90 1.0 0.86 1.0 0.06 0.26 0.44 0.0
+sizeOverLife 0.0 0.003 0.20 0.006 1.0 0.0
+end
+
+emitter riftstep_forward_needles
+renderer Spark
+blend Additive
+texture Res/Effects/slash/texture/T_Spark_M.PNG
+atlas 1 1 0
+burst 24
+duration 0.10
+lifetime 0.10 0.32
+velocity 3.0 10.8
+velocityCone 30
+gravity -1.8
+drag 2.6
+size 0.009 0.0
+aspect 12.5
+emissive 6.4
+bloom 1.62
+curlNoise 0.30 7.4
+jitter 0.48 0.18 0.32
+colorOverLife 0.0 1.0 1.0 1.0 1.0 0.24 0.18 0.82 1.0 0.80 1.0 0.04 0.22 0.40 0.0
+sizeOverLife 0.0 0.007 0.20 0.012 1.0 0.0
+end
+
+emitter riftstep_heel_voxels
+renderer MeshProxy
+blend Alpha
+mesh CubeDebris
+burst 6
+duration 0.12
+lifetime 0.28 0.58
+velocity 1.0 3.6
+velocityCone 70
+gravity -13.5
+drag 0.9
+size 0.016 0.004
+meshScale 0.82
+meshSpin 8.0
+meshRandomYaw true
+offset 0.0 0.02 -0.24
+jitter 0.34 0.03 0.34
+colorOverLife 0.0 0.22 0.62 0.78 1.0 0.58 0.14 0.38 0.48 0.84 1.0 0.06 0.12 0.16 0.0
+sizeOverLife 0.0 0.016 0.62 0.011 1.0 0.004
+end

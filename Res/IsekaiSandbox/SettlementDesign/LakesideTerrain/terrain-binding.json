@@ -1,0 +1,53 @@
+{
+  "schema": "isekai.lakeside_native_terrain.v1",
+  "sourcePlanPath": "Docs/IsekaiSandbox/Settlements/DesignReview/greenfall-lakeside.plan.json",
+  "sourcePlanSha256": "1cc7d3498cd6e47ff3ae4ef21f4d8ae99941752b30ef8857380de861b4dc8b45",
+  "terrainPath": "Res/IsekaiSandbox/SettlementDesign/LakesideTerrain/greenfall-lakeside.dxterrain",
+  "terrainSha256": "57fd1285bae305f0d2f6817dbfd12bf761760f5274aa243791e2cec6916c65a7",
+  "nativeOriginWorldXZ": [
+    421.5,
+    7.5
+  ],
+  "scaleXZ": 1.5,
+  "scaleY": 1,
+  "offsetY": 0,
+  "sourceResolution": 129,
+  "nativeSpacingMeters": 0.75,
+  "worldSpacingMeters": 1.125,
+  "worldBoundsXZ": [
+    349.5,
+    -64.5,
+    493.5,
+    79.5
+  ],
+  "palette": [
+    {
+      "layer": 0,
+      "id": "meadow",
+      "display": "田边草土",
+      "srgb": "#829766"
+    },
+    {
+      "layer": 1,
+      "id": "earth",
+      "display": "田路黄土",
+      "srgb": "#ae906c"
+    },
+    {
+      "layer": 2,
+      "id": "shore",
+      "display": "湿砾灰岸",
+      "srgb": "#859599"
+    },
+    {
+      "layer": 3,
+      "id": "street",
+      "display": "青灰街石",
+      "srgb": "#a9b0ac"
+    }
+  ],
+  "layerSource": "native weightRow0..128; use game-authored tints only, do not bind the file’s PBR texture paths",
+  "shapeSource": "native heightRow0..128, no cube ground or free-standing substitute",
+  "floorCollisionSource": "same native height rows; source triangulation 00_to_11",
+  "stage": "native_source_compiled_not_runtime_accepted"
+}

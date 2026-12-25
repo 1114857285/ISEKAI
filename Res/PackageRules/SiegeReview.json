@@ -1,0 +1,20 @@
+{
+  "packageName": "ISEKAI_Siege_Review",
+  "outputRoot": "Builds",
+  "levelName": "IsekaiSandbox_MVP",
+  "launchMode": "siegeArena",
+  "requiredDirectories": [
+    "Res/Effects",
+    "Res/Gameplay",
+    "Res/Image",
+    "Res/IsekaiSandbox",
+    "Res/Levels",
+    "Res/Model/Gltf",
+    "Res/Prefabs",
+    "Res/template",
+    "Res/Terrain"
+  ],
+  "extraDirectories": [
+    "Res/Campaign"
+  ]
+}

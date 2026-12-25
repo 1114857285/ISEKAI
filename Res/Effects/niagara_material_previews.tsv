@@ -1,0 +1,5 @@
+# Explicit Isekai preview bindings, NOT UE material graph translations.
+# Unreal material object path<TAB>project texture path (one actual tab).
+# OilFire is optional: use Tools/Unreal/RestoreIsekaiVfxTexture.py locally.
+/Game/SlashTrailElemental/Material/MI_OilFire_8x8_Inst.MI_OilFire_8x8_Inst	Res/Effects/slash/texture/T_oilFire_01_4k.PNG
+/Game/SlashTrailElemental/Material/M_Electric.M_Electric	Res/Effects/slash/texture/T_Electric_4x4_M.PNG

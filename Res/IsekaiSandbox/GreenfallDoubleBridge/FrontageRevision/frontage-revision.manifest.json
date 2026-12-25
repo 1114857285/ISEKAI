@@ -1,0 +1,233 @@
+{
+  "schema": "isekai.double_bridge.south_verge.revision.v1",
+  "status": "offline_candidate_not_bound",
+  "replacementOnly": {
+    "instanceId": "SouthGateFrontage",
+    "oldAssetSha256": "cf3c5e64d78acc41d0aea0f7fc9536b68d5af7c42331fc2934ef7594e5251b43",
+    "asset": "Res/IsekaiSandbox/GreenfallDoubleBridge/FrontageRevision/double-bridge-south-verge-v2.glb",
+    "sha256": "1635d64bcdc3e621d3e5696e573e35f95ac486bee8dba92d7d7a6d95dcc70c48",
+    "bytes": 225492,
+    "at": [
+      517,
+      0,
+      30
+    ],
+    "yaw": 0,
+    "scale": [
+      1,
+      1,
+      1
+    ],
+    "min": [
+      -4.860000133514404,
+      0.6560003161430359,
+      -10.449999809265137
+    ],
+    "max": [
+      4.760000228881836,
+      0.7608520984649658,
+      5.349999904632568
+    ]
+  },
+  "pinnedInputs": {
+    "townDesignSha256": "d97f07bd7aa6710efb9ca0a07e4f74d3cfd0654ff3dac6b835c81b45946a9268",
+    "wholeGroundSha256": "55b8e1ba2cb94aefed5c992fb3de8b91bf4bc37ef3cc973e6bbb0f0379b50655"
+  },
+  "terrainSampling": {
+    "grid": [
+      349.5,
+      -136.5
+    ],
+    "step": 1.125,
+    "resolution": 257,
+    "triangleDiagonal": "00–11",
+    "renderDownsample": 1,
+    "collisionDownsample": 1
+  },
+  "centralRoadWidthMetres": 5.4,
+  "nearestProtectedRoadEdgeMetres": 0.1299999237060545,
+  "terrainMutations": 0,
+  "colliderMutations": 0,
+  "gameplayMutations": 0,
+  "wearProfile": {
+    "West": {
+      "taper": [
+        [
+          35.35,
+          514.13
+        ],
+        [
+          22.4,
+          514.13
+        ]
+      ],
+      "nearFrontageWidths": [
+        [
+          35.35,
+          0.03999999999996362
+        ],
+        [
+          34.75,
+          0.37000000000000455
+        ],
+        [
+          33.2,
+          1.7299999999999045
+        ],
+        [
+          31.8,
+          2.0299999999999727
+        ],
+        [
+          28.7,
+          2.0299999999999727
+        ],
+        [
+          27,
+          1.8399999999999181
+        ],
+        [
+          25.35,
+          1.2999999999999545
+        ],
+        [
+          23.8,
+          0.6399999999999864
+        ],
+        [
+          22.4,
+          0.03999999999996362
+        ]
+      ]
+    },
+    "East": {
+      "taper": [
+        [
+          35.35,
+          519.87
+        ],
+        [
+          19.55,
+          519.87
+        ]
+      ],
+      "nearFrontageWidths": [
+        [
+          35.35,
+          0.03999999999996362
+        ],
+        [
+          34.9,
+          0.38999999999998636
+        ],
+        [
+          33.65,
+          0.9599999999999227
+        ],
+        [
+          31,
+          1.009999999999991
+        ],
+        [
+          30.2,
+          1.009999999999991
+        ],
+        [
+          29.65,
+          1.1399999999999864
+        ],
+        [
+          28.6,
+          1.7899999999999636
+        ],
+        [
+          27,
+          1.92999999999995
+        ],
+        [
+          24.8,
+          1.92999999999995
+        ],
+        [
+          23.3,
+          1.490000000000009
+        ],
+        [
+          21.65,
+          0.9199999999999591
+        ],
+        [
+          19.55,
+          0.03999999999996362
+        ]
+      ]
+    }
+  },
+  "bakedPigmentExamples": {
+    "innerMid": [
+      162,
+      151,
+      132
+    ],
+    "outsideMid": [
+      126,
+      134,
+      103
+    ],
+    "tip": [
+      139,
+      141.14814814814815,
+      112.85185185185185
+    ]
+  },
+  "stats": {
+    "triangles": 790,
+    "terrainSamples": 16590,
+    "minRise": 0.004999970118205965,
+    "maxRise": 0.0129975345841159,
+    "minRouteGap": 0.1299999237060545,
+    "minFootprintGap": 0.10970438743643217,
+    "minHullGap": 0.7469998664855666,
+    "minPointGap": 3.2758815428657995,
+    "nearestRouteWitness": {
+      "routeId": "arrival",
+      "segmentWorldXZ": [
+        [
+          517,
+          37
+        ],
+        [
+          517,
+          19
+        ]
+      ],
+      "vergeTriangleWorldXZ": [
+        [
+          514.170000076294,
+          35.34999990463257
+        ],
+        [
+          513.9649999141693,
+          35.05000019073486
+        ],
+        [
+          514.1300001144409,
+          35.34999990463257
+        ]
+      ]
+    },
+    "localBounds": {
+      "min": [
+        -4.860000133514404,
+        0.6560003161430359,
+        -10.449999809265137
+      ],
+      "max": [
+        4.760000228881836,
+        0.7608520984649658,
+        5.349999904632568
+      ]
+    }
+  },
+  "runtimeVerified": false
+}

@@ -1,0 +1,124 @@
+{
+  "id": "isekai-council-study-v1",
+  "name": "日璃绿洲议会",
+  "startRoomId": "r-witness",
+  "goalRoomId": "r-hall",
+  "groundLevel": {
+    "id": "l-ground",
+    "name": "草案相对地面",
+    "elevation": 0.3
+  },
+  "terrain": {
+    "name": "听证露庭",
+    "prompt": "从旁听到参与。此处负责区域议约而非绿洲生产：见证席看议案、听证厅议决；对政治无兴趣可以退出。"
+  },
+  "zones": [
+    {
+      "id": "r-witness",
+      "name": "见证门庭",
+      "purpose": "来客可直接离开，不预先承诺阵营。",
+      "environment": "outdoor",
+      "sizes": [
+        [
+          12,
+          10
+        ]
+      ]
+    },
+    {
+      "id": "r-court",
+      "name": "公开听证露庭",
+      "purpose": "由庭院看得到议案陈列与听证入口，左右席不挤压回路。",
+      "environment": "outdoor",
+      "sizes": [
+        [
+          14,
+          12
+        ]
+      ]
+    },
+    {
+      "id": "r-hall",
+      "name": "棱镜议事厅",
+      "purpose": "在听证席区分陈述者和见证人；提交政治决定才改变状态。",
+      "environment": "indoor",
+      "sizes": [
+        [
+          12,
+          10
+        ]
+      ]
+    },
+    {
+      "id": "r-record",
+      "name": "契约档案廊",
+      "purpose": "查看结果和先前约定，不再给一份加工委托。",
+      "environment": "indoor",
+      "sizes": [
+        [
+          9,
+          8
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "d-witness-court",
+      "from": "r-witness",
+      "to": "r-court",
+      "sides": [
+        "north"
+      ],
+      "width": 3
+    },
+    {
+      "id": "d-court-hall",
+      "from": "r-court",
+      "to": "r-hall",
+      "sides": [
+        "north"
+      ],
+      "width": 3
+    },
+    {
+      "id": "d-court-record",
+      "from": "r-court",
+      "to": "r-record",
+      "sides": [
+        "east"
+      ],
+      "width": 2.1
+    }
+  ],
+  "portals": [
+    {
+      "id": "outer-approach",
+      "roadId": "arrival-road",
+      "room": "r-witness",
+      "side": "south",
+      "role": "primary",
+      "width": 3.6,
+      "roadWidth": 3
+    }
+  ],
+  "variants": [
+    {
+      "id": "witness-court",
+      "name": "日璃绿洲议会 · 公开听证"
+    }
+  ],
+  "projectBrief": {
+    "registeredNode": "SunglassOasisCouncil",
+    "playerIntent": "此处负责区域议约而非绿洲生产：见证席看议案、听证厅议决；对政治无兴趣可以退出。",
+    "keep": "保留独立 MajorTown 注册和商盟政治身份；不把绿洲工坊、取水地标或绿洲人口重复登记。",
+    "sourceReferences": [
+      "SunglassOasisCouncil",
+      "sunglass_oasis_council"
+    ],
+    "question": "先看不签、直接退场是否都能保持原世界立场？",
+    "rejected": "否决复制邻近鳞贤绿洲的市场或另建地区工坊。",
+    "geometryAuthority": "independent_relative_layout_only; not production coordinates, aliases, facilities or portals",
+    "scope": "bounded functional districts; not the full existing settlement"
+  }
+}

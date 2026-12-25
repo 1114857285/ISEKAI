@@ -1,0 +1,127 @@
+{
+  "id": "isekai-snowfall-study-v1",
+  "name": "雪落镇",
+  "startRoomId": "r-gate",
+  "goalRoomId": "r-lodge",
+  "groundLevel": {
+    "id": "l-ground",
+    "name": "草案相对地面",
+    "elevation": 0.3
+  },
+  "terrain": {
+    "name": "避风雪线",
+    "prompt": "从雪门沿足迹返程。让雪本身成为路径反馈：从门口辨认屋檐、穿过积雪走到山间旅舍，回头看自己踩出的路。"
+  },
+  "zones": [
+    {
+      "id": "r-gate",
+      "name": "雪门",
+      "purpose": "先辨别城门横梁，允许立刻返程。",
+      "environment": "outdoor",
+      "sizes": [
+        [
+          12,
+          10
+        ]
+      ]
+    },
+    {
+      "id": "r-snow",
+      "name": "踏雪庭院",
+      "purpose": "浅处与未踏雪可见，角色与同伴都有通行余量。",
+      "environment": "outdoor",
+      "sizes": [
+        [
+          16,
+          14
+        ]
+      ]
+    },
+    {
+      "id": "r-lodge",
+      "name": "避风旅舍",
+      "purpose": "屋檐提供目的地，回望雪痕，取暖服务仅为设想。",
+      "environment": "indoor",
+      "sizes": [
+        [
+          12,
+          8
+        ]
+      ]
+    },
+    {
+      "id": "r-outfit",
+      "name": "装备小屋门前",
+      "purpose": "选择沿屋檐避风或径穿积雪；不制造第二种村庄货币。",
+      "environment": "outdoor",
+      "sizes": [
+        [
+          8,
+          10
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "d-gate-snow",
+      "from": "r-gate",
+      "to": "r-snow",
+      "sides": [
+        "north"
+      ],
+      "width": 3.5
+    },
+    {
+      "id": "d-snow-lodge",
+      "from": "r-snow",
+      "to": "r-lodge",
+      "sides": [
+        "north"
+      ],
+      "width": 3
+    },
+    {
+      "id": "d-snow-outfit",
+      "from": "r-snow",
+      "to": "r-outfit",
+      "sides": [
+        "west"
+      ],
+      "width": 2.6
+    }
+  ],
+  "portals": [
+    {
+      "id": "outer-approach",
+      "roadId": "arrival-road",
+      "room": "r-gate",
+      "side": "south",
+      "role": "primary",
+      "width": 3.6,
+      "roadWidth": 3
+    }
+  ],
+  "variants": [
+    {
+      "id": "snow-tracks",
+      "name": "雪落镇 · 踏雪归途"
+    }
+  ],
+  "projectBrief": {
+    "registeredNode": "Snowfall",
+    "playerIntent": "让雪本身成为路径反馈：从门口辨认屋檐、穿过积雪走到山间旅舍，回头看自己踩出的路。",
+    "keep": "保留整镇可形变雪面、安全底床、默认来去门、两栋住宅、装备商小屋和山间旅舍；不以石板封盖雪面。",
+    "sourceReferences": [
+      "Isekai.Portal.EnterSnowfall",
+      "Isekai.Portal.ReturnOverworldFromSnowfall",
+      "Isekai.Snowfall.Ground.SafetyBed",
+      "Isekai.Snowfall.House.Outfitter",
+      "Isekai.Snowfall.Lodge.Back"
+    ],
+    "question": "足迹能否在回程被辨认，走到旅舍是否从软雪平顺过渡？",
+    "rejected": "否决把雪只放在样例区、增加通行手续，或移除安全底床。",
+    "geometryAuthority": "independent_relative_layout_only; not production coordinates, aliases, facilities or portals",
+    "scope": "bounded functional districts; not the full existing settlement"
+  }
+}

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <AiNativeConsumerProjectRoot Condition="'$(AiNativeConsumerProjectRoot)' == ''">$(MSBuildProjectDirectory)</AiNativeConsumerProjectRoot>
+    <AiNativeConsumerSdkRoot>$(AiNativeConsumerProjectRoot)\ThirdParty\AiNativeSdk</AiNativeConsumerSdkRoot>
+    <AiNativeConsumerLockPath>$(AiNativeConsumerSdkRoot)\ainative-sdk.lock.json</AiNativeConsumerLockPath>
+    <AiNativeConsumerAutomationPath>$(AiNativeConsumerSdkRoot)\ainative-consumer-automation.v1.json</AiNativeConsumerAutomationPath>
+    <AiNativeConsumerPolicyReport>$(AiNativeConsumerSdkRoot)\.build-governance.report.json</AiNativeConsumerPolicyReport>
+  </PropertyGroup>
+  <Target Name="ValidateAiNativeConsumerGovernance" BeforeTargets="PrepareForBuild">
+    <Error Condition="!Exists('$(AiNativeConsumerLockPath)')"
+           Code="AINATIVE1001"
+           Text="AI Native consumer lock is missing. Run Tools\Use-AiNativeSdk.ps1 -Mode Bootstrap." />
+    <Error Condition="!Exists('$(AiNativeConsumerAutomationPath)')"
+           Code="AINATIVE1002"
+           Text="AI Native consumer automation manifest is missing. Bootstrap or repair the consumer integration." />
+    <Exec Command="powershell.exe -NoProfile -ExecutionPolicy Bypass -File &quot;$(MSBuildThisFileDirectory)..\tools\Test-AiNativeConsumerPolicy.ps1&quot; -ProjectRoot &quot;$(AiNativeConsumerProjectRoot)&quot; -PackageRoot &quot;$(MSBuildThisFileDirectory)..&quot; -LockPath &quot;$(AiNativeConsumerLockPath)&quot; -AutomationManifestPath &quot;$(AiNativeConsumerAutomationPath)&quot; -ReportPath &quot;$(AiNativeConsumerPolicyReport)&quot;"
+          IgnoreExitCode="false" />
+  </Target>
+</Project>

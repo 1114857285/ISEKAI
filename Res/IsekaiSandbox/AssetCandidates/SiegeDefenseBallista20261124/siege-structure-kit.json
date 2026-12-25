@@ -1,0 +1,75 @@
+{
+  "schema": "isekai.local-art-catalog.v1",
+  "state": "asset_candidate_not_in_game",
+  "units": "m",
+  "source": "Tools/SettlementDesign/Build-SiegeStructureKit.py",
+  "material_source": "Res/IsekaiSandbox/AssetCandidates/CultureKit20261124/Textures",
+  "assets": [
+    {
+      "id": "defense_ballista_base",
+      "asset": "defense_ballista_base.glb",
+      "sha256": "7b7f63f89da1c74897a8881fb670bc24830e0b4ca9db06a12463546012d34d53",
+      "triangles": 248,
+      "purpose": "固定场景工位，低矮支撑让出侧边接敌通道。",
+      "sockets": {
+        "trunnion": {
+          "position_m": [
+            0,
+            1.15,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "固定发射源和可独立转动的头部原点"
+        },
+        "crew_stand": {
+          "position_m": [
+            0,
+            0,
+            1.23
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "朝向来敌为世界 -Z 时，示例守方工位位置"
+        }
+      },
+      "parts": {
+        "grounded_stand": "八边石础与木支腿给出明确接地和固定工位轮廓。",
+        "azimuth_crown": "明显青铜转台支撑射击头，近处识别可转向而不移动底座。"
+      }
+    },
+    {
+      "id": "defense_ballista_head",
+      "asset": "defense_ballista_head.glb",
+      "sha256": "ade5908c4908d3019daff18fc14cb144bb369cda71360c72b591670decd82c54",
+      "triangles": 332,
+      "purpose": "宽弩翼辨认直射火力；作为整体围绕原点俯仰。",
+      "sockets": {
+        "shot_axis": {
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "与游戏里的直射起点一致；实际碰撞由弹体决定"
+        }
+      },
+      "parts": {
+        "guiding_stock": "长木导轨和黑铁边给出一条明显的直射视觉轴。",
+        "braced_wings": "弧形层叠弩翼、翼尖套箍和暗色弦条表现固定横向剪影。",
+        "crew_handle": "从工位可见的双握柄和装填端铁件，方便辨认射击方向。"
+      }
+    }
+  ]
+}

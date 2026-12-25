@@ -1,0 +1,27 @@
+{
+  "schema": "isekai.greenfall.inn_west_approach.authoring.v1",
+  "terrainSha256": "31a47c894b1ee11904e2e9971240170a546f8ec277fb1680bbb868cadf358fa0",
+  "meterPerUnit": 1,
+  "westDoor": {"at":[518,1.1,-1],"width":2.6,"height":2.02,"supportOwner":"inn-vertical-part-1"},
+  "apron": {
+    "centerline": [[509.4,-4],[513.5,-1],[518,-1]],
+    "width": 3.2,
+    "taperFromX": 516.20,
+    "taperToX": 517.42,
+    "taperWidth": 2.50,
+    "stopX": 517.94,
+    "settleFromX": 517.76,
+    "regularTopLiftMeters":[0.010,0.015],
+    "sillTopLiftMeters":[0.004,0.008]
+  },
+  "cue": {
+    "xz":[514.85,1.20],
+    "baseWidth":0.26,
+    "baseDepth":0.22,
+    "panelOffsetX":0.41,
+    "centerYAboveGrade":2.12,
+    "panelWidth":0.68,
+    "panelHeight":0.46,
+    "panelHalfDepth":0.043
+  }
+}

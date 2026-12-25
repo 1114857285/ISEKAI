@@ -1,0 +1,24 @@
+{
+  "units": "m",
+  "planSha256": "35c84ead891a2b575a1d9c46e2070acdab66ecb3715e00a57c2e7279c23dcacd",
+  "triangles": 1598,
+  "sha256": "6704bf507daef254c36c7af8eb61f8b4bbfb0eeaf2864236f897cc7777d7233f",
+  "bounds": [
+    [
+      -0.91,
+      9.409600950215438e-05,
+      -0.396
+    ],
+    [
+      0.91,
+      1.084,
+      0.396
+    ]
+  ],
+  "parts": {
+    "frame": "粗木架、裙板、侧横档。南侧可走近俯看，不新增座椅或地面占用。",
+    "courtyard_and_curtain": "真实围墙、门洞下的入口与前沿避让带。建筑边界统一从宿主布局读入。",
+    "building_and_access_landmarks": "原三栋房、朝向明确的门、小阶和梯口用浮雕区分。",
+    "field_notes": "外侧压角木签和方位图形，留出手肘空间，不遮盖地形。"
+  }
+}

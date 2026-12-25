@@ -1,0 +1,595 @@
+{
+  "schema": "ai.native.room_sketch_bundle.v0.1",
+  "sketch": {
+    "schema": "ai.native.room_sketch.v0.6",
+    "id": "isekai-frostmere-study-v1-tide-landing",
+    "title": "霜湖渔村 · 潮台",
+    "revision": 0,
+    "units": "meters",
+    "history": [],
+    "levels": [
+      {
+        "id": "l-ground",
+        "name": "草案相对地面",
+        "elevationMeters": 0.3
+      }
+    ],
+    "rooms": [
+      {
+        "id": "r-windgate",
+        "name": "避风门庭",
+        "purpose": "听见钟后看见栈桥，面向内岸可以直接返程。",
+        "x": -6,
+        "y": 0,
+        "w": 12,
+        "h": 10,
+        "levelId": "l-ground",
+        "environment": "outdoor"
+      },
+      {
+        "id": "r-landing",
+        "name": "潮钟卸鱼台",
+        "purpose": "渔获卸船后可进鱼棚或向岸查看护符工序。",
+        "x": -6,
+        "y": -10,
+        "w": 16,
+        "h": 10,
+        "levelId": "l-ground",
+        "environment": "outdoor"
+      },
+      {
+        "id": "r-market",
+        "name": "避风鱼棚",
+        "purpose": "湿货棚有正面顾客道，不经过加工台。",
+        "x": -18,
+        "y": -9,
+        "w": 12,
+        "h": 8,
+        "levelId": "l-ground",
+        "environment": "indoor"
+      },
+      {
+        "id": "r-lodge",
+        "name": "灵盐护符所",
+        "purpose": "查看灵盐与御霜护符的关系，保留卸货通道。",
+        "x": 10,
+        "y": -10,
+        "w": 9,
+        "h": 9,
+        "levelId": "l-ground",
+        "environment": "indoor"
+      }
+    ],
+    "doors": [
+      {
+        "id": "d-windgate-landing",
+        "roomId": "r-windgate",
+        "otherRoomId": "r-landing",
+        "side": "north",
+        "at": 0.5,
+        "width": 3.5
+      },
+      {
+        "id": "d-landing-market",
+        "roomId": "r-landing",
+        "otherRoomId": "r-market",
+        "side": "west",
+        "at": 0.5,
+        "width": 3
+      },
+      {
+        "id": "d-landing-lodge",
+        "roomId": "r-landing",
+        "otherRoomId": "r-lodge",
+        "side": "east",
+        "at": 0.45,
+        "width": 2.2
+      }
+    ],
+    "startRoomId": "r-windgate",
+    "goalRoomId": "r-market",
+    "verticalConnections": [],
+    "floorVoids": [],
+    "outdoorRegion": {
+      "schema": "ai.native.outdoor_region.v1",
+      "id": "isekai-frostmere-study-v1-tide-landing-exterior",
+      "revision": 0,
+      "name": "潮钟栈桥",
+      "prompt": "钟与卸鱼台标方向。市场向水，避风空间向岸；渔获补给和灵盐加工两类行为能由建筑读出。",
+      "strokes": [
+        {
+          "radiusMeters": 24,
+          "points": [
+            [
+              -4,
+              -9
+            ],
+            [
+              5,
+              -9
+            ]
+          ]
+        },
+        {
+          "radiusMeters": 24,
+          "points": [
+            [
+              -4,
+              -4
+            ],
+            [
+              5,
+              -4
+            ]
+          ]
+        }
+      ]
+    },
+    "outdoorConnections": {
+      "schema": "ai.native.outdoor_connections.v1",
+      "authoringId": "3e528e70-8700-0b50-8054-dc5eb5398fdd",
+      "terrainPortals": [
+        {
+          "id": "outer-approach",
+          "kind": "terrain_threshold",
+          "roomId": "r-windgate",
+          "edgeIndex": 2,
+          "at": 0.5,
+          "width": 3.6,
+          "roadId": "arrival-road",
+          "padId": "outer-approach-pad"
+        }
+      ],
+      "terrainRoads": [
+        {
+          "id": "arrival-road",
+          "terrainPortalId": "outer-approach",
+          "widthMeters": 3,
+          "polyline": [
+            [
+              -6,
+              -23
+            ],
+            [
+              -6,
+              -18
+            ],
+            [
+              0,
+              -14.5
+            ],
+            [
+              0,
+              -10
+            ]
+          ]
+        }
+      ],
+      "terrainJunctions": [],
+      "primaryTerrainPortalId": "outer-approach",
+      "targetRoomId": "r-market"
+    }
+  },
+  "graph": {
+    "schema": "ai.native.room_sketch_design_graph.v0.1",
+    "source": {
+      "schema": "ai.native.room_sketch.v0.6",
+      "documentId": "isekai-frostmere-study-v1-tide-landing",
+      "revision": 0,
+      "kind": "structured_room_canvas"
+    },
+    "spaces": [
+      {
+        "id": "r-windgate",
+        "name": "避风门庭",
+        "purpose": "听见钟后看见栈桥，面向内岸可以直接返程。",
+        "environment": "outdoor",
+        "sketchBounds": {
+          "x": -6,
+          "y": 0,
+          "width": 12,
+          "depth": 10
+        },
+        "intentOwner": "developer"
+      },
+      {
+        "id": "r-landing",
+        "name": "潮钟卸鱼台",
+        "purpose": "渔获卸船后可进鱼棚或向岸查看护符工序。",
+        "environment": "outdoor",
+        "sketchBounds": {
+          "x": -6,
+          "y": -10,
+          "width": 16,
+          "depth": 10
+        },
+        "intentOwner": "developer"
+      },
+      {
+        "id": "r-market",
+        "name": "避风鱼棚",
+        "purpose": "湿货棚有正面顾客道，不经过加工台。",
+        "environment": "indoor",
+        "sketchBounds": {
+          "x": -18,
+          "y": -9,
+          "width": 12,
+          "depth": 8
+        },
+        "intentOwner": "developer"
+      },
+      {
+        "id": "r-lodge",
+        "name": "灵盐护符所",
+        "purpose": "查看灵盐与御霜护符的关系，保留卸货通道。",
+        "environment": "indoor",
+        "sketchBounds": {
+          "x": 10,
+          "y": -10,
+          "width": 9,
+          "depth": 9
+        },
+        "intentOwner": "developer"
+      }
+    ],
+    "portals": [
+      {
+        "id": "d-windgate-landing",
+        "roomId": "r-windgate",
+        "otherRoomId": "r-landing",
+        "side": "north",
+        "at": 0.5,
+        "width": 3.5
+      },
+      {
+        "id": "d-landing-market",
+        "roomId": "r-landing",
+        "otherRoomId": "r-market",
+        "side": "west",
+        "at": 0.5,
+        "width": 3
+      },
+      {
+        "id": "d-landing-lodge",
+        "roomId": "r-landing",
+        "otherRoomId": "r-lodge",
+        "side": "east",
+        "at": 0.45,
+        "width": 2.2
+      }
+    ],
+    "levels": [
+      {
+        "id": "l-ground",
+        "name": "草案相对地面",
+        "elevationMeters": 0.3
+      }
+    ],
+    "verticalConnections": [],
+    "floorVoids": [],
+    "spaceLevels": [
+      {
+        "roomId": "r-windgate",
+        "levelId": "l-ground"
+      },
+      {
+        "roomId": "r-landing",
+        "levelId": "l-ground"
+      },
+      {
+        "roomId": "r-market",
+        "levelId": "l-ground"
+      },
+      {
+        "roomId": "r-lodge",
+        "levelId": "l-ground"
+      }
+    ],
+    "nativeCompilationStatus": "vertical_runtime_lowering_pending",
+    "startRoomId": "r-windgate",
+    "goalRoomId": "r-market",
+    "findings": [],
+    "routeTestGoalStatus": "specified_not_runtime_verified",
+    "interpretation": {
+      "policyId": "same_level_only_v0.5",
+      "sourceRevision": 0,
+      "requiresAcceptance": false,
+      "canApply": false,
+      "changes": [],
+      "proposedSpaces": [
+        {
+          "id": "r-windgate",
+          "name": "避风门庭",
+          "purpose": "听见钟后看见栈桥，面向内岸可以直接返程。",
+          "x": -6,
+          "y": 0,
+          "w": 12,
+          "h": 10,
+          "levelId": "l-ground",
+          "environment": "outdoor"
+        },
+        {
+          "id": "r-landing",
+          "name": "潮钟卸鱼台",
+          "purpose": "渔获卸船后可进鱼棚或向岸查看护符工序。",
+          "x": -6,
+          "y": -10,
+          "w": 16,
+          "h": 10,
+          "levelId": "l-ground",
+          "environment": "outdoor"
+        },
+        {
+          "id": "r-market",
+          "name": "避风鱼棚",
+          "purpose": "湿货棚有正面顾客道，不经过加工台。",
+          "x": -18,
+          "y": -9,
+          "w": 12,
+          "h": 8,
+          "levelId": "l-ground",
+          "environment": "indoor"
+        },
+        {
+          "id": "r-lodge",
+          "name": "灵盐护符所",
+          "purpose": "查看灵盐与御霜护符的关系，保留卸货通道。",
+          "x": 10,
+          "y": -10,
+          "w": 9,
+          "h": 9,
+          "levelId": "l-ground",
+          "environment": "indoor"
+        }
+      ],
+      "proposedPortals": [
+        {
+          "id": "d-windgate-landing",
+          "roomId": "r-windgate",
+          "otherRoomId": "r-landing",
+          "side": "north",
+          "at": 0.5,
+          "width": 3.5
+        },
+        {
+          "id": "d-landing-market",
+          "roomId": "r-landing",
+          "otherRoomId": "r-market",
+          "side": "west",
+          "at": 0.5,
+          "width": 3
+        },
+        {
+          "id": "d-landing-lodge",
+          "roomId": "r-landing",
+          "otherRoomId": "r-lodge",
+          "side": "east",
+          "at": 0.45,
+          "width": 2.2
+        }
+      ]
+    },
+    "doorMergeProposal": {
+      "requiresAcceptance": false,
+      "groups": []
+    },
+    "status": "authoring_ready_pending_native",
+    "runtimeVerified": false,
+    "actorPlaytestAuthorized": false
+  },
+  "constructionPlan": null,
+  "roomThemeRequest": {
+    "schema": "ai.native.room_theme_request.v0.2",
+    "status": "authoring_input_only",
+    "source": {
+      "mapId": "isekai-frostmere-study-v1-tide-landing",
+      "units": "meters",
+      "coordinateConvention": "sketch_x_right_y_down_to_world_x_right_z_negative",
+      "rooms": [
+        {
+          "roomId": "r-windgate",
+          "name": "避风门庭",
+          "levelId": "l-ground",
+          "environment": "outdoor",
+          "promptUnits": [
+            {
+              "id": "r-windgate/purpose",
+              "text": "听见钟后看见栈桥，面向内岸可以直接返程。"
+            }
+          ],
+          "outline": [
+            [
+              -6,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              10
+            ],
+            [
+              -6,
+              10
+            ]
+          ],
+          "grossAreaM2": 120,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-windgate-landing"
+          ]
+        },
+        {
+          "roomId": "r-landing",
+          "name": "潮钟卸鱼台",
+          "levelId": "l-ground",
+          "environment": "outdoor",
+          "promptUnits": [
+            {
+              "id": "r-landing/purpose",
+              "text": "渔获卸船后可进鱼棚或向岸查看护符工序。"
+            }
+          ],
+          "outline": [
+            [
+              -6,
+              -10
+            ],
+            [
+              10,
+              -10
+            ],
+            [
+              10,
+              0
+            ],
+            [
+              -6,
+              0
+            ]
+          ],
+          "grossAreaM2": 160,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-windgate-landing",
+            "d-landing-market",
+            "d-landing-lodge"
+          ]
+        },
+        {
+          "roomId": "r-market",
+          "name": "避风鱼棚",
+          "levelId": "l-ground",
+          "environment": "indoor",
+          "promptUnits": [
+            {
+              "id": "r-market/purpose",
+              "text": "湿货棚有正面顾客道，不经过加工台。"
+            }
+          ],
+          "outline": [
+            [
+              -18,
+              -9
+            ],
+            [
+              -6,
+              -9
+            ],
+            [
+              -6,
+              -1
+            ],
+            [
+              -18,
+              -1
+            ]
+          ],
+          "grossAreaM2": 96,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-landing-market"
+          ]
+        },
+        {
+          "roomId": "r-lodge",
+          "name": "灵盐护符所",
+          "levelId": "l-ground",
+          "environment": "indoor",
+          "promptUnits": [
+            {
+              "id": "r-lodge/purpose",
+              "text": "查看灵盐与御霜护符的关系，保留卸货通道。"
+            }
+          ],
+          "outline": [
+            [
+              10,
+              -10
+            ],
+            [
+              19,
+              -10
+            ],
+            [
+              19,
+              -1
+            ],
+            [
+              10,
+              -1
+            ]
+          ],
+          "grossAreaM2": 81,
+          "partition": null,
+          "partitions": [],
+          "doorIds": [
+            "d-landing-lodge"
+          ]
+        }
+      ],
+      "doors": [
+        {
+          "id": "d-windgate-landing",
+          "roomId": "r-windgate",
+          "otherRoomId": "r-landing",
+          "side": "north",
+          "at": 0.5,
+          "width": 3.5
+        },
+        {
+          "id": "d-landing-market",
+          "roomId": "r-landing",
+          "otherRoomId": "r-market",
+          "side": "west",
+          "at": 0.5,
+          "width": 3
+        },
+        {
+          "id": "d-landing-lodge",
+          "roomId": "r-landing",
+          "otherRoomId": "r-lodge",
+          "side": "east",
+          "at": 0.45,
+          "width": 2.2
+        }
+      ],
+      "levels": [
+        {
+          "id": "l-ground",
+          "name": "草案相对地面",
+          "elevationMeters": 0.3
+        }
+      ],
+      "verticalConnections": [],
+      "floorVoids": [],
+      "startRoomId": "r-windgate",
+      "goalRoomId": "r-market"
+    },
+    "roomsWithPrompt": 4,
+    "missingPromptRoomIds": [],
+    "activityIntent": {
+      "schema": "ai.native.purpose_outcome_intent.v1",
+      "status": "not_requested",
+      "mapId": "isekai-frostmere-study-v1-tide-landing",
+      "sourceRevision": 0,
+      "intent": null,
+      "findings": [],
+      "runtimeVerified": false,
+      "actorPlaytestAuthorized": false
+    },
+    "areaMeaning": "gross_outline_not_usable_area",
+    "derivedDataPolicy": "recompute_from_sketch_on_import",
+    "designGenerated": false,
+    "runtimeVerified": false,
+    "actorPlaytestAuthorized": false
+  },
+  "derivedDataPolicy": "recompute_from_sketch_on_import",
+  "runtimeVerified": false,
+  "actorPlaytestAuthorized": false
+}

@@ -1,0 +1,2915 @@
+{
+  "schema": "isekai.culture_asset_catalog.v1",
+  "status": "asset_candidate_offline",
+  "coordinate_frame": {
+    "unit": "metre",
+    "up": "+Y",
+    "character_front": "+Z",
+    "human_reference_m": 1.8
+  },
+  "scope": "standalone_assets_no_faction_or_map_binding",
+  "counts": {
+    "town_module": 6,
+    "prop": 7,
+    "equipment": 3,
+    "character": 2,
+    "garment": 2,
+    "assembly": 3
+  },
+  "triangle_budget": {
+    "equipment": 2100,
+    "prop": 2300,
+    "town_module": 5700,
+    "character": 3700,
+    "garment": 2000,
+    "assembly": 9000
+  },
+  "assets": [
+    {
+      "id": "farm-crossdraft-threshing-barn",
+      "label": "对开通风打谷仓",
+      "kind": "town_module",
+      "style_line": "田野",
+      "purpose": "有对开门和贯通中间作业带，两侧堆放，不是封闭装饰壳",
+      "file": "farm-crossdraft-threshing-barn.glb",
+      "sha256": "df56f72eeb9b17d8141917c0c122b12882ce1388609fdb6646e9435889ef820d",
+      "triangle_count": 736,
+      "primitive_count": 9,
+      "bounds_m": [
+        [
+          -4.069,
+          0,
+          -3.5935
+        ],
+        [
+          4.069,
+          5.868,
+          3.5935
+        ]
+      ],
+      "author_scale": {
+        "door": {
+          "axis": "z",
+          "center_xz": [
+            -0.015,
+            3.12
+          ],
+          "floor_y_m": 0.121,
+          "width_m": 2.63,
+          "height_m": 2.959,
+          "depth_probe_m": 0.42,
+          "id": "south_work_door"
+        },
+        "additional_doors": [
+          {
+            "axis": "z",
+            "center_xz": [
+              -0.015,
+              -3.12
+            ],
+            "floor_y_m": 0.121,
+            "width_m": 2.63,
+            "height_m": 2.959,
+            "depth_probe_m": 0.42,
+            "id": "north_work_door"
+          }
+        ]
+      },
+      "sockets": {
+        "entry": {
+          "position_m": [
+            -0.015,
+            0.121,
+            3.12
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "正向门槛，本地几何参考"
+        },
+        "room_center": {
+          "position_m": [
+            0,
+            0.121,
+            -0.44
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "未来室内设计锚点；未编入正式世界"
+        },
+        "other_door": {
+          "position_m": [
+            -0.015,
+            0.121,
+            -3.12
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "role": "对侧出入口"
+        }
+      },
+      "parts": [
+        {
+          "id": "work_floor",
+          "purpose": "连贯打谷地面，与两边外路只差低台",
+          "joint": null,
+          "materials": [
+            "riverstone"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "opposed_openings",
+          "purpose": "两扇对正的大门与支撑梁组成风道；侧仓实墙",
+          "joint": null,
+          "materials": [
+            "dock_tarwood",
+            "oak",
+            "smoked_pine"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "high_roof_and_rafters",
+          "purpose": "分层陡屋顶和中心深梁，横梁不进门净空",
+          "joint": null,
+          "materials": [
+            "field_chaff",
+            "smoked_pine",
+            "dock_tarwood",
+            "ash_wood",
+            "oak"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "farm-limestone-calf-byre",
+      "label": "石基赶栏牛舍",
+      "kind": "town_module",
+      "style_line": "田野",
+      "purpose": "宽口和通气小窗是畜棚特征，侧壁能继续拼围栏",
+      "file": "farm-limestone-calf-byre.glb",
+      "sha256": "0714a00b580b9ad34b4f418fc64a7ca84860f7c96520bb1de37b5b13eb62d419",
+      "triangle_count": 668,
+      "primitive_count": 10,
+      "bounds_m": [
+        [
+          -2.824,
+          0,
+          -3.0535
+        ],
+        [
+          4.064,
+          4.119,
+          3.0535
+        ]
+      ],
+      "author_scale": {
+        "door": {
+          "axis": "z",
+          "center_xz": [
+            0.1205,
+            2.58
+          ],
+          "floor_y_m": 0.166,
+          "width_m": 1.819,
+          "height_m": 2.302,
+          "depth_probe_m": 0.42
+        }
+      },
+      "sockets": {
+        "entry": {
+          "position_m": [
+            0.1205,
+            0.166,
+            2.58
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "正向门槛，本地几何参考"
+        },
+        "room_center": {
+          "position_m": [
+            0,
+            0.166,
+            -0.44
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "未来室内设计锚点；未编入正式世界"
+        }
+      },
+      "parts": [
+        {
+          "id": "plinth_and_channel",
+          "purpose": "踏步落到地面；牲口一侧是可分件地面区",
+          "joint": null,
+          "materials": [
+            "riverstone",
+            "civic_ashlar"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "stone_stock_enclosure",
+          "purpose": "正门真实开口；砖石底与木上部明确交接",
+          "joint": null,
+          "materials": [
+            "riverstone",
+            "smoked_pine",
+            "oak"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "shallow_ridge_and_wing",
+          "purpose": "较低坡顶不复制打谷仓，在一侧设排料披檐",
+          "joint": null,
+          "materials": [
+            "blue_slate",
+            "smoked_pine",
+            "field_rough_lime",
+            "riverstone",
+            "oak"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "farm-split-hurdle-panel",
+      "label": "荆条透风畜栏",
+      "kind": "town_module",
+      "style_line": "田野",
+      "purpose": "可重复木栏，分格有真实空隙和接下一段的挂点",
+      "file": "farm-split-hurdle-panel.glb",
+      "sha256": "96baf0aade4dca69c5a47fffecef7a1dfd34953cff8e794da3b5540725f3983a",
+      "triangle_count": 196,
+      "primitive_count": 3,
+      "bounds_m": [
+        [
+          -1.246,
+          0,
+          -0.088
+        ],
+        [
+          1.164548,
+          1.275,
+          0.09
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "left_pole": {
+          "position_m": [
+            -1.15,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "左端"
+        },
+        "next_pole": {
+          "position_m": [
+            1.15,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "下一节左柱目标"
+        }
+      },
+      "parts": [
+        {
+          "id": "fixed_fence_frame",
+          "purpose": "一端立柱另端孔位，同节距摆放不复制立柱",
+          "joint": null,
+          "materials": [
+            "smoked_pine",
+            "oak"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "stitched_wattles",
+          "purpose": "左右交错且稀疏的木条，不用不透明板假装栅栏",
+          "joint": null,
+          "materials": [
+            "ash_wood"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "farm-open-pasture-gate",
+      "label": "敞开的斜撑栏门",
+      "kind": "town_module",
+      "style_line": "田野",
+      "purpose": "可看见两扇停放门与门闩；门翼在验过的通道外",
+      "file": "farm-open-pasture-gate.glb",
+      "sha256": "aec5d40e819cdead58531607c4dde9533e71c47a3e37fc6f5400c31aeecd6fad",
+      "triangle_count": 176,
+      "primitive_count": 3,
+      "bounds_m": [
+        [
+          -2.2855,
+          0,
+          -1.1255
+        ],
+        [
+          2.2855,
+          1.666,
+          0.161
+        ]
+      ],
+      "author_scale": {
+        "door": {
+          "axis": "z",
+          "center_xz": [
+            0,
+            0
+          ],
+          "floor_y_m": 0,
+          "width_m": 2.4,
+          "height_m": 2.21,
+          "depth_probe_m": 0.42
+        }
+      },
+      "sockets": {
+        "entry": {
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "正向门槛，本地几何参考"
+        },
+        "room_center": {
+          "position_m": [
+            0,
+            0,
+            -0.44
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "未来室内设计锚点；未编入正式世界"
+        }
+      },
+      "parts": [
+        {
+          "id": "posts_and_open_leaves",
+          "purpose": "中间放空，门扇转开与立柱对位，不含运行开关",
+          "joint": null,
+          "materials": [
+            "smoked_pine",
+            "oak",
+            "ash_wood"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "farm-stack-drying-shelter",
+      "label": "四柱挂草棚",
+      "kind": "town_module",
+      "style_line": "田野",
+      "purpose": "择一面晾草、一面装车；屋顶真三角而非贴一张草图",
+      "file": "farm-stack-drying-shelter.glb",
+      "sha256": "b74479e93e63625c8a731134c62caec42f23f25c0fcf8413164ecba0ff9bc2f3",
+      "triangle_count": 364,
+      "primitive_count": 5,
+      "bounds_m": [
+        [
+          -2.194,
+          0,
+          -1.6385
+        ],
+        [
+          2.194,
+          3.718,
+          1.6385
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {},
+      "parts": [
+        {
+          "id": "shelter_posts",
+          "purpose": "脚墩与斜撑撑起敞开的棚顶",
+          "joint": null,
+          "materials": [
+            "riverstone",
+            "oak",
+            "ash_wood"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "thatch_roof_with_bundled_edges",
+          "purpose": "长檐薄层和包篾压边在近处可读",
+          "joint": null,
+          "materials": [
+            "field_chaff",
+            "oak"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "farm-tilled-furrow-tile",
+      "label": "三行沃土麦畦",
+      "kind": "town_module",
+      "style_line": "田野",
+      "purpose": "2.4 米重复种植带；泥垄与苗株是真几何，不更改地图地形",
+      "file": "farm-tilled-furrow-tile.glb",
+      "sha256": "0a6e9c1d17971e5f655d39babc3ead8ead32e65d05548f4a5affab85313d10da",
+      "triangle_count": 2088,
+      "primitive_count": 3,
+      "bounds_m": [
+        [
+          -1.2,
+          -0.081,
+          -1.2
+        ],
+        [
+          1.2,
+          0.720661,
+          1.2
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "tile_left": {
+          "position_m": [
+            -1.2,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "下一畦边界"
+        },
+        "tile_right": {
+          "position_m": [
+            1.2,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "另一可拼接边"
+        }
+      },
+      "parts": [
+        {
+          "id": "shaped_soil_furrows",
+          "purpose": "边界高度统一，垄冠真实隆起而非加粗黑线",
+          "joint": null,
+          "materials": [
+            "field_dark_earth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "staggered_wheat",
+          "purpose": "每丛麦叶与穗粒轮廓分别占少量面，不用全片面片海",
+          "joint": null,
+          "materials": [
+            "sage_cloth",
+            "field_wheat"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "farm-field-tipcart",
+      "label": "两轮收割手车",
+      "kind": "prop",
+      "style_line": "田野",
+      "purpose": "独立轴、车箱底和可握车把；未加驾驶、自动搬货或轮物理",
+      "file": "farm-field-tipcart.glb",
+      "sha256": "4548bbbfe9569fe17385f62730295adb08fbad50b0f3a052a971a099b66fe77f",
+      "triangle_count": 808,
+      "primitive_count": 7,
+      "bounds_m": [
+        [
+          -0.671,
+          0.004,
+          -0.841288
+        ],
+        [
+          0.671,
+          1.022,
+          1.447477
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "handles": {
+          "position_m": [
+            0,
+            0.88,
+            1.399
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "推车持握参考"
+        },
+        "cargo_floor": {
+          "position_m": [
+            0,
+            0.594,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "斗内承托面"
+        }
+      },
+      "parts": [
+        {
+          "id": "hollow_cart_bed",
+          "purpose": "车斗开顶、倾斜前板；木板顺向铺设",
+          "joint": null,
+          "materials": [
+            "oak",
+            "dock_tarwood",
+            "ash_wood",
+            "smoked_pine"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "independent_wheels",
+          "purpose": "木辐、钢轮与贯通轴；轮缘到地，轴可替换姿态",
+          "joint": null,
+          "materials": [
+            "black_iron",
+            "ash_wood",
+            "oak"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "farm-shafted-share-plough",
+      "label": "楔头木犁",
+      "kind": "prop",
+      "style_line": "田野",
+      "purpose": "农田布景，主梁、手柄与楔形犁铧可分；无游戏生产逻辑",
+      "file": "farm-shafted-share-plough.glb",
+      "sha256": "612fdecada2edbec266be643e9b7b63b4aa48a8ff122c06ae580cf68602084b5",
+      "triangle_count": 96,
+      "primitive_count": 4,
+      "bounds_m": [
+        [
+          -0.25454,
+          0.019,
+          -1.029913
+        ],
+        [
+          0.295,
+          0.973664,
+          1.030257
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "team_hitch": {
+          "position_m": [
+            0,
+            0.532,
+            0.963
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "装配绳位"
+        }
+      },
+      "parts": [
+        {
+          "id": "beam_and_handles",
+          "purpose": "实体三角支撑连接长弯木梁，余留持握空间",
+          "joint": null,
+          "materials": [
+            "smoked_pine",
+            "oak",
+            "ash_wood"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "symmetry_broken_share",
+          "purpose": "犁铧以倾斜楔口表达用途，不与兵器剪影混淆",
+          "joint": null,
+          "materials": [
+            "tempered_iron"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "farm-split-manger",
+      "label": "分栏草料槽",
+      "kind": "prop",
+      "style_line": "田野",
+      "purpose": "内槽真实，横木槽与两端斜足是一套，不假装提供食物交互",
+      "file": "farm-split-manger.glb",
+      "sha256": "eba03dc598e399f8edffa9a3c0d8e83d5bf246a177947589fa0ce1b324ee7bff",
+      "triangle_count": 180,
+      "primitive_count": 3,
+      "bounds_m": [
+        [
+          -1.006,
+          -0.007483,
+          -0.383
+        ],
+        [
+          1.007,
+          0.8,
+          0.383
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "feed_inner": {
+          "position_m": [
+            0,
+            0.398,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "内槽底"
+        }
+      },
+      "parts": [
+        {
+          "id": "tapered_timber_feedbox",
+          "purpose": "排料端较低，内壁平滑，不让料看起来浮空",
+          "joint": null,
+          "materials": [
+            "dock_tarwood",
+            "oak",
+            "smoked_pine"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "farm-three-sheaf-stook",
+      "label": "交斜束麦垛",
+      "kind": "prop",
+      "style_line": "田野",
+      "purpose": "几束倾斜麦把有绳结和顶端散穗，能放棚下或放车斗",
+      "file": "farm-three-sheaf-stook.glb",
+      "sha256": "381f454909c9080e4a472d0791270c134c80755069620375f3371cdd811a1c77",
+      "triangle_count": 432,
+      "primitive_count": 3,
+      "bounds_m": [
+        [
+          -0.407382,
+          -0.00506,
+          -0.320446
+        ],
+        [
+          0.365915,
+          1.208804,
+          0.346178
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {},
+      "parts": [
+        {
+          "id": "sheaves",
+          "purpose": "四束麦把层叠实几何，纤维按杆的方向",
+          "joint": null,
+          "materials": [
+            "field_wheat",
+            "harbor_rope",
+            "field_chaff"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "farm-horse-wooden-yoke",
+      "label": "弯肩挽具",
+      "kind": "prop",
+      "style_line": "田野",
+      "purpose": "辕旁单独工具，木曲面、皮垫与束带，各角色本轮不绑定",
+      "file": "farm-horse-wooden-yoke.glb",
+      "sha256": "de90433cbf1ca838dd696f56f85e41a9ad2222ea4de6029b9b250d420e61d177",
+      "triangle_count": 176,
+      "primitive_count": 3,
+      "bounds_m": [
+        [
+          -0.652491,
+          0.089322,
+          -0.068
+        ],
+        [
+          0.652491,
+          0.522024,
+          0.108269
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {},
+      "parts": [
+        {
+          "id": "arched_yoke",
+          "purpose": "弯肩轮廓与叠皮垫用实际形状表达",
+          "joint": null,
+          "materials": [
+            "ash_wood",
+            "hide",
+            "black_iron"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "farm-slat-harvest-hopper",
+      "label": "分谷斗筐",
+      "kind": "prop",
+      "style_line": "田野",
+      "purpose": "漏斗形四面有内外层，供打谷或场景收纳",
+      "file": "farm-slat-harvest-hopper.glb",
+      "sha256": "e98b1886aeddd953ace48eee97ebff5aeb704cdaefe5c070a8ea94bb20511267",
+      "triangle_count": 172,
+      "primitive_count": 3,
+      "bounds_m": [
+        [
+          -0.5625,
+          0.012417,
+          -0.442
+        ],
+        [
+          0.5625,
+          0.878,
+          0.442
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {},
+      "parts": [
+        {
+          "id": "trapezoid_hollow_bin",
+          "purpose": "上宽下窄且有底，木皮纹沿承料面",
+          "joint": null,
+          "materials": [
+            "oak",
+            "smoked_pine",
+            "ash_wood"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "farm-stone-field-drinking-trough",
+      "label": "长石饮水槽",
+      "kind": "prop",
+      "style_line": "田野",
+      "purpose": "端部厚石做排孔定位，内容物不烘焙",
+      "file": "farm-stone-field-drinking-trough.glb",
+      "sha256": "41ef004af78334a3d42a05aaf010b9bc3ab21cebd1a64efb18f9e5497aa45579",
+      "triangle_count": 196,
+      "primitive_count": 2,
+      "bounds_m": [
+        [
+          -0.795,
+          0,
+          -0.349
+        ],
+        [
+          0.795,
+          0.495,
+          0.349
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "water_line": {
+          "position_m": [
+            0,
+            0.385,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "可选液面，不自带水"
+        }
+      },
+      "parts": [
+        {
+          "id": "hollow_carved_block",
+          "purpose": "底面和四堵侧壁；水面以后由宿主选择实际高度",
+          "joint": null,
+          "materials": [
+            "riverstone",
+            "civic_ashlar"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "farm-dull-field-fork",
+      "label": "三齿干草叉",
+      "kind": "equipment",
+      "style_line": "田野",
+      "purpose": "农业或民兵的纯视觉候选，挂点不写动作或攻击数据",
+      "file": "farm-dull-field-fork.glb",
+      "sha256": "3b1feaf06e0b9e2c0c82a24e373c9f2c10906353559828c2185fc1fbf20f3f4b",
+      "triangle_count": 164,
+      "primitive_count": 5,
+      "bounds_m": [
+        [
+          -0.1455,
+          -0.582,
+          -0.0375
+        ],
+        [
+          0.1455,
+          1.128855,
+          0.065782
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "main_grip": {
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "主手握点"
+        },
+        "visual_tip": {
+          "position_m": [
+            0,
+            1.127,
+            0.058
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "模型末端，无攻击数据"
+        }
+      },
+      "parts": [
+        {
+          "id": "grip_and_shaft",
+          "purpose": "木柄和裹柄真实相连",
+          "joint": null,
+          "materials": [
+            "ash_wood",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "working_profile",
+          "purpose": "只为侧视识别功能，不包含使用、制备或判定",
+          "joint": null,
+          "materials": [
+            "black_iron",
+            "tempered_iron",
+            "forged_steel"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "farm-crooked-stalk-sickle",
+      "label": "弧脊收割镰",
+      "kind": "equipment",
+      "style_line": "田野",
+      "purpose": "农业或民兵的纯视觉候选，挂点不写动作或攻击数据",
+      "file": "farm-crooked-stalk-sickle.glb",
+      "sha256": "83c274eae5a8764faf6b108aa239d2910d6ea2f68a7b09f468ef898a7648d44e",
+      "triangle_count": 152,
+      "primitive_count": 3,
+      "bounds_m": [
+        [
+          -0.181788,
+          -0.17,
+          -0.032
+        ],
+        [
+          0.179045,
+          0.581972,
+          0.032
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "main_grip": {
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "主手握点"
+        },
+        "visual_tip": {
+          "position_m": [
+            -0.17,
+            0.492,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "模型末端，无攻击数据"
+        }
+      },
+      "parts": [
+        {
+          "id": "grip_and_shaft",
+          "purpose": "木柄和裹柄真实相连",
+          "joint": null,
+          "materials": [
+            "ash_wood",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "working_profile",
+          "purpose": "只为侧视识别功能，不包含使用、制备或判定",
+          "joint": null,
+          "materials": [
+            "forged_steel"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "farm-hinged-threshing-flail",
+      "label": "带绳打谷连枷",
+      "kind": "equipment",
+      "style_line": "田野",
+      "purpose": "农业或民兵的纯视觉候选，挂点不写动作或攻击数据",
+      "file": "farm-hinged-threshing-flail.glb",
+      "sha256": "28cf100181d4bf5890d4b211144bada17cceb31cb07bcf623c583b07185ec31d",
+      "triangle_count": 192,
+      "primitive_count": 5,
+      "bounds_m": [
+        [
+          -0.030434,
+          -0.582,
+          -0.032
+        ],
+        [
+          0.336785,
+          0.840928,
+          0.113988
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "main_grip": {
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "主手握点"
+        },
+        "visual_tip": {
+          "position_m": [
+            0.276,
+            0.424,
+            0.047
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "模型末端，无攻击数据"
+        }
+      },
+      "parts": [
+        {
+          "id": "grip_and_shaft",
+          "purpose": "木柄和裹柄真实相连",
+          "joint": null,
+          "materials": [
+            "ash_wood",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "working_profile",
+          "purpose": "只为侧视识别功能，不包含使用、制备或判定",
+          "joint": null,
+          "materials": [
+            "harbor_rope",
+            "smoked_pine",
+            "black_iron"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "farm-soft-ox-long-ear",
+      "label": "野牛耳·宽肩",
+      "kind": "character",
+      "style_line": "田野",
+      "purpose": "成年基础体，保留人类脸；轮廓特征与职业无关",
+      "file": "farm-soft-ox-long-ear.glb",
+      "sha256": "f89615ae016a2e3bcbbd098ad615e3da5fb1a12ae64c5ca5b0a70c1759368ab1",
+      "triangle_count": 790,
+      "primitive_count": 36,
+      "bounds_m": [
+        [
+          -0.3918,
+          0,
+          -0.165
+        ],
+        [
+          0.3918,
+          1.857532,
+          0.15724
+        ]
+      ],
+      "author_scale": {
+        "appearance_line": "ox",
+        "stature_to_hair_m": 1.79,
+        "reference_human_stature_m": 1.8,
+        "rig_status": "candidate_rigid_segments_no_animation_game_binding_pending"
+      },
+      "sockets": {
+        "left_hand": {
+          "position_m": [
+            0.3372,
+            0.8184277777777778,
+            0.047
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "仅供实际 Rig 握点对照，非游戏绑定"
+        },
+        "right_hand": {
+          "position_m": [
+            -0.3372,
+            0.8184277777777778,
+            0.047
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "仅供实际 Rig 握点对照，非游戏绑定"
+        }
+      },
+      "parts": [
+        {
+          "id": "waist_underlayer",
+          "purpose": "不挂腰包；基础层为装备覆盖保留干净边界",
+          "joint": "Hips",
+          "materials": [
+            "sun_waxed_canvas"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "tunic_core",
+          "purpose": "方体胸腹压小倒角；可整体换装",
+          "joint": "Spine",
+          "materials": [
+            "sun_waxed_canvas"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "shoulder_cloth",
+          "purpose": "肩部布衣盖住转轴，裁片可随换装移除",
+          "joint": "Chest",
+          "materials": [
+            "sun_waxed_canvas"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "collar_and_neck",
+          "purpose": "只做领边和短颈，不加挂饰；头颈分关节",
+          "joint": "Neck",
+          "materials": [
+            "skin_brown",
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_sleeve",
+          "purpose": "短袖止于肘；不与手套、职业物件焊死",
+          "joint": "LeftShoulder",
+          "materials": [
+            "sun_waxed_canvas"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_forearm",
+          "purpose": "肘下裸露，单独分段减小极端姿态拉伸",
+          "joint": "LeftElbow",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_closed_hand",
+          "purpose": "整体块面握拳，没有单独的手指棍或被焊住的工具",
+          "joint": "LeftWrist",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_trousers_upper",
+          "purpose": "裤管上段随髋；留足关节边界",
+          "joint": "LeftHip",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_trousers_lower",
+          "purpose": "膝下缩窄，跨步时鞋靴保持独立",
+          "joint": "LeftKnee",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_traveller_boot",
+          "purpose": "鞋底落地 Y=0，宽底不加无用金属尖",
+          "joint": "LeftFoot",
+          "materials": [
+            "smoked_pine",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_sleeve",
+          "purpose": "短袖止于肘；不与手套、职业物件焊死",
+          "joint": "RightShoulder",
+          "materials": [
+            "sun_waxed_canvas"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_forearm",
+          "purpose": "肘下裸露，单独分段减小极端姿态拉伸",
+          "joint": "RightElbow",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_closed_hand",
+          "purpose": "整体块面握拳，没有单独的手指棍或被焊住的工具",
+          "joint": "RightWrist",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_trousers_upper",
+          "purpose": "裤管上段随髋；留足关节边界",
+          "joint": "RightHip",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_trousers_lower",
+          "purpose": "膝下缩窄，跨步时鞋靴保持独立",
+          "joint": "RightKnee",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_traveller_boot",
+          "purpose": "鞋底落地 Y=0，宽底不加无用金属尖",
+          "joint": "RightFoot",
+          "materials": [
+            "smoked_pine",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "head_shell",
+          "purpose": "大头保留方块轮廓，脸部是真正平面，四角小倒角",
+          "joint": "Head",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "hair_mass",
+          "purpose": "发型只在头顶、后脑和两侧改轮廓，正前脸不做横凸面",
+          "joint": "Head",
+          "materials": [
+            "dark_hair"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_eye_paint",
+          "purpose": "眼白与虹膜是同平面色块，没有眼球或外框体积",
+          "joint": "Head",
+          "materials": [
+            "ink",
+            "sclera",
+            "iris_ochre"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_brow_paint",
+          "purpose": "短眉只提示朝向，不横贯额头",
+          "joint": "Head",
+          "materials": [
+            "dark_hair"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_eye_paint",
+          "purpose": "眼白与虹膜是同平面色块，没有眼球或外框体积",
+          "joint": "Head",
+          "materials": [
+            "ink",
+            "sclera",
+            "iris_ochre"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_brow_paint",
+          "purpose": "短眉只提示朝向，不横贯额头",
+          "joint": "Head",
+          "materials": [
+            "dark_hair"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "mouth_paint",
+          "purpose": "单片嘴角，没有侧壁、口鼻盒或凸缘",
+          "joint": "Head",
+          "materials": [
+            "ear_inner"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_ear_profile",
+          "purpose": "真实耳形／羽形；正面仍是连续的人脸",
+          "joint": "Head",
+          "materials": [
+            "dark_hair",
+            "ear_inner"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_splayed_horn",
+          "purpose": "短开张角由发顶后端生出，不要兽吻或头盔状大角",
+          "joint": "Head",
+          "materials": [
+            "horn"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_ear_profile",
+          "purpose": "真实耳形／羽形；正面仍是连续的人脸",
+          "joint": "Head",
+          "materials": [
+            "dark_hair",
+            "ear_inner"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_splayed_horn",
+          "purpose": "短开张角由发顶后端生出，不要兽吻或头盔状大角",
+          "joint": "Head",
+          "materials": [
+            "horn"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "farm-field-lark-feather",
+      "label": "田雀·短羽鬓",
+      "kind": "character",
+      "style_line": "田野",
+      "purpose": "成年基础体，保留人类脸；轮廓特征与职业无关",
+      "file": "farm-field-lark-feather.glb",
+      "sha256": "91db6578f4970dd0b87ae5775001d169d0b75db5ea71713339ff8da79b6fa5a5",
+      "triangle_count": 590,
+      "primitive_count": 34,
+      "bounds_m": [
+        [
+          -0.362,
+          0,
+          -0.165
+        ],
+        [
+          0.362,
+          1.664433,
+          0.15724
+        ]
+      ],
+      "author_scale": {
+        "appearance_line": "lark",
+        "stature_to_hair_m": 1.67,
+        "reference_human_stature_m": 1.8,
+        "rig_status": "candidate_rigid_segments_no_animation_game_binding_pending"
+      },
+      "sockets": {
+        "left_hand": {
+          "position_m": [
+            0.26714000000000004,
+            0.763561111111111,
+            0.047
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "仅供实际 Rig 握点对照，非游戏绑定"
+        },
+        "right_hand": {
+          "position_m": [
+            -0.26714000000000004,
+            0.763561111111111,
+            0.047
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "仅供实际 Rig 握点对照，非游戏绑定"
+        }
+      },
+      "parts": [
+        {
+          "id": "waist_underlayer",
+          "purpose": "不挂腰包；基础层为装备覆盖保留干净边界",
+          "joint": "Hips",
+          "materials": [
+            "sage_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "tunic_core",
+          "purpose": "方体胸腹压小倒角；可整体换装",
+          "joint": "Spine",
+          "materials": [
+            "sage_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "shoulder_cloth",
+          "purpose": "肩部布衣盖住转轴，裁片可随换装移除",
+          "joint": "Chest",
+          "materials": [
+            "sage_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "collar_and_neck",
+          "purpose": "只做领边和短颈，不加挂饰；头颈分关节",
+          "joint": "Neck",
+          "materials": [
+            "skin_cool",
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_sleeve",
+          "purpose": "短袖止于肘；不与手套、职业物件焊死",
+          "joint": "LeftShoulder",
+          "materials": [
+            "sage_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_forearm",
+          "purpose": "肘下裸露，单独分段减小极端姿态拉伸",
+          "joint": "LeftElbow",
+          "materials": [
+            "skin_cool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_closed_hand",
+          "purpose": "整体块面握拳，没有单独的手指棍或被焊住的工具",
+          "joint": "LeftWrist",
+          "materials": [
+            "skin_cool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_trousers_upper",
+          "purpose": "裤管上段随髋；留足关节边界",
+          "joint": "LeftHip",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_trousers_lower",
+          "purpose": "膝下缩窄，跨步时鞋靴保持独立",
+          "joint": "LeftKnee",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_traveller_boot",
+          "purpose": "鞋底落地 Y=0，宽底不加无用金属尖",
+          "joint": "LeftFoot",
+          "materials": [
+            "smoked_pine",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_sleeve",
+          "purpose": "短袖止于肘；不与手套、职业物件焊死",
+          "joint": "RightShoulder",
+          "materials": [
+            "sage_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_forearm",
+          "purpose": "肘下裸露，单独分段减小极端姿态拉伸",
+          "joint": "RightElbow",
+          "materials": [
+            "skin_cool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_closed_hand",
+          "purpose": "整体块面握拳，没有单独的手指棍或被焊住的工具",
+          "joint": "RightWrist",
+          "materials": [
+            "skin_cool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_trousers_upper",
+          "purpose": "裤管上段随髋；留足关节边界",
+          "joint": "RightHip",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_trousers_lower",
+          "purpose": "膝下缩窄，跨步时鞋靴保持独立",
+          "joint": "RightKnee",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_traveller_boot",
+          "purpose": "鞋底落地 Y=0，宽底不加无用金属尖",
+          "joint": "RightFoot",
+          "materials": [
+            "smoked_pine",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "head_shell",
+          "purpose": "大头保留方块轮廓，脸部是真正平面，四角小倒角",
+          "joint": "Head",
+          "materials": [
+            "skin_cool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "hair_mass",
+          "purpose": "发型只在头顶、后脑和两侧改轮廓，正前脸不做横凸面",
+          "joint": "Head",
+          "materials": [
+            "ginger"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_eye_paint",
+          "purpose": "眼白与虹膜是同平面色块，没有眼球或外框体积",
+          "joint": "Head",
+          "materials": [
+            "ink",
+            "sclera",
+            "iris_ochre"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_brow_paint",
+          "purpose": "短眉只提示朝向，不横贯额头",
+          "joint": "Head",
+          "materials": [
+            "ginger"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_eye_paint",
+          "purpose": "眼白与虹膜是同平面色块，没有眼球或外框体积",
+          "joint": "Head",
+          "materials": [
+            "ink",
+            "sclera",
+            "iris_ochre"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_brow_paint",
+          "purpose": "短眉只提示朝向，不横贯额头",
+          "joint": "Head",
+          "materials": [
+            "ginger"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "mouth_paint",
+          "purpose": "单片嘴角，没有侧壁、口鼻盒或凸缘",
+          "joint": "Head",
+          "materials": [
+            "ear_inner"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_ear_profile",
+          "purpose": "真实耳形／羽形；正面仍是连续的人脸",
+          "joint": "Head",
+          "materials": [
+            "ginger",
+            "cream"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_ear_profile",
+          "purpose": "真实耳形／羽形；正面仍是连续的人脸",
+          "joint": "Head",
+          "materials": [
+            "ginger",
+            "cream"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "farm-waxed-harvest-apron",
+      "label": "蜡布收割围裙",
+      "kind": "garment",
+      "style_line": "田野",
+      "purpose": "按 1.80 m 标准身材标定，独立外层，动作实测待做",
+      "file": "farm-waxed-harvest-apron.glb",
+      "sha256": "7f14d0b584d1d2865702ba279ab0335e0e4d8a3a3a54e7048889dcd934a5415a",
+      "triangle_count": 132,
+      "primitive_count": 4,
+      "bounds_m": [
+        [
+          -0.22,
+          0.861,
+          -0.164594
+        ],
+        [
+          0.221,
+          1.418497,
+          0.168
+        ]
+      ],
+      "author_scale": {
+        "fit_reference": "river-human-bob",
+        "layer": "outer",
+        "runtime_registration": false
+      },
+      "sockets": {},
+      "parts": [
+        {
+          "id": "cloth_front",
+          "purpose": "前布片离开基础胸身，保留肩带钩挂",
+          "joint": "Spine",
+          "materials": [
+            "sun_waxed_canvas"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "shoulder_straps",
+          "purpose": "窄带过肩，颈口与袖窟为真实留空",
+          "joint": "Chest",
+          "materials": [
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "short_waist_layer",
+          "purpose": "腰带和短摆可独立随胯，不焊死在大腿",
+          "joint": "Hips",
+          "materials": [
+            "sun_waxed_canvas",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "farm-strap-field-mantle",
+      "label": "双肩田间外罩",
+      "kind": "garment",
+      "style_line": "田野",
+      "purpose": "按 1.80 m 标准身材标定，独立外层，动作实测待做",
+      "file": "farm-strap-field-mantle.glb",
+      "sha256": "320a5f18a588e4a5948e9999f99d1f96e2a8016dfe8f645bd11b439f4131409c",
+      "triangle_count": 160,
+      "primitive_count": 5,
+      "bounds_m": [
+        [
+          -0.22,
+          0.861,
+          -0.164594
+        ],
+        [
+          0.221,
+          1.418497,
+          0.168
+        ]
+      ],
+      "author_scale": {
+        "fit_reference": "river-human-bob",
+        "layer": "outer",
+        "runtime_registration": false
+      },
+      "sockets": {},
+      "parts": [
+        {
+          "id": "cloth_front",
+          "purpose": "前布片离开基础胸身，保留肩带钩挂",
+          "joint": "Spine",
+          "materials": [
+            "sun_waxed_canvas"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "shoulder_straps",
+          "purpose": "窄带过肩，颈口与袖窟为真实留空",
+          "joint": "Chest",
+          "materials": [
+            "hide",
+            "road_quilt"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "short_waist_layer",
+          "purpose": "腰带和短摆可独立随胯，不焊死在大腿",
+          "joint": "Hips",
+          "materials": [
+            "road_quilt",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "farm-threshing-barn-arrangement",
+      "label": "对门打谷作业布置",
+      "kind": "assembly",
+      "style_line": "田野",
+      "purpose": "料斗与车分别靠一侧，贯通双门的中间风道保留",
+      "file": "farm-threshing-barn-arrangement.glb",
+      "sha256": "a4953d83f40fb0a9e20f16dbbb7f5f3e54c91385c01bfd9b3eac659465a80120",
+      "triangle_count": 2580,
+      "bounds_m": [
+        [
+          -4.069,
+          0,
+          -3.5935
+        ],
+        [
+          4.069,
+          5.868,
+          3.5935
+        ]
+      ],
+      "instances": [
+        {
+          "asset": "farm-crossdraft-threshing-barn",
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "farm-field-tipcart",
+          "position_m": [
+            -2.5,
+            0.121,
+            0.9
+          ],
+          "yaw_deg": 12
+        },
+        {
+          "asset": "farm-three-sheaf-stook",
+          "position_m": [
+            -2.52,
+            0.715,
+            0.9
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "farm-slat-harvest-hopper",
+          "position_m": [
+            2.73,
+            0.121,
+            -1.52
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "farm-three-sheaf-stook",
+          "position_m": [
+            2.57,
+            0.121,
+            0.99
+          ],
+          "yaw_deg": 27
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified",
+      "author_scale": {
+        "door": {
+          "axis": "z",
+          "center_xz": [
+            -0.015,
+            3.12
+          ],
+          "floor_y_m": 0.121,
+          "width_m": 2.63,
+          "height_m": 2.959,
+          "depth_probe_m": 0.42,
+          "id": "south_work_door"
+        },
+        "additional_doors": [
+          {
+            "axis": "z",
+            "center_xz": [
+              -0.015,
+              -3.12
+            ],
+            "floor_y_m": 0.121,
+            "width_m": 2.63,
+            "height_m": 2.959,
+            "depth_probe_m": 0.42,
+            "id": "north_work_door"
+          }
+        ]
+      }
+    },
+    {
+      "id": "farm-byre-arrangement",
+      "label": "牛舍排料与赶栏布置",
+      "kind": "assembly",
+      "style_line": "田野",
+      "purpose": "槽、饮水石与侧栏独立，门口留作业净空",
+      "file": "farm-byre-arrangement.glb",
+      "sha256": "e672044f480c498931abb17a65c120f03daf22ff9fb3857702cd22c98b85fb1e",
+      "triangle_count": 1240,
+      "bounds_m": [
+        [
+          -2.824,
+          0,
+          -3.0535
+        ],
+        [
+          4.064,
+          4.119,
+          5.989
+        ]
+      ],
+      "instances": [
+        {
+          "asset": "farm-limestone-calf-byre",
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "farm-split-manger",
+          "position_m": [
+            -1.59,
+            0.166,
+            -1.056
+          ],
+          "yaw_deg": 90
+        },
+        {
+          "asset": "farm-stone-field-drinking-trough",
+          "position_m": [
+            2.15,
+            0,
+            3.32
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "farm-split-hurdle-panel",
+          "position_m": [
+            1.579,
+            0,
+            4.743
+          ],
+          "yaw_deg": 90
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified",
+      "author_scale": {
+        "door": {
+          "axis": "z",
+          "center_xz": [
+            0.1205,
+            2.58
+          ],
+          "floor_y_m": 0.166,
+          "width_m": 1.819,
+          "height_m": 2.302,
+          "depth_probe_m": 0.42
+        }
+      }
+    },
+    {
+      "id": "farm-harvest-edge-arrangement",
+      "label": "麦畦边收获组合",
+      "kind": "assembly",
+      "style_line": "田野",
+      "purpose": "三畦连续种植带，农具在外侧而不漂在麦梢上",
+      "file": "farm-harvest-edge-arrangement.glb",
+      "sha256": "4c9ca4ae04acc512a9c9fe90cc27fc8bd34f700b0b8422eb12c24dce2681aa28",
+      "triangle_count": 6792,
+      "bounds_m": [
+        [
+          -3.6,
+          -0.081,
+          -1.2
+        ],
+        [
+          3.6,
+          1.208804,
+          3.334778
+        ]
+      ],
+      "instances": [
+        {
+          "asset": "farm-tilled-furrow-tile",
+          "position_m": [
+            -2.4,
+            0,
+            0
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "farm-tilled-furrow-tile",
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "farm-tilled-furrow-tile",
+          "position_m": [
+            2.4,
+            0,
+            0
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "farm-shafted-share-plough",
+          "position_m": [
+            -0.45,
+            0,
+            2.37
+          ],
+          "yaw_deg": -24
+        },
+        {
+          "asset": "farm-three-sheaf-stook",
+          "position_m": [
+            1.45,
+            0,
+            1.85
+          ],
+          "yaw_deg": 10
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    }
+  ],
+  "pbr_sets": [
+    {
+      "material": "ash_wood",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/ash_wood/basecolor.png",
+          "sha256": "d54ace84a8c9b91d715d43b50451f47b5e34dfd5f3cc3eeb1970b1bf2a05cc8f"
+        },
+        "normal": {
+          "file": "Textures/ash_wood/normal.png",
+          "sha256": "480a8d3d364131c2f8f9db60a7abe909c4ca49eca2f08250ba37868e0484bf7a"
+        },
+        "orm": {
+          "file": "Textures/ash_wood/orm.png",
+          "sha256": "04764e1c08b3561a06fa3b3a28883ac9e29decbff283fc0025b3c5bb6e321681"
+        },
+        "height-source": {
+          "file": "Textures/ash_wood/height-source.png",
+          "sha256": "ffc48ed67f8609e9773ebb0cd438defa77677f77658b7a171ddd545f0e62d15e"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "black_iron",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/black_iron/basecolor.png",
+          "sha256": "52700a2104123e616853b0c37a781982adfd99ab6ac1e691e0790dd98516718a"
+        },
+        "normal": {
+          "file": "Textures/black_iron/normal.png",
+          "sha256": "0acd3cf7c13e36499b0c4188e1370d6bec565d6f8035090b3ba957f293f9f932"
+        },
+        "orm": {
+          "file": "Textures/black_iron/orm.png",
+          "sha256": "dd371963262b460bd2dbe4244dad1ac07d6425c8297026e16f35601e1cb9b0dd"
+        },
+        "height-source": {
+          "file": "Textures/black_iron/height-source.png",
+          "sha256": "29336e29a7c8e0afc8db533d0dffc014c71f081b0b4bede4939e327a92c05478"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "blue_slate",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/blue_slate/basecolor.png",
+          "sha256": "b156dda29c279ef19783fca874731ce68aeef6e43145e9f942dcef2d6e7894f1"
+        },
+        "normal": {
+          "file": "Textures/blue_slate/normal.png",
+          "sha256": "df7c515d971f8a70d257b6ce0416306ab3e27bf2e0d088238da5f45ad265320b"
+        },
+        "orm": {
+          "file": "Textures/blue_slate/orm.png",
+          "sha256": "d3f4063be32d245bdd5caf53ec6b37136cae2be5b1b05df27ea5f11c052fc7db"
+        },
+        "height-source": {
+          "file": "Textures/blue_slate/height-source.png",
+          "sha256": "deaca15f9b963a6c78aa88e87f4c3dd8152e20b6024a351a82a993e923569f7e"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "civic_ashlar",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/civic_ashlar/basecolor.png",
+          "sha256": "903d659b80f7e2bf1fefdff2cf2f96bdca28116b3ef7c391e0bb1de202d255ab"
+        },
+        "normal": {
+          "file": "Textures/civic_ashlar/normal.png",
+          "sha256": "64085e839c366c4a8dfb68aa5076719b9083aa248e0c76079aabf456351f4e11"
+        },
+        "orm": {
+          "file": "Textures/civic_ashlar/orm.png",
+          "sha256": "320f559c922697942c841f33aa6635a48d0cceca1d0f578f621e8a75a08bbacb"
+        },
+        "height-source": {
+          "file": "Textures/civic_ashlar/height-source.png",
+          "sha256": "5f34b5578ddac3e645174212a3870de9e05689ad6dfd95bca75c7059c4764037"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "dock_tarwood",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/dock_tarwood/basecolor.png",
+          "sha256": "0d8ff89c42f6e5fa3a960ef18fe85993b16785f412d04c6a5a3f5d3493b4d759"
+        },
+        "normal": {
+          "file": "Textures/dock_tarwood/normal.png",
+          "sha256": "480a8d3d364131c2f8f9db60a7abe909c4ca49eca2f08250ba37868e0484bf7a"
+        },
+        "orm": {
+          "file": "Textures/dock_tarwood/orm.png",
+          "sha256": "02c808ffc57184e8b345aa68d266e9f28eb48d6e3d3076b266a244e9b9b6de17"
+        },
+        "height-source": {
+          "file": "Textures/dock_tarwood/height-source.png",
+          "sha256": "ffc48ed67f8609e9773ebb0cd438defa77677f77658b7a171ddd545f0e62d15e"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "field_chaff",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/field_chaff/basecolor.png",
+          "sha256": "5eac496bb2d9063e11278dafbb9785392cab1a61368da3359e647fc24fa58e4a"
+        },
+        "normal": {
+          "file": "Textures/field_chaff/normal.png",
+          "sha256": "54b2ee367a1e38a2124cd856fbe82400e77c8b63daecd67876f04a06dee9eaf4"
+        },
+        "orm": {
+          "file": "Textures/field_chaff/orm.png",
+          "sha256": "f059c86830821d8f8c522b3338f6f6a53037814755189152b3b2355ab165266e"
+        },
+        "height-source": {
+          "file": "Textures/field_chaff/height-source.png",
+          "sha256": "801fff523888ddb7ee5b80b3e1743d6039de63e12a62ead3b77b1882238713cb"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "field_dark_earth",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/field_dark_earth/basecolor.png",
+          "sha256": "01aa4776a3a1cacd44294bedfd4806d72ab531229b8b9481d27928c79b176ade"
+        },
+        "normal": {
+          "file": "Textures/field_dark_earth/normal.png",
+          "sha256": "4aa56fe76c69c17ef8ee338fd4039072212a3aa62d884060ca29a5710642ec4f"
+        },
+        "orm": {
+          "file": "Textures/field_dark_earth/orm.png",
+          "sha256": "fab5ab62a8db82b4a14bd4097e541c82f859fad03217e657a4d0c076a4e586fd"
+        },
+        "height-source": {
+          "file": "Textures/field_dark_earth/height-source.png",
+          "sha256": "fd6904555358a230690e7cdc4086c53e807d732b3b24b45693cd7b8f5c4e8b9f"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "field_rough_lime",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/field_rough_lime/basecolor.png",
+          "sha256": "3f19c094e63e036294b835565d63ab60c7a58aee2df591e5b3d28b4cf2cf4c1c"
+        },
+        "normal": {
+          "file": "Textures/field_rough_lime/normal.png",
+          "sha256": "8d932c1c74e80f3c9d54c69ef93804366c6c0d053a349ebbc05ff0e43fadacd0"
+        },
+        "orm": {
+          "file": "Textures/field_rough_lime/orm.png",
+          "sha256": "52239f465063801363dd604bebebc4eb49ec2b7fcb18b530fbf9eacdd211fcae"
+        },
+        "height-source": {
+          "file": "Textures/field_rough_lime/height-source.png",
+          "sha256": "d9e0cb1d2bb40ff1d7214cfdd8c0b47b6118471396546794cb1f19c927899fd0"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "field_wheat",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/field_wheat/basecolor.png",
+          "sha256": "0220457de8ba16a62c2b94d23bd00c6da0310ff3cae76209c633785d6694a72f"
+        },
+        "normal": {
+          "file": "Textures/field_wheat/normal.png",
+          "sha256": "54b2ee367a1e38a2124cd856fbe82400e77c8b63daecd67876f04a06dee9eaf4"
+        },
+        "orm": {
+          "file": "Textures/field_wheat/orm.png",
+          "sha256": "8c10b715ef5016b9b417ae61a1e7a22a34b80f25afe04afbb0fb3812c4b52da1"
+        },
+        "height-source": {
+          "file": "Textures/field_wheat/height-source.png",
+          "sha256": "801fff523888ddb7ee5b80b3e1743d6039de63e12a62ead3b77b1882238713cb"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "forged_steel",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/forged_steel/basecolor.png",
+          "sha256": "45fe100acf49d47994d6ad3b421f5be398a10a46462d91927e118fed3919a976"
+        },
+        "normal": {
+          "file": "Textures/forged_steel/normal.png",
+          "sha256": "0acd3cf7c13e36499b0c4188e1370d6bec565d6f8035090b3ba957f293f9f932"
+        },
+        "orm": {
+          "file": "Textures/forged_steel/orm.png",
+          "sha256": "4e3dbffd54155a580c608be27927808bb190a8048ee91429d0ee928b56b2798c"
+        },
+        "height-source": {
+          "file": "Textures/forged_steel/height-source.png",
+          "sha256": "29336e29a7c8e0afc8db533d0dffc014c71f081b0b4bede4939e327a92c05478"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "harbor_rope",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/harbor_rope/basecolor.png",
+          "sha256": "f53cf7045bb11fe8f7a909d7b9d1dcc2eae589492ef31537565b8708cc8329d6"
+        },
+        "normal": {
+          "file": "Textures/harbor_rope/normal.png",
+          "sha256": "5e63d6b07a57fcccbd39b30d35fbc7ea00e5b947e30e8dfe5d18928ae0b625dd"
+        },
+        "orm": {
+          "file": "Textures/harbor_rope/orm.png",
+          "sha256": "45170a3b229440beb9763f43009d4cc442d06956998a13dc64f618cbdb68db4b"
+        },
+        "height-source": {
+          "file": "Textures/harbor_rope/height-source.png",
+          "sha256": "0bee76fc879104c2cc093469776a61cb14494c2c459cdb7ed3709eb08cd7e840"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "hide",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/hide/basecolor.png",
+          "sha256": "9deda71803a4e32946076275c30a8cb5410aaa210dd55243570441d02d85266a"
+        },
+        "normal": {
+          "file": "Textures/hide/normal.png",
+          "sha256": "b6beb548b9bd2f67c84f281bb95145435aa312b1c38f70cdf8c3dbb9970d095d"
+        },
+        "orm": {
+          "file": "Textures/hide/orm.png",
+          "sha256": "1774b56ada5f40c736dde5921f2fa1b41f665f16d40723c7385b0e40284774a8"
+        },
+        "height-source": {
+          "file": "Textures/hide/height-source.png",
+          "sha256": "255cee408f7cdc43009bf36a360b59ff8276ae31c1c507a313136bcaac821938"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "linen",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/linen/basecolor.png",
+          "sha256": "ce8660fc2744e6c5278385e4c9e84fad4a3b5fc236ef2e7c286edfd3a9cf0546"
+        },
+        "normal": {
+          "file": "Textures/linen/normal.png",
+          "sha256": "a47115f300abcbafa121115b86504ecd292d2d2397a26adf25bf58bbfd542787"
+        },
+        "orm": {
+          "file": "Textures/linen/orm.png",
+          "sha256": "da3d0ad782f5a878852c8601737af9027453661278c7713726f305d0de04b6f4"
+        },
+        "height-source": {
+          "file": "Textures/linen/height-source.png",
+          "sha256": "8ff0f6312aba8114d53e1e30ab8f5179a8f87738e8f13bc0768fbe6cba544162"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "midnight_wool",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/midnight_wool/basecolor.png",
+          "sha256": "8dee6d07b322f1e1920761e3bb8a501dbab84b20904fceee52691e81207e2da0"
+        },
+        "normal": {
+          "file": "Textures/midnight_wool/normal.png",
+          "sha256": "8b48522ca0cabc710be8dc8b82af084575e20c41d0d718fb589508c8eb866f29"
+        },
+        "orm": {
+          "file": "Textures/midnight_wool/orm.png",
+          "sha256": "db7c259c4ea3a4979ecc7c6f5a2d03f5cd50ef3228904fe6daed3cd4fc591c21"
+        },
+        "height-source": {
+          "file": "Textures/midnight_wool/height-source.png",
+          "sha256": "24520d5352c55e076ebadffb9da690b069a3905daf431757c61f5285bff9f3bf"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "oak",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/oak/basecolor.png",
+          "sha256": "7f95bba6049c05523b2f86adac6e59162c6019a684905a550d95d116011a688c"
+        },
+        "normal": {
+          "file": "Textures/oak/normal.png",
+          "sha256": "480a8d3d364131c2f8f9db60a7abe909c4ca49eca2f08250ba37868e0484bf7a"
+        },
+        "orm": {
+          "file": "Textures/oak/orm.png",
+          "sha256": "3ea0ad76f508521140cc352bb8cbe142300c423241709deeb358f6822abc9e15"
+        },
+        "height-source": {
+          "file": "Textures/oak/height-source.png",
+          "sha256": "ffc48ed67f8609e9773ebb0cd438defa77677f77658b7a171ddd545f0e62d15e"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "riverstone",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/riverstone/basecolor.png",
+          "sha256": "e633781a4016d871ec8d7fe3490c46dbbe01d6266ba4391f390d7b0ba5061e11"
+        },
+        "normal": {
+          "file": "Textures/riverstone/normal.png",
+          "sha256": "64085e839c366c4a8dfb68aa5076719b9083aa248e0c76079aabf456351f4e11"
+        },
+        "orm": {
+          "file": "Textures/riverstone/orm.png",
+          "sha256": "9e0ad2d0cf53136844184f95ef1a790c01fee24620fe84a42a607fed8e07ef44"
+        },
+        "height-source": {
+          "file": "Textures/riverstone/height-source.png",
+          "sha256": "5f34b5578ddac3e645174212a3870de9e05689ad6dfd95bca75c7059c4764037"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "road_quilt",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/road_quilt/basecolor.png",
+          "sha256": "8eb6aa013548bb42b320e70f8302116085e79318d3ae3b62e999f14e0b1c2e6b"
+        },
+        "normal": {
+          "file": "Textures/road_quilt/normal.png",
+          "sha256": "2f2573e6675c3cbb809fb00f28cd5ad78ad8460b748393ae327a726908df06b5"
+        },
+        "orm": {
+          "file": "Textures/road_quilt/orm.png",
+          "sha256": "a624cd1f482bbcf501654f40fceb8de105d8d8bc0d1aba150d8e27ca1b0b58ea"
+        },
+        "height-source": {
+          "file": "Textures/road_quilt/height-source.png",
+          "sha256": "518e6bd052f75ee867a238e01ac790d0b1081b681253b61829394b1dd96dbf48"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "sage_cloth",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/sage_cloth/basecolor.png",
+          "sha256": "40ba229cc485ead2e75a473284d1b8f829869c985e47308fdc39d70366131685"
+        },
+        "normal": {
+          "file": "Textures/sage_cloth/normal.png",
+          "sha256": "52969b3839abac31193884cd0ed7ab6a670ef46f1880c193767f19680ed2b406"
+        },
+        "orm": {
+          "file": "Textures/sage_cloth/orm.png",
+          "sha256": "fc16c329b6c3a44031f42f07d66dd828100472fd64f1c79a381ed4dacc7a7464"
+        },
+        "height-source": {
+          "file": "Textures/sage_cloth/height-source.png",
+          "sha256": "f1b1eb8b82a0fd5feb5a42f74506ab6f3f8f4fe86df21dc8a53ccd7fc016e9fc"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "smoked_pine",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/smoked_pine/basecolor.png",
+          "sha256": "9fc55d5cd3a21a372552622c0d99cdce97bd1bec4bb3e792e81f23cf08ac7375"
+        },
+        "normal": {
+          "file": "Textures/smoked_pine/normal.png",
+          "sha256": "480a8d3d364131c2f8f9db60a7abe909c4ca49eca2f08250ba37868e0484bf7a"
+        },
+        "orm": {
+          "file": "Textures/smoked_pine/orm.png",
+          "sha256": "02c808ffc57184e8b345aa68d266e9f28eb48d6e3d3076b266a244e9b9b6de17"
+        },
+        "height-source": {
+          "file": "Textures/smoked_pine/height-source.png",
+          "sha256": "ffc48ed67f8609e9773ebb0cd438defa77677f77658b7a171ddd545f0e62d15e"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "sun_waxed_canvas",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/sun_waxed_canvas/basecolor.png",
+          "sha256": "2887984f44a7dc12944351dabb484f4d738d32222e2bbe5252a396129de2eac8"
+        },
+        "normal": {
+          "file": "Textures/sun_waxed_canvas/normal.png",
+          "sha256": "092106267b10f624961b5cece5180d1e4052d62537a19685beb6ef987c8c0796"
+        },
+        "orm": {
+          "file": "Textures/sun_waxed_canvas/orm.png",
+          "sha256": "a1d6e2de2fda724a0a2e46e85512cb2cd6e5c66c09115e67274c0923ac19557b"
+        },
+        "height-source": {
+          "file": "Textures/sun_waxed_canvas/height-source.png",
+          "sha256": "21f0c47c605d223ffcc50e013e8559474a4207783dae0a8f58640cd4d551cbe1"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "tempered_iron",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/tempered_iron/basecolor.png",
+          "sha256": "eaa046d978a4f9d61a48107c6162dfa90f9580683cadec05c638f27c6c8dca99"
+        },
+        "normal": {
+          "file": "Textures/tempered_iron/normal.png",
+          "sha256": "0acd3cf7c13e36499b0c4188e1370d6bec565d6f8035090b3ba957f293f9f932"
+        },
+        "orm": {
+          "file": "Textures/tempered_iron/orm.png",
+          "sha256": "8d9ee995d7a0095b1bb764a5f77c83ecb18176c6b99f4f2882d07385d9f647d7"
+        },
+        "height-source": {
+          "file": "Textures/tempered_iron/height-source.png",
+          "sha256": "29336e29a7c8e0afc8db533d0dffc014c71f081b0b4bede4939e327a92c05478"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "isekai-frostmere-study-v1",
+  "name": "霜湖渔村",
+  "startRoomId": "r-windgate",
+  "goalRoomId": "r-market",
+  "groundLevel": {
+    "id": "l-ground",
+    "name": "草案相对地面",
+    "elevation": 0.3
+  },
+  "terrain": {
+    "name": "潮钟栈桥",
+    "prompt": "钟与卸鱼台标方向。市场向水，避风空间向岸；渔获补给和灵盐加工两类行为能由建筑读出。"
+  },
+  "zones": [
+    {
+      "id": "r-windgate",
+      "name": "避风门庭",
+      "purpose": "听见钟后看见栈桥，面向内岸可以直接返程。",
+      "environment": "outdoor",
+      "sizes": [
+        [
+          12,
+          10
+        ]
+      ]
+    },
+    {
+      "id": "r-landing",
+      "name": "潮钟卸鱼台",
+      "purpose": "渔获卸船后可进鱼棚或向岸查看护符工序。",
+      "environment": "outdoor",
+      "sizes": [
+        [
+          16,
+          10
+        ]
+      ]
+    },
+    {
+      "id": "r-market",
+      "name": "避风鱼棚",
+      "purpose": "湿货棚有正面顾客道，不经过加工台。",
+      "environment": "indoor",
+      "sizes": [
+        [
+          12,
+          8
+        ]
+      ]
+    },
+    {
+      "id": "r-lodge",
+      "name": "灵盐护符所",
+      "purpose": "查看灵盐与御霜护符的关系，保留卸货通道。",
+      "environment": "indoor",
+      "sizes": [
+        [
+          9,
+          9
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "d-windgate-landing",
+      "from": "r-windgate",
+      "to": "r-landing",
+      "sides": [
+        "north"
+      ],
+      "width": 3.5
+    },
+    {
+      "id": "d-landing-market",
+      "from": "r-landing",
+      "to": "r-market",
+      "sides": [
+        "west"
+      ],
+      "width": 3
+    },
+    {
+      "id": "d-landing-lodge",
+      "from": "r-landing",
+      "to": "r-lodge",
+      "sides": [
+        "east"
+      ],
+      "width": 2.2
+    }
+  ],
+  "portals": [
+    {
+      "id": "outer-approach",
+      "roadId": "arrival-road",
+      "room": "r-windgate",
+      "side": "south",
+      "role": "primary",
+      "width": 3.6,
+      "roadWidth": 3
+    }
+  ],
+  "variants": [
+    {
+      "id": "tide-landing",
+      "name": "霜湖渔村 · 潮台"
+    }
+  ],
+  "projectBrief": {
+    "registeredNode": "FrostmereFishingVillage",
+    "playerIntent": "市场向水，避风空间向岸；渔获补给和灵盐加工两类行为能由建筑读出。",
+    "keep": "保留风门、木栈道、鱼市与潮钟；温泉、极光祠与守望站在地区网络是独立世界节点。",
+    "sourceReferences": [
+      "main-boardwalk",
+      "fish-market",
+      "tidebell",
+      "frostmere_frostward_lodge",
+      "frostmere_spirit_salt"
+    ],
+    "question": "从棚门回看，桅杆、钟和两侧码头会不会妨碍认出唯一返程？",
+    "rejected": "否决再造一座雪落镇或把护符加工强制为购买鲜鱼的前置。",
+    "geometryAuthority": "independent_relative_layout_only; not production coordinates, aliases, facilities or portals",
+    "scope": "bounded functional districts; not the full existing settlement"
+  }
+}

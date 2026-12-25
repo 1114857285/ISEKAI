@@ -1,0 +1,339 @@
+{
+  "schema": "isekai.market_textile_srgb_candidate.v1",
+  "status": "offline_candidate_not_mounted",
+  "original": {
+    "glbSha256": "ddc313430be87d150c7c7d055d52eaa4405b0071f1abac0af571398067171599",
+    "atlasSha256": "a555d38ebd72e888bcd4c4d05e54baa481deceae75e8e8b004c9e15648d60945",
+    "bytes": 198696
+  },
+  "candidate": {
+    "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/OpenFront/TextileSrgbR1/greenfall-market-stall.glb",
+    "glbSha256": "d9d267171f59890573a907603af4a4d7fd539b7977a61ab5020bb842004f4485",
+    "atlasSha256": "f200b15804d57839e56a921a58e3a2c59dd24e6a3b678af3f4d39bcd17f2a446",
+    "bytes": 198696
+  },
+  "sourcePins": {
+    "Res/IsekaiSandbox/GreenfallDoubleBridge/OpenFront/greenfall-market-stall.glb": "ddc313430be87d150c7c7d055d52eaa4405b0071f1abac0af571398067171599",
+    "Res/IsekaiSandbox/GreenfallDoubleBridge/OpenFront/market-stall-palette.png": "a555d38ebd72e888bcd4c4d05e54baa481deceae75e8e8b004c9e15648d60945",
+    "Res/IsekaiSandbox/GreenfallDoubleBridge/OpenFront/market-stall-check.json": "2aa86b1e12ddb6e3108514f2d455e2c170a7d6c2687571234884637d34c6f35c",
+    "Res/IsekaiSandbox/GreenfallDoubleBridge/whole-town-north-valley-r1.binding.json": "ed276223563c8c2c1f56e9a46abdb2144dd5961521dacc2a990f5f66e06a92fe"
+  },
+  "materialRule": "IEC 61966-2-1 sRGB encoding of stored linear RGB8 in existing cloth and hem tiles only",
+  "atlas": {
+    "width": 256,
+    "height": 128,
+    "tiles": [
+      {
+        "tile": 0,
+        "changedPixels": 0,
+        "originalMin": [
+          62,
+          33,
+          16
+        ],
+        "originalMax": [
+          69,
+          37,
+          18
+        ],
+        "candidateMin": [
+          62,
+          33,
+          16
+        ],
+        "candidateMax": [
+          69,
+          37,
+          18
+        ]
+      },
+      {
+        "tile": 1,
+        "changedPixels": 0,
+        "originalMin": [
+          96,
+          53,
+          22
+        ],
+        "originalMax": [
+          107,
+          59,
+          24
+        ],
+        "candidateMin": [
+          96,
+          53,
+          22
+        ],
+        "candidateMax": [
+          107,
+          59,
+          24
+        ]
+      },
+      {
+        "tile": 2,
+        "changedPixels": 4096,
+        "originalMin": [
+          48,
+          70,
+          43
+        ],
+        "originalMax": [
+          58,
+          85,
+          52
+        ],
+        "candidateMin": [
+          120,
+          143,
+          114
+        ],
+        "candidateMax": [
+          131,
+          156,
+          125
+        ]
+      },
+      {
+        "tile": 3,
+        "changedPixels": 4096,
+        "originalMin": [
+          25,
+          40,
+          24
+        ],
+        "originalMax": [
+          30,
+          48,
+          29
+        ],
+        "candidateMin": [
+          88,
+          110,
+          86
+        ],
+        "candidateMax": [
+          96,
+          120,
+          95
+        ]
+      },
+      {
+        "tile": 4,
+        "changedPixels": 0,
+        "originalMin": [
+          133,
+          101,
+          45
+        ],
+        "originalMax": [
+          148,
+          112,
+          51
+        ],
+        "candidateMin": [
+          133,
+          101,
+          45
+        ],
+        "candidateMax": [
+          148,
+          112,
+          51
+        ]
+      },
+      {
+        "tile": 5,
+        "changedPixels": 0,
+        "originalMin": [
+          48,
+          11,
+          7
+        ],
+        "originalMax": [
+          53,
+          12,
+          8
+        ],
+        "candidateMin": [
+          48,
+          11,
+          7
+        ],
+        "candidateMax": [
+          53,
+          12,
+          8
+        ]
+      },
+      {
+        "tile": 6,
+        "changedPixels": 0,
+        "originalMin": [
+          21,
+          38,
+          15
+        ],
+        "originalMax": [
+          23,
+          42,
+          16
+        ],
+        "candidateMin": [
+          21,
+          38,
+          15
+        ],
+        "candidateMax": [
+          23,
+          42,
+          16
+        ]
+      },
+      {
+        "tile": 7,
+        "changedPixels": 0,
+        "originalMin": [
+          97,
+          46,
+          19
+        ],
+        "originalMax": [
+          108,
+          51,
+          22
+        ],
+        "candidateMin": [
+          97,
+          46,
+          19
+        ],
+        "candidateMax": [
+          108,
+          51,
+          22
+        ]
+      }
+    ],
+    "changedPixels": 8192,
+    "unchangedPixels": 24576,
+    "embeddedPngMetadataIdentical": true
+  },
+  "geometry": {
+    "triangles": 2712,
+    "aabb": {
+      "min": [
+        -1.6399999856948853,
+        0,
+        -0.8579999804496765
+      ],
+      "max": [
+        1.6399999856948853,
+        2.623269557952881,
+        0.5364999771118164
+      ]
+    },
+    "rawBufferViewsByteIdentical": [
+      {
+        "id": 0,
+        "offset": 0,
+        "bytes": 48768,
+        "sha256": "980cb4ec38b8c87c1300453bd9f78f4d897559c25015e204a137cf6c0c862740"
+      },
+      {
+        "id": 1,
+        "offset": 48768,
+        "bytes": 48768,
+        "sha256": "2815c614f0c158534b8892c48976c686ce39ffdb2d58d844533449198bce2b02"
+      },
+      {
+        "id": 2,
+        "offset": 97536,
+        "bytes": 32512,
+        "sha256": "0fb04710407d75e81baf8ea2d3fbcdbc7c5a69449865417d5d2b39711553f30b"
+      },
+      {
+        "id": 3,
+        "offset": 130048,
+        "bytes": 13896,
+        "sha256": "e1fb39e5d9f4a3b9a2824418155d3d90ebd6406b02d3b5dba89d325756e529e2"
+      },
+      {
+        "id": 5,
+        "offset": 170844,
+        "bytes": 8640,
+        "sha256": "0238c97bb70edc7cd8e739da38c3d75087284e391406a98f9422957ec8caedb3"
+      },
+      {
+        "id": 6,
+        "offset": 179484,
+        "bytes": 8640,
+        "sha256": "acfb42d6a3f145da041f0ce866724771e1f302ca1de513e31550c7a2f221958d"
+      },
+      {
+        "id": 7,
+        "offset": 188124,
+        "bytes": 5760,
+        "sha256": "300548f0c9da4ebda03235c0099698420d428e97e18ef03d74ed9c406151d1a0"
+      },
+      {
+        "id": 8,
+        "offset": 193884,
+        "bytes": 2376,
+        "sha256": "9f1a581c10fdfb5f3f4a688380eea539c81bf6e42744def8c3d2e795299dcb67"
+      }
+    ],
+    "materialDefinitionsUnchanged": true,
+    "nodeOrientationUnchanged": true
+  },
+  "binding": {
+    "currentInstance": {
+      "id": "MarketWeigh",
+      "asset": 19,
+      "at": [
+        490,
+        1.375578888888889,
+        -23
+      ],
+      "yaw": 0,
+      "repairBit": 0
+    },
+    "untouchedMarketHulls": [
+      {
+        "id": "MarketWeighBench",
+        "at": [
+          489.5,
+          1.8805788888888888,
+          -23
+        ],
+        "size": [
+          1.9,
+          0.96,
+          1.28
+        ],
+        "yaw": 0,
+        "ground": false
+      },
+      {
+        "id": "MarketGoodsFootprint",
+        "at": [
+          491.5329999804497,
+          1.6766661378680208,
+          -22.4664788120985
+        ],
+        "size": [
+          1.8040000200271606,
+          0.5669999718666077,
+          0.5649576485157013
+        ],
+        "yaw": 0,
+        "ground": false
+      }
+    ],
+    "projectBindingModified": false
+  },
+  "lightingModified": false,
+  "serviceModified": false,
+  "runtimeVerified": false
+}

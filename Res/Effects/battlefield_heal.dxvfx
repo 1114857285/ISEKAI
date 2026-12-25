@@ -1,0 +1,150 @@
+system battlefield_field_medic_heal
+duration 0.92
+
+# A broken constellation is the readable core. Several compact glyph fragments
+# overlap without becoming one cheap full-radius disc or ring.
+emitter readable_base_medical_heal_fragmented_core
+renderer TextureAtlas
+blend Alpha
+texture Res/Effects/slash/texture/T_Galaxy_00.PNG
+noiseTexture Res/Effects/slash/texture/T_microNoiseTiled_06.PNG
+atlas 1 1 0
+burst 4
+duration 0.12
+lifetime 0.32 0.62
+velocity 0.18 0.92
+velocityCone 28
+gravity -0.12
+drag 1.62
+size 0.018 0.008
+aspect 1.16
+angularVelocity 0.74
+emissive 7.2
+bloom 1.92
+curlNoise 1.18 3.0
+vortex 3.8 1.10
+orbit 2.8
+offset 0.0 0.34 0.0
+jitter 0.30 0.12 0.30
+colorOverLife 0.0 0.92 1.0 0.96 0.96 0.20 0.36 1.0 0.64 0.92 0.64 0.82 0.24 0.92 0.50 1.0 0.06 0.18 0.14 0.0
+sizeOverLife 0.0 0.016 0.20 0.060 0.62 0.042 1.0 0.006
+emissiveOverLife 0.0 9.6 0.20 7.4 0.68 3.8 1.0 0.0
+end
+
+# These three emitter names are recognized by the runtime and scattered across
+# the actual 14/18 metre gameplay healing field in one GPU spawn batch each.
+emitter medical_heal_field_sparks
+renderer Spark
+blend Additive
+burst 18
+duration 0.18
+lifetime 0.30 0.76
+velocity 0.48 2.8
+velocityCone 34
+gravity -0.34
+drag 1.36
+size 0.006 0.0
+aspect 7.4
+emissive 5.8
+bloom 1.56
+curlNoise 1.02 4.6
+vortex 2.8 1.22
+jitter 0.10 0.10 0.10
+colorOverLife 0.0 0.88 1.0 0.92 0.94 0.28 0.26 1.0 0.58 0.86 0.70 0.72 0.18 0.82 0.44 1.0 0.05 0.14 0.10 0.0
+sizeOverLife 0.0 0.005 0.24 0.010 1.0 0.0
+emissiveOverLife 0.0 7.4 0.22 5.4 1.0 0.0
+end
+
+emitter medical_heal_field_sigils
+renderer TextureAtlas
+blend Additive
+texture Res/Effects/vfx_atlas_kenney_4x4.png
+atlas 4 4 11
+burst 12
+duration 0.20
+lifetime 0.38 0.88
+velocity 0.30 1.86
+velocityCone 30
+gravity -0.22
+drag 1.22
+size 0.006 0.0
+aspect 0.88
+angularVelocity 1.18
+emissive 6.4
+bloom 1.70
+curlNoise 1.34 3.6
+vortex 3.2 1.34
+orbit 2.6
+jitter 0.08 0.12 0.08
+colorOverLife 0.0 0.96 1.0 0.82 0.98 0.30 0.40 1.0 0.68 0.90 0.72 0.78 0.24 0.84 0.48 1.0 0.05 0.12 0.08 0.0
+sizeOverLife 0.0 0.004 0.24 0.012 0.68 0.008 1.0 0.0
+emissiveOverLife 0.0 8.2 0.22 6.0 1.0 0.0
+end
+
+emitter medical_heal_field_motes
+renderer Spark
+blend Additive
+burst 16
+duration 0.26
+lifetime 0.52 1.02
+velocity 0.18 1.35
+velocityCone 24
+gravity -0.18
+drag 1.04
+size 0.005 0.0
+aspect 3.2
+emissive 4.4
+bloom 1.28
+curlNoise 1.58 2.8
+vortex -2.2 1.52
+orbit 2.9
+jitter 0.12 0.18 0.12
+colorOverLife 0.0 0.72 1.0 0.84 0.84 0.42 0.22 0.92 0.54 0.72 0.78 0.62 0.12 0.62 0.34 1.0 0.04 0.10 0.06 0.0
+sizeOverLife 0.0 0.004 0.34 0.008 1.0 0.0
+end
+
+# Thin curved life threads add a second motion language without a wide plane.
+emitter medical_heal_life_threads
+renderer Ribbon
+blend Additive
+burst 2
+duration 0.18
+lifetime 0.34 0.62
+velocity 0.32 1.38
+velocityCone 24
+gravity -0.16
+drag 1.82
+size 0.0026 0.0
+emissive 6.0
+bloom 1.56
+ribbonSegments 7
+ribbonLength 1.36
+ribbonTaper 0.99
+ribbonArc 0.54
+ribbonNoise 0.44
+ribbonUvScale 2.8
+jitter 0.18 0.10 0.18
+colorOverLife 0.0 0.90 1.0 0.92 0.92 0.28 0.36 1.0 0.66 0.78 0.70 0.84 0.20 0.80 0.44 1.0 0.04 0.12 0.08 0.0
+sizeOverLife 0.0 0.0022 0.24 0.0048 1.0 0.0
+end
+
+emitter medical_heal_staff_glints
+renderer Spark
+blend Additive
+burst 12
+duration 0.15
+lifetime 0.18 0.48
+velocity 1.2 4.8
+velocityCone 48
+gravity -0.52
+drag 2.2
+size 0.007 0.0
+aspect 9.0
+emissive 7.0
+bloom 1.82
+curlNoise 0.54 5.2
+jitter 0.24 0.18 0.24
+colorOverLife 0.0 1.0 1.0 0.92 1.0 0.20 0.44 1.0 0.66 0.88 0.70 0.72 0.16 0.82 0.42 1.0 0.05 0.14 0.08 0.0
+sizeOverLife 0.0 0.006 0.18 0.012 1.0 0.0
+emissiveOverLife 0.0 9.0 0.18 6.4 1.0 0.0
+end

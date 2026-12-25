@@ -1,0 +1,6644 @@
+{
+  "schema": "isekai.culture_asset_catalog.v1",
+  "status": "asset_candidate_offline",
+  "coordinate_frame": {
+    "unit": "metre",
+    "up": "+Y",
+    "character_front": "+Z",
+    "human_reference_m": 1.8
+  },
+  "scope": "standalone_assets_no_faction_or_map_binding",
+  "counts": {
+    "equipment": 8,
+    "prop": 9,
+    "town_module": 10,
+    "character": 9,
+    "garment": 5,
+    "assembly": 4
+  },
+  "triangle_budget": {
+    "equipment": 2100,
+    "prop": 2300,
+    "town_module": 5700,
+    "character": 3700,
+    "garment": 2000,
+    "assembly": 9000
+  },
+  "assets": [
+    {
+      "id": "ford-guard-sword",
+      "label": "渡口卫兵剑",
+      "kind": "equipment",
+      "style_line": "河谷",
+      "purpose": "装备用；原点是主手握持中心，+Y 指向剑尖",
+      "file": "ford-guard-sword.glb",
+      "sha256": "4b8c37a420da762a6a08388d1447dc4ecf0c516d46ea40b0e1bcfc5872a8cdc6",
+      "triangle_count": 286,
+      "primitive_count": 5,
+      "bounds_m": [
+        [
+          -0.10904,
+          -0.168,
+          -0.02968
+        ],
+        [
+          0.10904,
+          0.86,
+          0.02968
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "main_grip": {
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "主手视觉握点"
+        },
+        "blade_tip": {
+          "position_m": [
+            0,
+            0.86,
+            0
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "剑尖供表现或后续绑定；不改变判定"
+        }
+      },
+      "parts": [
+        {
+          "id": "blade",
+          "purpose": "四面刃与收尖在近景给出明确高光，不靠发光特效",
+          "joint": null,
+          "materials": [
+            "forged_steel"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "crossguard",
+          "purpose": "护手拦住手向刃滑动；双手款用下弯翼区分剪影",
+          "joint": null,
+          "materials": [
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "grip",
+          "purpose": "内弯缠皮握柄，不以附着道具伪装手部接触",
+          "joint": null,
+          "materials": [
+            "hide",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "pommel",
+          "purpose": "尾帽说明装备方向，并给双手剑留出明确副手末端",
+          "joint": null,
+          "materials": [
+            "black_iron"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "ash-watch-greatsword",
+      "label": "灰卫双手剑",
+      "kind": "equipment",
+      "style_line": "灰炉",
+      "purpose": "装备用；原点是主手握持中心，+Y 指向剑尖",
+      "file": "ash-watch-greatsword.glb",
+      "sha256": "2c7ff4d38d460294e8cb4436bdc370b35599079e235f92f20f13881b84a91143",
+      "triangle_count": 310,
+      "primitive_count": 5,
+      "bounds_m": [
+        [
+          -0.246582,
+          -0.307,
+          -0.033
+        ],
+        [
+          0.246582,
+          1.26,
+          0.033
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "main_grip": {
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "主手视觉握点"
+        },
+        "off_grip": {
+          "position_m": [
+            0,
+            -0.153,
+            0
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "副手视觉握点"
+        },
+        "blade_tip": {
+          "position_m": [
+            0,
+            1.26,
+            0
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "剑尖供表现或后续绑定；不改变判定"
+        }
+      },
+      "parts": [
+        {
+          "id": "blade",
+          "purpose": "四面刃与收尖在近景给出明确高光，不靠发光特效",
+          "joint": null,
+          "materials": [
+            "forged_steel"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "crossguard",
+          "purpose": "护手拦住手向刃滑动；双手款用下弯翼区分剪影",
+          "joint": null,
+          "materials": [
+            "black_iron"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "grip",
+          "purpose": "内弯缠皮握柄，不以附着道具伪装手部接触",
+          "joint": null,
+          "materials": [
+            "hide",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "pommel",
+          "purpose": "尾帽说明装备方向，并给双手剑留出明确副手末端",
+          "joint": null,
+          "materials": [
+            "black_iron"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "wayfarer-knife",
+      "label": "行路短刀",
+      "kind": "equipment",
+      "style_line": "河谷",
+      "purpose": "装备用；原点是主手握持中心，+Y 指向剑尖",
+      "file": "wayfarer-knife.glb",
+      "sha256": "36381af1ec8692dc130eddae3ca4ac36bf84ffcc01acaf2f6f5f9e3ad9832e25",
+      "triangle_count": 286,
+      "primitive_count": 5,
+      "bounds_m": [
+        [
+          -0.08236,
+          -0.152,
+          -0.02968
+        ],
+        [
+          0.08236,
+          0.31,
+          0.02968
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "main_grip": {
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "主手视觉握点"
+        },
+        "blade_tip": {
+          "position_m": [
+            0.022,
+            0.31,
+            0
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "剑尖供表现或后续绑定；不改变判定"
+        }
+      },
+      "parts": [
+        {
+          "id": "blade",
+          "purpose": "四面刃与收尖在近景给出明确高光，不靠发光特效",
+          "joint": null,
+          "materials": [
+            "forged_steel"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "crossguard",
+          "purpose": "护手拦住手向刃滑动；双手款用下弯翼区分剪影",
+          "joint": null,
+          "materials": [
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "grip",
+          "purpose": "内弯缠皮握柄，不以附着道具伪装手部接触",
+          "joint": null,
+          "materials": [
+            "hide",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "pommel",
+          "purpose": "尾帽说明装备方向，并给双手剑留出明确副手末端",
+          "joint": null,
+          "materials": [
+            "black_iron"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "mill-watch-heater",
+      "label": "磨坊短鸢盾",
+      "kind": "equipment",
+      "style_line": "河谷",
+      "purpose": "副手装备；木背、实厚度、背部握点；不是 OBB 标定",
+      "file": "mill-watch-heater.glb",
+      "sha256": "47b195af0d6634aa3c5a22cccb12c0cf74d252067d5ad26676101d9ffbdbb4f0",
+      "triangle_count": 684,
+      "primitive_count": 7,
+      "bounds_m": [
+        [
+          -0.335921,
+          -0.433433,
+          -0.033
+        ],
+        [
+          0.335921,
+          0.296,
+          0.176
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "off_grip": {
+          "position_m": [
+            0,
+            0,
+            -0.018
+          ],
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "role": "副手握点"
+        }
+      },
+      "parts": [
+        {
+          "id": "body",
+          "purpose": "真实木背遮挡，盾形用于视距辨识，非战斗规则",
+          "joint": null,
+          "materials": [
+            "smoked_pine"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "rim",
+          "purpose": "深色护缘和铆钉给出厚度与制作逻辑",
+          "joint": null,
+          "materials": [
+            "black_iron",
+            "sage_cloth",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "boss",
+          "purpose": "中心隆起与握把轴对应；侧视不是一张卡片",
+          "joint": null,
+          "materials": [
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "back_grip",
+          "purpose": "有实际把手与固定座，模型原点在握柄中心",
+          "joint": null,
+          "materials": [
+            "black_iron",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "river-ring-buckler",
+      "label": "河圈小圆盾",
+      "kind": "equipment",
+      "style_line": "河谷",
+      "purpose": "副手装备；木背、实厚度、背部握点；不是 OBB 标定",
+      "file": "river-ring-buckler.glb",
+      "sha256": "e45f9d398ec9ecfe9a234f15ca47a24ddf93df381e5987c1b839fdba58aa36b7",
+      "triangle_count": 1096,
+      "primitive_count": 6,
+      "bounds_m": [
+        [
+          -0.210749,
+          -0.214,
+          -0.033
+        ],
+        [
+          0.210749,
+          0.214,
+          0.176
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "off_grip": {
+          "position_m": [
+            0,
+            0,
+            -0.018
+          ],
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "role": "副手握点"
+        }
+      },
+      "parts": [
+        {
+          "id": "body",
+          "purpose": "真实木背遮挡，盾形用于视距辨识，非战斗规则",
+          "joint": null,
+          "materials": [
+            "oak"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "rim",
+          "purpose": "深色护缘和铆钉给出厚度与制作逻辑",
+          "joint": null,
+          "materials": [
+            "black_iron",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "boss",
+          "purpose": "中心隆起与握把轴对应；侧视不是一张卡片",
+          "joint": null,
+          "materials": [
+            "forged_steel"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "back_grip",
+          "purpose": "有实际把手与固定座，模型原点在握柄中心",
+          "joint": null,
+          "materials": [
+            "black_iron",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "greenbough-bow",
+      "label": "青枝反曲弓",
+      "kind": "equipment",
+      "style_line": "林地",
+      "purpose": "弓臂与弦的可读剪影；弦为静态可编辑部件",
+      "file": "greenbough-bow.glb",
+      "sha256": "bd4815929c0808f6eb91b42818651495540a65867ed4ad6b23c4692f6a2a05ff",
+      "triangle_count": 264,
+      "primitive_count": 4,
+      "bounds_m": [
+        [
+          -0.036705,
+          -0.75753,
+          -0.135692
+        ],
+        [
+          0.036705,
+          0.75753,
+          0.071705
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "main_grip": {
+          "position_m": [
+            0,
+            0,
+            0.035
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "持弓手握点"
+        },
+        "string_nock": {
+          "position_m": [
+            0,
+            0.1,
+            -0.073
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "静止弦扣点"
+        }
+      },
+      "parts": [
+        {
+          "id": "laminated_limbs",
+          "purpose": "成对反曲弓臂，外层木与内层压条",
+          "joint": null,
+          "materials": [
+            "ash_wood",
+            "smoked_pine"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "binding_and_string",
+          "purpose": "缠把和浅色弦分离；以后可以单独替换弦动画",
+          "joint": null,
+          "materials": [
+            "hide",
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "dawn-leaf-focus",
+      "label": "曙叶导杖",
+      "kind": "equipment",
+      "style_line": "林地",
+      "purpose": "木杖叶架与玉芯是可分部件；不自带特效",
+      "file": "dawn-leaf-focus.glb",
+      "sha256": "ee3129ace5de6f745834345be2e2430f0de53d822d657ef6572983bc5d7c6b47",
+      "triangle_count": 204,
+      "primitive_count": 4,
+      "bounds_m": [
+        [
+          -0.143956,
+          -0.69,
+          -0.045
+        ],
+        [
+          0.143956,
+          0.958232,
+          0.055
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "main_grip": {
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "控制持握"
+        },
+        "focus_center": {
+          "position_m": [
+            0.03,
+            0.742,
+            0.005
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "装配语义点，不生成光源"
+        }
+      },
+      "parts": [
+        {
+          "id": "shaft",
+          "purpose": "握点连续、杖身有两段自然折势",
+          "joint": null,
+          "materials": [
+            "ash_wood",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "bronze_leaf_cage",
+          "purpose": "棱叶骨架包住核心，轮廓与平板法杖不同",
+          "joint": null,
+          "materials": [
+            "bronze",
+            "jade_glaze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "hearth-riveter-hammer",
+      "label": "炉坊铆工锤",
+      "kind": "equipment",
+      "style_line": "高寒",
+      "purpose": "可作作坊道具或装备模型；与战斗数据独立",
+      "file": "hearth-riveter-hammer.glb",
+      "sha256": "f6cbbf13fcb40ccf2fc3078db8c94d41dbff52ab3855a8ce10c47259f2c16fda",
+      "triangle_count": 132,
+      "primitive_count": 4,
+      "bounds_m": [
+        [
+          -0.155,
+          -0.192,
+          -0.0655
+        ],
+        [
+          0.213838,
+          0.476,
+          0.0655
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "main_grip": {
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "主手握点"
+        },
+        "display_tip": {
+          "position_m": [
+            -0.155,
+            0.39,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "锤面定位"
+        }
+      },
+      "parts": [
+        {
+          "id": "handle",
+          "purpose": "短柄木纹顺轴；下段皮把",
+          "joint": null,
+          "materials": [
+            "ash_wood",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "forged_head",
+          "purpose": "一端宽平面，一端收为楔形，锤头用途在侧视可辨",
+          "joint": null,
+          "materials": [
+            "black_iron",
+            "forged_steel"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "kiln-pilgrim-flask",
+      "label": "青釉扁水壶",
+      "kind": "prop",
+      "style_line": "河谷",
+      "purpose": "饮水用品、柜台小件或行囊占位",
+      "file": "kiln-pilgrim-flask.glb",
+      "sha256": "e1708d7f2ebaedf7c0bb01fbda9b6dbb4a18821a3dc74be54a22d02a77d394d2",
+      "triangle_count": 516,
+      "primitive_count": 3,
+      "bounds_m": [
+        [
+          -0.122162,
+          0.0,
+          -0.06076
+        ],
+        [
+          0.122162,
+          0.281,
+          0.06076
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "pickup": {
+          "position_m": [
+            0,
+            0.227,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "道具放置/抓取参考"
+        }
+      },
+      "parts": [
+        {
+          "id": "glazed_body",
+          "purpose": "侧面扁圆，实物参照可辨；中央釉色与瓶口分开",
+          "joint": null,
+          "materials": [
+            "celedon"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "plug_and_lugs",
+          "purpose": "塞子和两只接触瓶肩的系带环",
+          "joint": null,
+          "materials": [
+            "smoked_pine",
+            "terracotta"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "grain-jar",
+      "label": "封蜡粮瓮",
+      "kind": "prop",
+      "style_line": "灰炉",
+      "purpose": "粮食、染料或药材储存；盖可替换",
+      "file": "grain-jar.glb",
+      "sha256": "42b9ed28488d4b8bc252f9b765e470067373fb2311523dcfef3020d708706405",
+      "triangle_count": 480,
+      "primitive_count": 3,
+      "bounds_m": [
+        [
+          -0.194007,
+          0.0,
+          -0.197
+        ],
+        [
+          0.194007,
+          0.557,
+          0.197
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {},
+      "parts": [
+        {
+          "id": "jar",
+          "purpose": "腹宽底窄，肩部留抓持空间",
+          "joint": null,
+          "materials": [
+            "terracotta",
+            "celedon"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "lid",
+          "purpose": "独立封盖与提钮",
+          "joint": null,
+          "materials": [
+            "smoked_pine"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "osier-market-basket",
+      "label": "柳条赶集篮",
+      "kind": "prop",
+      "style_line": "河谷",
+      "purpose": "筐内可摆道具；不是平面伪装的开口",
+      "file": "osier-market-basket.glb",
+      "sha256": "7bd97a5deaade8f0d44d39579c5182b55b57a859624e888030834be16b2d8df9",
+      "triangle_count": 784,
+      "primitive_count": 2,
+      "bounds_m": [
+        [
+          -0.279194,
+          0.0,
+          -0.180609
+        ],
+        [
+          0.279194,
+          0.516269,
+          0.180609
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "contents": {
+          "position_m": [
+            0,
+            0.172,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "置物参考"
+        }
+      },
+      "parts": [
+        {
+          "id": "woven_shell",
+          "purpose": "筐壁返回内表面，顶部敞开",
+          "joint": null,
+          "materials": [
+            "wicker"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "handle",
+          "purpose": "低弧形把手，装入两侧短支撑",
+          "joint": null,
+          "materials": [
+            "wicker"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "shuttered-oil-lamp",
+      "label": "檐下铜油灯",
+      "kind": "prop",
+      "style_line": "高寒",
+      "purpose": "有真实灯罩栏杆及挂环；发光材质不等于运行时光源",
+      "file": "shuttered-oil-lamp.glb",
+      "sha256": "f3597a0bca16d61014e243ad72490c64c9a77a01e39cbac1208da6252ccdb303",
+      "triangle_count": 640,
+      "primitive_count": 4,
+      "bounds_m": [
+        [
+          -0.112713,
+          0.0,
+          -0.112713
+        ],
+        [
+          0.112713,
+          0.393015,
+          0.112713
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "hang": {
+          "position_m": [
+            0,
+            0.38,
+            0
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "门梁挂装点"
+        },
+        "light_seed": {
+          "position_m": [
+            0,
+            0.16,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "以后配置照明的位置，本资产不注入灯"
+        }
+      },
+      "parts": [
+        {
+          "id": "body",
+          "purpose": "挡风灯体，厚窗格包住磨砂光芯",
+          "joint": null,
+          "materials": [
+            "bronze",
+            "amber_light",
+            "black_iron"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "hanger",
+          "purpose": "完整挂环可从门梁吊下",
+          "joint": null,
+          "materials": [
+            "black_iron"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "pegged-travel-chest",
+      "label": "木销旅行箱",
+      "kind": "prop",
+      "style_line": "高寒",
+      "purpose": "带提手与闭合盖，盖与箱体是独立节点",
+      "file": "pegged-travel-chest.glb",
+      "sha256": "6abe74875c9ad45d83bb595c9c7b4da5761a4e5d1da3564f07b72953dfe27e9a",
+      "triangle_count": 204,
+      "primitive_count": 5,
+      "bounds_m": [
+        [
+          -0.39,
+          0,
+          -0.238
+        ],
+        [
+          0.39,
+          0.4655,
+          0.258
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "lid_axis": {
+          "position_m": [
+            0,
+            0.337,
+            -0.219
+          ],
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "role": "装配盖铰链参考"
+        }
+      },
+      "parts": [
+        {
+          "id": "boards",
+          "purpose": "箱体体积与矮脚；分板窄缝",
+          "joint": null,
+          "materials": [
+            "oak",
+            "smoked_pine"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "lid",
+          "purpose": "拱盖沿短向起弧，不是完全直角的盒盖",
+          "joint": null,
+          "materials": [
+            "ash_wood",
+            "black_iron",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "dyers-sample-folio",
+      "label": "染坊色样册",
+      "kind": "prop",
+      "style_line": "林地",
+      "purpose": "开本陈设，压角和色条可读；无伪造文字",
+      "file": "dyers-sample-folio.glb",
+      "sha256": "5ba9c1341cf1ad389614f65eaf4e29784792f5650ab4d5e08b543455c2adedfc",
+      "triangle_count": 136,
+      "primitive_count": 7,
+      "bounds_m": [
+        [
+          -0.23,
+          0.00058,
+          -0.184
+        ],
+        [
+          0.23,
+          0.067306,
+          0.184
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {},
+      "parts": [
+        {
+          "id": "binding",
+          "purpose": "打开的双页形成两侧略不等高",
+          "joint": null,
+          "materials": [
+            "hide",
+            "vellum",
+            "sage_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "cloth_swatches",
+          "purpose": "四条有意编排的染布色样，不靠散点噪声",
+          "joint": null,
+          "materials": [
+            "sage_cloth",
+            "madder_cloth",
+            "midnight_wool",
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "warm-room-bench",
+      "label": "暖棚双人长凳",
+      "kind": "prop",
+      "style_line": "高寒",
+      "purpose": "室内坐具；两侧留接近空间，暂无交互绑定",
+      "file": "warm-room-bench.glb",
+      "sha256": "0087af6ec015847f7498e2004e0a060040470e41136e34a3cfc1ab61f64514ab",
+      "triangle_count": 112,
+      "primitive_count": 3,
+      "bounds_m": [
+        [
+          -0.79,
+          -0.009112,
+          -0.211697
+        ],
+        [
+          0.79,
+          0.512,
+          0.211697
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "seat_l": {
+          "position_m": [
+            -0.43,
+            0.512,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "坐点候选"
+        },
+        "seat_r": {
+          "position_m": [
+            0.43,
+            0.512,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "坐点候选"
+        }
+      },
+      "parts": [
+        {
+          "id": "trestle",
+          "purpose": "有真实斜撑，座面下方留脚部空间",
+          "joint": null,
+          "materials": [
+            "smoked_pine",
+            "oak"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "seat",
+          "purpose": "木板边角倒钝，玩家视距可见座沿",
+          "joint": null,
+          "materials": [
+            "ash_wood"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "river-market-counter",
+      "label": "河街分货台",
+      "kind": "prop",
+      "style_line": "河谷",
+      "purpose": "柜台正面朝+Z；不是挡路的整块方箱",
+      "file": "river-market-counter.glb",
+      "sha256": "f1f64b8f9a49071105a4d3aa181b60547416fbb450d9e9fdbcdb919473f0fc0c",
+      "triangle_count": 184,
+      "primitive_count": 6,
+      "bounds_m": [
+        [
+          -1.015,
+          -0.004112,
+          -0.438
+        ],
+        [
+          1.015,
+          1.021,
+          0.434
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "worktop": {
+          "position_m": [
+            0,
+            1.021,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "上层摆件基准"
+        },
+        "service_face": {
+          "position_m": [
+            0,
+            0,
+            0.78
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "玩家接近点草案"
+        }
+      },
+      "parts": [
+        {
+          "id": "carved_legs",
+          "purpose": "分开的角腿与可视下层置物板",
+          "joint": null,
+          "materials": [
+            "oak",
+            "smoked_pine",
+            "ash_wood"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "countertop",
+          "purpose": "布匹和器物有稳定高程；正面保留腿部接近余地",
+          "joint": null,
+          "materials": [
+            "smoked_pine",
+            "oak",
+            "madder_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "split-oak-tool-rack",
+      "label": "劈木工架",
+      "kind": "prop",
+      "style_line": "灰炉",
+      "purpose": "工位展示；底座与挂横档使工具有来源",
+      "file": "split-oak-tool-rack.glb",
+      "sha256": "095c6fdc96ddd9bae2e3d286267236e882bae0e2943b284bdcf5dc4c39041c9b",
+      "triangle_count": 120,
+      "primitive_count": 3,
+      "bounds_m": [
+        [
+          -0.71,
+          -0.010668,
+          -0.332179
+        ],
+        [
+          0.71,
+          1.470668,
+          0.331915
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "hook_mid": {
+          "position_m": [
+            0.15,
+            1.345,
+            0.143
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "工具悬挂参考"
+        }
+      },
+      "parts": [
+        {
+          "id": "a_frame",
+          "purpose": "斜腿与横杆构成，不是贴图上的阴影",
+          "joint": null,
+          "materials": [
+            "smoked_pine",
+            "oak",
+            "black_iron"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "river-dyers-hall",
+      "label": "挑檐染坊",
+      "kind": "town_module",
+      "style_line": "河谷",
+      "purpose": "有宽作业门与实墙厚的独立工坊，内饰用室内设计另行接入",
+      "file": "river-dyers-hall.glb",
+      "sha256": "4120539c4b569750b4dab2a4ecfc2e890d3496a37304f738e332457acd14a7a1",
+      "triangle_count": 1240,
+      "primitive_count": 21,
+      "bounds_m": [
+        [
+          -3.274,
+          0,
+          -2.9785
+        ],
+        [
+          4.56,
+          4.638,
+          3.66
+        ]
+      ],
+      "author_scale": {
+        "door": {
+          "axis": "z",
+          "center_xz": [
+            -0.38,
+            2.6
+          ],
+          "floor_y_m": 0.18,
+          "width_m": 1.72,
+          "height_m": 2.32,
+          "depth_probe_m": 0.42
+        }
+      },
+      "sockets": {
+        "entry": {
+          "position_m": [
+            -0.38,
+            0.18,
+            2.6
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "正向门槛，本地几何参考"
+        },
+        "room_center": {
+          "position_m": [
+            0,
+            0.18,
+            -0.44
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "未来室内设计锚点；未编入正式世界"
+        }
+      },
+      "parts": [
+        {
+          "id": "stone_plinth_and_floor",
+          "purpose": "可接地底座和完整室内地板，入口地坪与室内一致",
+          "joint": null,
+          "materials": [
+            "riverstone",
+            "oak"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "envelope",
+          "purpose": "穿过立面的真实门洞，开窗有窗台和内侧面",
+          "joint": null,
+          "materials": [
+            "lime_plaster",
+            "jade_glaze",
+            "riverstone",
+            "oak",
+            "black_iron"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "jetty_frame",
+          "purpose": "梁柱出挑、斜撑闭合到梁，不以墙上画线代替结构",
+          "joint": null,
+          "materials": [
+            "smoked_pine",
+            "oak"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "roof",
+          "purpose": "泥瓦主顶和长工作檐供室外阴影",
+          "joint": null,
+          "materials": [
+            "clay_tile",
+            "oak",
+            "lime_plaster",
+            "blue_slate"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "drying_lean_to",
+          "purpose": "染坊侧面开敞晾架，低檐承重落柱，主屋和附属体量能分辨",
+          "joint": null,
+          "materials": [
+            "riverstone",
+            "smoked_pine",
+            "oak",
+            "clay_tile",
+            "ash_wood",
+            "madder_cloth",
+            "linen",
+            "sage_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "frost-latch-cottage",
+      "label": "迎风暖屋",
+      "kind": "town_module",
+      "style_line": "高寒",
+      "purpose": "紧凑陡屋顶、实厚墙与可穿行门；不烘焙室内玩法",
+      "file": "frost-latch-cottage.glb",
+      "sha256": "a96b059223cf5ff4a9043084f4ec5794a36df25057f9948310e95b8a4989cd19",
+      "triangle_count": 1268,
+      "primitive_count": 11,
+      "bounds_m": [
+        [
+          -2.719,
+          0,
+          -3.1035
+        ],
+        [
+          2.719,
+          4.878,
+          3.38
+        ]
+      ],
+      "author_scale": {
+        "door": {
+          "axis": "z",
+          "center_xz": [
+            0,
+            2.69
+          ],
+          "floor_y_m": 0.2,
+          "width_m": 1.7,
+          "height_m": 2.23,
+          "depth_probe_m": 0.42
+        }
+      },
+      "sockets": {
+        "entry": {
+          "position_m": [
+            0,
+            0.2,
+            2.69
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "正向门槛，本地几何参考"
+        },
+        "room_center": {
+          "position_m": [
+            0,
+            0.2,
+            -0.44
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "未来室内设计锚点；未编入正式世界"
+        }
+      },
+      "parts": [
+        {
+          "id": "dry_base",
+          "purpose": "石基隔开湿土；门外有短踏板与石沿",
+          "joint": null,
+          "materials": [
+            "riverstone"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "timber_envelope",
+          "purpose": "深窗与背墙是实际厚度；门洞即未来室内交接位",
+          "joint": null,
+          "materials": [
+            "smoked_pine",
+            "jade_glaze",
+            "riverstone",
+            "oak",
+            "ash_wood",
+            "black_iron"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "cold_roof",
+          "purpose": "斜屋顶的深度与烟囱提供地域轮廓；未加雪模拟",
+          "joint": null,
+          "materials": [
+            "blue_slate",
+            "ash_wood",
+            "smoked_pine",
+            "riverstone"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "raised-frost-granary",
+      "label": "架地谷仓",
+      "kind": "town_module",
+      "style_line": "高寒",
+      "purpose": "架空通风仓体与上货斜板；关闭的货仓，不假称玩家室内",
+      "file": "raised-frost-granary.glb",
+      "sha256": "bb27b2d0924e529d6a74d988c5695e6e27f0d69a0349e6cf207db0bb5aac181d",
+      "triangle_count": 648,
+      "primitive_count": 9,
+      "bounds_m": [
+        [
+          -1.734,
+          0,
+          -1.4335
+        ],
+        [
+          1.734,
+          3.608,
+          2.294633
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {},
+      "parts": [
+        {
+          "id": "staddle_stone_posts",
+          "purpose": "石脚和外挑支座让仓底离潮气与积雪",
+          "joint": null,
+          "materials": [
+            "riverstone",
+            "smoked_pine"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "bins_and_loading",
+          "purpose": "仓板、分离货门、支撑式上货坡板",
+          "joint": null,
+          "materials": [
+            "smoked_pine",
+            "ash_wood",
+            "oak",
+            "black_iron"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "timber_shingles",
+          "purpose": "轻量屋瓦以贴图重复，不建每片瓦",
+          "joint": null,
+          "materials": [
+            "blue_slate",
+            "ash_wood",
+            "smoked_pine"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "three-bay-market-canopy",
+      "label": "三跨市集布棚",
+      "kind": "town_module",
+      "style_line": "河谷",
+      "purpose": "可重复的侧卸货、正面议价市棚；棚下为空而非封闭房间",
+      "file": "three-bay-market-canopy.glb",
+      "sha256": "4ff8b4c2ce33a5bc007728a0b22d5ad88b714b74eec2d5d98e4a4d760094f3b8",
+      "triangle_count": 736,
+      "primitive_count": 7,
+      "bounds_m": [
+        [
+          -1.91,
+          0,
+          -1.31
+        ],
+        [
+          1.91,
+          2.77,
+          1.317
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "stall_center": {
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "柜台定位"
+        },
+        "lateral_delivery": {
+          "position_m": [
+            1.95,
+            0,
+            -0.58
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "侧装卸参考"
+        }
+      },
+      "parts": [
+        {
+          "id": "tapered_frame",
+          "purpose": "两种材质的脚墩、梁和斜撑都能解释布棚受力",
+          "joint": null,
+          "materials": [
+            "riverstone",
+            "oak",
+            "smoked_pine",
+            "ash_wood"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "striped_canopy",
+          "purpose": "整条织物沿三跨轻微弯垂，前面有短波边",
+          "joint": null,
+          "materials": [
+            "madder_cloth",
+            "linen",
+            "sage_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "woodland-wayside-kiosk",
+      "label": "林路庇亭",
+      "kind": "town_module",
+      "style_line": "林地",
+      "purpose": "斜撑立柱与四面对角展檐；留空通道供休息、看路",
+      "file": "woodland-wayside-kiosk.glb",
+      "sha256": "51ce28dde86b5ca7d8813bdb6c4a6b25ff83256037c3a31518531d71a63f4e6d",
+      "triangle_count": 292,
+      "primitive_count": 5,
+      "bounds_m": [
+        [
+          -2.006307,
+          0,
+          -1.709902
+        ],
+        [
+          2.006307,
+          3.342403,
+          1.709902
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "covered_center": {
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "庇护和家具定位"
+        }
+      },
+      "parts": [
+        {
+          "id": "pedestals_and_tree_posts",
+          "purpose": "石桩干燥；每根枝形撑杆都收进主梁",
+          "joint": null,
+          "materials": [
+            "riverstone",
+            "oak",
+            "ash_wood"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "hip_roof",
+          "purpose": "四面斜屋面与中心脊脊条，有明显亭子轮廓",
+          "joint": null,
+          "materials": [
+            "blue_slate",
+            "ash_wood"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "fieldstone-channel-span",
+      "label": "石拱水渠跨板",
+      "kind": "town_module",
+      "style_line": "河谷",
+      "purpose": "小水渠跨板；下方几何为空，正式承托需另标定",
+      "file": "fieldstone-channel-span.glb",
+      "sha256": "475756b0ba20b6a63818af8d82ff54f59b6bd5214248f6f1365eed7a9d38289b",
+      "triangle_count": 248,
+      "primitive_count": 3,
+      "bounds_m": [
+        [
+          -0.969,
+          0,
+          -1.22
+        ],
+        [
+          0.969,
+          0.8,
+          1.22
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "span_near": {
+          "position_m": [
+            0,
+            0.713,
+            1.061
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "上板交接"
+        },
+        "span_far": {
+          "position_m": [
+            0,
+            0.713,
+            -1.061
+          ],
+          "direction": [
+            0,
+            0,
+            -1
+          ],
+          "role": "下板交接"
+        }
+      },
+      "parts": [
+        {
+          "id": "soil_bearings",
+          "purpose": "两岸脚和石台清楚落到支承，跨下留排水",
+          "joint": null,
+          "materials": [
+            "riverstone"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "voussoirs",
+          "purpose": "真实分开的楔石形成短拱，不用黑色面冒充孔洞",
+          "joint": null,
+          "materials": [
+            "riverstone"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        },
+        {
+          "id": "deck_and_edge",
+          "purpose": "布设及后续碰撞交接保留两端和桥面高度",
+          "joint": null,
+          "materials": [
+            "riverstone"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "split-rail-bay",
+      "label": "裂木栏杆一跨",
+      "kind": "town_module",
+      "style_line": "河谷",
+      "purpose": "保持 2.40 米节距；栏段并不自动创建挡路碰撞",
+      "file": "split-rail-bay.glb",
+      "sha256": "33c13193873cc0dd53356a3eb3f57dfe2dbf551a5e2120afd6e110f89eb5011b",
+      "triangle_count": 52,
+      "primitive_count": 2,
+      "bounds_m": [
+        [
+          -1.27,
+          0,
+          -0.075
+        ],
+        [
+          1.220952,
+          1.2,
+          0.075
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "join_l": {
+          "position_m": [
+            -1.2,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "左端立柱"
+        },
+        "join_r": {
+          "position_m": [
+            1.2,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "右端接下跨"
+        }
+      },
+      "parts": [
+        {
+          "id": "posts_and_rails",
+          "purpose": "一跨双横料并带浅斜，端面可相互接近而不复制立柱",
+          "joint": null,
+          "materials": [
+            "oak",
+            "ash_wood"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "roadside-leaf-waypost",
+      "label": "叶纹路标",
+      "kind": "town_module",
+      "style_line": "林地",
+      "purpose": "无文字，用叶形金属件与左右木牌作关卡标注",
+      "file": "roadside-leaf-waypost.glb",
+      "sha256": "a82169c089071b24714a8e735af8239f29799c3aa4bbc104993bb3c23a895da1",
+      "triangle_count": 156,
+      "primitive_count": 5,
+      "bounds_m": [
+        [
+          -0.7,
+          0.0,
+          -0.166298
+        ],
+        [
+          0.655,
+          2.18,
+          0.166298
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {},
+      "parts": [
+        {
+          "id": "marker",
+          "purpose": "石脚、压帽、两块不同方向的牌面",
+          "joint": null,
+          "materials": [
+            "riverstone",
+            "oak",
+            "ash_wood",
+            "smoked_pine",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "bronze-wind-louver",
+      "label": "铜铰挡风窗",
+      "kind": "town_module",
+      "style_line": "高寒",
+      "purpose": "独立门窗部件；1.06×1.20 米粗洞口配套",
+      "file": "bronze-wind-louver.glb",
+      "sha256": "5a7ba1fd6f525132b0b178a11638251da505a119a111aba139d7291399f188a2",
+      "triangle_count": 172,
+      "primitive_count": 4,
+      "bounds_m": [
+        [
+          -0.64,
+          0,
+          -0.109
+        ],
+        [
+          0.64,
+          1.211,
+          0.179
+        ]
+      ],
+      "author_scale": {},
+      "sockets": {
+        "sill_center": {
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "窗台插槽"
+        }
+      },
+      "parts": [
+        {
+          "id": "frame",
+          "purpose": "窗台、竖档和铰座，背面也有深度",
+          "joint": null,
+          "materials": [
+            "riverstone",
+            "oak",
+            "smoked_pine",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "hewn-doorcase",
+      "label": "横梁双柱门套",
+      "kind": "town_module",
+      "style_line": "灰炉",
+      "purpose": "净宽 1.70 米、净高 2.24 米，门套本身不含门扇",
+      "file": "hewn-doorcase.glb",
+      "sha256": "7eafcf500e439671e7883cfa7b356aa7a14f6bcb3e9e94996e5c57e2369a7b02",
+      "triangle_count": 188,
+      "primitive_count": 4,
+      "bounds_m": [
+        [
+          -1.16,
+          0,
+          -0.21
+        ],
+        [
+          1.16,
+          2.57,
+          0.242
+        ]
+      ],
+      "author_scale": {
+        "door": {
+          "axis": "z",
+          "center_xz": [
+            0,
+            0
+          ],
+          "floor_y_m": 0.06,
+          "width_m": 1.7,
+          "height_m": 2.24,
+          "depth_probe_m": 0.42
+        }
+      },
+      "sockets": {
+        "entry": {
+          "position_m": [
+            0,
+            0.06,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "正向门槛，本地几何参考"
+        },
+        "room_center": {
+          "position_m": [
+            0,
+            0.06,
+            -0.44
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "未来室内设计锚点；未编入正式世界"
+        }
+      },
+      "parts": [
+        {
+          "id": "jambs",
+          "purpose": "宽门套适合仓储与工坊；石脚插入门柱而不占净空",
+          "joint": null,
+          "materials": [
+            "riverstone",
+            "smoked_pine",
+            "ash_wood",
+            "black_iron"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "normal_approach_and_closeup"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "river-human-bob",
+      "label": "河谷人类·短发",
+      "kind": "character",
+      "style_line": "河谷",
+      "purpose": "基础角色与中性旅行服，不绑定职业、出身、能力或装备",
+      "file": "river-human-bob.glb",
+      "sha256": "061818392b8a0f6c34cfe38cc79001d201929edc19244ca6292a630d22319218",
+      "triangle_count": 614,
+      "primitive_count": 32,
+      "bounds_m": [
+        [
+          -0.3375,
+          0,
+          -0.165
+        ],
+        [
+          0.3375,
+          1.794,
+          0.15724
+        ]
+      ],
+      "author_scale": {
+        "stature_to_hair_m": 1.8,
+        "appearance_line": "human",
+        "reference_human_stature_m": 1.8,
+        "rig_status": "candidate_rigid_segments_no_animation_game_binding_pending"
+      },
+      "sockets": {
+        "left_hand": {
+          "position_m": [
+            0.29200000000000004,
+            0.823,
+            0.047
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "仅供实际 Rig 握点对照，非游戏绑定"
+        },
+        "right_hand": {
+          "position_m": [
+            -0.29200000000000004,
+            0.823,
+            0.047
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "仅供实际 Rig 握点对照，非游戏绑定"
+        }
+      },
+      "parts": [
+        {
+          "id": "waist_underlayer",
+          "purpose": "不挂腰包；基础层为装备覆盖保留干净边界",
+          "joint": "Hips",
+          "materials": [
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "tunic_core",
+          "purpose": "方体胸腹压小倒角；可整体换装",
+          "joint": "Spine",
+          "materials": [
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "shoulder_cloth",
+          "purpose": "肩部布衣盖住转轴，裁片可随换装移除",
+          "joint": "Chest",
+          "materials": [
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "collar_and_neck",
+          "purpose": "只做领边和短颈，不加挂饰；头颈分关节",
+          "joint": "Neck",
+          "materials": [
+            "skin_warm",
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_sleeve",
+          "purpose": "短袖止于肘；不与手套、职业物件焊死",
+          "joint": "LeftShoulder",
+          "materials": [
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_forearm",
+          "purpose": "肘下裸露，单独分段减小极端姿态拉伸",
+          "joint": "LeftElbow",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_closed_hand",
+          "purpose": "整体块面握拳，没有单独的手指棍或被焊住的工具",
+          "joint": "LeftWrist",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_trousers_upper",
+          "purpose": "裤管上段随髋；留足关节边界",
+          "joint": "LeftHip",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_trousers_lower",
+          "purpose": "膝下缩窄，跨步时鞋靴保持独立",
+          "joint": "LeftKnee",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_traveller_boot",
+          "purpose": "鞋底落地 Y=0，宽底不加无用金属尖",
+          "joint": "LeftFoot",
+          "materials": [
+            "smoked_pine",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_sleeve",
+          "purpose": "短袖止于肘；不与手套、职业物件焊死",
+          "joint": "RightShoulder",
+          "materials": [
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_forearm",
+          "purpose": "肘下裸露，单独分段减小极端姿态拉伸",
+          "joint": "RightElbow",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_closed_hand",
+          "purpose": "整体块面握拳，没有单独的手指棍或被焊住的工具",
+          "joint": "RightWrist",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_trousers_upper",
+          "purpose": "裤管上段随髋；留足关节边界",
+          "joint": "RightHip",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_trousers_lower",
+          "purpose": "膝下缩窄，跨步时鞋靴保持独立",
+          "joint": "RightKnee",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_traveller_boot",
+          "purpose": "鞋底落地 Y=0，宽底不加无用金属尖",
+          "joint": "RightFoot",
+          "materials": [
+            "smoked_pine",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "head_shell",
+          "purpose": "大头保留方块轮廓，脸部是真正平面，四角小倒角",
+          "joint": "Head",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "hair_mass",
+          "purpose": "发型只在头顶、后脑和两侧改轮廓，正前脸不做横凸面",
+          "joint": "Head",
+          "materials": [
+            "chestnut"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_eye_paint",
+          "purpose": "眼白与虹膜是同平面色块，没有眼球或外框体积",
+          "joint": "Head",
+          "materials": [
+            "ink",
+            "sclera",
+            "iris_blue"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_brow_paint",
+          "purpose": "短眉只提示朝向，不横贯额头",
+          "joint": "Head",
+          "materials": [
+            "chestnut"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_eye_paint",
+          "purpose": "眼白与虹膜是同平面色块，没有眼球或外框体积",
+          "joint": "Head",
+          "materials": [
+            "ink",
+            "sclera",
+            "iris_blue"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_brow_paint",
+          "purpose": "短眉只提示朝向，不横贯额头",
+          "joint": "Head",
+          "materials": [
+            "chestnut"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "mouth_paint",
+          "purpose": "单片嘴角，没有侧壁、口鼻盒或凸缘",
+          "joint": "Head",
+          "materials": [
+            "ear_inner"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_human_ear",
+          "purpose": "微小耳廓靠近侧颊，不出现在正脸轮廓中间",
+          "joint": "Head",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_human_ear",
+          "purpose": "微小耳廓靠近侧颊，不出现在正脸轮廓中间",
+          "joint": "Head",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "river-human-crop",
+      "label": "河谷人类·寸发",
+      "kind": "character",
+      "style_line": "河谷",
+      "purpose": "基础角色与中性旅行服，不绑定职业、出身、能力或装备",
+      "file": "river-human-crop.glb",
+      "sha256": "d81d6e0851e55678675b1abc99802605e979fdbfdaa0c786cc1a7a0b6248c372",
+      "triangle_count": 558,
+      "primitive_count": 32,
+      "bounds_m": [
+        [
+          -0.35922,
+          0,
+          -0.165
+        ],
+        [
+          0.35922,
+          1.794,
+          0.15724
+        ]
+      ],
+      "author_scale": {
+        "stature_to_hair_m": 1.8,
+        "appearance_line": "human",
+        "reference_human_stature_m": 1.8,
+        "rig_status": "candidate_rigid_segments_no_animation_game_binding_pending"
+      },
+      "sockets": {
+        "left_hand": {
+          "position_m": [
+            0.31008,
+            0.823,
+            0.047
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "仅供实际 Rig 握点对照，非游戏绑定"
+        },
+        "right_hand": {
+          "position_m": [
+            -0.31008,
+            0.823,
+            0.047
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "仅供实际 Rig 握点对照，非游戏绑定"
+        }
+      },
+      "parts": [
+        {
+          "id": "waist_underlayer",
+          "purpose": "不挂腰包；基础层为装备覆盖保留干净边界",
+          "joint": "Hips",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "tunic_core",
+          "purpose": "方体胸腹压小倒角；可整体换装",
+          "joint": "Spine",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "shoulder_cloth",
+          "purpose": "肩部布衣盖住转轴，裁片可随换装移除",
+          "joint": "Chest",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "collar_and_neck",
+          "purpose": "只做领边和短颈，不加挂饰；头颈分关节",
+          "joint": "Neck",
+          "materials": [
+            "skin_brown",
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_sleeve",
+          "purpose": "短袖止于肘；不与手套、职业物件焊死",
+          "joint": "LeftShoulder",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_forearm",
+          "purpose": "肘下裸露，单独分段减小极端姿态拉伸",
+          "joint": "LeftElbow",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_closed_hand",
+          "purpose": "整体块面握拳，没有单独的手指棍或被焊住的工具",
+          "joint": "LeftWrist",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_trousers_upper",
+          "purpose": "裤管上段随髋；留足关节边界",
+          "joint": "LeftHip",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_trousers_lower",
+          "purpose": "膝下缩窄，跨步时鞋靴保持独立",
+          "joint": "LeftKnee",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_traveller_boot",
+          "purpose": "鞋底落地 Y=0，宽底不加无用金属尖",
+          "joint": "LeftFoot",
+          "materials": [
+            "smoked_pine",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_sleeve",
+          "purpose": "短袖止于肘；不与手套、职业物件焊死",
+          "joint": "RightShoulder",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_forearm",
+          "purpose": "肘下裸露，单独分段减小极端姿态拉伸",
+          "joint": "RightElbow",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_closed_hand",
+          "purpose": "整体块面握拳，没有单独的手指棍或被焊住的工具",
+          "joint": "RightWrist",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_trousers_upper",
+          "purpose": "裤管上段随髋；留足关节边界",
+          "joint": "RightHip",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_trousers_lower",
+          "purpose": "膝下缩窄，跨步时鞋靴保持独立",
+          "joint": "RightKnee",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_traveller_boot",
+          "purpose": "鞋底落地 Y=0，宽底不加无用金属尖",
+          "joint": "RightFoot",
+          "materials": [
+            "smoked_pine",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "head_shell",
+          "purpose": "大头保留方块轮廓，脸部是真正平面，四角小倒角",
+          "joint": "Head",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "hair_mass",
+          "purpose": "发型只在头顶、后脑和两侧改轮廓，正前脸不做横凸面",
+          "joint": "Head",
+          "materials": [
+            "dark_hair"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_eye_paint",
+          "purpose": "眼白与虹膜是同平面色块，没有眼球或外框体积",
+          "joint": "Head",
+          "materials": [
+            "ink",
+            "sclera",
+            "iris_ochre"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_brow_paint",
+          "purpose": "短眉只提示朝向，不横贯额头",
+          "joint": "Head",
+          "materials": [
+            "dark_hair"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_eye_paint",
+          "purpose": "眼白与虹膜是同平面色块，没有眼球或外框体积",
+          "joint": "Head",
+          "materials": [
+            "ink",
+            "sclera",
+            "iris_ochre"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_brow_paint",
+          "purpose": "短眉只提示朝向，不横贯额头",
+          "joint": "Head",
+          "materials": [
+            "dark_hair"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "mouth_paint",
+          "purpose": "单片嘴角，没有侧壁、口鼻盒或凸缘",
+          "joint": "Head",
+          "materials": [
+            "ear_inner"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_human_ear",
+          "purpose": "微小耳廓靠近侧颊，不出现在正脸轮廓中间",
+          "joint": "Head",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_human_ear",
+          "purpose": "微小耳廓靠近侧颊，不出现在正脸轮廓中间",
+          "joint": "Head",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "field-hound-drop",
+      "label": "犬耳·暖栗垂耳",
+      "kind": "character",
+      "style_line": "河谷",
+      "purpose": "基础角色与中性旅行服，不绑定职业、出身、能力或装备",
+      "file": "field-hound-drop.glb",
+      "sha256": "157add0c31f18e60433f0dabecc310dce3c6c056f66d983a1a8e9a53c149e5f5",
+      "triangle_count": 666,
+      "primitive_count": 36,
+      "bounds_m": [
+        [
+          -0.318495,
+          0,
+          -0.392906
+        ],
+        [
+          0.318495,
+          1.7342,
+          0.15724
+        ]
+      ],
+      "author_scale": {
+        "stature_to_hair_m": 1.74,
+        "appearance_line": "drop",
+        "reference_human_stature_m": 1.8,
+        "rig_status": "candidate_rigid_segments_no_animation_game_binding_pending"
+      },
+      "sockets": {
+        "left_hand": {
+          "position_m": [
+            0.27618,
+            0.7955666666666666,
+            0.047
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "仅供实际 Rig 握点对照，非游戏绑定"
+        },
+        "right_hand": {
+          "position_m": [
+            -0.27618,
+            0.7955666666666666,
+            0.047
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "仅供实际 Rig 握点对照，非游戏绑定"
+        }
+      },
+      "parts": [
+        {
+          "id": "waist_underlayer",
+          "purpose": "不挂腰包；基础层为装备覆盖保留干净边界",
+          "joint": "Hips",
+          "materials": [
+            "sage_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "tunic_core",
+          "purpose": "方体胸腹压小倒角；可整体换装",
+          "joint": "Spine",
+          "materials": [
+            "sage_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "shoulder_cloth",
+          "purpose": "肩部布衣盖住转轴，裁片可随换装移除",
+          "joint": "Chest",
+          "materials": [
+            "sage_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "collar_and_neck",
+          "purpose": "只做领边和短颈，不加挂饰；头颈分关节",
+          "joint": "Neck",
+          "materials": [
+            "skin_cool",
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_sleeve",
+          "purpose": "短袖止于肘；不与手套、职业物件焊死",
+          "joint": "LeftShoulder",
+          "materials": [
+            "sage_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_forearm",
+          "purpose": "肘下裸露，单独分段减小极端姿态拉伸",
+          "joint": "LeftElbow",
+          "materials": [
+            "skin_cool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_closed_hand",
+          "purpose": "整体块面握拳，没有单独的手指棍或被焊住的工具",
+          "joint": "LeftWrist",
+          "materials": [
+            "skin_cool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_trousers_upper",
+          "purpose": "裤管上段随髋；留足关节边界",
+          "joint": "LeftHip",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_trousers_lower",
+          "purpose": "膝下缩窄，跨步时鞋靴保持独立",
+          "joint": "LeftKnee",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_traveller_boot",
+          "purpose": "鞋底落地 Y=0，宽底不加无用金属尖",
+          "joint": "LeftFoot",
+          "materials": [
+            "smoked_pine",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_sleeve",
+          "purpose": "短袖止于肘；不与手套、职业物件焊死",
+          "joint": "RightShoulder",
+          "materials": [
+            "sage_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_forearm",
+          "purpose": "肘下裸露，单独分段减小极端姿态拉伸",
+          "joint": "RightElbow",
+          "materials": [
+            "skin_cool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_closed_hand",
+          "purpose": "整体块面握拳，没有单独的手指棍或被焊住的工具",
+          "joint": "RightWrist",
+          "materials": [
+            "skin_cool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_trousers_upper",
+          "purpose": "裤管上段随髋；留足关节边界",
+          "joint": "RightHip",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_trousers_lower",
+          "purpose": "膝下缩窄，跨步时鞋靴保持独立",
+          "joint": "RightKnee",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_traveller_boot",
+          "purpose": "鞋底落地 Y=0，宽底不加无用金属尖",
+          "joint": "RightFoot",
+          "materials": [
+            "smoked_pine",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "head_shell",
+          "purpose": "大头保留方块轮廓，脸部是真正平面，四角小倒角",
+          "joint": "Head",
+          "materials": [
+            "skin_cool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "hair_mass",
+          "purpose": "发型只在头顶、后脑和两侧改轮廓，正前脸不做横凸面",
+          "joint": "Head",
+          "materials": [
+            "chestnut"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_eye_paint",
+          "purpose": "眼白与虹膜是同平面色块，没有眼球或外框体积",
+          "joint": "Head",
+          "materials": [
+            "ink",
+            "sclera",
+            "iris_ochre"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_brow_paint",
+          "purpose": "短眉只提示朝向，不横贯额头",
+          "joint": "Head",
+          "materials": [
+            "chestnut"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_eye_paint",
+          "purpose": "眼白与虹膜是同平面色块，没有眼球或外框体积",
+          "joint": "Head",
+          "materials": [
+            "ink",
+            "sclera",
+            "iris_ochre"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_brow_paint",
+          "purpose": "短眉只提示朝向，不横贯额头",
+          "joint": "Head",
+          "materials": [
+            "chestnut"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "mouth_paint",
+          "purpose": "单片嘴角，没有侧壁、口鼻盒或凸缘",
+          "joint": "Head",
+          "materials": [
+            "ear_inner"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_ancestry_ear",
+          "purpose": "耳或角是种族轮廓，不是装备；兽族保持人类面部",
+          "joint": "Head",
+          "materials": [
+            "chestnut",
+            "ear_inner"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_ancestry_ear",
+          "purpose": "耳或角是种族轮廓，不是装备；兽族保持人类面部",
+          "joint": "Head",
+          "materials": [
+            "chestnut",
+            "ear_inner"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "tail_root",
+          "purpose": "腰后尾根随胯，近端分骨",
+          "joint": "TailBase",
+          "materials": [
+            "chestnut"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "tail_shape",
+          "purpose": "末段有自己的关节，狐犬剪影和花色不同",
+          "joint": "TailTip",
+          "materials": [
+            "chestnut"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "frost-hound-prick",
+      "label": "犬耳·灰白立耳",
+      "kind": "character",
+      "style_line": "高寒",
+      "purpose": "基础角色与中性旅行服，不绑定职业、出身、能力或装备",
+      "file": "frost-hound-prick.glb",
+      "sha256": "e47f1c06c86b07e08a68f76487ec8bff4e61909e614ec1670e58c2d7eabb63f7",
+      "triangle_count": 594,
+      "primitive_count": 37,
+      "bounds_m": [
+        [
+          -0.34836,
+          0,
+          -0.432664
+        ],
+        [
+          0.34836,
+          1.887639,
+          0.15724
+        ]
+      ],
+      "author_scale": {
+        "stature_to_hair_m": 1.81,
+        "appearance_line": "prick",
+        "reference_human_stature_m": 1.8,
+        "rig_status": "candidate_rigid_segments_no_animation_game_binding_pending"
+      },
+      "sockets": {
+        "left_hand": {
+          "position_m": [
+            0.30104000000000003,
+            0.8275722222222222,
+            0.047
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "仅供实际 Rig 握点对照，非游戏绑定"
+        },
+        "right_hand": {
+          "position_m": [
+            -0.30104000000000003,
+            0.8275722222222222,
+            0.047
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "仅供实际 Rig 握点对照，非游戏绑定"
+        }
+      },
+      "parts": [
+        {
+          "id": "waist_underlayer",
+          "purpose": "不挂腰包；基础层为装备覆盖保留干净边界",
+          "joint": "Hips",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "tunic_core",
+          "purpose": "方体胸腹压小倒角；可整体换装",
+          "joint": "Spine",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "shoulder_cloth",
+          "purpose": "肩部布衣盖住转轴，裁片可随换装移除",
+          "joint": "Chest",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "collar_and_neck",
+          "purpose": "只做领边和短颈，不加挂饰；头颈分关节",
+          "joint": "Neck",
+          "materials": [
+            "skin_warm",
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_sleeve",
+          "purpose": "短袖止于肘；不与手套、职业物件焊死",
+          "joint": "LeftShoulder",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_forearm",
+          "purpose": "肘下裸露，单独分段减小极端姿态拉伸",
+          "joint": "LeftElbow",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_closed_hand",
+          "purpose": "整体块面握拳，没有单独的手指棍或被焊住的工具",
+          "joint": "LeftWrist",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_trousers_upper",
+          "purpose": "裤管上段随髋；留足关节边界",
+          "joint": "LeftHip",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_trousers_lower",
+          "purpose": "膝下缩窄，跨步时鞋靴保持独立",
+          "joint": "LeftKnee",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_traveller_boot",
+          "purpose": "鞋底落地 Y=0，宽底不加无用金属尖",
+          "joint": "LeftFoot",
+          "materials": [
+            "smoked_pine",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_sleeve",
+          "purpose": "短袖止于肘；不与手套、职业物件焊死",
+          "joint": "RightShoulder",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_forearm",
+          "purpose": "肘下裸露，单独分段减小极端姿态拉伸",
+          "joint": "RightElbow",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_closed_hand",
+          "purpose": "整体块面握拳，没有单独的手指棍或被焊住的工具",
+          "joint": "RightWrist",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_trousers_upper",
+          "purpose": "裤管上段随髋；留足关节边界",
+          "joint": "RightHip",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_trousers_lower",
+          "purpose": "膝下缩窄，跨步时鞋靴保持独立",
+          "joint": "RightKnee",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_traveller_boot",
+          "purpose": "鞋底落地 Y=0，宽底不加无用金属尖",
+          "joint": "RightFoot",
+          "materials": [
+            "smoked_pine",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "head_shell",
+          "purpose": "大头保留方块轮廓，脸部是真正平面，四角小倒角",
+          "joint": "Head",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "hair_mass",
+          "purpose": "发型只在头顶、后脑和两侧改轮廓，正前脸不做横凸面",
+          "joint": "Head",
+          "materials": [
+            "ash_hair"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_eye_paint",
+          "purpose": "眼白与虹膜是同平面色块，没有眼球或外框体积",
+          "joint": "Head",
+          "materials": [
+            "ink",
+            "sclera",
+            "iris_blue"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_brow_paint",
+          "purpose": "短眉只提示朝向，不横贯额头",
+          "joint": "Head",
+          "materials": [
+            "ash_hair"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_eye_paint",
+          "purpose": "眼白与虹膜是同平面色块，没有眼球或外框体积",
+          "joint": "Head",
+          "materials": [
+            "ink",
+            "sclera",
+            "iris_blue"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_brow_paint",
+          "purpose": "短眉只提示朝向，不横贯额头",
+          "joint": "Head",
+          "materials": [
+            "ash_hair"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "mouth_paint",
+          "purpose": "单片嘴角，没有侧壁、口鼻盒或凸缘",
+          "joint": "Head",
+          "materials": [
+            "ear_inner"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_ancestry_ear",
+          "purpose": "耳或角是种族轮廓，不是装备；兽族保持人类面部",
+          "joint": "Head",
+          "materials": [
+            "ash_hair",
+            "cream"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_ancestry_ear",
+          "purpose": "耳或角是种族轮廓，不是装备；兽族保持人类面部",
+          "joint": "Head",
+          "materials": [
+            "ash_hair",
+            "cream"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "tail_root",
+          "purpose": "腰后尾根随胯，近端分骨",
+          "joint": "TailBase",
+          "materials": [
+            "ash_hair"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "tail_shape",
+          "purpose": "末段有自己的关节，狐犬剪影和花色不同",
+          "joint": "TailTip",
+          "materials": [
+            "ash_hair",
+            "cream"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "reed-fox",
+      "label": "狐耳·赤尾",
+      "kind": "character",
+      "style_line": "林地",
+      "purpose": "基础角色与中性旅行服，不绑定职业、出身、能力或装备",
+      "file": "reed-fox.glb",
+      "sha256": "3526387ece623750ed3a388477c16c0a71010ebe869b3a2114747b50b59876ba",
+      "triangle_count": 634,
+      "primitive_count": 37,
+      "bounds_m": [
+        [
+          -0.32121,
+          0,
+          -0.53514
+        ],
+        [
+          0.32121,
+          1.886083,
+          0.15724
+        ]
+      ],
+      "author_scale": {
+        "stature_to_hair_m": 1.77,
+        "appearance_line": "fox",
+        "reference_human_stature_m": 1.8,
+        "rig_status": "candidate_rigid_segments_no_animation_game_binding_pending"
+      },
+      "sockets": {
+        "left_hand": {
+          "position_m": [
+            0.27844,
+            0.8092833333333332,
+            0.047
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "仅供实际 Rig 握点对照，非游戏绑定"
+        },
+        "right_hand": {
+          "position_m": [
+            -0.27844,
+            0.8092833333333332,
+            0.047
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "仅供实际 Rig 握点对照，非游戏绑定"
+        }
+      },
+      "parts": [
+        {
+          "id": "waist_underlayer",
+          "purpose": "不挂腰包；基础层为装备覆盖保留干净边界",
+          "joint": "Hips",
+          "materials": [
+            "sage_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "tunic_core",
+          "purpose": "方体胸腹压小倒角；可整体换装",
+          "joint": "Spine",
+          "materials": [
+            "sage_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "shoulder_cloth",
+          "purpose": "肩部布衣盖住转轴，裁片可随换装移除",
+          "joint": "Chest",
+          "materials": [
+            "sage_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "collar_and_neck",
+          "purpose": "只做领边和短颈，不加挂饰；头颈分关节",
+          "joint": "Neck",
+          "materials": [
+            "skin_warm",
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_sleeve",
+          "purpose": "短袖止于肘；不与手套、职业物件焊死",
+          "joint": "LeftShoulder",
+          "materials": [
+            "sage_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_forearm",
+          "purpose": "肘下裸露，单独分段减小极端姿态拉伸",
+          "joint": "LeftElbow",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_closed_hand",
+          "purpose": "整体块面握拳，没有单独的手指棍或被焊住的工具",
+          "joint": "LeftWrist",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_trousers_upper",
+          "purpose": "裤管上段随髋；留足关节边界",
+          "joint": "LeftHip",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_trousers_lower",
+          "purpose": "膝下缩窄，跨步时鞋靴保持独立",
+          "joint": "LeftKnee",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_traveller_boot",
+          "purpose": "鞋底落地 Y=0，宽底不加无用金属尖",
+          "joint": "LeftFoot",
+          "materials": [
+            "smoked_pine",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_sleeve",
+          "purpose": "短袖止于肘；不与手套、职业物件焊死",
+          "joint": "RightShoulder",
+          "materials": [
+            "sage_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_forearm",
+          "purpose": "肘下裸露，单独分段减小极端姿态拉伸",
+          "joint": "RightElbow",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_closed_hand",
+          "purpose": "整体块面握拳，没有单独的手指棍或被焊住的工具",
+          "joint": "RightWrist",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_trousers_upper",
+          "purpose": "裤管上段随髋；留足关节边界",
+          "joint": "RightHip",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_trousers_lower",
+          "purpose": "膝下缩窄，跨步时鞋靴保持独立",
+          "joint": "RightKnee",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_traveller_boot",
+          "purpose": "鞋底落地 Y=0，宽底不加无用金属尖",
+          "joint": "RightFoot",
+          "materials": [
+            "smoked_pine",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "head_shell",
+          "purpose": "大头保留方块轮廓，脸部是真正平面，四角小倒角",
+          "joint": "Head",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "hair_mass",
+          "purpose": "发型只在头顶、后脑和两侧改轮廓，正前脸不做横凸面",
+          "joint": "Head",
+          "materials": [
+            "ginger"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_eye_paint",
+          "purpose": "眼白与虹膜是同平面色块，没有眼球或外框体积",
+          "joint": "Head",
+          "materials": [
+            "ink",
+            "sclera",
+            "iris_ochre"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_brow_paint",
+          "purpose": "短眉只提示朝向，不横贯额头",
+          "joint": "Head",
+          "materials": [
+            "ginger"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_eye_paint",
+          "purpose": "眼白与虹膜是同平面色块，没有眼球或外框体积",
+          "joint": "Head",
+          "materials": [
+            "ink",
+            "sclera",
+            "iris_ochre"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_brow_paint",
+          "purpose": "短眉只提示朝向，不横贯额头",
+          "joint": "Head",
+          "materials": [
+            "ginger"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "mouth_paint",
+          "purpose": "单片嘴角，没有侧壁、口鼻盒或凸缘",
+          "joint": "Head",
+          "materials": [
+            "ear_inner"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_ancestry_ear",
+          "purpose": "耳或角是种族轮廓，不是装备；兽族保持人类面部",
+          "joint": "Head",
+          "materials": [
+            "ginger",
+            "ear_inner"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_ancestry_ear",
+          "purpose": "耳或角是种族轮廓，不是装备；兽族保持人类面部",
+          "joint": "Head",
+          "materials": [
+            "ginger",
+            "ear_inner"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "tail_root",
+          "purpose": "腰后尾根随胯，近端分骨",
+          "joint": "TailBase",
+          "materials": [
+            "ginger"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "tail_shape",
+          "purpose": "末段有自己的关节，狐犬剪影和花色不同",
+          "joint": "TailTip",
+          "materials": [
+            "ginger",
+            "cream"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "roof-cat",
+      "label": "猫耳·墨短尾",
+      "kind": "character",
+      "style_line": "河谷",
+      "purpose": "基础角色与中性旅行服，不绑定职业、出身、能力或装备",
+      "file": "roof-cat.glb",
+      "sha256": "b9055a5f54a8bbc1ede0b6c4e6f9ffe13cea17c60e92ce2d9997312877f898bd",
+      "triangle_count": 634,
+      "primitive_count": 36,
+      "bounds_m": [
+        [
+          -0.313065,
+          0,
+          -0.429287
+        ],
+        [
+          0.313065,
+          1.742611,
+          0.15724
+        ]
+      ],
+      "author_scale": {
+        "stature_to_hair_m": 1.7,
+        "appearance_line": "cat",
+        "reference_human_stature_m": 1.8,
+        "rig_status": "candidate_rigid_segments_no_animation_game_binding_pending"
+      },
+      "sockets": {
+        "left_hand": {
+          "position_m": [
+            0.27166,
+            0.7772777777777778,
+            0.047
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "仅供实际 Rig 握点对照，非游戏绑定"
+        },
+        "right_hand": {
+          "position_m": [
+            -0.27166,
+            0.7772777777777778,
+            0.047
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "仅供实际 Rig 握点对照，非游戏绑定"
+        }
+      },
+      "parts": [
+        {
+          "id": "waist_underlayer",
+          "purpose": "不挂腰包；基础层为装备覆盖保留干净边界",
+          "joint": "Hips",
+          "materials": [
+            "madder_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "tunic_core",
+          "purpose": "方体胸腹压小倒角；可整体换装",
+          "joint": "Spine",
+          "materials": [
+            "madder_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "shoulder_cloth",
+          "purpose": "肩部布衣盖住转轴，裁片可随换装移除",
+          "joint": "Chest",
+          "materials": [
+            "madder_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "collar_and_neck",
+          "purpose": "只做领边和短颈，不加挂饰；头颈分关节",
+          "joint": "Neck",
+          "materials": [
+            "skin_brown",
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_sleeve",
+          "purpose": "短袖止于肘；不与手套、职业物件焊死",
+          "joint": "LeftShoulder",
+          "materials": [
+            "madder_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_forearm",
+          "purpose": "肘下裸露，单独分段减小极端姿态拉伸",
+          "joint": "LeftElbow",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_closed_hand",
+          "purpose": "整体块面握拳，没有单独的手指棍或被焊住的工具",
+          "joint": "LeftWrist",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_trousers_upper",
+          "purpose": "裤管上段随髋；留足关节边界",
+          "joint": "LeftHip",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_trousers_lower",
+          "purpose": "膝下缩窄，跨步时鞋靴保持独立",
+          "joint": "LeftKnee",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_traveller_boot",
+          "purpose": "鞋底落地 Y=0，宽底不加无用金属尖",
+          "joint": "LeftFoot",
+          "materials": [
+            "smoked_pine",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_sleeve",
+          "purpose": "短袖止于肘；不与手套、职业物件焊死",
+          "joint": "RightShoulder",
+          "materials": [
+            "madder_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_forearm",
+          "purpose": "肘下裸露，单独分段减小极端姿态拉伸",
+          "joint": "RightElbow",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_closed_hand",
+          "purpose": "整体块面握拳，没有单独的手指棍或被焊住的工具",
+          "joint": "RightWrist",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_trousers_upper",
+          "purpose": "裤管上段随髋；留足关节边界",
+          "joint": "RightHip",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_trousers_lower",
+          "purpose": "膝下缩窄，跨步时鞋靴保持独立",
+          "joint": "RightKnee",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_traveller_boot",
+          "purpose": "鞋底落地 Y=0，宽底不加无用金属尖",
+          "joint": "RightFoot",
+          "materials": [
+            "smoked_pine",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "head_shell",
+          "purpose": "大头保留方块轮廓，脸部是真正平面，四角小倒角",
+          "joint": "Head",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "hair_mass",
+          "purpose": "发型只在头顶、后脑和两侧改轮廓，正前脸不做横凸面",
+          "joint": "Head",
+          "materials": [
+            "dark_hair"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_eye_paint",
+          "purpose": "眼白与虹膜是同平面色块，没有眼球或外框体积",
+          "joint": "Head",
+          "materials": [
+            "ink",
+            "sclera",
+            "iris_jade"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_brow_paint",
+          "purpose": "短眉只提示朝向，不横贯额头",
+          "joint": "Head",
+          "materials": [
+            "dark_hair"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_eye_paint",
+          "purpose": "眼白与虹膜是同平面色块，没有眼球或外框体积",
+          "joint": "Head",
+          "materials": [
+            "ink",
+            "sclera",
+            "iris_jade"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_brow_paint",
+          "purpose": "短眉只提示朝向，不横贯额头",
+          "joint": "Head",
+          "materials": [
+            "dark_hair"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "mouth_paint",
+          "purpose": "单片嘴角，没有侧壁、口鼻盒或凸缘",
+          "joint": "Head",
+          "materials": [
+            "ear_inner"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_ancestry_ear",
+          "purpose": "耳或角是种族轮廓，不是装备；兽族保持人类面部",
+          "joint": "Head",
+          "materials": [
+            "dark_hair",
+            "ear_inner"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_ancestry_ear",
+          "purpose": "耳或角是种族轮廓，不是装备；兽族保持人类面部",
+          "joint": "Head",
+          "materials": [
+            "dark_hair",
+            "ear_inner"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "tail_root",
+          "purpose": "腰后尾根随胯，近端分骨",
+          "joint": "TailBase",
+          "materials": [
+            "dark_hair"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "tail_shape",
+          "purpose": "末段有自己的关节，狐犬剪影和花色不同",
+          "joint": "TailTip",
+          "materials": [
+            "dark_hair"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "bough-elf",
+      "label": "长耳·浅金发",
+      "kind": "character",
+      "style_line": "林地",
+      "purpose": "基础角色与中性旅行服，不绑定职业、出身、能力或装备",
+      "file": "bough-elf.glb",
+      "sha256": "78734f8e667d1fa84fde9c31d61bc4a88e4f21c56c0a4868302da8c826c145a3",
+      "triangle_count": 598,
+      "primitive_count": 34,
+      "bounds_m": [
+        [
+          -0.31578,
+          0,
+          -0.165
+        ],
+        [
+          0.31578,
+          1.8538,
+          0.15724
+        ]
+      ],
+      "author_scale": {
+        "stature_to_hair_m": 1.86,
+        "appearance_line": "elf",
+        "reference_human_stature_m": 1.8,
+        "rig_status": "candidate_rigid_segments_no_animation_game_binding_pending"
+      },
+      "sockets": {
+        "left_hand": {
+          "position_m": [
+            0.27392000000000005,
+            0.8504333333333335,
+            0.047
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "仅供实际 Rig 握点对照，非游戏绑定"
+        },
+        "right_hand": {
+          "position_m": [
+            -0.27392000000000005,
+            0.8504333333333335,
+            0.047
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "仅供实际 Rig 握点对照，非游戏绑定"
+        }
+      },
+      "parts": [
+        {
+          "id": "waist_underlayer",
+          "purpose": "不挂腰包；基础层为装备覆盖保留干净边界",
+          "joint": "Hips",
+          "materials": [
+            "sage_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "tunic_core",
+          "purpose": "方体胸腹压小倒角；可整体换装",
+          "joint": "Spine",
+          "materials": [
+            "sage_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "shoulder_cloth",
+          "purpose": "肩部布衣盖住转轴，裁片可随换装移除",
+          "joint": "Chest",
+          "materials": [
+            "sage_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "collar_and_neck",
+          "purpose": "只做领边和短颈，不加挂饰；头颈分关节",
+          "joint": "Neck",
+          "materials": [
+            "skin_cool",
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_sleeve",
+          "purpose": "短袖止于肘；不与手套、职业物件焊死",
+          "joint": "LeftShoulder",
+          "materials": [
+            "sage_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_forearm",
+          "purpose": "肘下裸露，单独分段减小极端姿态拉伸",
+          "joint": "LeftElbow",
+          "materials": [
+            "skin_cool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_closed_hand",
+          "purpose": "整体块面握拳，没有单独的手指棍或被焊住的工具",
+          "joint": "LeftWrist",
+          "materials": [
+            "skin_cool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_trousers_upper",
+          "purpose": "裤管上段随髋；留足关节边界",
+          "joint": "LeftHip",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_trousers_lower",
+          "purpose": "膝下缩窄，跨步时鞋靴保持独立",
+          "joint": "LeftKnee",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_traveller_boot",
+          "purpose": "鞋底落地 Y=0，宽底不加无用金属尖",
+          "joint": "LeftFoot",
+          "materials": [
+            "smoked_pine",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_sleeve",
+          "purpose": "短袖止于肘；不与手套、职业物件焊死",
+          "joint": "RightShoulder",
+          "materials": [
+            "sage_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_forearm",
+          "purpose": "肘下裸露，单独分段减小极端姿态拉伸",
+          "joint": "RightElbow",
+          "materials": [
+            "skin_cool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_closed_hand",
+          "purpose": "整体块面握拳，没有单独的手指棍或被焊住的工具",
+          "joint": "RightWrist",
+          "materials": [
+            "skin_cool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_trousers_upper",
+          "purpose": "裤管上段随髋；留足关节边界",
+          "joint": "RightHip",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_trousers_lower",
+          "purpose": "膝下缩窄，跨步时鞋靴保持独立",
+          "joint": "RightKnee",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_traveller_boot",
+          "purpose": "鞋底落地 Y=0，宽底不加无用金属尖",
+          "joint": "RightFoot",
+          "materials": [
+            "smoked_pine",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "head_shell",
+          "purpose": "大头保留方块轮廓，脸部是真正平面，四角小倒角",
+          "joint": "Head",
+          "materials": [
+            "skin_cool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "hair_mass",
+          "purpose": "发型只在头顶、后脑和两侧改轮廓，正前脸不做横凸面",
+          "joint": "Head",
+          "materials": [
+            "flax_hair"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_eye_paint",
+          "purpose": "眼白与虹膜是同平面色块，没有眼球或外框体积",
+          "joint": "Head",
+          "materials": [
+            "ink",
+            "sclera",
+            "iris_jade"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_brow_paint",
+          "purpose": "短眉只提示朝向，不横贯额头",
+          "joint": "Head",
+          "materials": [
+            "flax_hair"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_eye_paint",
+          "purpose": "眼白与虹膜是同平面色块，没有眼球或外框体积",
+          "joint": "Head",
+          "materials": [
+            "ink",
+            "sclera",
+            "iris_jade"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_brow_paint",
+          "purpose": "短眉只提示朝向，不横贯额头",
+          "joint": "Head",
+          "materials": [
+            "flax_hair"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "mouth_paint",
+          "purpose": "单片嘴角，没有侧壁、口鼻盒或凸缘",
+          "joint": "Head",
+          "materials": [
+            "ear_inner"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_ancestry_ear",
+          "purpose": "耳或角是种族轮廓，不是装备；兽族保持人类面部",
+          "joint": "Head",
+          "materials": [
+            "skin_cool",
+            "ear_inner"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_ancestry_ear",
+          "purpose": "耳或角是种族轮廓，不是装备；兽族保持人类面部",
+          "joint": "Head",
+          "materials": [
+            "skin_cool",
+            "ear_inner"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "forge-dwarf",
+      "label": "矮人·宽肩",
+      "kind": "character",
+      "style_line": "高寒",
+      "purpose": "基础角色与中性旅行服，不绑定职业、出身、能力或装备",
+      "file": "forge-dwarf.glb",
+      "sha256": "3a6dc62f5eb272b62f91cda118d7d79d0ffae5d0988f1b4f44c9eef41be1de09",
+      "triangle_count": 558,
+      "primitive_count": 32,
+      "bounds_m": [
+        [
+          -0.43707,
+          0,
+          -0.165
+        ],
+        [
+          0.43707,
+          1.445167,
+          0.15724
+        ]
+      ],
+      "author_scale": {
+        "stature_to_hair_m": 1.45,
+        "appearance_line": "dwarf",
+        "reference_human_stature_m": 1.8,
+        "rig_status": "candidate_rigid_segments_no_animation_game_binding_pending"
+      },
+      "sockets": {
+        "left_hand": {
+          "position_m": [
+            0.37974,
+            0.6629722222222222,
+            0.047
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "仅供实际 Rig 握点对照，非游戏绑定"
+        },
+        "right_hand": {
+          "position_m": [
+            -0.37974,
+            0.6629722222222222,
+            0.047
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "仅供实际 Rig 握点对照，非游戏绑定"
+        }
+      },
+      "parts": [
+        {
+          "id": "waist_underlayer",
+          "purpose": "不挂腰包；基础层为装备覆盖保留干净边界",
+          "joint": "Hips",
+          "materials": [
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "tunic_core",
+          "purpose": "方体胸腹压小倒角；可整体换装",
+          "joint": "Spine",
+          "materials": [
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "shoulder_cloth",
+          "purpose": "肩部布衣盖住转轴，裁片可随换装移除",
+          "joint": "Chest",
+          "materials": [
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "collar_and_neck",
+          "purpose": "只做领边和短颈，不加挂饰；头颈分关节",
+          "joint": "Neck",
+          "materials": [
+            "skin_warm",
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_sleeve",
+          "purpose": "短袖止于肘；不与手套、职业物件焊死",
+          "joint": "LeftShoulder",
+          "materials": [
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_forearm",
+          "purpose": "肘下裸露，单独分段减小极端姿态拉伸",
+          "joint": "LeftElbow",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_closed_hand",
+          "purpose": "整体块面握拳，没有单独的手指棍或被焊住的工具",
+          "joint": "LeftWrist",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_trousers_upper",
+          "purpose": "裤管上段随髋；留足关节边界",
+          "joint": "LeftHip",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_trousers_lower",
+          "purpose": "膝下缩窄，跨步时鞋靴保持独立",
+          "joint": "LeftKnee",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_traveller_boot",
+          "purpose": "鞋底落地 Y=0，宽底不加无用金属尖",
+          "joint": "LeftFoot",
+          "materials": [
+            "smoked_pine",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_sleeve",
+          "purpose": "短袖止于肘；不与手套、职业物件焊死",
+          "joint": "RightShoulder",
+          "materials": [
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_forearm",
+          "purpose": "肘下裸露，单独分段减小极端姿态拉伸",
+          "joint": "RightElbow",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_closed_hand",
+          "purpose": "整体块面握拳，没有单独的手指棍或被焊住的工具",
+          "joint": "RightWrist",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_trousers_upper",
+          "purpose": "裤管上段随髋；留足关节边界",
+          "joint": "RightHip",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_trousers_lower",
+          "purpose": "膝下缩窄，跨步时鞋靴保持独立",
+          "joint": "RightKnee",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_traveller_boot",
+          "purpose": "鞋底落地 Y=0，宽底不加无用金属尖",
+          "joint": "RightFoot",
+          "materials": [
+            "smoked_pine",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "head_shell",
+          "purpose": "大头保留方块轮廓，脸部是真正平面，四角小倒角",
+          "joint": "Head",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "hair_mass",
+          "purpose": "发型只在头顶、后脑和两侧改轮廓，正前脸不做横凸面",
+          "joint": "Head",
+          "materials": [
+            "ginger"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_eye_paint",
+          "purpose": "眼白与虹膜是同平面色块，没有眼球或外框体积",
+          "joint": "Head",
+          "materials": [
+            "ink",
+            "sclera",
+            "iris_ochre"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_brow_paint",
+          "purpose": "短眉只提示朝向，不横贯额头",
+          "joint": "Head",
+          "materials": [
+            "ginger"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_eye_paint",
+          "purpose": "眼白与虹膜是同平面色块，没有眼球或外框体积",
+          "joint": "Head",
+          "materials": [
+            "ink",
+            "sclera",
+            "iris_ochre"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_brow_paint",
+          "purpose": "短眉只提示朝向，不横贯额头",
+          "joint": "Head",
+          "materials": [
+            "ginger"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "mouth_paint",
+          "purpose": "单片嘴角，没有侧壁、口鼻盒或凸缘",
+          "joint": "Head",
+          "materials": [
+            "ear_inner"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_human_ear",
+          "purpose": "微小耳廓靠近侧颊，不出现在正脸轮廓中间",
+          "joint": "Head",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_human_ear",
+          "purpose": "微小耳廓靠近侧颊，不出现在正脸轮廓中间",
+          "joint": "Head",
+          "materials": [
+            "skin_warm"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "ash-horned",
+      "label": "角族·煤黑双角",
+      "kind": "character",
+      "style_line": "灰炉",
+      "purpose": "基础角色与中性旅行服，不绑定职业、出身、能力或装备",
+      "file": "ash-horned.glb",
+      "sha256": "2d778f8a48abb3bea9801741c7794765ccf2e7663231d96366b3a56817179629",
+      "triangle_count": 790,
+      "primitive_count": 34,
+      "bounds_m": [
+        [
+          -0.3375,
+          0,
+          -0.165
+        ],
+        [
+          0.3375,
+          1.957274,
+          0.15724
+        ]
+      ],
+      "author_scale": {
+        "stature_to_hair_m": 1.83,
+        "appearance_line": "horn",
+        "reference_human_stature_m": 1.8,
+        "rig_status": "candidate_rigid_segments_no_animation_game_binding_pending"
+      },
+      "sockets": {
+        "left_hand": {
+          "position_m": [
+            0.29200000000000004,
+            0.8367166666666667,
+            0.047
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "仅供实际 Rig 握点对照，非游戏绑定"
+        },
+        "right_hand": {
+          "position_m": [
+            -0.29200000000000004,
+            0.8367166666666667,
+            0.047
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "role": "仅供实际 Rig 握点对照，非游戏绑定"
+        }
+      },
+      "parts": [
+        {
+          "id": "waist_underlayer",
+          "purpose": "不挂腰包；基础层为装备覆盖保留干净边界",
+          "joint": "Hips",
+          "materials": [
+            "madder_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "tunic_core",
+          "purpose": "方体胸腹压小倒角；可整体换装",
+          "joint": "Spine",
+          "materials": [
+            "madder_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "shoulder_cloth",
+          "purpose": "肩部布衣盖住转轴，裁片可随换装移除",
+          "joint": "Chest",
+          "materials": [
+            "madder_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "collar_and_neck",
+          "purpose": "只做领边和短颈，不加挂饰；头颈分关节",
+          "joint": "Neck",
+          "materials": [
+            "skin_brown",
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_sleeve",
+          "purpose": "短袖止于肘；不与手套、职业物件焊死",
+          "joint": "LeftShoulder",
+          "materials": [
+            "madder_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_forearm",
+          "purpose": "肘下裸露，单独分段减小极端姿态拉伸",
+          "joint": "LeftElbow",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_closed_hand",
+          "purpose": "整体块面握拳，没有单独的手指棍或被焊住的工具",
+          "joint": "LeftWrist",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_trousers_upper",
+          "purpose": "裤管上段随髋；留足关节边界",
+          "joint": "LeftHip",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_trousers_lower",
+          "purpose": "膝下缩窄，跨步时鞋靴保持独立",
+          "joint": "LeftKnee",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_traveller_boot",
+          "purpose": "鞋底落地 Y=0，宽底不加无用金属尖",
+          "joint": "LeftFoot",
+          "materials": [
+            "smoked_pine",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_sleeve",
+          "purpose": "短袖止于肘；不与手套、职业物件焊死",
+          "joint": "RightShoulder",
+          "materials": [
+            "madder_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "base_or_replaced_by_equipment",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_forearm",
+          "purpose": "肘下裸露，单独分段减小极端姿态拉伸",
+          "joint": "RightElbow",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_closed_hand",
+          "purpose": "整体块面握拳，没有单独的手指棍或被焊住的工具",
+          "joint": "RightWrist",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_trousers_upper",
+          "purpose": "裤管上段随髋；留足关节边界",
+          "joint": "RightHip",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_trousers_lower",
+          "purpose": "膝下缩窄，跨步时鞋靴保持独立",
+          "joint": "RightKnee",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_traveller_boot",
+          "purpose": "鞋底落地 Y=0，宽底不加无用金属尖",
+          "joint": "RightFoot",
+          "materials": [
+            "smoked_pine",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "head_shell",
+          "purpose": "大头保留方块轮廓，脸部是真正平面，四角小倒角",
+          "joint": "Head",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "hair_mass",
+          "purpose": "发型只在头顶、后脑和两侧改轮廓，正前脸不做横凸面",
+          "joint": "Head",
+          "materials": [
+            "dark_hair"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_eye_paint",
+          "purpose": "眼白与虹膜是同平面色块，没有眼球或外框体积",
+          "joint": "Head",
+          "materials": [
+            "ink",
+            "sclera",
+            "iris_blue"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_brow_paint",
+          "purpose": "短眉只提示朝向，不横贯额头",
+          "joint": "Head",
+          "materials": [
+            "dark_hair"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_eye_paint",
+          "purpose": "眼白与虹膜是同平面色块，没有眼球或外框体积",
+          "joint": "Head",
+          "materials": [
+            "ink",
+            "sclera",
+            "iris_blue"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_brow_paint",
+          "purpose": "短眉只提示朝向，不横贯额头",
+          "joint": "Head",
+          "materials": [
+            "dark_hair"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "mouth_paint",
+          "purpose": "单片嘴角，没有侧壁、口鼻盒或凸缘",
+          "joint": "Head",
+          "materials": [
+            "ear_inner"
+          ],
+          "geometry": "planar_face_marks",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_human_ear",
+          "purpose": "微小耳廓靠近侧颊，不出现在正脸轮廓中间",
+          "joint": "Head",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_human_ear",
+          "purpose": "微小耳廓靠近侧颊，不出现在正脸轮廓中间",
+          "joint": "Head",
+          "materials": [
+            "skin_brown"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_horn",
+          "purpose": "耳或角是种族轮廓，不是装备；兽族保持人类面部",
+          "joint": "Head",
+          "materials": [
+            "horn"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_horn",
+          "purpose": "耳或角是种族轮廓，不是装备；兽族保持人类面部",
+          "joint": "Head",
+          "materials": [
+            "horn"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "traveller-linen-layer",
+      "label": "旅行亚麻内衬",
+      "kind": "garment",
+      "style_line": "河谷",
+      "purpose": "适配 1.80 m 河谷标准体；替换层而非穿模叠穿；其他体型需单独试配",
+      "file": "traveller-linen-layer.glb",
+      "sha256": "a2798bdd2033bd252617d1a1169a83834c2e94b9a9d68e5d70d94d4bc8bfa50c",
+      "triangle_count": 132,
+      "primitive_count": 6,
+      "bounds_m": [
+        [
+          -0.330951,
+          0.88,
+          -0.129
+        ],
+        [
+          0.330951,
+          1.402,
+          0.14521
+        ]
+      ],
+      "author_scale": {
+        "fit_reference": "river-human-bob",
+        "layer": "inner",
+        "runtime_registration": false
+      },
+      "sockets": {},
+      "parts": [
+        {
+          "id": "body_panel",
+          "purpose": "按人体围度留量；正文主片保持独立以便换布料",
+          "joint": "Spine",
+          "materials": [
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "yoke",
+          "purpose": "平整领部随胸，领边不会碰到下巴",
+          "joint": "Chest",
+          "materials": [
+            "linen",
+            "sage_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "waist_hem",
+          "purpose": "腰线和下摆明确分层；短下摆避开迈腿包络",
+          "joint": "Hips",
+          "materials": [
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_upper_sleeve",
+          "purpose": "肩袖单独随上臂，避免躯干拉扯",
+          "joint": "LeftShoulder",
+          "materials": [
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_upper_sleeve",
+          "purpose": "肩袖单独随上臂，避免躯干拉扯",
+          "joint": "RightShoulder",
+          "materials": [
+            "linen"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "dyer-madder-workcoat",
+      "label": "茜草短工作外套",
+      "kind": "garment",
+      "style_line": "河谷",
+      "purpose": "适配 1.80 m 河谷标准体；替换层而非穿模叠穿；其他体型需单独试配",
+      "file": "dyer-madder-workcoat.glb",
+      "sha256": "da2643d5ddef1bc04493a25a93b793f8b1cd3515a6aedf615b2b80d0290d2e9b",
+      "triangle_count": 284,
+      "primitive_count": 9,
+      "bounds_m": [
+        [
+          -0.330951,
+          0.88,
+          -0.142
+        ],
+        [
+          0.330951,
+          1.402335,
+          0.167
+        ]
+      ],
+      "author_scale": {
+        "fit_reference": "river-human-bob",
+        "layer": "outer",
+        "runtime_registration": false
+      },
+      "sockets": {},
+      "parts": [
+        {
+          "id": "body_panel",
+          "purpose": "按人体围度留量；正文主片保持独立以便换布料",
+          "joint": "Spine",
+          "materials": [
+            "madder_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "yoke",
+          "purpose": "平整领部随胸，领边不会碰到下巴",
+          "joint": "Chest",
+          "materials": [
+            "madder_cloth",
+            "smoked_pine"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "waist_hem",
+          "purpose": "腰线和下摆明确分层；短下摆避开迈腿包络",
+          "joint": "Hips",
+          "materials": [
+            "madder_cloth",
+            "smoked_pine"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_upper_sleeve",
+          "purpose": "肩袖单独随上臂，避免躯干拉扯",
+          "joint": "LeftShoulder",
+          "materials": [
+            "madder_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_upper_sleeve",
+          "purpose": "肩袖单独随上臂，避免躯干拉扯",
+          "joint": "RightShoulder",
+          "materials": [
+            "madder_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "front_placket",
+          "purpose": "门襟和小扣给出穿脱方向，不占手部空间",
+          "joint": "Spine",
+          "materials": [
+            "smoked_pine",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "greenbough-vest",
+      "label": "青枝旅行背心",
+      "kind": "garment",
+      "style_line": "林地",
+      "purpose": "适配 1.80 m 河谷标准体；替换层而非穿模叠穿；其他体型需单独试配",
+      "file": "greenbough-vest.glb",
+      "sha256": "aa7b3104c9c192bc4e56d225432164040adffdc1462cc76f1a8425a842cc73b0",
+      "triangle_count": 260,
+      "primitive_count": 7,
+      "bounds_m": [
+        [
+          -0.221,
+          0.88,
+          -0.142
+        ],
+        [
+          0.221,
+          1.402335,
+          0.167
+        ]
+      ],
+      "author_scale": {
+        "fit_reference": "river-human-bob",
+        "layer": "outer",
+        "runtime_registration": false
+      },
+      "sockets": {},
+      "parts": [
+        {
+          "id": "body_panel",
+          "purpose": "按人体围度留量；正文主片保持独立以便换布料",
+          "joint": "Spine",
+          "materials": [
+            "sage_cloth"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "yoke",
+          "purpose": "平整领部随胸，领边不会碰到下巴",
+          "joint": "Chest",
+          "materials": [
+            "sage_cloth",
+            "ash_wood"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "waist_hem",
+          "purpose": "腰线和下摆明确分层；短下摆避开迈腿包络",
+          "joint": "Hips",
+          "materials": [
+            "sage_cloth",
+            "ash_wood"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "front_placket",
+          "purpose": "门襟和小扣给出穿脱方向，不占手部空间",
+          "joint": "Spine",
+          "materials": [
+            "ash_wood",
+            "bronze"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "ridge-wool-gambeson",
+      "label": "岭地菱格软甲",
+      "kind": "garment",
+      "style_line": "高寒",
+      "purpose": "适配 1.80 m 河谷标准体；替换层而非穿模叠穿；其他体型需单独试配",
+      "file": "ridge-wool-gambeson.glb",
+      "sha256": "1458e3f54d9f348358e4a971e71c169fcfd0e2df6af61c791a6999ff09354263",
+      "triangle_count": 232,
+      "primitive_count": 8,
+      "bounds_m": [
+        [
+          -0.330951,
+          0.88,
+          -0.142
+        ],
+        [
+          0.330951,
+          1.402335,
+          0.157878
+        ]
+      ],
+      "author_scale": {
+        "fit_reference": "river-human-bob",
+        "layer": "outer",
+        "runtime_registration": false
+      },
+      "sockets": {},
+      "parts": [
+        {
+          "id": "body_panel",
+          "purpose": "按人体围度留量；正文主片保持独立以便换布料",
+          "joint": "Spine",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "yoke",
+          "purpose": "平整领部随胸，领边不会碰到下巴",
+          "joint": "Chest",
+          "materials": [
+            "midnight_wool",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "waist_hem",
+          "purpose": "腰线和下摆明确分层；短下摆避开迈腿包络",
+          "joint": "Hips",
+          "materials": [
+            "midnight_wool",
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "left_upper_sleeve",
+          "purpose": "肩袖单独随上臂，避免躯干拉扯",
+          "joint": "LeftShoulder",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "right_upper_sleeve",
+          "purpose": "肩袖单独随上臂，避免躯干拉扯",
+          "joint": "RightShoulder",
+          "materials": [
+            "midnight_wool"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "cross_stitched_seams",
+          "purpose": "用有方向的结构缝表达绗缝，不铺像素噪点",
+          "joint": "Spine",
+          "materials": [
+            "ash_hair"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "furnace-hide-apron",
+      "label": "炉坊双层皮围裙",
+      "kind": "garment",
+      "style_line": "灰炉",
+      "purpose": "适配 1.80 m 河谷标准体；替换层而非穿模叠穿；其他体型需单独试配",
+      "file": "furnace-hide-apron.glb",
+      "sha256": "aa26f836ab59aca96acccd43d586449c8579b67498f805232e41fd45967cf670",
+      "triangle_count": 92,
+      "primitive_count": 4,
+      "bounds_m": [
+        [
+          -0.20995,
+          0.847,
+          0.047019
+        ],
+        [
+          0.20995,
+          1.411892,
+          0.158981
+        ]
+      ],
+      "author_scale": {
+        "fit_reference": "river-human-bob",
+        "layer": "outer",
+        "runtime_registration": false
+      },
+      "sockets": {},
+      "parts": [
+        {
+          "id": "body_panel",
+          "purpose": "按人体围度留量；正文主片保持独立以便换布料",
+          "joint": "Spine",
+          "materials": [
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "yoke",
+          "purpose": "平整领部随胸，领边不会碰到下巴",
+          "joint": "Chest",
+          "materials": [
+            "hide"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        },
+        {
+          "id": "waist_hem",
+          "purpose": "腰线和下摆明确分层；短下摆避开迈腿包络",
+          "joint": "Hips",
+          "materials": [
+            "hide",
+            "black_iron"
+          ],
+          "geometry": "indexed_mesh",
+          "visibility": "asset_authored_visible",
+          "next_review": "rest_walk_turn_and_class_action"
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "assembly-river-dry-goods",
+      "label": "河街干货摊",
+      "kind": "assembly",
+      "style_line": "河谷",
+      "purpose": "正面议价，侧面补货；货品确实放在台面或地面上",
+      "file": "assembly-river-dry-goods.glb",
+      "sha256": "274bcd1af36141b14b2bd83c38151915918c04eb442bfa610ba61dd7da9afcf6",
+      "triangle_count": 2836,
+      "bounds_m": [
+        [
+          -1.91,
+          -0.004112,
+          -1.31
+        ],
+        [
+          1.91,
+          2.77,
+          1.317
+        ]
+      ],
+      "instances": [
+        {
+          "asset": "three-bay-market-canopy",
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "river-market-counter",
+          "position_m": [
+            0,
+            0,
+            0.43
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "kiln-pilgrim-flask",
+          "position_m": [
+            0.65,
+            1.021,
+            0.53
+          ],
+          "yaw_deg": -18
+        },
+        {
+          "asset": "dyers-sample-folio",
+          "position_m": [
+            -0.38,
+            1.021,
+            0.43
+          ],
+          "yaw_deg": 13
+        },
+        {
+          "asset": "osier-market-basket",
+          "position_m": [
+            0.52,
+            0,
+            -0.54
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "grain-jar",
+          "position_m": [
+            -0.62,
+            0,
+            -0.55
+          ],
+          "yaw_deg": -15
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "assembly-highland-warm-corner",
+      "label": "高寒候客角",
+      "kind": "assembly",
+      "style_line": "高寒",
+      "purpose": "家具有可到达的正面；不填满整间屋或带入玩法",
+      "file": "assembly-highland-warm-corner.glb",
+      "sha256": "f5935fbdb92fa9cd7d06c133d823d71405a9248050e3e39ec6881af14c112180",
+      "triangle_count": 1436,
+      "bounds_m": [
+        [
+          -1.624007,
+          -0.009112,
+          -0.711928
+        ],
+        [
+          1.570545,
+          0.854015,
+          -0.062557
+        ]
+      ],
+      "instances": [
+        {
+          "asset": "warm-room-bench",
+          "position_m": [
+            -0.2,
+            0,
+            -0.3
+          ],
+          "yaw_deg": 2
+        },
+        {
+          "asset": "pegged-travel-chest",
+          "position_m": [
+            1.14,
+            0,
+            -0.4
+          ],
+          "yaw_deg": -12
+        },
+        {
+          "asset": "shuttered-oil-lamp",
+          "position_m": [
+            1.17,
+            0.461,
+            -0.4
+          ],
+          "yaw_deg": -12
+        },
+        {
+          "asset": "grain-jar",
+          "position_m": [
+            -1.43,
+            0,
+            -0.31
+          ],
+          "yaw_deg": 0
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "assembly-woodland-refuge",
+      "label": "林路庇亭休息点",
+      "kind": "assembly",
+      "style_line": "林地",
+      "purpose": "开放四面来路，长凳靠内而非挡住主流线",
+      "file": "assembly-woodland-refuge.glb",
+      "sha256": "edddbdc518b9fc5e53d709bd2b46df58f43e3b0c89fb1fc226c745d855536e9f",
+      "triangle_count": 1076,
+      "bounds_m": [
+        [
+          -3.010658,
+          -0.009112,
+          -1.709902
+        ],
+        [
+          2.006307,
+          3.342403,
+          1.709902
+        ]
+      ],
+      "instances": [
+        {
+          "asset": "woodland-wayside-kiosk",
+          "position_m": [
+            0,
+            0,
+            0
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "warm-room-bench",
+          "position_m": [
+            0,
+            0,
+            -0.73
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "roadside-leaf-waypost",
+          "position_m": [
+            -2.31,
+            0,
+            0.45
+          ],
+          "yaw_deg": -18
+        },
+        {
+          "asset": "kiln-pilgrim-flask",
+          "position_m": [
+            0.27,
+            0.512,
+            -0.72
+          ],
+          "yaw_deg": 0
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    },
+    {
+      "id": "assembly-furnace-work-rack",
+      "label": "灰炉作坊工架",
+      "kind": "assembly",
+      "style_line": "灰炉",
+      "purpose": "工房一侧的工具展示，不占用玩家手或角色基础网格",
+      "file": "assembly-furnace-work-rack.glb",
+      "sha256": "6c91ca5dbeba21b385df2ec91148f09cefd2baa3ee28881c508ad788579656a3",
+      "triangle_count": 1556,
+      "bounds_m": [
+        [
+          -2.939163,
+          -0.010668,
+          -0.572179
+        ],
+        [
+          1.174007,
+          1.716,
+          0.689697
+        ]
+      ],
+      "instances": [
+        {
+          "asset": "split-oak-tool-rack",
+          "position_m": [
+            0,
+            0,
+            -0.24
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "hearth-riveter-hammer",
+          "position_m": [
+            0.15,
+            1.24,
+            -0.065
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "river-market-counter",
+          "position_m": [
+            -1.86,
+            0,
+            0.07
+          ],
+          "yaw_deg": -11
+        },
+        {
+          "asset": "grain-jar",
+          "position_m": [
+            0.98,
+            0,
+            -0.36
+          ],
+          "yaw_deg": 0
+        },
+        {
+          "asset": "shuttered-oil-lamp",
+          "position_m": [
+            -1.81,
+            1.021,
+            0.11
+          ],
+          "yaw_deg": 0
+        }
+      ],
+      "visible_runtime": "not_registered_or_verified"
+    }
+  ],
+  "pbr_sets": [
+    {
+      "material": "ash_wood",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/ash_wood/basecolor.png",
+          "sha256": "d54ace84a8c9b91d715d43b50451f47b5e34dfd5f3cc3eeb1970b1bf2a05cc8f"
+        },
+        "normal": {
+          "file": "Textures/ash_wood/normal.png",
+          "sha256": "480a8d3d364131c2f8f9db60a7abe909c4ca49eca2f08250ba37868e0484bf7a"
+        },
+        "orm": {
+          "file": "Textures/ash_wood/orm.png",
+          "sha256": "04764e1c08b3561a06fa3b3a28883ac9e29decbff283fc0025b3c5bb6e321681"
+        },
+        "height-source": {
+          "file": "Textures/ash_wood/height-source.png",
+          "sha256": "ffc48ed67f8609e9773ebb0cd438defa77677f77658b7a171ddd545f0e62d15e"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "black_iron",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/black_iron/basecolor.png",
+          "sha256": "52700a2104123e616853b0c37a781982adfd99ab6ac1e691e0790dd98516718a"
+        },
+        "normal": {
+          "file": "Textures/black_iron/normal.png",
+          "sha256": "0acd3cf7c13e36499b0c4188e1370d6bec565d6f8035090b3ba957f293f9f932"
+        },
+        "orm": {
+          "file": "Textures/black_iron/orm.png",
+          "sha256": "dd371963262b460bd2dbe4244dad1ac07d6425c8297026e16f35601e1cb9b0dd"
+        },
+        "height-source": {
+          "file": "Textures/black_iron/height-source.png",
+          "sha256": "29336e29a7c8e0afc8db533d0dffc014c71f081b0b4bede4939e327a92c05478"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "blue_slate",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/blue_slate/basecolor.png",
+          "sha256": "b156dda29c279ef19783fca874731ce68aeef6e43145e9f942dcef2d6e7894f1"
+        },
+        "normal": {
+          "file": "Textures/blue_slate/normal.png",
+          "sha256": "df7c515d971f8a70d257b6ce0416306ab3e27bf2e0d088238da5f45ad265320b"
+        },
+        "orm": {
+          "file": "Textures/blue_slate/orm.png",
+          "sha256": "d3f4063be32d245bdd5caf53ec6b37136cae2be5b1b05df27ea5f11c052fc7db"
+        },
+        "height-source": {
+          "file": "Textures/blue_slate/height-source.png",
+          "sha256": "deaca15f9b963a6c78aa88e87f4c3dd8152e20b6024a351a82a993e923569f7e"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "bronze",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/bronze/basecolor.png",
+          "sha256": "25a35204ffcb2d7bf8ad2c3374aa9d484808dfe3e783f6aee6ce20528c191ffe"
+        },
+        "normal": {
+          "file": "Textures/bronze/normal.png",
+          "sha256": "0acd3cf7c13e36499b0c4188e1370d6bec565d6f8035090b3ba957f293f9f932"
+        },
+        "orm": {
+          "file": "Textures/bronze/orm.png",
+          "sha256": "2e4fb4c68986a71bc4cde10ca7b5bb7c4ddd244b234b9dd93728c0b7193fdd46"
+        },
+        "height-source": {
+          "file": "Textures/bronze/height-source.png",
+          "sha256": "29336e29a7c8e0afc8db533d0dffc014c71f081b0b4bede4939e327a92c05478"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "celedon",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/celedon/basecolor.png",
+          "sha256": "3333480c37a08227787d1730b3f36449d3e8e3dd49b1974d75ab3f9486828845"
+        },
+        "normal": {
+          "file": "Textures/celedon/normal.png",
+          "sha256": "6b825f961a51cd1d99f681a7333f9b998ed8b0889dbb8d2d7c58c4fe1bf1cb35"
+        },
+        "orm": {
+          "file": "Textures/celedon/orm.png",
+          "sha256": "905e61558571f1ae942dfbf0c41d405cbe7b8879e9c9430ba78996fede1b2f28"
+        },
+        "height-source": {
+          "file": "Textures/celedon/height-source.png",
+          "sha256": "27035d99f786b619f17eeff3310f9a5b7ad9e32fa64c86dd26cb6175b5368dbe"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "clay_tile",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/clay_tile/basecolor.png",
+          "sha256": "8282fa38967b2780fe42388f6fc4fa0b02f0a616f6ec22a8013c94f1e6ce55d1"
+        },
+        "normal": {
+          "file": "Textures/clay_tile/normal.png",
+          "sha256": "df7c515d971f8a70d257b6ce0416306ab3e27bf2e0d088238da5f45ad265320b"
+        },
+        "orm": {
+          "file": "Textures/clay_tile/orm.png",
+          "sha256": "b6e1b87382e49f9445005d1683881ab2b55a1fef12df76225da371fc6d606ad1"
+        },
+        "height-source": {
+          "file": "Textures/clay_tile/height-source.png",
+          "sha256": "deaca15f9b963a6c78aa88e87f4c3dd8152e20b6024a351a82a993e923569f7e"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "forged_steel",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/forged_steel/basecolor.png",
+          "sha256": "45fe100acf49d47994d6ad3b421f5be398a10a46462d91927e118fed3919a976"
+        },
+        "normal": {
+          "file": "Textures/forged_steel/normal.png",
+          "sha256": "0acd3cf7c13e36499b0c4188e1370d6bec565d6f8035090b3ba957f293f9f932"
+        },
+        "orm": {
+          "file": "Textures/forged_steel/orm.png",
+          "sha256": "4e3dbffd54155a580c608be27927808bb190a8048ee91429d0ee928b56b2798c"
+        },
+        "height-source": {
+          "file": "Textures/forged_steel/height-source.png",
+          "sha256": "29336e29a7c8e0afc8db533d0dffc014c71f081b0b4bede4939e327a92c05478"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "hide",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/hide/basecolor.png",
+          "sha256": "9deda71803a4e32946076275c30a8cb5410aaa210dd55243570441d02d85266a"
+        },
+        "normal": {
+          "file": "Textures/hide/normal.png",
+          "sha256": "b6beb548b9bd2f67c84f281bb95145435aa312b1c38f70cdf8c3dbb9970d095d"
+        },
+        "orm": {
+          "file": "Textures/hide/orm.png",
+          "sha256": "1774b56ada5f40c736dde5921f2fa1b41f665f16d40723c7385b0e40284774a8"
+        },
+        "height-source": {
+          "file": "Textures/hide/height-source.png",
+          "sha256": "255cee408f7cdc43009bf36a360b59ff8276ae31c1c507a313136bcaac821938"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "lime_plaster",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/lime_plaster/basecolor.png",
+          "sha256": "514070692d3faa4374f70aa6a43e740aa942d690aeb493662519159d4edf2487"
+        },
+        "normal": {
+          "file": "Textures/lime_plaster/normal.png",
+          "sha256": "8d932c1c74e80f3c9d54c69ef93804366c6c0d053a349ebbc05ff0e43fadacd0"
+        },
+        "orm": {
+          "file": "Textures/lime_plaster/orm.png",
+          "sha256": "1c4520c114b98ac9f629122632fab4cc1ec1dd1e71bf21e8ea76d5e387fa8ced"
+        },
+        "height-source": {
+          "file": "Textures/lime_plaster/height-source.png",
+          "sha256": "d9e0cb1d2bb40ff1d7214cfdd8c0b47b6118471396546794cb1f19c927899fd0"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "linen",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/linen/basecolor.png",
+          "sha256": "ce8660fc2744e6c5278385e4c9e84fad4a3b5fc236ef2e7c286edfd3a9cf0546"
+        },
+        "normal": {
+          "file": "Textures/linen/normal.png",
+          "sha256": "a47115f300abcbafa121115b86504ecd292d2d2397a26adf25bf58bbfd542787"
+        },
+        "orm": {
+          "file": "Textures/linen/orm.png",
+          "sha256": "da3d0ad782f5a878852c8601737af9027453661278c7713726f305d0de04b6f4"
+        },
+        "height-source": {
+          "file": "Textures/linen/height-source.png",
+          "sha256": "8ff0f6312aba8114d53e1e30ab8f5179a8f87738e8f13bc0768fbe6cba544162"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "madder_cloth",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/madder_cloth/basecolor.png",
+          "sha256": "44631d908c1f4e8a1e84c0cd2ec7e5a8519b3f025fecaa69c5623922439924b8"
+        },
+        "normal": {
+          "file": "Textures/madder_cloth/normal.png",
+          "sha256": "a47115f300abcbafa121115b86504ecd292d2d2397a26adf25bf58bbfd542787"
+        },
+        "orm": {
+          "file": "Textures/madder_cloth/orm.png",
+          "sha256": "7a17a03eac540d17768d35ae531c11975eab2dc6006e48ed45fd32040f7cd239"
+        },
+        "height-source": {
+          "file": "Textures/madder_cloth/height-source.png",
+          "sha256": "8ff0f6312aba8114d53e1e30ab8f5179a8f87738e8f13bc0768fbe6cba544162"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "midnight_wool",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/midnight_wool/basecolor.png",
+          "sha256": "8dee6d07b322f1e1920761e3bb8a501dbab84b20904fceee52691e81207e2da0"
+        },
+        "normal": {
+          "file": "Textures/midnight_wool/normal.png",
+          "sha256": "8b48522ca0cabc710be8dc8b82af084575e20c41d0d718fb589508c8eb866f29"
+        },
+        "orm": {
+          "file": "Textures/midnight_wool/orm.png",
+          "sha256": "db7c259c4ea3a4979ecc7c6f5a2d03f5cd50ef3228904fe6daed3cd4fc591c21"
+        },
+        "height-source": {
+          "file": "Textures/midnight_wool/height-source.png",
+          "sha256": "24520d5352c55e076ebadffb9da690b069a3905daf431757c61f5285bff9f3bf"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "oak",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/oak/basecolor.png",
+          "sha256": "7f95bba6049c05523b2f86adac6e59162c6019a684905a550d95d116011a688c"
+        },
+        "normal": {
+          "file": "Textures/oak/normal.png",
+          "sha256": "480a8d3d364131c2f8f9db60a7abe909c4ca49eca2f08250ba37868e0484bf7a"
+        },
+        "orm": {
+          "file": "Textures/oak/orm.png",
+          "sha256": "3ea0ad76f508521140cc352bb8cbe142300c423241709deeb358f6822abc9e15"
+        },
+        "height-source": {
+          "file": "Textures/oak/height-source.png",
+          "sha256": "ffc48ed67f8609e9773ebb0cd438defa77677f77658b7a171ddd545f0e62d15e"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "riverstone",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/riverstone/basecolor.png",
+          "sha256": "e633781a4016d871ec8d7fe3490c46dbbe01d6266ba4391f390d7b0ba5061e11"
+        },
+        "normal": {
+          "file": "Textures/riverstone/normal.png",
+          "sha256": "64085e839c366c4a8dfb68aa5076719b9083aa248e0c76079aabf456351f4e11"
+        },
+        "orm": {
+          "file": "Textures/riverstone/orm.png",
+          "sha256": "9e0ad2d0cf53136844184f95ef1a790c01fee24620fe84a42a607fed8e07ef44"
+        },
+        "height-source": {
+          "file": "Textures/riverstone/height-source.png",
+          "sha256": "5f34b5578ddac3e645174212a3870de9e05689ad6dfd95bca75c7059c4764037"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "sage_cloth",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/sage_cloth/basecolor.png",
+          "sha256": "40ba229cc485ead2e75a473284d1b8f829869c985e47308fdc39d70366131685"
+        },
+        "normal": {
+          "file": "Textures/sage_cloth/normal.png",
+          "sha256": "52969b3839abac31193884cd0ed7ab6a670ef46f1880c193767f19680ed2b406"
+        },
+        "orm": {
+          "file": "Textures/sage_cloth/orm.png",
+          "sha256": "fc16c329b6c3a44031f42f07d66dd828100472fd64f1c79a381ed4dacc7a7464"
+        },
+        "height-source": {
+          "file": "Textures/sage_cloth/height-source.png",
+          "sha256": "f1b1eb8b82a0fd5feb5a42f74506ab6f3f8f4fe86df21dc8a53ccd7fc016e9fc"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "smoked_pine",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/smoked_pine/basecolor.png",
+          "sha256": "9fc55d5cd3a21a372552622c0d99cdce97bd1bec4bb3e792e81f23cf08ac7375"
+        },
+        "normal": {
+          "file": "Textures/smoked_pine/normal.png",
+          "sha256": "480a8d3d364131c2f8f9db60a7abe909c4ca49eca2f08250ba37868e0484bf7a"
+        },
+        "orm": {
+          "file": "Textures/smoked_pine/orm.png",
+          "sha256": "02c808ffc57184e8b345aa68d266e9f28eb48d6e3d3076b266a244e9b9b6de17"
+        },
+        "height-source": {
+          "file": "Textures/smoked_pine/height-source.png",
+          "sha256": "ffc48ed67f8609e9773ebb0cd438defa77677f77658b7a171ddd545f0e62d15e"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "terracotta",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/terracotta/basecolor.png",
+          "sha256": "3a9b59566deaa0e2c3e27d71a704d1660a244bc4756b42984b76fb56d8b40204"
+        },
+        "normal": {
+          "file": "Textures/terracotta/normal.png",
+          "sha256": "6b825f961a51cd1d99f681a7333f9b998ed8b0889dbb8d2d7c58c4fe1bf1cb35"
+        },
+        "orm": {
+          "file": "Textures/terracotta/orm.png",
+          "sha256": "f86756b8b5424302db1d3e63b3c999c53a7cbe2119e84afab82c63be734b1980"
+        },
+        "height-source": {
+          "file": "Textures/terracotta/height-source.png",
+          "sha256": "27035d99f786b619f17eeff3310f9a5b7ad9e32fa64c86dd26cb6175b5368dbe"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "vellum",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/vellum/basecolor.png",
+          "sha256": "acd8fb1768fd87fa6fe979ddaf95ad837b702fe9abf1c1e45cc04a6c78b949e0"
+        },
+        "normal": {
+          "file": "Textures/vellum/normal.png",
+          "sha256": "8d932c1c74e80f3c9d54c69ef93804366c6c0d053a349ebbc05ff0e43fadacd0"
+        },
+        "orm": {
+          "file": "Textures/vellum/orm.png",
+          "sha256": "5312856dc0ff2723f9a8a7ae1b05b4aafe67f162c772dd29f9f55e787aed6ac0"
+        },
+        "height-source": {
+          "file": "Textures/vellum/height-source.png",
+          "sha256": "d9e0cb1d2bb40ff1d7214cfdd8c0b47b6118471396546794cb1f19c927899fd0"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    },
+    {
+      "material": "wicker",
+      "maps": {
+        "basecolor": {
+          "file": "Textures/wicker/basecolor.png",
+          "sha256": "5d891e09922434ce9e55412ae85ca8453b9dee752692963a98b01f0c4777f824"
+        },
+        "normal": {
+          "file": "Textures/wicker/normal.png",
+          "sha256": "5e63d6b07a57fcccbd39b30d35fbc7ea00e5b947e30e8dfe5d18928ae0b625dd"
+        },
+        "orm": {
+          "file": "Textures/wicker/orm.png",
+          "sha256": "45170a3b229440beb9763f43009d4cc442d06956998a13dc64f618cbdb68db4b"
+        },
+        "height-source": {
+          "file": "Textures/wicker/height-source.png",
+          "sha256": "0bee76fc879104c2cc093469776a61cb14494c2c459cdb7ed3709eb08cd7e840"
+        }
+      },
+      "size_px": [
+        256,
+        256
+      ],
+      "normal_convention": "glTF tangent +Z; positive G is +bitangent",
+      "orm": {
+        "R": "occlusion",
+        "G": "roughness",
+        "B": "metallic"
+      }
+    }
+  ]
+}

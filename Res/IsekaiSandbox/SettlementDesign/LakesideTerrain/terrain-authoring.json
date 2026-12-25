@@ -1,0 +1,30 @@
+{
+  "signedPlanSha256":"1cc7d3498cd6e47ff3ae4ef21f4d8ae99941752b30ef8857380de861b4dc8b45",
+  "purpose":"Project art direction for the approved 一井两岸, not the old four-room candidate. Shapes, paths, thresholds, crossings and bed elevations otherwise come from the signed plan in metres.",
+  "nativeOriginInPlanXZ":[1.5,7.5],
+  "worldMetersPerNativeXZ":1.5,
+  "dryLandBrushes":[
+    {"center":[0,1],"radius":44,"top":0.14,"falloff":"smooth"},
+    {"center":[-23,-6],"radius":28,"top":0.14,"falloff":"smooth"},
+    {"center":[-23,23],"radius":26,"top":0.17,"falloff":"smooth"},
+    {"center":[23,9],"radius":27,"top":0.14,"falloff":"smooth"},
+    {"center":[-46,44],"radius":20,"top":0.14,"falloff":"hard"}
+  ],
+  "terrainBrush":{
+    "north-bench":{"step":3.2,"layer":0},
+    "crop-bed":{"step":1.6,"layer":1},
+    "herb-bed":{"step":1.4,"layer":0},
+    "dry-orchard":{"step":2.4,"layer":0},
+    "gravel-shore":{"step":1.6,"layer":2}
+  },
+  "retainedEastStreet":{"polygon":[[43.5,-4.5],[70.5,-4.5],[70.5,4.5],[43.5,4.5]],"top":0.14,"source":"GameplaySceneProfileConfig.cpp : original EastRoad tile centres x15..23 grids and road |z|<=1, grid 3m. The extent of the actual support continues outside of the signed drawing."},
+  "floorCutMeters":0.075,
+  "lakeBedTop":0.025,
+  "lakeBedSource":"GreenfallLakeWave.h : GreenfallLake::BedTopMeters. The terrain is the bed, not the water mesh.",
+  "palette":[
+    {"layer":0,"id":"meadow","display":"田边草土","srgb":"#829766"},
+    {"layer":1,"id":"earth","display":"田路黄土","srgb":"#ae906c"},
+    {"layer":2,"id":"shore","display":"湿砾灰岸","srgb":"#859599"},
+    {"layer":3,"id":"street","display":"青灰街石","srgb":"#a9b0ac"}
+  ]
+}

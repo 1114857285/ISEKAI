@@ -1,0 +1,80 @@
+{
+  "version": 2,
+  "prototype": "overworld_local_scene_switch",
+  "style": "mount_and_blade_like_voxel_world_map",
+  "scale": {
+    "overworldCoordinateScale": 2.5,
+    "overworldTileSize": 1.6,
+    "localGridSize": 3.0
+  },
+  "layers": [
+    {
+      "id": "overworld",
+      "displayName": "Mistral Continent Overworld",
+      "origin": [0, 0],
+      "notes": "Authored strategic world map with continent edge, roads, towns, Wild Forest, and Old Ruins."
+    },
+    {
+      "id": "greenfall_local",
+      "displayName": "Greenfall Local Scene",
+      "origin": [96, 0],
+      "notes": "Starter town node with gate, houses, guild hall, market, notice board, field, orchard, and resource props."
+    },
+    {
+      "id": "wild_forest_local",
+      "displayName": "Wild Forest Local Scene",
+      "origin": [230, 3.35],
+      "notes": "Resource forest node with tree wall, clearing path, herb patch, companion, bandit cover, rocks, logs, and canopy shadows."
+    },
+    {
+      "id": "old_ruins_local",
+      "displayName": "Old Ruins Local Scene",
+      "origin": [-120, 6.5],
+      "notes": "Dungeon node with entry arch, enclosing walls, pillars, broken blocks, altar, relic glow, locked chest, and combat enemies."
+    }
+  ],
+  "links": [
+    {
+      "id": "enter_greenfall",
+      "fromLayer": "overworld",
+      "toLayer": "greenfall_local",
+      "fromPosition": [0, 0],
+      "toPosition": [96, 6.15]
+    },
+    {
+      "id": "return_overworld_from_greenfall",
+      "fromLayer": "greenfall_local",
+      "toLayer": "overworld",
+      "fromPosition": [96, 7.5],
+      "toPosition": [0, -2.2]
+    },
+    {
+      "id": "enter_wild_forest",
+      "fromLayer": "overworld",
+      "toLayer": "wild_forest_local",
+      "fromPosition": [-25, -12.5],
+      "toPosition": [224, 5.9]
+    },
+    {
+      "id": "return_overworld_from_wild_forest",
+      "fromLayer": "wild_forest_local",
+      "toLayer": "overworld",
+      "fromPosition": [222.95, 3.35],
+      "toPosition": [-25, -13.75]
+    },
+    {
+      "id": "enter_old_ruins",
+      "fromLayer": "overworld",
+      "toLayer": "old_ruins_local",
+      "fromPosition": [15, 20],
+      "toPosition": [-120, -0.25]
+    },
+    {
+      "id": "return_overworld_from_old_ruins",
+      "fromLayer": "old_ruins_local",
+      "toLayer": "overworld",
+      "fromPosition": [-120, -2.95],
+      "toPosition": [15, 19.5]
+    }
+  ]
+}

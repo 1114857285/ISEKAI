@@ -1,0 +1,126 @@
+{
+  "schema": "isekai.greenfall.inn_west_approach.assets.v1",
+  "status": "candidate_only_not_mounted_or_runtime_verified",
+  "authoredSourceSha256": "f97845ad1cd70d046710aeb6778676f70ddcc8a30b9c414e514a619898e379f5",
+  "bindReferenceSha256": "08f2e1d6dbc8b7a546ee2f085ee8b136f96513b2a5e13fbe101ab3f969eaabc5",
+  "terrainSha256": "31a47c894b1ee11904e2e9971240170a546f8ec277fb1680bbb868cadf358fa0",
+  "angle": 0,
+  "door": {
+    "at": [
+      518,
+      1.1,
+      -1
+    ],
+    "outward": [
+      -1,
+      0,
+      0
+    ],
+    "width": 2.5999999,
+    "height": 2.020000095
+  },
+  "supportOwner": "inn-vertical-part-1",
+  "assets": [
+    {
+      "id": "inn-west-apron-r1",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/inn/WestApronR1/inn-west-apron-r1.glb",
+      "sha256": "fba9500569a4acd1de76d851568feee0f323947ccdce8fedbfb8aaa169057ae1",
+      "localBounds": {
+        "min": [
+          -0.5153306126594543,
+          -0.14842399954795837,
+          -0.847829282283783
+        ],
+        "max": [
+          8.529999732971191,
+          0.018585894256830215,
+          4.555200099945068
+        ]
+      },
+      "worldPosition": [
+        509.4,
+        1.1677529555555557,
+        -4
+      ],
+      "yawRadians": 0,
+      "boundsWorld": {
+        "min": [
+          508.8846693873405,
+          1.0193289560075973,
+          -4.847829282283783
+        ],
+        "max": [
+          517.9299997329712,
+          1.186338849812386,
+          0.5552000999450684
+        ]
+      },
+      "fileBytes": 593484,
+      "triangles": 6134,
+      "materials": 6,
+      "isNonIndexed": true,
+      "textureCount": 0,
+      "changesPhysicalSupport": false
+    },
+    {
+      "id": "inn-west-tankard-r1",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Interiors/inn/WestApronR1/inn-west-tankard-r1.glb",
+      "sha256": "fcfd22ceb84cf6068339952f8481e70a6125b83ee5bb50157052476487370f38",
+      "localBounds": {
+        "min": [
+          -0.12999999523162842,
+          -0.03200000151991844,
+          -0.10999999940395355
+        ],
+        "max": [
+          0.7580000162124634,
+          2.63700008392334,
+          0.10999999940395355
+        ]
+      },
+      "worldPosition": [
+        514.85,
+        1.0609372666666668,
+        1.2
+      ],
+      "yawRadians": 0,
+      "boundsWorld": {
+        "min": [
+          514.7200000047684,
+          1.0289372651467483,
+          1.0900000005960464
+        ],
+        "max": [
+          515.6080000162125,
+          3.6979373505900064,
+          1.3099999994039535
+        ]
+      },
+      "fileBytes": 45952,
+      "triangles": 424,
+      "materials": 7,
+      "isNonIndexed": true,
+      "textureCount": 0,
+      "changesPhysicalSupport": false
+    }
+  ],
+  "originalR2AndGameplayBindingsUnchanged": true,
+  "measurements": {
+    "stones": 112,
+    "surfaceTri": 3610,
+    "lowestCap": 0.00450725556321413,
+    "highestCap": 0.014959292340636239,
+    "highestAtSill": 1.0921336205422718,
+    "apronClearOfDoorPlaneMeters": 0.07000026702883133,
+    "signPanelWorldPosition": [
+      515.26,
+      3.1809372666666667,
+      1.2
+    ],
+    "signPanelBottomWorldY": 2.950937266666667,
+    "signBaseFootprint": [
+      0.26,
+      0.22
+    ]
+  }
+}

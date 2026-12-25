@@ -1,0 +1,138 @@
+{
+  "schema": "isekai.local-art-catalog.v1",
+  "state": "asset_candidate_not_in_game",
+  "units": "m",
+  "source": "Tools/SettlementDesign/Build-SiegeStructureKit.py",
+  "material_source": "Res/IsekaiSandbox/AssetCandidates/CultureKit20261124/Textures",
+  "assets": [
+    {
+      "id": "ram_chassis",
+      "asset": "ram_chassis.glb",
+      "sha256": "988670f87db8128dee6112941acd3fcc33e51ec36dca8d67d96f48e2da3f45d0",
+      "triangles": 316,
+      "purpose": "刚性梁和护顶；车轮不再烘入车架。",
+      "sockets": {
+        "axle_rear": {
+          "position_m": [
+            0.0,
+            0.43,
+            -0.88
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "渲染枢轴；不产生新碰撞"
+        },
+        "axle_front": {
+          "position_m": [
+            0.0,
+            0.43,
+            0.87
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "渲染枢轴；不产生新碰撞"
+        }
+      },
+      "parts": {
+        "carriage": "低重心底座、车轮与接地轮廓；不定义移动或碰撞。",
+        "oak_canopy": "斜护棚、深色横梁与铁包角构成攻门车的剪影。"
+      }
+    },
+    {
+      "id": "ram_axle",
+      "asset": "ram_axle.glb",
+      "sha256": "6b4da7526c6b81f5393ae00ec22c266de2af38dc9a626334a611c6a1f17887d1",
+      "triangles": 272,
+      "purpose": "左右车轮共用中心转轴；在前、后轴位置各提交一次。",
+      "sockets": {
+        "axle_center": {
+          "position_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "绕本地 X 轴滚动"
+        }
+      },
+      "parts": {
+        "wheel_pair": "同轴接地滚动；保留旧金属箍、毂盖和木材。"
+      }
+    },
+    {
+      "id": "cinder_chassis",
+      "asset": "cinder_chassis.glb",
+      "sha256": "ec3285eff15d969827e511308a7ca629d2e5ec9f97857d1e293893b0dc548b57",
+      "triangles": 444,
+      "purpose": "底架、支架及晶槽随本局运输移动；摇臂和车轮独立。",
+      "sockets": {
+        "axle_rear": {
+          "position_m": [
+            0.0,
+            0.38,
+            -0.97
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "渲染枢轴；不产生新碰撞"
+        },
+        "axle_front": {
+          "position_m": [
+            0.0,
+            0.38,
+            0.82
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "渲染枢轴；不产生新碰撞"
+        }
+      },
+      "parts": {
+        "splayed_chassis": "可辨识重木底座、接地轮和横向撑木；不挡玩家绕到操作侧。",
+        "braced_pivot": "两侧三角支架、裸露转轴和金属护角，让摇臂动线从侧面读得懂。",
+        "runic_coupler": "两点暖色矿晶与青铜导槽，辨认魔法型器械而非撞车。"
+      }
+    },
+    {
+      "id": "cinder_axle",
+      "asset": "cinder_axle.glb",
+      "sha256": "0449626bd382ca3bb5e41b20685d7733be9688f8088f8e75bbe8d6e82bdfcf41",
+      "triangles": 304,
+      "purpose": "左右车轮共用中心转轴；在前、后轴位置各提交一次。",
+      "sockets": {
+        "axle_center": {
+          "position_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "绕本地 X 轴滚动"
+        }
+      },
+      "parts": {
+        "wheel_pair": "同轴接地滚动；保留旧金属箍、毂盖和木材。"
+      }
+    }
+  ]
+}

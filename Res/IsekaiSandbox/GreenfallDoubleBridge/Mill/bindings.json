@@ -1,0 +1,366 @@
+{
+  "schema": "isekai.greenfall.double_bridge_mill.v1",
+  "projectNode": "GreenfallVillage",
+  "dimensions": {
+    "footprintMeters": [
+      15,
+      15
+    ],
+    "ridgeY": 7.92,
+    "worldMillDoorXZ": [
+      433,
+      -21
+    ],
+    "shaftAxisUnit": [
+      1,
+      0,
+      0
+    ],
+    "wheelCenterWorld": [
+      443.1,
+      1.26,
+      -26
+    ],
+    "wheelDiameterMeters": 3.1,
+    "wetRimDepthMeters": 0.18999995231628417,
+    "axleToReusedHubOverlapMeters": 0.12231790542602994,
+    "closedDoorStatus": "visible_closed_work_door_no_interior_or_registered_service"
+  },
+  "source": {
+    "townPath": "Docs/MapBriefs20261122/GreenfallMarketTown/town-design.v1.json",
+    "townSha256": "d97f07bd7aa6710efb9ca0a07e4f74d3cfd0654ff3dac6b835c81b45946a9268",
+    "acceptedWheelGlb": "Docs/MapBriefs20261122/GreenfallCanalGate/Mill/greenfall-canal-mill-near.glb",
+    "acceptedWheelSha256": "c645771075729409518b1745d7925e3068b12d4ed50b867b7d7f52ddf305ca1a",
+    "terrainSource": "Res/IsekaiSandbox/GreenfallDoubleBridge/TownGround/greenfall-double-bridge-town.dxterrain",
+    "terrainSha256": "55b8e1ba2cb94aefed5c992fb3de8b91bf4bc37ef3cc973e6bbb0f0379b50655"
+  },
+  "assets": [
+    {
+      "id": "mill-shell",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Mill/mill-shell.glb",
+      "sha256": "18846a831158c797a1675e0d30cb16e5e01cfc0336e7a2754948ded6c39a1b7e",
+      "bytes": 926608,
+      "worldPosition": [
+        433.5,
+        0.52,
+        -28.5
+      ],
+      "yawRadians": 0,
+      "localBounds": {
+        "min": [
+          -7.940000057220459,
+          -1.0149999856948853,
+          -8.024999618530273
+        ],
+        "max": [
+          10.954999923706055,
+          7.517000198364258,
+          8.095000267028809
+        ]
+      },
+      "primitives": 7,
+      "vertexCount": 5504,
+      "triangles": 3116,
+      "maxRelativeUvScaleError": 2.365103282542247e-05,
+      "embeddedPngs": 14
+    },
+    {
+      "id": "mill-wheel",
+      "path": "Res/IsekaiSandbox/GreenfallDoubleBridge/Mill/mill-wheel.glb",
+      "sha256": "1c173fe3ad16cdffcb37fdbcc665f6f0371ece1734fb57fc4d6b030d2827af5a",
+      "bytes": 203112,
+      "worldPosition": [
+        443.1,
+        1.26,
+        -26
+      ],
+      "yawRadians": 0,
+      "localBounds": {
+        "min": [
+          -1.2523179054260254,
+          -1.5499999523162842,
+          -1.5499999523162842
+        ],
+        "max": [
+          0.8211920261383057,
+          1.5499999523162842,
+          1.5499999523162842
+        ]
+      },
+      "triangles": 2572,
+      "primitives": 1,
+      "vertexCount": 4512,
+      "embeddedPngs": 2
+    }
+  ],
+  "colliders": [
+    {
+      "id": "Greenfall.Mill.back",
+      "assetId": "mill-shell",
+      "role": "Wall",
+      "shape": "Box",
+      "localCenter": [
+        0,
+        1.35,
+        -7.26
+      ],
+      "worldCenter": [
+        433.5,
+        1.87,
+        -35.76
+      ],
+      "sizeMeters": [
+        15,
+        2.7,
+        0.48
+      ],
+      "halfExtentsMeters": [
+        7.5,
+        1.35,
+        0.24
+      ],
+      "yawRadians": 0,
+      "visibleSource": true
+    },
+    {
+      "id": "Greenfall.Mill.side--1",
+      "assetId": "mill-shell",
+      "role": "Wall",
+      "shape": "Box",
+      "localCenter": [
+        -7.275,
+        1.35,
+        0
+      ],
+      "worldCenter": [
+        426.225,
+        1.87,
+        -28.5
+      ],
+      "sizeMeters": [
+        0.45,
+        2.7,
+        15
+      ],
+      "halfExtentsMeters": [
+        0.225,
+        1.35,
+        7.5
+      ],
+      "yawRadians": 0,
+      "visibleSource": true
+    },
+    {
+      "id": "Greenfall.Mill.side-1",
+      "assetId": "mill-shell",
+      "role": "Wall",
+      "shape": "Box",
+      "localCenter": [
+        7.275,
+        1.35,
+        0
+      ],
+      "worldCenter": [
+        440.775,
+        1.87,
+        -28.5
+      ],
+      "sizeMeters": [
+        0.45,
+        2.7,
+        15
+      ],
+      "halfExtentsMeters": [
+        0.225,
+        1.35,
+        7.5
+      ],
+      "yawRadians": 0,
+      "visibleSource": true
+    },
+    {
+      "id": "Greenfall.Mill.front-west",
+      "assetId": "mill-shell",
+      "role": "Wall",
+      "shape": "Box",
+      "localCenter": [
+        -4.575,
+        1.23,
+        7.27
+      ],
+      "worldCenter": [
+        428.925,
+        1.75,
+        -21.23
+      ],
+      "sizeMeters": [
+        5.85,
+        2.46,
+        0.46
+      ],
+      "halfExtentsMeters": [
+        2.925,
+        1.23,
+        0.23
+      ],
+      "yawRadians": 0,
+      "visibleSource": true
+    },
+    {
+      "id": "Greenfall.Mill.front-east",
+      "assetId": "mill-shell",
+      "role": "Wall",
+      "shape": "Box",
+      "localCenter": [
+        4.075,
+        1.23,
+        7.27
+      ],
+      "worldCenter": [
+        437.575,
+        1.75,
+        -21.23
+      ],
+      "sizeMeters": [
+        6.85,
+        2.46,
+        0.46
+      ],
+      "halfExtentsMeters": [
+        3.425,
+        1.23,
+        0.23
+      ],
+      "yawRadians": 0,
+      "visibleSource": true
+    },
+    {
+      "id": "Greenfall.Mill.closed-visible-staff-door",
+      "assetId": "mill-shell",
+      "role": "Wall",
+      "shape": "Box",
+      "localCenter": [
+        -0.5,
+        1.16,
+        7.077
+      ],
+      "worldCenter": [
+        433.0,
+        1.68,
+        -21.423000000000002
+      ],
+      "sizeMeters": [
+        2.3,
+        2.25,
+        0.176
+      ],
+      "halfExtentsMeters": [
+        1.15,
+        1.125,
+        0.088
+      ],
+      "yawRadians": 0,
+      "visibleSource": true
+    },
+    {
+      "id": "Greenfall.Mill.threshold",
+      "assetId": "mill-shell",
+      "role": "Ground",
+      "shape": "Box",
+      "localCenter": [
+        -0.5,
+        -0.095,
+        7.535
+      ],
+      "worldCenter": [
+        433.0,
+        0.42500000000000004,
+        -20.965
+      ],
+      "sizeMeters": [
+        2.76,
+        0.19,
+        0.94
+      ],
+      "halfExtentsMeters": [
+        1.38,
+        0.095,
+        0.47
+      ],
+      "yawRadians": 0,
+      "visibleSource": true
+    },
+    {
+      "id": "Greenfall.Mill.axle-bearing-0",
+      "assetId": "mill-shell",
+      "role": "Wall",
+      "shape": "Box",
+      "localCenter": [
+        10.710000000000022,
+        0.18,
+        1.8199999999999998
+      ],
+      "worldCenter": [
+        444.21000000000004,
+        0.7,
+        -26.68
+      ],
+      "sizeMeters": [
+        0.212,
+        1.21,
+        0.2
+      ],
+      "halfExtentsMeters": [
+        0.106,
+        0.605,
+        0.1
+      ],
+      "yawRadians": 0,
+      "visibleSource": true
+    },
+    {
+      "id": "Greenfall.Mill.axle-bearing-1",
+      "assetId": "mill-shell",
+      "role": "Wall",
+      "shape": "Box",
+      "localCenter": [
+        10.710000000000022,
+        0.18,
+        3.18
+      ],
+      "worldCenter": [
+        444.21000000000004,
+        0.7,
+        -25.32
+      ],
+      "sizeMeters": [
+        0.212,
+        1.21,
+        0.2
+      ],
+      "halfExtentsMeters": [
+        0.106,
+        0.605,
+        0.1
+      ],
+      "yawRadians": 0,
+      "visibleSource": true
+    }
+  ],
+  "runtimeVerification": {
+    "executed": false,
+    "wheelAnimationImplemented": false,
+    "interiorAccepted": false,
+    "actorPlaytestAuthorized": false,
+    "serviceStateChanged": false
+  },
+  "sources": [
+    {
+      "photoUrl": "https://www.nationaltrust.org.uk/visit/hampshire/winchester-city-mill/the-history-of-winchester-city-mill",
+      "observedPhoto": "Lead photo, Phil Ripley; water and working facade share same short wall line",
+      "photoYear": "unknown",
+      "accessedOn": "2026-11-23",
+      "appliesTo": "Wheel axis returns into east wall, durable local stone foundation, modest shingle crown; no copied floor or image."
+    }
+  ]
+}

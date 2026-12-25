@@ -1,0 +1,1100 @@
+{
+  "source": "IsekaiSiegeCastleDetail.h",
+  "source_status": "authored_pending_whole_map_acceptance",
+  "player_m": 1.8,
+  "sha256": "c17ead6d42b50d5d8b0f3c28e75008fb289166b95e3978950197efba2a7e705e",
+  "bytes": 4580992,
+  "rooms": [
+    {
+      "id": "WestBarracks",
+      "size_width_height_depth_m": [
+        12.93,
+        7.392,
+        17.01
+      ],
+      "in_standing_player_heights": [
+        7.183,
+        4.107,
+        9.45
+      ],
+      "material_batches": 9,
+      "triangles": 1828,
+      "doors_width_height_m": [
+        [
+          2.6,
+          2.68
+        ],
+        [
+          2.4,
+          2.68
+        ]
+      ],
+      "furnishings": [
+        {
+          "id": "WestBunks",
+          "purpose": "guard rest and kit",
+          "native_min_m": [
+            -46,
+            2.815,
+            24
+          ],
+          "native_max_m": [
+            -44.5,
+            3.735,
+            29
+          ],
+          "triangles": 432
+        },
+        {
+          "id": "NorthBunks",
+          "purpose": "guard rest and kit",
+          "native_min_m": [
+            -45.8,
+            2.815,
+            34.5
+          ],
+          "native_max_m": [
+            -42.4,
+            3.735,
+            36.3
+          ],
+          "triangles": 300
+        },
+        {
+          "id": "Footlocker",
+          "purpose": "locked stores or quench water",
+          "native_min_m": [
+            -39,
+            2.815,
+            22
+          ],
+          "native_max_m": [
+            -37,
+            3.505,
+            23
+          ],
+          "triangles": 108
+        },
+        {
+          "id": "KitBench",
+          "purpose": "dressing or waiting bench",
+          "native_min_m": [
+            -38,
+            2.815,
+            26
+          ],
+          "native_max_m": [
+            -36,
+            3.335,
+            27
+          ],
+          "triangles": 164
+        }
+      ]
+    },
+    {
+      "id": "EastForge",
+      "size_width_height_depth_m": [
+        11.93,
+        7.042,
+        13.01
+      ],
+      "in_standing_player_heights": [
+        6.628,
+        3.912,
+        7.228
+      ],
+      "material_batches": 6,
+      "triangles": 1596,
+      "doors_width_height_m": [
+        [
+          2.7,
+          2.68
+        ],
+        [
+          2.4,
+          2.68
+        ]
+      ],
+      "furnishings": [
+        {
+          "id": "ForgeHearth",
+          "purpose": "hearth mouth and flue",
+          "native_min_m": [
+            43.5,
+            2.385,
+            38.8
+          ],
+          "native_max_m": [
+            46.8,
+            5.035,
+            41.3
+          ],
+          "triangles": 200
+        },
+        {
+          "id": "AnvilBench",
+          "purpose": "craft or repair station",
+          "native_min_m": [
+            39.1,
+            2.385,
+            38.4
+          ],
+          "native_max_m": [
+            40.5,
+            3.355,
+            39.6
+          ],
+          "triangles": 248
+        },
+        {
+          "id": "QuenchTrough",
+          "purpose": "locked stores or quench water",
+          "native_min_m": [
+            45.1,
+            2.385,
+            33.5
+          ],
+          "native_max_m": [
+            47.1,
+            3.155,
+            34.7
+          ],
+          "triangles": 104
+        },
+        {
+          "id": "TimberRack",
+          "purpose": "stocks by the work area",
+          "native_min_m": [
+            44.5,
+            2.385,
+            30.8
+          ],
+          "native_max_m": [
+            47.2,
+            4.035,
+            31.7
+          ],
+          "triangles": 244
+        }
+      ]
+    },
+    {
+      "id": "KitchenAndLarder",
+      "size_width_height_depth_m": [
+        14.93,
+        7.512,
+        12.01
+      ],
+      "in_standing_player_heights": [
+        8.294,
+        4.173,
+        6.672
+      ],
+      "material_batches": 8,
+      "triangles": 2252,
+      "doors_width_height_m": [
+        [
+          2.5,
+          2.68
+        ],
+        [
+          2.35,
+          2.68
+        ]
+      ],
+      "furnishings": [
+        {
+          "id": "Oven",
+          "purpose": "hearth mouth and flue",
+          "native_min_m": [
+            -33.3,
+            3.265,
+            63.8
+          ],
+          "native_max_m": [
+            -30.8,
+            6.065,
+            66.4
+          ],
+          "triangles": 200
+        },
+        {
+          "id": "PrepTable",
+          "purpose": "preparation or mess table",
+          "native_min_m": [
+            -32.7,
+            3.265,
+            59.1
+          ],
+          "native_max_m": [
+            -30.4,
+            4.145,
+            60.2
+          ],
+          "triangles": 548
+        },
+        {
+          "id": "StoreWallSouth",
+          "purpose": "room divider",
+          "native_min_m": [
+            -25.3,
+            3.265,
+            56.47
+          ],
+          "native_max_m": [
+            -24.9,
+            6.715,
+            60.5
+          ],
+          "triangles": 24
+        },
+        {
+          "id": "StoreWallNorth",
+          "purpose": "room divider",
+          "native_min_m": [
+            -25.3,
+            3.265,
+            63.6
+          ],
+          "native_max_m": [
+            -24.9,
+            6.715,
+            66.53
+          ],
+          "triangles": 24
+        },
+        {
+          "id": "DryRack",
+          "purpose": "stocks by the work area",
+          "native_min_m": [
+            -24.1,
+            3.265,
+            64.7
+          ],
+          "native_max_m": [
+            -21.3,
+            5.085,
+            66
+          ],
+          "triangles": 436
+        },
+        {
+          "id": "GrainChest",
+          "purpose": "locked stores or quench water",
+          "native_min_m": [
+            -23.7,
+            3.265,
+            57.2
+          ],
+          "native_max_m": [
+            -20.9,
+            4.085,
+            58.5
+          ],
+          "triangles": 108
+        }
+      ]
+    },
+    {
+      "id": "GreatHall",
+      "size_width_height_depth_m": [
+        21.93,
+        10.672,
+        13.01
+      ],
+      "in_standing_player_heights": [
+        12.183,
+        5.929,
+        7.228
+      ],
+      "material_batches": 7,
+      "triangles": 3024,
+      "doors_width_height_m": [
+        [
+          2.9,
+          2.68
+        ],
+        [
+          2.4,
+          2.68
+        ],
+        [
+          2.45,
+          2.68
+        ]
+      ],
+      "furnishings": [
+        {
+          "id": "EntryBench",
+          "purpose": "dressing or waiting bench",
+          "native_min_m": [
+            -7.5,
+            3.215,
+            58.7
+          ],
+          "native_max_m": [
+            -5.6,
+            3.735,
+            59.8
+          ],
+          "triangles": 164
+        },
+        {
+          "id": "DiningWest",
+          "purpose": "preparation or mess table",
+          "native_min_m": [
+            -6.7,
+            3.215,
+            64.1
+          ],
+          "native_max_m": [
+            -1.65,
+            3.995,
+            65.45
+          ],
+          "triangles": 804
+        },
+        {
+          "id": "DiningEast",
+          "purpose": "preparation or mess table",
+          "native_min_m": [
+            0.1,
+            3.215,
+            66.6
+          ],
+          "native_max_m": [
+            4.7,
+            3.995,
+            68.1
+          ],
+          "triangles": 804
+        },
+        {
+          "id": "ServiceScreenSouth",
+          "purpose": "room divider",
+          "native_min_m": [
+            6.15,
+            3.215,
+            58.47
+          ],
+          "native_max_m": [
+            6.57,
+            6.815,
+            62.6
+          ],
+          "triangles": 36
+        },
+        {
+          "id": "ServiceScreenNorth",
+          "purpose": "room divider",
+          "native_min_m": [
+            6.15,
+            3.215,
+            67
+          ],
+          "native_max_m": [
+            6.57,
+            6.815,
+            69.53
+          ],
+          "triangles": 36
+        },
+        {
+          "id": "ServiceChest",
+          "purpose": "locked stores or quench water",
+          "native_min_m": [
+            8.7,
+            3.215,
+            59.6
+          ],
+          "native_max_m": [
+            11.6,
+            3.925,
+            61.2
+          ],
+          "triangles": 108
+        },
+        {
+          "id": "Dais",
+          "purpose": "hall speaking platform",
+          "native_min_m": [
+            -6,
+            3.215,
+            68.4
+          ],
+          "native_max_m": [
+            4.4,
+            3.375,
+            69.45
+          ],
+          "triangles": 12
+        }
+      ]
+    },
+    {
+      "id": "EastArmoury",
+      "size_width_height_depth_m": [
+        12.93,
+        7.652,
+        12.01
+      ],
+      "in_standing_player_heights": [
+        7.183,
+        4.251,
+        6.672
+      ],
+      "material_batches": 7,
+      "triangles": 3516,
+      "doors_width_height_m": [
+        [
+          2.55,
+          2.68
+        ],
+        [
+          2.35,
+          2.68
+        ]
+      ],
+      "furnishings": [
+        {
+          "id": "NorthRack",
+          "purpose": "stocks by the work area",
+          "native_min_m": [
+            21.3,
+            3.185,
+            61.6
+          ],
+          "native_max_m": [
+            29.6,
+            5.105,
+            63.1
+          ],
+          "triangles": 1428
+        },
+        {
+          "id": "EastRack",
+          "purpose": "stocks by the work area",
+          "native_min_m": [
+            29.4,
+            3.185,
+            55.3
+          ],
+          "native_max_m": [
+            30.7,
+            5.025,
+            60.8
+          ],
+          "triangles": 960
+        },
+        {
+          "id": "RepairTable",
+          "purpose": "craft or repair station",
+          "native_min_m": [
+            20.5,
+            3.185,
+            54.2
+          ],
+          "native_max_m": [
+            23.1,
+            4.095,
+            55.5
+          ],
+          "triangles": 220
+        },
+        {
+          "id": "SpareChest",
+          "purpose": "locked stores or quench water",
+          "native_min_m": [
+            27.4,
+            3.185,
+            59
+          ],
+          "native_max_m": [
+            29.1,
+            3.905,
+            60.25
+          ],
+          "triangles": 108
+        }
+      ]
+    }
+  ],
+  "defenses": [
+    {
+      "id": "HighridgeCurtain1",
+      "size_width_height_depth_m": [
+        25.85,
+        14.63,
+        4.01
+      ],
+      "in_standing_player_heights": [
+        14.361,
+        8.128,
+        2.228
+      ],
+      "material_batches": 3,
+      "triangles": 240
+    },
+    {
+      "id": "HighridgeCurtain2",
+      "size_width_height_depth_m": [
+        4.01,
+        15.37,
+        57.85
+      ],
+      "in_standing_player_heights": [
+        2.228,
+        8.539,
+        32.139
+      ],
+      "material_batches": 3,
+      "triangles": 468
+    },
+    {
+      "id": "HighridgeCurtain3",
+      "size_width_height_depth_m": [
+        14.85,
+        14.63,
+        4.01
+      ],
+      "in_standing_player_heights": [
+        8.25,
+        8.128,
+        2.228
+      ],
+      "material_batches": 3,
+      "triangles": 168
+    },
+    {
+      "id": "HighridgeCurtain4",
+      "size_width_height_depth_m": [
+        4.01,
+        14.63,
+        19.85
+      ],
+      "in_standing_player_heights": [
+        2.228,
+        8.128,
+        11.028
+      ],
+      "material_batches": 3,
+      "triangles": 192
+    },
+    {
+      "id": "HighridgeCurtain5",
+      "size_width_height_depth_m": [
+        87.85,
+        14.63,
+        4.01
+      ],
+      "in_standing_player_heights": [
+        48.806,
+        8.128,
+        2.228
+      ],
+      "material_batches": 3,
+      "triangles": 672
+    },
+    {
+      "id": "HighridgeCurtain6",
+      "size_width_height_depth_m": [
+        4.01,
+        14.63,
+        12.85
+      ],
+      "in_standing_player_heights": [
+        2.228,
+        8.128,
+        7.139
+      ],
+      "material_batches": 3,
+      "triangles": 144
+    },
+    {
+      "id": "HighridgeCurtain7",
+      "size_width_height_depth_m": [
+        14.85,
+        14.63,
+        4.01
+      ],
+      "in_standing_player_heights": [
+        8.25,
+        8.128,
+        2.228
+      ],
+      "material_batches": 3,
+      "triangles": 144
+    },
+    {
+      "id": "HighridgeCurtain8",
+      "size_width_height_depth_m": [
+        4.01,
+        15.37,
+        64.85
+      ],
+      "in_standing_player_heights": [
+        2.228,
+        8.539,
+        36.028
+      ],
+      "material_batches": 3,
+      "triangles": 516
+    },
+    {
+      "id": "HighridgeCurtain9",
+      "size_width_height_depth_m": [
+        24.0,
+        14.63,
+        4.01
+      ],
+      "in_standing_player_heights": [
+        13.333,
+        8.128,
+        2.228
+      ],
+      "material_batches": 3,
+      "triangles": 216
+    },
+    {
+      "id": "HighridgeStairWest",
+      "size_width_height_depth_m": [
+        10.8,
+        11.22,
+        3.4
+      ],
+      "in_standing_player_heights": [
+        6.0,
+        6.233,
+        1.889
+      ],
+      "material_batches": 2,
+      "triangles": 1032
+    },
+    {
+      "id": "HighridgeStairEast",
+      "size_width_height_depth_m": [
+        10.8,
+        11.22,
+        3.4
+      ],
+      "in_standing_player_heights": [
+        6.0,
+        6.233,
+        1.889
+      ],
+      "material_batches": 2,
+      "triangles": 1032
+    },
+    {
+      "id": "HighridgeCornerGuard1Outer",
+      "size_width_height_depth_m": [
+        1.85,
+        0.56,
+        1.85
+      ],
+      "in_standing_player_heights": [
+        1.028,
+        0.311,
+        1.028
+      ],
+      "material_batches": 1,
+      "triangles": 24
+    },
+    {
+      "id": "HighridgeCornerGuard2Outer",
+      "size_width_height_depth_m": [
+        1.85,
+        0.56,
+        1.85
+      ],
+      "in_standing_player_heights": [
+        1.028,
+        0.311,
+        1.028
+      ],
+      "material_batches": 1,
+      "triangles": 24
+    },
+    {
+      "id": "HighridgeCornerGuard3Inner",
+      "size_width_height_depth_m": [
+        1.85,
+        0.98,
+        1.85
+      ],
+      "in_standing_player_heights": [
+        1.028,
+        0.544,
+        1.028
+      ],
+      "material_batches": 1,
+      "triangles": 24
+    },
+    {
+      "id": "HighridgeCornerGuard4Outer",
+      "size_width_height_depth_m": [
+        1.85,
+        0.56,
+        1.85
+      ],
+      "in_standing_player_heights": [
+        1.028,
+        0.311,
+        1.028
+      ],
+      "material_batches": 1,
+      "triangles": 24
+    },
+    {
+      "id": "HighridgeCornerGuard5Outer",
+      "size_width_height_depth_m": [
+        1.85,
+        0.56,
+        1.85
+      ],
+      "in_standing_player_heights": [
+        1.028,
+        0.311,
+        1.028
+      ],
+      "material_batches": 1,
+      "triangles": 24
+    },
+    {
+      "id": "HighridgeCornerGuard6Inner",
+      "size_width_height_depth_m": [
+        1.85,
+        0.98,
+        1.85
+      ],
+      "in_standing_player_heights": [
+        1.028,
+        0.544,
+        1.028
+      ],
+      "material_batches": 1,
+      "triangles": 24
+    },
+    {
+      "id": "HighridgeCornerGuard7Outer",
+      "size_width_height_depth_m": [
+        1.85,
+        0.56,
+        1.85
+      ],
+      "in_standing_player_heights": [
+        1.028,
+        0.311,
+        1.028
+      ],
+      "material_batches": 1,
+      "triangles": 24
+    },
+    {
+      "id": "HighridgeCornerGuard8Outer",
+      "size_width_height_depth_m": [
+        1.85,
+        0.56,
+        1.85
+      ],
+      "in_standing_player_heights": [
+        1.028,
+        0.311,
+        1.028
+      ],
+      "material_batches": 1,
+      "triangles": 24
+    }
+  ],
+  "service_court": [
+    {
+      "id": "HighridgeCourtWell",
+      "size_width_height_depth_m": [
+        2.2,
+        2.761,
+        2.3
+      ],
+      "in_standing_player_heights": [
+        1.222,
+        1.534,
+        1.278
+      ],
+      "material_batches": 6,
+      "triangles": 868,
+      "terrain_grade_range_m": [
+        2.86445,
+        3.09702
+      ],
+      "rim_above_terrain_m": [
+        0.833,
+        1.066
+      ],
+      "recess_m": 0.57,
+      "clear_water_width_m": 1.21
+    },
+    {
+      "id": "HighridgeCourtTrough",
+      "size_width_height_depth_m": [
+        2.2,
+        1.261,
+        0.55
+      ],
+      "in_standing_player_heights": [
+        1.222,
+        0.701,
+        0.306
+      ],
+      "material_batches": 3,
+      "triangles": 72,
+      "terrain_grade_range_m": [
+        2.75887,
+        2.84609
+      ],
+      "rim_above_terrain_m": [
+        1.044,
+        1.131
+      ],
+      "recess_m": 0.2,
+      "clear_water_width_m": 0.274
+    }
+  ],
+  "south_footings": [
+    {
+      "id": "HighridgeSouthFootingWest",
+      "size_width_height_depth_m": [
+        2.86,
+        6.277,
+        1.81
+      ],
+      "in_standing_player_heights": [
+        1.589,
+        3.487,
+        1.006
+      ],
+      "material_batches": 2,
+      "triangles": 92,
+      "terrain_grade_range_m": [
+        2.47788,
+        2.64551
+      ],
+      "height_above_terrain_m": 5.604,
+      "shoulder_above_terrain_m": 1.09
+    },
+    {
+      "id": "HighridgeSouthFootingEast",
+      "size_width_height_depth_m": [
+        2.86,
+        6.74,
+        1.81
+      ],
+      "in_standing_player_heights": [
+        1.589,
+        3.744,
+        1.006
+      ],
+      "material_batches": 2,
+      "triangles": 92,
+      "terrain_grade_range_m": [
+        1.89284,
+        2.23998
+      ],
+      "height_above_terrain_m": 6.01,
+      "shoulder_above_terrain_m": 1.09
+    }
+  ],
+  "bastions": [
+    {
+      "id": "HighridgeBastion1",
+      "size_width_height_depth_m": [
+        8.17,
+        11.011,
+        8.19
+      ],
+      "in_standing_player_heights": [
+        4.539,
+        6.117,
+        4.55
+      ],
+      "material_batches": 4,
+      "triangles": 242,
+      "terrain_grade_range_m": [
+        3.35856,
+        5.49014
+      ],
+      "original_solid_body_width_depth_m": [
+        7.6,
+        7.6
+      ],
+      "roof_rise_m": 2.8
+    },
+    {
+      "id": "HighridgeBastion2",
+      "size_width_height_depth_m": [
+        8.17,
+        12.626,
+        8.19
+      ],
+      "in_standing_player_heights": [
+        4.539,
+        7.014,
+        4.55
+      ],
+      "material_batches": 4,
+      "triangles": 242,
+      "terrain_grade_range_m": [
+        1.74361,
+        2.8332
+      ],
+      "original_solid_body_width_depth_m": [
+        7.6,
+        7.6
+      ],
+      "roof_rise_m": 2.8
+    },
+    {
+      "id": "HighridgeBastion3",
+      "size_width_height_depth_m": [
+        8.17,
+        12.398,
+        8.19
+      ],
+      "in_standing_player_heights": [
+        4.539,
+        6.888,
+        4.55
+      ],
+      "material_batches": 4,
+      "triangles": 242,
+      "terrain_grade_range_m": [
+        1.97203,
+        2.76502
+      ],
+      "original_solid_body_width_depth_m": [
+        7.6,
+        7.6
+      ],
+      "roof_rise_m": 2.8
+    },
+    {
+      "id": "HighridgeBastion4",
+      "size_width_height_depth_m": [
+        8.17,
+        12.315,
+        8.19
+      ],
+      "in_standing_player_heights": [
+        4.539,
+        6.842,
+        4.55
+      ],
+      "material_batches": 4,
+      "triangles": 242,
+      "terrain_grade_range_m": [
+        2.05452,
+        2.2683
+      ],
+      "original_solid_body_width_depth_m": [
+        7.6,
+        7.6
+      ],
+      "roof_rise_m": 2.8
+    },
+    {
+      "id": "HighridgeBastion5",
+      "size_width_height_depth_m": [
+        8.17,
+        10.897,
+        8.19
+      ],
+      "in_standing_player_heights": [
+        4.539,
+        6.054,
+        4.55
+      ],
+      "material_batches": 4,
+      "triangles": 242,
+      "terrain_grade_range_m": [
+        3.47291,
+        3.68086
+      ],
+      "original_solid_body_width_depth_m": [
+        7.6,
+        7.6
+      ],
+      "roof_rise_m": 2.8
+    },
+    {
+      "id": "HighridgeBastion6",
+      "size_width_height_depth_m": [
+        8.17,
+        10.858,
+        8.19
+      ],
+      "in_standing_player_heights": [
+        4.539,
+        6.032,
+        4.55
+      ],
+      "material_batches": 4,
+      "triangles": 242,
+      "terrain_grade_range_m": [
+        3.51217,
+        3.67987
+      ],
+      "original_solid_body_width_depth_m": [
+        7.6,
+        7.6
+      ],
+      "roof_rise_m": 2.8
+    },
+    {
+      "id": "HighridgeBastion7",
+      "size_width_height_depth_m": [
+        8.17,
+        11.1,
+        8.19
+      ],
+      "in_standing_player_heights": [
+        4.539,
+        6.167,
+        4.55
+      ],
+      "material_batches": 4,
+      "triangles": 242,
+      "terrain_grade_range_m": [
+        3.2703,
+        3.49542
+      ],
+      "original_solid_body_width_depth_m": [
+        7.6,
+        7.6
+      ],
+      "roof_rise_m": 2.8
+    },
+    {
+      "id": "HighridgeBastion8",
+      "size_width_height_depth_m": [
+        8.17,
+        17.681,
+        8.19
+      ],
+      "in_standing_player_heights": [
+        4.539,
+        9.823,
+        4.55
+      ],
+      "material_batches": 4,
+      "triangles": 242,
+      "terrain_grade_range_m": [
+        -3.31109,
+        -0.711769
+      ],
+      "original_solid_body_width_depth_m": [
+        7.6,
+        7.6
+      ],
+      "roof_rise_m": 2.8
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+DX12_PREFAB 1
+prefabId display.girl
+actorType 8
+kind 2
+scale 1 1 1
+color 0.30 0.90 1 1
+collider 0
+role 2
+material 0
+trigger 0
+dynamic 0
+end

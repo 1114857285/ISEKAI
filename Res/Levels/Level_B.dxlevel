@@ -1,0 +1,23 @@
+DX12_LEVEL 2
+name Level_B
+object_count 1
+object
+name Editor.Door
+actorType 2
+kind 0
+position -3.60374 0.5 8.7399
+rotation 0 0 0
+scale 1.35 1.9 0.25
+color 0.72 0.74 0.7 1
+openOffset 0 1.8 0
+destination 0 0 6
+pingPongAxis 1 0 0
+pingPong 0 0
+visible 1
+primitive 1
+collider 1
+role 4
+material 3
+trigger 0
+dynamic 0
+end

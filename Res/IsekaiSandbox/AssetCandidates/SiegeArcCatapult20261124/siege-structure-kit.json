@@ -1,0 +1,76 @@
+{
+  "schema": "isekai.local-art-catalog.v1",
+  "state": "asset_candidate_not_in_game",
+  "units": "m",
+  "source": "Tools/SettlementDesign/Build-SiegeStructureKit.py",
+  "material_source": "Res/IsekaiSandbox/AssetCandidates/CultureKit20261124/Textures",
+  "assets": [
+    {
+      "id": "arc_catapult_frame",
+      "asset": "arc_catapult_frame.glb",
+      "sha256": "d7a59c1b5263dac0a4f26cc14e5f353c523fe0f0c70eb9105b1f95a6ef1365ee",
+      "triangles": 1052,
+      "purpose": "可换瞄准方向的投石工位；木、铁与晶体共用本作 PBR。",
+      "sockets": {
+        "arm_pivot": {
+          "position_m": [
+            0,
+            1.25,
+            0.2
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "摇臂本地转轴"
+        },
+        "crew_side": {
+          "position_m": [
+            0.0,
+            0,
+            -1.65
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "工位侧；实际许可用角色与运行时交互"
+        }
+      },
+      "parts": {
+        "splayed_chassis": "可辨识重木底座、接地轮和横向撑木；不挡玩家绕到操作侧。",
+        "braced_pivot": "两侧三角支架、裸露转轴和金属护角，让摇臂动线从侧面读得懂。",
+        "runic_coupler": "两点暖色矿晶与青铜导槽，辨认魔法型器械而非撞车。"
+      }
+    },
+    {
+      "id": "arc_catapult_arm",
+      "asset": "arc_catapult_arm.glb",
+      "sha256": "d7e0666477eec716d07d444079d376c9ae703d9708e6c23ee26c5b684d396b0a",
+      "triangles": 240,
+      "purpose": "原点为转轴，可独立绕横轴驱动；斗架明晰。",
+      "sockets": {
+        "shot_centre": {
+          "position_m": [
+            0,
+            0.2,
+            -1.15
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "role": "转到释放姿态时对应石弹中心"
+        }
+      },
+      "parts": {
+        "throwing_boom": "渐收木臂与两道金属带；区分长臂与短配重侧。",
+        "stone_cradle": "金属托斗持弹；独立轨迹从释放锚点进入世界，不用 Mesh 冒充碰撞。",
+        "counter_core": "紧凑晶石配重与支架，释放时与长臂一起转动。"
+      }
+    }
+  ]
+}

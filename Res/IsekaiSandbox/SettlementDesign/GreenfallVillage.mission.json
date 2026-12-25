@@ -1,0 +1,129 @@
+{
+  "id": "isekai-greenfall-study-v1",
+  "name": "绿落镇",
+  "startRoomId": "r-arrival",
+  "goalRoomId": "r-guild",
+  "groundLevel": {
+    "id": "l-ground",
+    "name": "草案相对地面",
+    "elevation": 0.3
+  },
+  "terrain": {
+    "name": "井旁主街",
+    "prompt": "南侧正式入口到井边的设计分支。初次抵达时，看井、布棚和行会招牌判断方向；听传闻、接差事、补给和直接离开都可以。"
+  },
+  "zones": [
+    {
+      "id": "r-arrival",
+      "name": "南侧抵达街",
+      "purpose": "从世界地图自然落地，回头就能离开，不自动触发任务。",
+      "environment": "outdoor",
+      "sizes": [
+        [
+          12,
+          12
+        ]
+      ]
+    },
+    {
+      "id": "r-square",
+      "name": "井边广场",
+      "purpose": "绕井向摊位或看板，留出同行者通过和相机观察的空间。",
+      "environment": "outdoor",
+      "sizes": [
+        [
+          16,
+          12
+        ]
+      ]
+    },
+    {
+      "id": "r-guild",
+      "name": "行会接待厅",
+      "purpose": "玩家自己决定是否了解工作，接待员、看板和商人不是同一个交互。",
+      "environment": "indoor",
+      "sizes": [
+        [
+          12,
+          10
+        ]
+      ]
+    },
+    {
+      "id": "r-tavern",
+      "name": "西巷酒馆",
+      "purpose": "听道路消息，再决定出镇方向；这里不冒充恢复长椅。",
+      "environment": "indoor",
+      "sizes": [
+        [
+          10,
+          9
+        ]
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "d-arrival-square",
+      "from": "r-arrival",
+      "to": "r-square",
+      "sides": [
+        "north"
+      ],
+      "width": 4
+    },
+    {
+      "id": "d-square-guild",
+      "from": "r-square",
+      "to": "r-guild",
+      "sides": [
+        "east"
+      ],
+      "width": 2.8
+    },
+    {
+      "id": "d-square-tavern",
+      "from": "r-square",
+      "to": "r-tavern",
+      "sides": [
+        "west"
+      ],
+      "width": 2.4
+    }
+  ],
+  "portals": [
+    {
+      "id": "outer-approach",
+      "roadId": "arrival-road",
+      "room": "r-arrival",
+      "side": "south",
+      "role": "primary",
+      "width": 3.6,
+      "roadWidth": 3
+    }
+  ],
+  "variants": [
+    {
+      "id": "market-edge",
+      "name": "绿落镇 · 市集边线"
+    }
+  ],
+  "projectBrief": {
+    "registeredNode": "GreenfallVillage",
+    "playerIntent": "初次抵达时，看井、布棚和行会招牌判断方向；听传闻、接差事、补给和直接离开都可以。",
+    "keep": "南侧入口通道与返程口彼此可辨，不移动井、长椅、摊主、看板、河岸、酒馆和行会接待员。北门不是默认出生点。",
+    "sourceReferences": [
+      "Isekai.Portal.EnterGreenfall",
+      "Isekai.Portal.ReturnOverworld",
+      "Isekai.Greenfall.Interact.RestPoint",
+      "Isekai.Greenfall.Interact.NoticeBoard",
+      "Isekai.Greenfall.Npc.Merchant",
+      "Isekai.Greenfall.Guild.Npc.Receptionist",
+      "Isekai.Greenfall.River.Interact.LoanRod"
+    ],
+    "question": "将选定服务分开后，玩家是否还会把模型展廊、看板、商人或返程误认成同一操作？",
+    "rejected": "否决把北门当落点、缩短河岸或让接任务成为继续探索的前置。",
+    "geometryAuthority": "independent_relative_layout_only; not production coordinates, aliases, facilities or portals",
+    "scope": "bounded functional districts; not the full existing settlement"
+  }
+}

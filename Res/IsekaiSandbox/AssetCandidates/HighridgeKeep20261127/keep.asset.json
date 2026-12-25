@@ -1,0 +1,80 @@
+{
+  "status": "candidate_pending_visible_scope",
+  "source": "IsekaiCastleRoomArchitecture.h",
+  "reference_actor_m": 1.8,
+  "rooms": [
+    {
+      "id": "r-keep",
+      "path": "Res/IsekaiSandbox/AssetCandidates/HighridgeKeep20261127/highridge-keep.glb",
+      "purpose": "南门接见；从地图桌东侧绕行至后院传令门，北侧不穿中央指挥席。",
+      "anchor_m": [
+        -10.0,
+        2.4,
+        27.0
+      ],
+      "door_m": [
+        2.8,
+        2.62
+      ],
+      "door_local_m": [
+        7.5,
+        0.0,
+        0.0
+      ],
+      "parts": {
+        "WallWest:0": "真实封闭内外并承接屋顶；渲染与原生体块同尺寸。",
+        "WallEast:1": "真实封闭内外并承接屋顶；渲染与原生体块同尺寸。",
+        "DoorFlankWestNorth:2": "门两旁的实体墙肢，严格留出原净宽。",
+        "DoorFlankEastNorth:3": "门两旁的实体墙肢，严格留出原净宽。",
+        "DoorLintelNorth:4": "门梁与物理净高使用同一米制尺寸。",
+        "DoorFlankWest:5": "门两旁的实体墙肢，严格留出原净宽。",
+        "DoorFlankEast:6": "门两旁的实体墙肢，严格留出原净宽。",
+        "DoorLintel:7": "门梁与物理净高使用同一米制尺寸。",
+        "FloorFinish:8": "室内视觉地面；承托仍由有物理署名的原地形负责。",
+        "EaveFascia:9": "承接墙头和实际屋面轮廓；立面阴影。",
+        "RoofCourse:10": "可辨认的层叠屋面；每层均有对应原生阻挡。",
+        "RoofCourse:11": "可辨认的层叠屋面；每层均有对应原生阻挡。",
+        "RoofCourse:12": "可辨认的层叠屋面；每层均有对应原生阻挡。",
+        "RoofCourse:13": "可辨认的层叠屋面；每层均有对应原生阻挡。",
+        "RoofCourse:14": "可辨认的层叠屋面；每层均有对应原生阻挡。",
+        "RoofCourse:15": "可辨认的层叠屋面；每层均有对应原生阻挡。",
+        "RoofCourse:16": "可辨认的层叠屋面；每层均有对应原生阻挡。",
+        "RoofCourse:17": "可辨认的层叠屋面；每层均有对应原生阻挡。",
+        "RoofCourse:18": "可辨认的层叠屋面；每层均有对应原生阻挡。",
+        "RoofTie:19": "室内可见横向木枋，保持玩家头部和门洞净空。",
+        "RoofTie:20": "室内可见横向木枋，保持玩家头部和门洞净空。",
+        "RoofTie:21": "室内可见横向木枋，保持玩家头部和门洞净空。",
+        "Shutters": "关闭的实体木百叶，遮挡与背后实体墙一致；不冒充透光窗口。",
+        "Sill": "压脚线与端部收面，避免每栋像浮放在地表。",
+        "EntryMark": "面向院子的用途符号；不进入开口或握持高度的通道。",
+        "NorthStoneJamb": "原石厚墙的传令门；三段收边只落在门肢和门楣上。",
+        "NorthDispatchMark": "低调的蓝底铜章标明是传令口，不在门下放道具。"
+      },
+      "mesh": {
+        "triangles": 1216,
+        "primitives": 5,
+        "overall_width_height_depth_m": [
+          15.78,
+          7.515,
+          10.78
+        ],
+        "same_units_as_standing_actor": [
+          8.767,
+          4.175,
+          5.989
+        ],
+        "sha256": "f8cdb491c633545e8407b311b342c46722b9cd07155c73fae67e9539ebfee4b4",
+        "bytes": 663652
+      },
+      "north_door_m": [
+        2.1,
+        2.62
+      ],
+      "north_door_local_m": [
+        11.9,
+        0.0,
+        10.0
+      ]
+    }
+  ]
+}

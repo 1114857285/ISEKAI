@@ -1,0 +1,3 @@
+# Compile receipts pin these exact bytes; checkout CRLF conversion changes identity.
+content.json -text
+terrain.dxterrain -text

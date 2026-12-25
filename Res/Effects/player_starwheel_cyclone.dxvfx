@@ -1,0 +1,102 @@
+system player_starwheel_cyclone
+duration 0.92
+
+# Violet and cyan star fragments create a full, opaque rotating silhouette.
+emitter readable_base_starwheel_mystic_fragments
+renderer TextureAtlas
+blend Alpha
+texture Res/Effects/slash/texture/T_Galaxy_00.PNG
+atlas 1 1 0
+burst 18
+duration 0.16
+lifetime 0.22 0.58
+velocity 1.0 5.6
+velocityCone 88
+gravity -0.8
+drag 1.8
+size 0.020 0.004
+aspect 0.72
+angularVelocity 0.72
+emissive 4.0
+bloom 1.36
+curlNoise 1.08 4.2
+vortex 3.8 1.6
+orbit 2.6
+jitter 0.78 0.30 0.78
+colorOverLife 0.0 0.86 0.64 1.0 1.0 0.50 0.18 0.88 1.0 0.90 1.0 0.05 0.18 0.42 0.0
+sizeOverLife 0.0 0.012 0.24 0.028 1.0 0.004
+emissiveOverLife 0.0 5.0 0.42 3.2 1.0 0.0
+end
+
+emitter starwheel_spiral_blade_threads
+renderer Ribbon
+blend Additive
+burst 4
+duration 0.12
+lifetime 0.18 0.38
+velocity 0.6 2.0
+velocityCone 88
+gravity -0.2
+drag 4.4
+size 0.0042 0.0
+emissive 7.0
+bloom 1.78
+ribbonSegments 16
+ribbonLength 2.05
+ribbonTaper 0.995
+ribbonArc 0.98
+ribbonNoise 0.28
+ribbonUvScale 3.0
+offset 0.0 0.12 0.08
+jitter 0.26 0.16 0.26
+colorOverLife 0.0 1.0 1.0 1.0 1.0 0.34 0.28 0.84 1.0 0.88 1.0 0.10 0.06 0.32 0.0
+sizeOverLife 0.0 0.003 0.25 0.007 1.0 0.0
+end
+
+emitter starwheel_orbiting_needles
+renderer Spark
+blend Additive
+texture Res/Effects/slash/texture/T_Spark_M.PNG
+atlas 1 1 0
+burst 30
+duration 0.18
+lifetime 0.18 0.54
+velocity 1.2 6.8
+velocityCone 88
+gravity -1.6
+drag 1.8
+size 0.009 0.0
+aspect 8.8
+emissive 6.2
+bloom 1.56
+curlNoise 0.92 5.6
+vortex 4.2 1.8
+orbit 3.2
+jitter 0.86 0.28 0.86
+colorOverLife 0.0 1.0 1.0 1.0 1.0 0.36 0.26 0.82 1.0 0.82 1.0 0.05 0.12 0.36 0.0
+sizeOverLife 0.0 0.007 0.28 0.012 1.0 0.0
+end
+
+emitter starwheel_prismatic_sigils
+renderer TextureAtlas
+blend Additive
+texture Res/Effects/vfx_atlas_kenney_4x4.png
+atlas 4 4 11
+burst 9
+duration 0.18
+lifetime 0.24 0.62
+velocity 0.5 2.8
+velocityCone 88
+gravity -0.5
+drag 1.6
+size 0.013 0.002
+aspect 0.82
+angularVelocity -0.58
+emissive 4.8
+bloom 1.42
+curlNoise 0.88 3.8
+vortex 2.8 1.4
+jitter 0.72 0.34 0.72
+colorOverLife 0.0 0.68 0.94 1.0 0.98 0.48 0.64 0.24 1.0 0.78 1.0 0.06 0.14 0.40 0.0
+sizeOverLife 0.0 0.008 0.32 0.018 1.0 0.002
+end
